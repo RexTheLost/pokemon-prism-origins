@@ -1,5 +1,6 @@
 	object_const_def
 	const CINNABARISLAND_BLUE
+	const CINNABARISLAND_GROUDON_GUARD
 
 CinnabarIsland_MapScripts:
 	def_scene_scripts
@@ -125,11 +126,25 @@ CinnabarIslandSignText:
 	line "Burning Desire"
 	done
 
+CinnabarIslandGroudonGuardScript:
+	jumptextfaceplayer CinnabarIslandGroudonGuardText
+
+CinnabarIslandGroudonGuardText:
+	text "A powerful #MON"
+	line "sleeps beyond."
+
+	para "Only trainers who"
+	line "have beaten the"
+	cont "ELITE FOUR may"
+	cont "pass."
+	done
+
 CinnabarIsland_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
 	warp_event 11, 11, CINNABAR_POKECENTER_1F, 1
+	warp_event  8,  5, CINNABAR_VOLCANO, 1 ; hack
 
 	def_coord_events
 
@@ -141,3 +156,4 @@ CinnabarIsland_MapEvents:
 
 	def_object_events
 	object_event  9,  6, SPRITE_BLUE, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarIslandBlue, EVENT_BLUE_IN_CINNABAR
+	object_event  8,  6, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CinnabarIslandGroudonGuardScript, EVENT_BEAT_ELITE_FOUR ; hack

@@ -157,6 +157,8 @@ ENDM
 	map_const RUINS_OF_ALPH_REGIROCK_CHAMBER,               4,  5 ; 92 (hack)
 	map_const RUINS_OF_ALPH_REGISTEEL_CHAMBER,              4,  5 ; 93 (hack)
 	map_const RUINS_OF_ALPH_REGICE_CHAMBER,                 4,  5 ; 94 (hack)
+	map_const WHIRL_ISLAND_KYOGRE_CHAMBER,                 10,  9 ; 95 (hack)
+	map_const CINNABAR_VOLCANO,                             5,  4 ; 96 (hack)
 	endgroup
 
 	newgroup ECRUTEAK                                             ;  4

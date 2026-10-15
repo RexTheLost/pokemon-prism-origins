@@ -1055,3 +1055,9 @@ RuinsOfAlphRegirockChamber_Blocks:
 RuinsOfAlphRegisteelChamber_Blocks:
 RuinsOfAlphRegiceChamber_Blocks:
 	INCBIN "maps/RuinsOfAlphRegiChamber.blk"
+
+WhirlIslandKyogreChamber_Blocks:
+	INCBIN "maps/WhirlIslandLugiaChamber.blk"
+
+CinnabarVolcano_Blocks:
+	INCBIN "maps/CinnabarVolcano.blk"

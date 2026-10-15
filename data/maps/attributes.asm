@@ -721,3 +721,5 @@ SECTION "Map Attributes Hack", ROMX ; hack: new maps (the "Maps" bank is full)
 	map_attributes RuinsOfAlphRegirockChamber, RUINS_OF_ALPH_REGIROCK_CHAMBER, $00 ; hack
 	map_attributes RuinsOfAlphRegisteelChamber, RUINS_OF_ALPH_REGISTEEL_CHAMBER, $00 ; hack
 	map_attributes RuinsOfAlphRegiceChamber, RUINS_OF_ALPH_REGICE_CHAMBER, $00 ; hack
+	map_attributes WhirlIslandKyogreChamber, WHIRL_ISLAND_KYOGRE_CHAMBER, $0f ; hack
+	map_attributes CinnabarVolcano, CINNABAR_VOLCANO, $09 ; hack

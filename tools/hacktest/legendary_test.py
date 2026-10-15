@@ -24,13 +24,19 @@ STATICS = {
     'REGIROCK': ('RUINS_OF_ALPH_REGIROCK_CHAMBER', 3, 3, (3, 4), 'up', 40, 'EVENT_RUINS_OF_ALPH_REGIROCK'),
     'REGISTEEL': ('RUINS_OF_ALPH_REGISTEEL_CHAMBER', 3, 3, (3, 4), 'up', 40, 'EVENT_RUINS_OF_ALPH_REGISTEEL'),
     'REGICE': ('RUINS_OF_ALPH_REGICE_CHAMBER', 3, 3, (3, 4), 'up', 40, 'EVENT_RUINS_OF_ALPH_REGICE'),
+    'KYOGRE': ('WHIRL_ISLAND_KYOGRE_CHAMBER', 9, 5, (9, 6), 'up', 70, 'EVENT_WHIRL_ISLAND_KYOGRE'),
+    'GROUDON': ('CINNABAR_VOLCANO', 5, 3, (5, 4), 'up', 70, 'EVENT_CINNABAR_VOLCANO_GROUDON'),
 }
+SURF = {'KYOGRE'}       # reached by surfing
+PLAYER_SURF = 4
 
 # doors blocked by a trainer until the Elite Four is beaten: name: (map, door x, y, inside map)
 GUARDED = {
     'REGIROCK': ('RUINS_OF_ALPH_OUTSIDE', 4, 41, 'RUINS_OF_ALPH_REGIROCK_CHAMBER'),
     'REGISTEEL': ('RUINS_OF_ALPH_OUTSIDE', 14, 41, 'RUINS_OF_ALPH_REGISTEEL_CHAMBER'),
     'REGICE': ('RUINS_OF_ALPH_OUTSIDE', 10, 47, 'RUINS_OF_ALPH_REGICE_CHAMBER'),
+    'KYOGRE': ('WHIRL_ISLAND_B2F', 9, 25, 'WHIRL_ISLAND_KYOGRE_CHAMBER'),
+    'GROUDON': ('CINNABAR_ISLAND', 8, 5, 'CINNABAR_VOLCANO'),
 }
 
 
@@ -58,6 +64,8 @@ def encounter(rom, sym, out, name, beaten):
     def setup(p):
         tp.set_event(p, 'EVENT_BEAT_ELITE_FOUR', beaten)
         tp.set_event(p, flag, not beaten)    # as Gen3Legendaries leaves it
+        if name in SURF:
+            p.emu.memory(2)[p.L['wPlayerState']] = PLAYER_SURF
     p = tp.teleport(rom, sym, out, mp, px, py, setup)
     try:
         p.shot('%s_%s' % (name.lower(), 'after' if beaten else 'before'))
