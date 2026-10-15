@@ -54,7 +54,14 @@ DEF MOVE_TYPE   rb ; 3
 DEF MOVE_ACC    rb ; 4
 DEF MOVE_PP     rb ; 5
 DEF MOVE_CHANCE rb ; 6
+DEF MOVE_CATEGORY rb ; 7 (hack: physical/special split)
 DEF MOVE_LENGTH EQU _RS
+
+; move categories (MOVE_CATEGORY)
+	const_def
+	const PHYSICAL ; 0
+	const SPECIAL  ; 1
+	const STATUS   ; 2
 
 ; stat constants
 ; indexes for:

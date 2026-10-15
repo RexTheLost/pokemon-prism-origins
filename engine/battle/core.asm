@@ -5750,14 +5750,27 @@ MoveInfoBox:
 	ld [wStringBuffer1], a
 	call .PrintPP
 
-	hlcoord 1, 9
-	ld de, .Type
-	call PlaceString
-
 	hlcoord 7, 11
 	ld [hl], '/'
 
 	callfar UpdateMoveData
+
+; hack: physical/special split: show the move's category where "TYPE/" was, and the type
+; below it as "/TYPE"
+	ld a, [wPlayerMoveStructCategory]
+	ld c, a
+	ld b, 0
+	ld hl, .Categories
+	add hl, bc
+	add hl, bc
+	ld a, [hli]
+	ld d, [hl]
+	ld e, a
+	hlcoord 1, 9
+	call PlaceString
+	hlcoord 1, 10
+	ld [hl], '/'
+
 	ld a, [wPlayerMoveStruct + MOVE_ANIM]
 	ld b, a
 	hlcoord 2, 10
@@ -5770,6 +5783,16 @@ MoveInfoBox:
 	db "Disabled!@"
 .Type:
 	db "TYPE/@"
+
+.Categories:
+; entries correspond to PHYSICAL, SPECIAL, STATUS
+	dw .Physical
+	dw .Special
+	dw .Status
+
+.Physical: db "PHYSICAL@"
+.Special:  db "SPECIAL@"
+.Status:   db "STATUS@"
 
 .PrintPP:
 	hlcoord 5, 11

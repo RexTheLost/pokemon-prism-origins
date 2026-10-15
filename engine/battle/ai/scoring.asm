@@ -1114,18 +1114,14 @@ AI_Smart_SpDefenseUp2:
 	jr nc, .discourage
 
 ; 80% chance to greatly encourage this move if
-; enemy's Special Defense level is lower than +2, and the player is of a special type.
+; enemy's Special Defense level is lower than +2, and the player is a special attacker.
+; (hack: physical/special split; the original checked the player's types)
 	cp BASE_STAT_LEVEL + 2
 	ret nc
 
-	ld a, [wBattleMonType1]
-	cp SPECIAL
-	jr nc, .encourage
-	ld a, [wBattleMonType2]
-	cp SPECIAL
-	ret c
+	call AICheckPlayerSpecialAttacker
+	ret nc
 
-.encourage
 	call AI_80_20
 	ret c
 	dec [hl]
@@ -1356,7 +1352,7 @@ AI_Smart_Counter:
 	and a
 	jr z, .skipmove
 
-	ld a, [wEnemyMoveStruct + MOVE_TYPE]
+	ld a, [wEnemyMoveStruct + MOVE_CATEGORY] ; hack: physical/special split
 	cp SPECIAL
 	jr nc, .skipmove
 
@@ -1384,7 +1380,7 @@ AI_Smart_Counter:
 	and a
 	jr z, .done
 
-	ld a, [wEnemyMoveStruct + MOVE_TYPE]
+	ld a, [wEnemyMoveStruct + MOVE_CATEGORY] ; hack: physical/special split
 	cp SPECIAL
 	jr nc, .done
 
@@ -1845,11 +1841,9 @@ AI_Smart_Curse:
 	ld a, [wBattleMonType1]
 	cp GHOST
 	jr z, .greatly_discourage
-	cp SPECIAL
-	ret nc
-	ld a, [wBattleMonType2]
-	cp SPECIAL
-	ret nc
+	; hack: physical/special split (the original checked the player's types)
+	call AICheckPlayerSpecialAttacker
+	ret c
 	call AI_80_20
 	ret c
 	dec [hl]
@@ -2546,9 +2540,9 @@ AI_Smart_MirrorCoat:
 	and a
 	jr z, .skipmove
 
-	ld a, [wEnemyMoveStruct + MOVE_TYPE]
+	ld a, [wEnemyMoveStruct + MOVE_CATEGORY] ; hack: physical/special split
 	cp SPECIAL
-	jr c, .skipmove
+	jr nz, .skipmove
 
 	inc b
 
@@ -2574,9 +2568,9 @@ AI_Smart_MirrorCoat:
 	and a
 	jr z, .done
 
-	ld a, [wEnemyMoveStruct + MOVE_TYPE]
+	ld a, [wEnemyMoveStruct + MOVE_CATEGORY] ; hack: physical/special split
 	cp SPECIAL
-	jr c, .done
+	jr nz, .done
 
 .encourage
 	call Random
@@ -3292,3 +3286,24 @@ AI_CheckMoveInList:
 	pop hl
 	ld de, 2
 	jp IsInWordArray
+
+AICheckPlayerSpecialAttacker:
+; hack: physical/special split. Return carry if the player's Pokémon has a higher
+; Special Attack than Attack (the AI used to guess this from its types).
+	push hl
+	ld hl, wBattleMonAttack
+	ld a, [wBattleMonSpclAtk]
+	cp [hl]
+	jr nz, .done
+	inc hl
+	ld a, [wBattleMonSpclAtk + 1]
+	cp [hl]
+.done
+	; carry now means SpclAtk < Attack; we want carry when SpclAtk > Attack
+	pop hl
+	jr z, .no
+	ccf
+	ret
+.no
+	and a
+	ret

@@ -69,3 +69,18 @@ now): Fairy Wind, Disarming Voice, Draining Kiss (drains half, as Crystal's drai
 do), Dazzling Gleam, Play Rough, Moonblast. Nothing learns them yet (modern learnsets come
 with the new Pokémon). Fairy is a "special" type in this engine (physical/special by type),
 so Play Rough is special here.
+
+## Physical/special split
+
+Every move has a category (`MOVE_CATEGORY`, the last column in `data/moves/moves.asm`):
+`PHYSICAL`, `SPECIAL` or `STATUS`, as in the modern games. Damage uses Attack/Defense for
+physical moves and Special Attack/Special Defense for special ones, whatever the type.
+Counter answers physical moves and Mirror Coat special ones. The AI's Counter/Mirror Coat
+logic uses categories; its Amnesia/Curse logic compares the player's Attack and Special
+Attack (it used to guess from the player's types). The battle move box shows the category
+above the type ("PHYSICAL" / "/FIRE").
+
+The categories of the original moves were filled in by `tools/hack/move_categories.py`
+(modern categories, checked against PokéAPI's data); `moves.asm` is now the source.
+`route_starter.py` checks the split in battle: with the foe's Defense at 999 and Special
+Defense at 1, Play Rough (Fairy, physical) does 1 damage and Moonblast (Fairy, special) 78.

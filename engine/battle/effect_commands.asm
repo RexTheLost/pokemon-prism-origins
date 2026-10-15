@@ -2605,7 +2605,7 @@ PlayerAttackDamage:
 	ld d, a
 	ret z
 
-	ld a, [hl]
+	ld a, [wPlayerMoveStructCategory] ; hack: physical/special split
 	cp SPECIAL
 	jr nc, .special
 
@@ -2737,7 +2737,7 @@ CheckDamageStatsCritical:
 	ldh a, [hBattleTurn]
 	and a
 	jr nz, .enemy
-	ld a, [wPlayerMoveStructType]
+	ld a, [wPlayerMoveStructCategory] ; hack: physical/special split
 	cp SPECIAL
 ; special
 	ld a, [wPlayerSAtkLevel]
@@ -2751,7 +2751,7 @@ CheckDamageStatsCritical:
 	jr .end
 
 .enemy
-	ld a, [wEnemyMoveStructType]
+	ld a, [wEnemyMoveStructCategory] ; hack: physical/special split
 	cp SPECIAL
 ; special
 	ld a, [wEnemySAtkLevel]
@@ -2860,7 +2860,7 @@ EnemyAttackDamage:
 	and a
 	ret z
 
-	ld a, [hl]
+	ld a, [wEnemyMoveStructCategory] ; hack: physical/special split
 	cp SPECIAL
 	jr nc, .special
 

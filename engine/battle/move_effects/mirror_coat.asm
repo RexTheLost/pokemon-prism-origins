@@ -30,9 +30,9 @@ BattleCommand_MirrorCoat:
 	and a
 	ret z
 
-	ld a, [wStringBuffer1 + MOVE_TYPE]
+	ld a, [wStringBuffer1 + MOVE_CATEGORY] ; hack: physical/special split
 	cp SPECIAL
-	ret c
+	ret nz
 
 ; BUG: Counter and Mirror Coat still work if the opponent uses an item (see docs/bugs_and_glitches.md)
 	ld hl, wCurDamage
