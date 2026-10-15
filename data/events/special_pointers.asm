@@ -117,6 +117,7 @@ SpecialsPointers::
 	add_special TrainerHouse
 	add_special PhotoStudio
 	add_special InitRoamMons
+	add_special InitLatiRoamMons ; hack
 	add_special FadeOutMusic
 	add_special Diploma
 	add_special PrintDiploma

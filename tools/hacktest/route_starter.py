@@ -173,7 +173,7 @@ def main():
         play_to_first_battle(p, check)
         enemy = p.species_index(p.ram('wEnemyMonSpecies'))
         mine = p.species_index(p.ram('wBattleMonSpecies'))
-        check('wild Pokémon has a valid 16-bit index (%d)' % enemy, 1 <= enemy <= 251)
+        check('wild Pokémon has a valid 16-bit index (%d)' % enemy, 1 <= enemy <= 386)   # (Pokémon #1-386 are in the game)
         check('battle uses Cyndaquil (%d)' % mine, mine == CYNDAQUIL)
         moves = [p.move_index(p.ram('wBattleMonMoves', i)) for i in range(4)]
         check("Cyndaquil's moves are Tackle and Leer (%s)" % moves, moves[:2] == [TACKLE, LEER])

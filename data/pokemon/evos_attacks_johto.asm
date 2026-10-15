@@ -1852,7 +1852,6 @@ RaikouEvosAttacks:
 	dbw 6, SPARK
 	dbw 12, BITE
 	dbw 18, CALM_MIND
-	dbw 24, ROAR
 	dbw 30, THUNDER_FANG
 	dbw 36, HOWL
 	dbw 42, CRUNCH
@@ -1873,7 +1872,6 @@ EnteiEvosAttacks:
 	dbw 6, FLAME_WHEEL
 	dbw 12, BITE
 	dbw 18, CALM_MIND
-	dbw 24, ROAR
 	dbw 30, FIRE_FANG
 	dbw 36, SCARY_FACE
 	dbw 42, CRUNCH

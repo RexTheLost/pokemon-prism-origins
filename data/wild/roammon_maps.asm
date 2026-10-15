@@ -36,3 +36,51 @@ RoamMaps:
 
 	assert __roam_maps__ == NUM_ROAMMON_MAPS, \
 		"RoamMaps: expected {d:NUM_ROAMMON_MAPS} entries, got {d:__roam_maps__}"
+
+; hack: Latias and Latios roam Johto and Kanto (linked by Route 27 - Route 29)
+	DEF __roam_maps__ = 0
+RoamMapsLati:
+	roam_map ROUTE_29, ROUTE_30, ROUTE_46, ROUTE_27
+	roam_map ROUTE_30, ROUTE_29, ROUTE_31
+	roam_map ROUTE_31, ROUTE_30, ROUTE_32, ROUTE_36
+	roam_map ROUTE_32, ROUTE_36, ROUTE_31, ROUTE_33
+	roam_map ROUTE_33, ROUTE_32, ROUTE_34
+	roam_map ROUTE_34, ROUTE_33, ROUTE_35
+	roam_map ROUTE_35, ROUTE_34, ROUTE_36
+	roam_map ROUTE_36, ROUTE_35, ROUTE_31, ROUTE_32, ROUTE_37
+	roam_map ROUTE_37, ROUTE_36, ROUTE_38, ROUTE_42
+	roam_map ROUTE_38, ROUTE_37, ROUTE_39, ROUTE_42
+	roam_map ROUTE_39, ROUTE_38
+	roam_map ROUTE_42, ROUTE_43, ROUTE_44, ROUTE_37, ROUTE_38
+	roam_map ROUTE_43, ROUTE_42, ROUTE_44
+	roam_map ROUTE_44, ROUTE_42, ROUTE_43, ROUTE_45
+	roam_map ROUTE_45, ROUTE_44, ROUTE_46
+	roam_map ROUTE_46, ROUTE_45, ROUTE_29
+	roam_map ROUTE_27, ROUTE_26, ROUTE_29
+	roam_map ROUTE_26, ROUTE_22, ROUTE_27
+	roam_map ROUTE_28, ROUTE_22
+	roam_map ROUTE_22, ROUTE_1, ROUTE_2, ROUTE_26, ROUTE_28
+	roam_map ROUTE_1, ROUTE_22, ROUTE_2, ROUTE_21
+	roam_map ROUTE_21, ROUTE_1
+	roam_map ROUTE_2, ROUTE_1, ROUTE_22, ROUTE_3
+	roam_map ROUTE_3, ROUTE_2, ROUTE_4
+	roam_map ROUTE_4, ROUTE_3, ROUTE_24, ROUTE_5, ROUTE_9
+	roam_map ROUTE_24, ROUTE_4, ROUTE_25, ROUTE_5, ROUTE_9
+	roam_map ROUTE_25, ROUTE_24
+	roam_map ROUTE_9, ROUTE_4, ROUTE_24, ROUTE_10_NORTH, ROUTE_5
+	roam_map ROUTE_10_NORTH, ROUTE_9, ROUTE_8, ROUTE_13
+	roam_map ROUTE_5, ROUTE_24, ROUTE_6, ROUTE_7, ROUTE_8
+	roam_map ROUTE_6, ROUTE_5, ROUTE_11, ROUTE_7, ROUTE_8
+	roam_map ROUTE_7, ROUTE_5, ROUTE_6, ROUTE_8, ROUTE_16
+	roam_map ROUTE_8, ROUTE_5, ROUTE_7, ROUTE_10_NORTH, ROUTE_6
+	roam_map ROUTE_11, ROUTE_6, ROUTE_13
+	roam_map ROUTE_13, ROUTE_11, ROUTE_14, ROUTE_10_NORTH
+	roam_map ROUTE_14, ROUTE_13, ROUTE_15
+	roam_map ROUTE_15, ROUTE_14, ROUTE_18
+	roam_map ROUTE_16, ROUTE_7, ROUTE_17
+	roam_map ROUTE_17, ROUTE_16, ROUTE_18
+	roam_map ROUTE_18, ROUTE_17, ROUTE_15
+	db -1 ; end
+
+	assert __roam_maps__ == NUM_LATI_ROAM_MAPS, \
+		"RoamMapsLati: expected {d:NUM_LATI_ROAM_MAPS} entries, got {d:__roam_maps__}"

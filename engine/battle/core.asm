@@ -8762,7 +8762,11 @@ GetRoamMonMapGroup:
 	cp b
 	ld hl, wRoamMon2MapGroup
 	ret z
+	ld a, [wRoamMon3Species]
+	cp b
 	ld hl, wRoamMon3MapGroup
+	ret z
+	ld hl, wRoamMon4MapGroup ; hack
 	ret
 
 GetRoamMonMapNumber:
@@ -8776,7 +8780,11 @@ GetRoamMonMapNumber:
 	cp b
 	ld hl, wRoamMon2MapNumber
 	ret z
+	ld a, [wRoamMon3Species]
+	cp b
 	ld hl, wRoamMon3MapNumber
+	ret z
+	ld hl, wRoamMon4MapNumber ; hack
 	ret
 
 GetRoamMonHP:
@@ -8791,7 +8799,11 @@ GetRoamMonHP:
 	cp b
 	ld hl, wRoamMon2HP
 	ret z
+	ld a, [wRoamMon3Species]
+	cp b
 	ld hl, wRoamMon3HP
+	ret z
+	ld hl, wRoamMon4HP ; hack
 	ret
 
 GetRoamMonDVs:
@@ -8806,7 +8818,11 @@ GetRoamMonDVs:
 	cp b
 	ld hl, wRoamMon2DVs
 	ret z
+	ld a, [wRoamMon3Species]
+	cp b
 	ld hl, wRoamMon3DVs
+	ret z
+	ld hl, wRoamMon4DVs ; hack
 	ret
 
 GetRoamMonSpecies:
@@ -8818,6 +8834,9 @@ GetRoamMonSpecies:
 	cp [hl]
 	ret z
 	ld hl, wRoamMon3Species
+	cp [hl]
+	ret z
+	ld hl, wRoamMon4Species ; hack
 	ret
 
 AddLastLinkBattleToLinkRecord:

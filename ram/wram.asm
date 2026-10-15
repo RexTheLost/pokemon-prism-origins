@@ -3331,7 +3331,7 @@ wSwarmFlags:: db
 wUnusedDailyFlag:: db
 	ds 1
 wTimerEventStartDay:: db
-	ds 3
+; hack: 3 unused bytes here went to wRoamMon4
 
 wFruitTreeFlags:: flag_array NUM_FRUIT_TREES
 
@@ -3345,7 +3345,7 @@ wBugContestStartTime:: ds 4 ; day, hour, min, sec
 wUnusedTwoDayTimerOn:: db
 wUnusedTwoDayTimer:: db
 wUnusedTwoDayTimerStartDate:: db
-	ds 4
+; hack: 4 unused bytes here went to wRoamMon4
 wMobileOrCable_LastSelection:: db
 wdc41:: ds 1
 wdc42:: ds 8
@@ -3495,7 +3495,8 @@ wFishingSwarmFlag:: db
 
 wRoamMon1:: roam_struct wRoamMon1
 wRoamMon2:: roam_struct wRoamMon2
-wRoamMon3:: roam_struct wRoamMon3
+wRoamMon3:: roam_struct wRoamMon3 ; hack: Latias
+wRoamMon4:: roam_struct wRoamMon4 ; hack: Latios
 
 wRoamMons_CurMapNumber:: db
 wRoamMons_CurMapGroup:: db

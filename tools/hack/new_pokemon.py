@@ -185,10 +185,17 @@ class Data:
             lv = sorted(set(lv) | {(1, m) for m in evo})   # (nothing to evolve from)
             evo = []
         egg = sorted({int(x['move_id']) for x in self.learn[pid][vg] if x['pokemon_move_method_id'] == '2'})
-        return vg, lv, evo, egg
+        no = self.never_learns(pid)
+        return (vg, [(l, m) for l, m in lv if m not in no], [m for m in evo if m not in no],
+                [m for m in egg if m not in no])
 
     def can_learn_ever(self, pid):
-        return {int(x['move_id']) for g, xs in self.learn[pid].items() if g in GEN3_PLUS for x in xs}
+        return {int(x['move_id']) for g, xs in self.learn[pid].items() if g in GEN3_PLUS for x in xs}             - self.never_learns(pid)
+
+    def never_learns(self, pid):
+        """PokéAPI move ids taken out of this Pokémon's learnsets (NEVER_LEARNS)."""
+        names = NEVER_LEARNS.get(self.species[pid]['identifier'], ())
+        return {mid for mid, r in self.moves.items() if r['identifier'] in names}
 
 
 # Babies that only hatch when a parent holds an incense: without it, the egg is the next stage,
@@ -228,6 +235,11 @@ def egg_move_consts(data, sid, move_const, last):
     if not eggs and pre and data.species[int(pre)]['identifier'] in INCENSE_BABIES:
         eggs = data.learnset(int(pre))[3]     # (listed under the baby: Marill's are Azurill's)
     return [c for c in (move_const(m) for m in eggs) if c]
+
+
+# Moves taken out of learnsets on purpose (level-up, TM/HM, egg): roaming Pokémon would end
+# the battle with Roar.
+NEVER_LEARNS = {'raikou': {'roar'}, 'entei': {'roar'}, 'latias': {'roar'}, 'latios': {'roar'}}
 
 
 def item_const(identifier):

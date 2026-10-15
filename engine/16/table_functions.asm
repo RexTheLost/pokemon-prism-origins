@@ -35,7 +35,7 @@ PokemonTableGarbageCollection:
 	call .set_bit
 	; may or may not be valid, but marking them in use is free
 	___conversion_bitmap_check_structs wOTPartyMons, PARTYMON_STRUCT_LENGTH, PARTY_LENGTH, .set_bit
-	___conversion_bitmap_check_structs wRoamMon1, wRoamMon2 - wRoamMon1, 3, .set_bit
+	___conversion_bitmap_check_structs wRoamMon1, wRoamMon2 - wRoamMon1, 4, .set_bit ; hack: 4 roamers
 	___conversion_bitmap_check_structs wBugContestFirstPlaceMon, wBugContestSecondPlaceMon - wBugContestFirstPlaceMon, 3, .set_bit
 	___conversion_bitmap_check_values .set_bit, wBufferMonSpecies, wTempMonSpecies, wContestMonSpecies, \
 	                                            wBattleMonSpecies, wEnemyMonSpecies, wOddEggSpecies, wBaseSpecies

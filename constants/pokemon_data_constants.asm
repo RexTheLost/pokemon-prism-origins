@@ -190,6 +190,7 @@ DEF WATER_WILDDATA_LENGTH EQU 2 + (1 + NUM_WATERMON * 3) * 1
 DEF FISHGROUP_DATA_LENGTH EQU 1 + 2 * 3
 
 DEF NUM_ROAMMON_MAPS EQU 16 ; RoamMaps table size (see data/wild/roammon_maps.asm)
+DEF NUM_LATI_ROAM_MAPS EQU 40 ; hack: RoamMapsLati (Latias and Latios: Johto and Kanto)
 
 ; treemon sets
 ; TreeMons indexes (see data/wild/treemons.asm)

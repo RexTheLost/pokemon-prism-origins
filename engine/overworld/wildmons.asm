@@ -47,6 +47,8 @@ FindNest:
 	call .FindWater
 	call .RoamMon1
 	call .RoamMon2
+	call .RoamMon3 ; hack: Latias and Latios
+	call .RoamMon4
 	ret
 
 .kanto
@@ -54,7 +56,10 @@ FindNest:
 	ld hl, KantoGrassWildMons
 	call .FindGrass
 	ld hl, KantoWaterWildMons
-	jp .FindWater
+	call .FindWater
+	call .RoamMon3 ; hack: Latias and Latios
+	call .RoamMon4
+	ret
 
 .FindGrass:
 	ld a, [hl]
@@ -182,6 +187,38 @@ FindNest:
 	ld a, [wRoamMon2MapGroup]
 	ld b, a
 	ld a, [wRoamMon2MapNumber]
+	ld c, a
+	call .AppendNest
+	ret nc
+	ld [de], a
+	inc de
+	ret
+
+.RoamMon3:
+	ld a, [wRoamMon3Species]
+	ld b, a
+	ld a, [wNamedObjectIndex]
+	cp b
+	ret nz
+	ld a, [wRoamMon3MapGroup]
+	ld b, a
+	ld a, [wRoamMon3MapNumber]
+	ld c, a
+	call .AppendNest
+	ret nc
+	ld [de], a
+	inc de
+	ret
+
+.RoamMon4:
+	ld a, [wRoamMon4Species]
+	ld b, a
+	ld a, [wNamedObjectIndex]
+	cp b
+	ret nz
+	ld a, [wRoamMon4MapGroup]
+	ld b, a
+	ld a, [wRoamMon4MapNumber]
 	ld c, a
 	call .AppendNest
 	ret nc
@@ -518,6 +555,30 @@ LookUpWildmonsForMapDE:
 	scf
 	ret
 
+InitLatiRoamMons:
+; hack: Latias and Latios start roaming Johto and Kanto (after the Elite Four)
+	ld hl, LATIAS
+	call GetPokemonIDFromIndex
+	ld [wRoamMon3Species], a
+	ld hl, LATIOS
+	call GetPokemonIDFromIndex
+	ld [wRoamMon4Species], a
+	ld a, 40
+	ld [wRoamMon3Level], a
+	ld [wRoamMon4Level], a
+	ld a, GROUP_ROUTE_45
+	ld [wRoamMon3MapGroup], a
+	ld a, MAP_ROUTE_45
+	ld [wRoamMon3MapNumber], a
+	ld a, GROUP_ROUTE_5
+	ld [wRoamMon4MapGroup], a
+	ld a, MAP_ROUTE_5
+	ld [wRoamMon4MapNumber], a
+	xor a ; generate new stats
+	ld [wRoamMon3HP], a
+	ld [wRoamMon4HP], a
+	ret
+
 InitRoamMons:
 ; initialize wRoamMon structs
 
@@ -564,9 +625,7 @@ CheckEncounterRoamMon:
 	call Random
 	cp 100 ; 25/64 chance
 	jr nc, .DontEncounterRoamMon
-	and %00000011 ; Of that, a 3/4 chance.  Running total: 75/256, or around 29.3%.
-	jr z, .DontEncounterRoamMon
-	dec a ; 1/3 chance that it's Entei, 1/3 chance that it's Raikou
+	and %00000011 ; hack: which of the 4 roamers (each as likely as before)
 ; Compare its current location with yours
 	ld hl, wRoamMon1MapGroup
 	ld c, a
@@ -607,7 +666,7 @@ UpdateRoamMons:
 	ld b, a
 	ld a, [wRoamMon1MapNumber]
 	ld c, a
-	call .Update
+	call UpdateRoamMonJohto
 	ld a, b
 	ld [wRoamMon1MapGroup], a
 	ld a, c
@@ -620,7 +679,7 @@ UpdateRoamMons:
 	ld b, a
 	ld a, [wRoamMon2MapNumber]
 	ld c, a
-	call .Update
+	call UpdateRoamMonJohto
 	ld a, b
 	ld [wRoamMon2MapGroup], a
 	ld a, c
@@ -629,21 +688,80 @@ UpdateRoamMons:
 .SkipEntei:
 	ld a, [wRoamMon3MapGroup]
 	cp GROUP_N_A
-	jr z, .Finished
+	jr z, .SkipLatias
 	ld b, a
 	ld a, [wRoamMon3MapNumber]
 	ld c, a
-	call .Update
+	call UpdateRoamMonLati
 	ld a, b
 	ld [wRoamMon3MapGroup], a
 	ld a, c
 	ld [wRoamMon3MapNumber], a
 
+.SkipLatias:
+	ld a, [wRoamMon4MapGroup]
+	cp GROUP_N_A
+	jr z, .Finished
+	ld b, a
+	ld a, [wRoamMon4MapNumber]
+	ld c, a
+	call UpdateRoamMonLati
+	ld a, b
+	ld [wRoamMon4MapGroup], a
+	ld a, c
+	ld [wRoamMon4MapNumber], a
+
 .Finished:
 	jp _BackUpMapIndices
 
-.Update:
-	ld hl, RoamMaps
+JumpRoamMons:
+	ld a, [wRoamMon1MapGroup]
+	cp GROUP_N_A
+	jr z, .SkipRaikou
+	call JumpRoamMonJohto
+	ld a, b
+	ld [wRoamMon1MapGroup], a
+	ld a, c
+	ld [wRoamMon1MapNumber], a
+
+.SkipRaikou:
+	ld a, [wRoamMon2MapGroup]
+	cp GROUP_N_A
+	jr z, .SkipEntei
+	call JumpRoamMonJohto
+	ld a, b
+	ld [wRoamMon2MapGroup], a
+	ld a, c
+	ld [wRoamMon2MapNumber], a
+
+.SkipEntei:
+	ld a, [wRoamMon3MapGroup]
+	cp GROUP_N_A
+	jr z, .SkipLatias
+	call JumpRoamMonLati
+	ld a, b
+	ld [wRoamMon3MapGroup], a
+	ld a, c
+	ld [wRoamMon3MapNumber], a
+
+.SkipLatias:
+	ld a, [wRoamMon4MapGroup]
+	cp GROUP_N_A
+	jr z, .Finished
+	call JumpRoamMonLati
+	ld a, b
+	ld [wRoamMon4MapGroup], a
+	ld a, c
+	ld [wRoamMon4MapNumber], a
+
+.Finished:
+	jp _BackUpMapIndices
+
+MACRO roam_mover
+; \1: name suffix, \2: roam map table, \3: its number of maps
+UpdateRoamMon\1:
+; bc = the roamer's map -> bc = where it moves to
+	ld hl, \2
 .loop
 ; Are we at the end of the table?
 	ld a, [hl]
@@ -675,7 +793,7 @@ UpdateRoamMons:
 ; Choose which map to warp to.
 	call Random
 	and %00011111 ; 1/8n chance it moves to a completely random map, where n is the number of roaming connections from the current map.
-	jr z, JumpRoamMon
+	jr z, JumpRoamMon\1
 	and %11
 	cp [hl]
 	jr nc, .update_loop ; invalid index, try again
@@ -699,49 +817,14 @@ UpdateRoamMons:
 	ld c, [hl]
 	ret
 
-JumpRoamMons:
-	ld a, [wRoamMon1MapGroup]
-	cp GROUP_N_A
-	jr z, .SkipRaikou
-	call JumpRoamMon
-	ld a, b
-	ld [wRoamMon1MapGroup], a
-	ld a, c
-	ld [wRoamMon1MapNumber], a
-
-.SkipRaikou:
-	ld a, [wRoamMon2MapGroup]
-	cp GROUP_N_A
-	jr z, .SkipEntei
-	call JumpRoamMon
-	ld a, b
-	ld [wRoamMon2MapGroup], a
-	ld a, c
-	ld [wRoamMon2MapNumber], a
-
-.SkipEntei:
-	ld a, [wRoamMon3MapGroup]
-	cp GROUP_N_A
-	jr z, .Finished
-	call JumpRoamMon
-	ld a, b
-	ld [wRoamMon3MapGroup], a
-	ld a, c
-	ld [wRoamMon3MapNumber], a
-
-.Finished:
-	jp _BackUpMapIndices
-
-JumpRoamMon:
+JumpRoamMon\1:
+; bc = a random map of the table, not the player's
 .loop
-	ld hl, RoamMaps
+	ld hl, \2
 .innerloop1
-	; 0-15 are all valid indexes into RoamMaps,
-	; so this retry loop is unnecessary
-	; since NUM_ROAMMON_MAPS happens to be 16
 	call Random
-	maskbits NUM_ROAMMON_MAPS
-	cp NUM_ROAMMON_MAPS
+	maskbits \3
+	cp \3
 	jr nc, .innerloop1
 	inc a
 	ld b, a
@@ -769,6 +852,10 @@ JumpRoamMon:
 	ld b, a
 	ld c, [hl]
 	ret
+ENDM
+
+	roam_mover Johto, RoamMaps, NUM_ROAMMON_MAPS
+	roam_mover Lati, RoamMapsLati, NUM_LATI_ROAM_MAPS ; hack: Latias and Latios
 
 _BackUpMapIndices:
 	ld a, [wRoamMons_CurMapNumber]
