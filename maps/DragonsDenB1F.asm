@@ -8,6 +8,7 @@
 	const DRAGONSDENB1F_TWIN2
 	const DRAGONSDENB1F_POKE_BALL2
 	const DRAGONSDENB1F_POKE_BALL3
+	const DRAGONSDENB1F_RAYQUAZA
 
 DragonsDenB1F_MapScripts:
 	def_scene_scripts
@@ -404,6 +405,24 @@ Text_NoRoomForDragonFang:
 	cont "items."
 	done
 
+DragonsDenB1FRayquaza:
+	faceplayer
+	opentext
+	writetext DragonsDenB1FRayquazaText
+	cry RAYQUAZA
+	pause 15
+	closetext
+	loadvar VAR_BATTLETYPE, BATTLETYPE_FORCEITEM
+	loadwildmon RAYQUAZA, 70
+	startbattle
+	disappear DRAGONSDENB1F_RAYQUAZA
+	reloadmapafterbattle
+	end
+
+DragonsDenB1FRayquazaText:
+	text "Gyaoooo!"
+	done
+
 DragonsDenB1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -430,3 +449,4 @@ DragonsDenB1F_MapEvents:
 	object_event  4, 18, SPRITE_TWIN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 1, TrainerTwinsLeaandpia2, -1
 	object_event 30,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DragonsDenB1FCalcium, EVENT_DRAGONS_DEN_B1F_CALCIUM
 	object_event  5, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DragonsDenB1FMaxElixer, EVENT_DRAGONS_DEN_B1F_MAX_ELIXER
+	object_event 17, 25, SPRITE_DRAGON, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DragonsDenB1FRayquaza, EVENT_DRAGONS_DEN_B1F_RAYQUAZA

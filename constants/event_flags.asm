@@ -1459,9 +1459,11 @@
 	const EVENT_RADIO_TOWER_5F_ULTRA_BALL
 	const EVENT_DARK_CAVE_VIOLET_ENTRANCE_DIRE_HIT
 	const EVENT_BATTLE_TOWER_OPEN_CIVILIANS
-; hack: Generation 3 legendaries
-	const EVENT_LATIS_ROAMING
-; Unused: next 47 events
+; hack: Generation 3 legendaries (object events: hidden until the Elite Four is beaten,
+; shown again after each Elite Four win until caught; see engine/events/gen3_legendaries.asm)
+	const EVENT_MT_MOON_SQUARE_DEOXYS
+	const EVENT_DRAGONS_DEN_B1F_RAYQUAZA
+; Unused: next 46 events
 
 	const_next 2048
 DEF NUM_EVENTS EQU const_value ; 800

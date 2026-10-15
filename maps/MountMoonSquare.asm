@@ -2,6 +2,7 @@
 	const MOUNTMOONSQUARE_FAIRY1
 	const MOUNTMOONSQUARE_FAIRY2
 	const MOUNTMOONSQUARE_ROCK
+	const MOUNTMOONSQUARE_DEOXYS
 
 MountMoonSquare_MapScripts:
 	def_scene_scripts
@@ -130,6 +131,24 @@ DontLitterSignText:
 	line "DON'T LITTER"
 	done
 
+MountMoonSquareDeoxys:
+	faceplayer
+	opentext
+	writetext MountMoonSquareDeoxysText
+	cry DEOXYS
+	pause 15
+	closetext
+	loadvar VAR_BATTLETYPE, BATTLETYPE_FORCEITEM
+	loadwildmon DEOXYS, 30
+	startbattle
+	disappear MOUNTMOONSQUARE_DEOXYS
+	reloadmapafterbattle
+	end
+
+MountMoonSquareDeoxysText:
+	text "Zuzuzuu!"
+	done
+
 MountMoonSquare_MapEvents:
 	db 0, 0 ; filler
 
@@ -149,3 +168,4 @@ MountMoonSquare_MapEvents:
 	object_event  6,  6, SPRITE_FAIRY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_MT_MOON_SQUARE_CLEFAIRY
 	object_event  7,  6, SPRITE_FAIRY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_MT_MOON_SQUARE_CLEFAIRY
 	object_event  7,  7, SPRITE_ROCK, SPRITEMOVEDATA_SMASHABLE_ROCK, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, MtMoonSquareRock, EVENT_MT_MOON_SQUARE_ROCK
+	object_event  9,  8, SPRITE_JYNX, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, MountMoonSquareDeoxys, EVENT_MT_MOON_SQUARE_DEOXYS

@@ -555,30 +555,6 @@ LookUpWildmonsForMapDE:
 	scf
 	ret
 
-InitLatiRoamMons:
-; hack: Latias and Latios start roaming Johto and Kanto (after the Elite Four)
-	ld hl, LATIAS
-	call GetPokemonIDFromIndex
-	ld [wRoamMon3Species], a
-	ld hl, LATIOS
-	call GetPokemonIDFromIndex
-	ld [wRoamMon4Species], a
-	ld a, 40
-	ld [wRoamMon3Level], a
-	ld [wRoamMon4Level], a
-	ld a, GROUP_ROUTE_45
-	ld [wRoamMon3MapGroup], a
-	ld a, MAP_ROUTE_45
-	ld [wRoamMon3MapNumber], a
-	ld a, GROUP_ROUTE_5
-	ld [wRoamMon4MapGroup], a
-	ld a, MAP_ROUTE_5
-	ld [wRoamMon4MapNumber], a
-	xor a ; generate new stats
-	ld [wRoamMon3HP], a
-	ld [wRoamMon4HP], a
-	ret
-
 InitRoamMons:
 ; initialize wRoamMon structs
 
