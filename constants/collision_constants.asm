@@ -87,6 +87,7 @@ DEF COLL_TOWN_MAP          EQU $95
 DEF COLL_MART_SHELF        EQU $96
 DEF COLL_TV                EQU $97
 DEF COLL_COUNTER_98        EQU $98 ; unused
+DEF COLL_NAP               EQU $99 ; hack: beds, sofas, armchairs, benches (engine/events/nap.asm)
 DEF COLL_9C                EQU $9c ; garbage
 DEF COLL_WINDOW            EQU $9d
 DEF COLL_INCENSE_BURNER    EQU $9f

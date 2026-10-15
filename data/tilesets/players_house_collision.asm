@@ -26,13 +26,13 @@
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 19
 	tilecoll WALL, WALL, RADIO, FLOOR ; 1a
 	tilecoll WALL, WALL, BOOKSHELF, BOOKSHELF ; 1b
-	tilecoll WALL, FLOOR, WALL, FLOOR ; 1c
+	tilecoll NAP, FLOOR, NAP, FLOOR ; 1c (hack: nap)
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 1d
 	tilecoll WALL, WALL, VIRTUAL_BOY, FLOOR ; 1e
 	tilecoll WALL, WALL, PC, RADIO ; 1f
 	tilecoll WALL, WALL, WALL, WALL ; 20
 	tilecoll WALL, WALL, TV, BOOKSHELF ; 21
-	tilecoll WALL, FLOOR, WALL, FLOOR ; 22
+	tilecoll NAP, FLOOR, NAP, FLOOR ; 22 (hack: nap)
 	tilecoll STAIRCASE, WALL, FLOOR, FLOOR ; 23
 	tilecoll STAIRCASE, WALL, FLOOR, FLOOR ; 24
 	tilecoll FLOOR, FLOOR, WALL, WALL ; 25

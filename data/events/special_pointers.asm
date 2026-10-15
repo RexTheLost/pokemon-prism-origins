@@ -119,6 +119,8 @@ SpecialsPointers::
 	add_special InitRoamMons
 	add_special Gen3Legendaries ; hack
 	add_special HideGen3Legendaries ; hack
+	add_special NapHealParty ; hack
+	add_special NapSetClock ; hack
 	add_special FadeOutMusic
 	add_special Diploma
 	add_special PrintDiploma

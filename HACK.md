@@ -203,3 +203,20 @@ Tools: `tools/hack/map_ascii.py MapLabel` prints a map's collision and events as
 `tools/hacktest/teleport.py` puts the player on any map (entered as after a warp; HRAM and the
 clock are changed through emulator save states); `tools/hacktest/legendary_test.py` and
 `roamer_test.py` check all of the above in the game.
+
+## Naps
+
+Pressing A on a bed, sofa, armchair, waiting seat or bench offers a nap
+(`engine/events/nap.asm`, collision `COLL_NAP` = $99, a wall-type collision run through
+`TileCollisionStdScripts` like bookshelves and PCs): the party's HP goes up to 75% of max HP
+(max HP - max HP / 4; never lowered), status problems, PP and fainted Pokémon stay; then the
+day of the week and the time are set with the clock screen of `RestartClock` (B keeps the
+time), and the map is reloaded with the colors of the new time of day.
+
+Nap furniture (only cells that were already walls, so nothing changes about walking):
+beds (the player's room, `players_house` and `mansion` tilesets: home, Red's, Elm's and
+Copycat's houses, Celadon Mansion), house armchairs, Pokémon Center and Pokécom Center
+seats and sofas, `facility` sofas (Mr. Pokémon's house, Silph Co., the Ruins research center...),
+the National Park bench. The Fast Ship beds keep their own script (full heal, arrival).
+`tools/hack/tileset_blocks.py NAME OUT.png` draws a tileset's blocks, numbered, to find
+furniture; `map_ascii.py` shows nap tiles as Z. Test: `tools/hacktest/nap_test.py`.

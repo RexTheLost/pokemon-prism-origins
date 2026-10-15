@@ -154,7 +154,7 @@ CollisionPermissionTable::
 	db WALL_TILE         ; COLL_MART_SHELF
 	db WALL_TILE         ; COLL_TV
 	db WALL_TILE         ; COLL_COUNTER_98
-	db WALL_TILE         ; 99
+	db WALL_TILE         ; COLL_NAP (hack)
 	db WALL_TILE         ; 9a
 	db WALL_TILE         ; 9b
 	db WALL_TILE         ; COLL_9C

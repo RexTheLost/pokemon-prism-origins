@@ -695,6 +695,11 @@ SECTION "Move Descriptions", ROMX ; hack: grew with the new moves
 INCLUDE "data/moves/descriptions.asm"
 
 
+SECTION "Nap", ROMX ; hack
+
+INCLUDE "engine/events/nap.asm"
+
+
 SECTION "Gen 3 Legendaries", ROMX ; hack
 
 INCLUDE "engine/events/gen3_legendaries.asm"

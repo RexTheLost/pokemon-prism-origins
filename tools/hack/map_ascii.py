@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Prints a map as text, from its blocks and its tileset's collision data, with its events:
-  . floor   # wall   ~ water   " tall grass   = ladder/stairs/door/cave (warp tiles)
+  . floor   Z nap furniture (hack)   # wall   ~ water   " tall grass   = ladder/stairs/door/cave (warp tiles)
   v > < ^  ledges   ? other collision
   W warp   C coord event   B bg event   O object (numbered in the legend)
 
@@ -33,6 +33,8 @@ def collision(tileset_const):
 def char(c):
     if c == 'FLOOR':
         return '.'
+    if c == 'NAP':
+        return 'Z'
     if 'WALL' in c or c in ('COUNTER', 'BOOKSHELF', 'PC', 'RADIO', 'TOWN_MAP', 'MART_SHELF', 'TV',
                             'WINDOW', 'INCENSE', 'BUOY', 'WATERFALL'):
         return '#'

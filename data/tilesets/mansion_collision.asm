@@ -18,7 +18,7 @@
 	tilecoll WALL, WALL, BOOKSHELF, WALL ; 11
 	tilecoll WALL, WALL, WALL, WALL ; 12
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 13
-	tilecoll WALL, FLOOR, WALL, FLOOR ; 14
+	tilecoll NAP, FLOOR, NAP, FLOOR ; 14 (hack: nap)
 	tilecoll STAIRCASE, STAIRCASE, FLOOR, FLOOR ; 15
 	tilecoll STAIRCASE, STAIRCASE, FLOOR, FLOOR ; 16
 	tilecoll WALL, DOOR, FLOOR, FLOOR ; 17

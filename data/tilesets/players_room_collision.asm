@@ -25,10 +25,10 @@
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 18
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 19
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 1a
-	tilecoll WALL, FLOOR, WALL, FLOOR ; 1b
-	tilecoll WALL, FLOOR, WALL, FLOOR ; 1c
-	tilecoll WALL, FLOOR, WALL, FLOOR ; 1d
-	tilecoll WALL, FLOOR, WALL, FLOOR ; 1e
+	tilecoll NAP, FLOOR, NAP, FLOOR ; 1b (hack: nap)
+	tilecoll NAP, FLOOR, NAP, FLOOR ; 1c (hack: nap)
+	tilecoll NAP, FLOOR, NAP, FLOOR ; 1d (hack: nap)
+	tilecoll NAP, FLOOR, NAP, FLOOR ; 1e (hack: nap)
 	tilecoll TOWN_MAP, STAIRCASE, FLOOR, FLOOR ; 1f
 	tilecoll FLOOR, WALL, FLOOR, FLOOR ; 20
 	tilecoll FLOOR, WALL, FLOOR, FLOOR ; 21
