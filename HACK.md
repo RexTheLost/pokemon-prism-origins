@@ -8,10 +8,20 @@ SHA-1 f2f52230b536214ef7c9924f483392993e226cfb (D:\AI\PC.gbc, never modified).
 ```
 . /d/AI/tools/env_crystal.sh      # RGBDS 1.0.4, WinLibs GCC, make
 make -C tools CC=gcc              # once: helper tools
-make crystal11 CC=gcc             # -> pokecrystal11.gbc
+make crystal CC=gcc               # -> pokecrystal.gbc
 ```
 
 Before the first change, `make crystal11` was verified to reproduce the original ROM exactly.
+Since the 16-bit port the build no longer matches the original (expected).
+
+## 16-bit Pokémon numbers
+
+Ported from pokecrystal16 (AX6 / vulcandth, https://github.com/vulcandth/pokecrystal16),
+branch `expand-mon-ID` (51 commits replayed onto pret/pokecrystal 3bc8daa; reference copy
+in D:\AIef\pokecrystal16, git remote `pc16`). Species stay 8-bit inside the game; an
+index table (`wPokemonIndexTable`, saved to SRAM) maps them to 16-bit species numbers, so
+the game can have up to 65535 species. Note: pokecrystal16 drops the version differences
+and builds a single `pokecrystal.gbc`.
 
 ## Cartridge
 
@@ -29,3 +39,7 @@ runs the ROM on a libretro core (`D:\AI\tools\libretro`) and saves screenshots.
 
 * All current Pokémon (beyond the 251), with their types
 * Various other features, to be decided
+
+`tools/hacktest/route_starter.py ROM SYM OUT_DIR` plays from power-on with an autopilot
+(`autopilot.py`: walks to map coordinates read from RAM, presses through dialogue): new game,
+Elm's lab, Cyndaquil, Route 29, first wild battle; checks the 16-bit species indexes.

@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""
+Test route: new game -> Elm's lab -> choose Cyndaquil -> Route 29 -> first wild battle.
+
+Checks that the starter and the wild Pokémon have the right 16-bit species indexes, and
+saves screenshots (OUT_DIR) of the starter's summary-relevant moments and the battle.
+
+Usage: route_starter.py ROM SYM OUT_DIR [--core sameboy|mgba]
+"""
+import argparse
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(__file__))
+from autopilot import Autopilot  # noqa: E402
+
+CYNDAQUIL = 155
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('rom')
+    ap.add_argument('sym')
+    ap.add_argument('out')
+    ap.add_argument('--core', default='sameboy')
+    a = ap.parse_args()
+    p = Autopilot(a.rom, a.sym, a.out, a.core)
+    results = []
+
+    def check(name, ok, extra=''):
+        results.append(ok)
+        print('%s  %s%s' % ('PASS' if ok else 'FAIL', name, extra))
+
+    try:
+        # Title screen, then the opening (name, clock, Oak) until the bedroom
+        p.step((), 600)
+        p.step(('start',), 4)
+        p.wait_map('PLAYERS_HOUSE_2F', 9000)
+        p.shot('bedroom')
+
+        p.goto(7, 1, 'xy')
+        p.walk('up')
+        p.wait_map('PLAYERS_HOUSE_1F', 600, button=None)
+
+        # Mom (Pokégear, day of the week)
+        p.goto(9, 4, 'y')
+        p.mash(1800)                # Mom's talk, day of the week, DST (A everywhere)
+        p.shot('after_mom')
+        p.goto(9, 6, 'y')
+        p.goto(7, 6, 'x')
+        p.goto(7, 7, 'y')
+        p.step(('down',), 20)       # step off the doormat
+        p.wait_map('NEW_BARK_TOWN', 600, button=None)
+        p.shot('new_bark')
+
+        # Elm's lab
+        p.goto(6, 4, 'xy')
+        p.walk('up')
+        p.wait_map('ELMS_LAB', 600, button=None)
+        # Elm's introduction; he ends up asking to choose a Pokémon
+        p.mash(2400)
+        p.shot('lab')
+        p.goto(6, 4, 'yx')
+        p.face('up')
+        p.step(('a',), 2)
+        p.mash(300)                 # "Do you want CYNDAQUIL?" -> YES (A)
+        p.shot('chose')
+        p.mash(600, button='b')     # "Give a nickname?" -> NO (B), more text
+        p.wait_until(lambda: p.ram('wPartyCount') == 1, 1200, 'b', 'starter in party')
+        species = p.species_index(p.ram('wPartySpecies'))
+        check('starter is Cyndaquil (16-bit index %d)' % species, species == CYNDAQUIL)
+        p.mash(1500, button='b')
+        p.shot('after_starter')
+
+        # Leave the lab (the aide gives a potion on the way out)
+        p.goto(5, 11, 'yx', limit=6000)
+        p.step(('down',), 20)       # step off the doormat
+        p.wait_map('NEW_BARK_TOWN', 900, button='b')
+        p.shot('outside')
+
+        # West to Route 29 and walk in the grass until a battle starts
+        p.goto(0, 8, 'yx', limit=6000)  # the road west leaves town at rows 8-9
+        p.walk('left')
+        p.wait_map('ROUTE_29', 600, button=None)
+        p.shot('route29')
+        # The first tall grass is south-west of the entrance (x 44-53, rows 12-13)
+        p.goto(50, 10, 'xy')
+        p.goto(50, 12, 'y')
+        for _ in range(200):
+            if p.in_battle():
+                break
+            p.walk('left' if p.pos()[0] > 46 else 'right')
+            if not p.in_battle() and p.pos()[0] < 52:
+                p.walk('right')
+        check('a wild battle started', p.in_battle())
+        p.step((), 240)
+        p.shot('battle_start')
+        p.mash(240)
+        p.shot('battle_menu')
+        enemy = p.species_index(p.ram('wEnemyMonSpecies'))
+        mine = p.species_index(p.ram('wBattleMonSpecies'))
+        check('wild Pokémon has a valid 16-bit index (%d)' % enemy, 1 <= enemy <= 251)
+        check('battle uses Cyndaquil (%d)' % mine, mine == CYNDAQUIL)
+    except RuntimeError as e:
+        print('FAIL  ' + str(e))
+        results.append(False)
+    finally:
+        p.close()
+    return 0 if results and all(results) else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())
