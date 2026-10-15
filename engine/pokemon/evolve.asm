@@ -64,7 +64,7 @@ EvolveAfterBattle_MasterLoop:
 	ld b, a
 
 	cp EVOLVE_TRADE
-	jr z, .trade
+	jp z, .trade
 
 	ld a, [wLinkMode]
 	and a
@@ -84,6 +84,9 @@ EvolveAfterBattle_MasterLoop:
 
 	cp EVOLVE_HAPPINESS
 	jr z, .happiness
+
+	cp EVOLVE_PERSONALITY ; hack
+	jr z, .personality
 
 ; EVOLVE_STAT
 	call GetNextEvoAttackByte
@@ -108,6 +111,25 @@ EvolveAfterBattle_MasterLoop:
 .got_tyrogue_evo
 	pop hl
 
+	call GetNextEvoAttackByte
+	cp c
+	jp nz, .skip_evolution_species
+	jp .proceed
+
+.personality
+; hack: like a level-up evolution, but only if the parity of the Attack DV matches
+; (Wurmple: about half evolve into each of its two evolutions)
+	call GetNextEvoAttackByte
+	ld c, a
+	ld a, [wTempMonLevel]
+	cp c
+	jp c, .skip_evolution_species_parameter
+	call IsMonHoldingEverstone
+	jp z, .skip_evolution_species_parameter
+	ld a, [wTempMonDVs]
+	swap a
+	and 1
+	ld c, a
 	call GetNextEvoAttackByte
 	cp c
 	jp nz, .skip_evolution_species
@@ -316,6 +338,7 @@ EvolveAfterBattle_MasterLoop:
 	callfar UpdateUnownDex
 
 .skip_unown
+	call TryShedinja ; hack
 	pop de
 	pop hl
 	ld a, [wTempMonSpecies]
@@ -327,8 +350,8 @@ EvolveAfterBattle_MasterLoop:
 
 .dont_evolve_check
 	ld a, b
-	cp EVOLVE_STAT
-	jr nz, .skip_evolution_species_parameter
+	cp EVOLVE_STAT ; hack: EVOLVE_STAT and later types have two parameters
+	jr c, .skip_evolution_species_parameter
 	inc hl
 .skip_evolution_species_parameter
 	inc hl
@@ -634,8 +657,8 @@ SkipEvolutions::
 	inc hl
 	and a
 	ret z
-	cp EVOLVE_STAT
-	jr nz, .no_extra_skip
+	cp EVOLVE_STAT ; hack: EVOLVE_STAT and later types have two parameters
+	jr c, .no_extra_skip
 	inc hl
 .no_extra_skip
 	inc hl
@@ -655,8 +678,8 @@ DetermineEvolutionItemResults::
 	call GetNextEvoAttackByte
 	and a
 	ret z
-	cp EVOLVE_STAT
-	jr z, .skip_species_two_parameters
+	cp EVOLVE_STAT ; hack: EVOLVE_STAT and later types have two parameters
+	jr nc, .skip_species_two_parameters
 	cp EVOLVE_ITEM
 	jr nz, .skip_species_parameter
 	call GetNextEvoAttackByte
@@ -684,3 +707,155 @@ GetNextEvoAttackByte:
 	call GetFarByte
 	inc hl
 	ret
+
+TryShedinja:
+; hack: when Nincada evolves, Shedinja also appears in an empty party slot if there's a
+; Poké Ball in the bag (the ball is used up), as in the modern games.
+	ld a, [wEvolutionOldSpecies]
+	call GetPokemonIndexFromID
+	ld a, h
+	cp HIGH(NINCADA)
+	ret nz
+	ld a, l
+	cp LOW(NINCADA)
+	ret nz
+	ld a, [wPartyCount]
+	cp PARTY_LENGTH
+	ret nc
+; (the item being used, eg. a Rare Candy, is used up after this: keep it)
+	ld a, [wCurItem]
+	push af
+	ld a, [wItemQuantityChange]
+	push af
+	ld a, [wCurItemQuantity]
+	push af
+	ld a, POKE_BALL
+	ld [wCurItem], a
+	ld hl, wNumBalls
+	call CheckItem
+	jr nc, .no_ball
+	ld a, 1
+	ld [wItemQuantityChange], a
+	ld a, -1
+	ld [wCurItemQuantity], a
+	ld hl, wNumBalls
+	call TossItem
+	scf
+.no_ball
+	pop bc
+	ld a, b
+	ld [wCurItemQuantity], a
+	pop bc
+	ld a, b
+	ld [wItemQuantityChange], a
+	pop bc
+	ld a, b
+	ld [wCurItem], a
+	ret nc
+
+; the new slot
+	ld a, [wPartyCount]
+	ld e, a                 ; e = new slot
+	inc a
+	ld [wPartyCount], a
+	ld hl, SHEDINJA
+	call GetPokemonIDFromIndex
+	ld [wCurSpecies], a
+	ld [wCurPartySpecies], a
+	ld hl, wPartySpecies
+	ld d, 0
+	add hl, de
+	ld [hli], a
+	ld [hl], -1
+
+; copy the evolved mon (Ninjask), then make it Shedinja
+	push de
+	ld a, [wCurPartyMon]
+	ld hl, wPartyMons
+	ld bc, PARTYMON_STRUCT_LENGTH
+	call AddNTimes
+	push hl
+	ld a, e
+	ld hl, wPartyMons
+	call AddNTimes
+	ld d, h
+	ld e, l
+	pop hl
+	push de
+	call CopyBytes
+	pop hl                  ; hl = Shedinja's struct
+	ld a, [wCurSpecies]
+	ld [hl], a              ; MON_SPECIES
+	ld bc, MON_ITEM
+	add hl, bc
+	ld [hl], NO_ITEM
+	ld bc, MON_STATUS - MON_ITEM
+	add hl, bc
+	xor a
+	ld [hl], a
+	push hl
+	call GetBaseData
+	pop hl
+	ld bc, MON_STAT_EXP - 1 - MON_STATUS
+	add hl, bc              ; stat exp - 1
+	push hl
+	ld bc, MON_MAXHP - (MON_STAT_EXP - 1)
+	add hl, bc
+	ld d, h
+	ld e, l                 ; de = max HP
+	pop hl
+	push de
+	ld b, TRUE
+	predef CalcMonStats
+	pop hl                  ; max HP
+	ld a, [hli]
+	ld b, a
+	ld c, [hl]
+	ld de, MON_HP - MON_MAXHP - 1
+	add hl, de
+	ld a, b
+	ld [hli], a             ; HP = max HP
+	ld [hl], c
+	pop de                  ; e = new slot
+
+; nickname and OT
+	push de
+	ld a, [wCurSpecies]
+	ld [wNamedObjectIndex], a
+	call GetPokemonName
+	ld a, e
+	ld hl, wPartyMonNicknames
+	ld bc, MON_NAME_LENGTH
+	call AddNTimes
+	ld d, h
+	ld e, l
+	ld hl, wStringBuffer1
+	ld bc, MON_NAME_LENGTH
+	call CopyBytes
+	pop de
+	push de
+	ld a, [wCurPartyMon]
+	ld hl, wPartyMonOTs
+	ld bc, NAME_LENGTH
+	call AddNTimes
+	push hl
+	ld a, e
+	ld hl, wPartyMonOTs
+	ld bc, NAME_LENGTH
+	call AddNTimes
+	ld d, h
+	ld e, l
+	pop hl
+	ld bc, NAME_LENGTH
+	call CopyBytes
+	pop de
+
+	ld a, [wCurSpecies]
+	call SetSeenAndCaughtMon
+	ld hl, ShedinjaAppearedText
+	jp PrintText
+
+ShedinjaAppearedText:
+	text "A #MON appeared"
+	line "in the empty BALL!"
+	prompt

@@ -404,8 +404,8 @@ LinooneEvosAttacks:
 	db 0 ; no more level-up moves
 
 WurmpleEvosAttacks:
-	dbbw EVOLVE_LEVEL, 7, SILCOON
-	dbbw EVOLVE_LEVEL, 7, CASCOON
+	dbbbw EVOLVE_PERSONALITY, 7, 0, SILCOON
+	dbbbw EVOLVE_PERSONALITY, 7, 1, CASCOON
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 1, STRING_SHOT
@@ -2015,6 +2015,7 @@ ArmaldoEvosAttacks:
 	db 0 ; no more level-up moves
 
 FeebasEvosAttacks:
+	dbbw EVOLVE_TRADE, PRISM_SCALE, MILOTIC
 	db 0 ; no more evolutions
 	dbw 1, SPLASH
 	dbw 15, TACKLE
@@ -2332,6 +2333,8 @@ WalreinEvosAttacks:
 	db 0 ; no more level-up moves
 
 ClamperlEvosAttacks:
+	dbbw EVOLVE_TRADE, DEEP_SEA_TOOTH, HUNTAIL
+	dbbw EVOLVE_TRADE, DEEP_SEA_SCALE, GOREBYSS
 	db 0 ; no more evolutions
 	dbw 1, WATER_GUN
 	dbw 1, WHIRLPOOL

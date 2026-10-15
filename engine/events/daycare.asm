@@ -590,6 +590,7 @@ DayCare_InitBreeding:
 .GotMother:
 	ld [wCurPartySpecies], a
 	callfar GetLowestEvolutionStage
+	call Daycare_CheckIncenseBaby ; hack
 	ld a, EGG_LEVEL
 	ld [wCurPartyLevel], a
 	call Daycare_CheckAlternateOffspring
@@ -750,4 +751,58 @@ Daycare_CheckAlternateOffspring:
 
 .alternate_offspring_table
 	dw NIDORAN_F, NIDORAN_M
+	dw ILLUMISE, VOLBEAT ; hack
+	dw -1
+
+Daycare_CheckIncenseBaby:
+; hack: a baby Pokémon is only hatched if a parent holds its incense (Azurill from
+; Marill with SEA_INCENSE, Wynaut from Wobbuffet with LAX_INCENSE).
+	ld a, [wCurPartySpecies]
+	call GetPokemonIndexFromID
+	ld b, h
+	ld c, l
+	ld hl, .incense_babies
+.loop
+	ld a, [hli]
+	ld e, a
+	ld a, [hli]
+	ld d, a
+	and e
+	inc a
+	ret z                   ; end of the table
+	ld a, e
+	cp c
+	jr nz, .next
+	ld a, d
+	cp b
+	jr nz, .next
+	ld a, [hli]             ; incense
+	ld b, a
+	ld a, [wBreedMon1Item]
+	cp b
+	jr z, .baby
+	ld a, [wBreedMon2Item]
+	cp b
+	ret nz
+.baby
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	call GetPokemonIDFromIndex
+	ld [wCurPartySpecies], a
+	ret
+.next
+	inc hl
+	inc hl
+	inc hl
+	jr .loop
+
+.incense_babies
+	; first stage, incense, baby
+	dw MARILL
+	db SEA_INCENSE
+	dw AZURILL
+	dw WOBBUFFET
+	db LAX_INCENSE
+	dw WYNAUT
 	dw -1

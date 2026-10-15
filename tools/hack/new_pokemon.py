@@ -197,6 +197,9 @@ def item_exists(const):
 
 def evolutions(data, sid, first, last, skipped):
     out = []
+    if data.species[sid]['identifier'] == 'wurmple':
+        # about half evolve into each (EVOLVE_PERSONALITY: parity of the Attack DV)
+        return ['\tdbbbw EVOLVE_PERSONALITY, 7, 0, SILCOON\n', '\tdbbbw EVOLVE_PERSONALITY, 7, 1, CASCOON\n']
     for r in data.evos[sid]:
         to = int(r['evolved_species_id'])
         if to > last:
