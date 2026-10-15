@@ -26,6 +26,8 @@ import new_pokemon as npk  # noqa: E402
 ROOT = npk.ROOT
 PARTIES = os.path.join(ROOT, 'data', 'trainers', 'parties.asm')
 KEEP_ALL = {'SMEARGLE', 'DITTO'}
+# moves kept on these Pokémon even though the modern games don't give them (the user's choice)
+KEEP_MOVES = {('PIDGEY', 'MUD_SLAP'), ('PIDGEOTTO', 'MUD_SLAP'), ('PIDGEOT', 'MUD_SLAP')}
 # effects never picked as replacements: they fail or do little in a trainer's single battle
 SKIP_EFFECTS = {'FAIL', 'SPLASH', 'GUARD_SWAP', 'POWER_SWAP', 'HEART_SWAP', 'REFLECT_TYPE',
                 'POWER_TRICK', 'TRICK', 'SKETCH', 'TELEPORT', 'MIMIC', 'CONVERSION', 'CONVERSION2',
@@ -111,9 +113,10 @@ class Movesets:
     def is_status(self, m):
         return self.data.moves[m]['damage_class_id'] == '1'
 
-    def modernize(self, sid, level, moves):
+    def modernize(self, sid, level, moves, species=None):
         legal = self.legal(sid, level)
-        kept = [self.ident.get(c) if c != 'NO_MOVE' and self.ident.get(c) in legal else None for c in moves]
+        kept = [self.ident.get(c) if c != 'NO_MOVE' and (self.ident.get(c) in legal or (species, c) in KEEP_MOVES)
+                else None for c in moves]
         chosen = [m for m in kept if m]
         out = []
         for slot, c in enumerate(moves):
@@ -170,7 +173,7 @@ def main():
         if m and species is not None:
             old = list(m.groups())
             total += 1
-            new = old if species in KEEP_ALL else ms.modernize(nums[species], level, old)
+            new = old if species in KEEP_ALL else ms.modernize(nums[species], level, old, species)
             if new != old:
                 changed += 1
                 lines[i] = '\tdw ' + ', '.join(new)
