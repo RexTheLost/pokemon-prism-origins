@@ -230,6 +230,8 @@ tiles for them). `route_benches.py place` put one bench on 43 of the 45 routes (
 37 have no safe spot): next to a cave entrance when there is one, else near the middle; only
 on plain ground, away from events and objects, and only where every place that could be
 reached still can. The seat is nap furniture (`COLL_NAP`).
+Route 32's bench was moved into Union Cave 1F, by the Route 32 entrance (the cave tileset
+got the bench too: blocks $40-$41; `route_benches.py put UnionCave1F ROUTE_32`, `remove Route32`).
 Fixed Crystal's bug "LoadMetatiles wraps around past 128 blocks" (`home/map.asm`).
 
 ## DVs (how they work, for reference)

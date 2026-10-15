@@ -62,3 +62,5 @@
 	tilecoll WATER, WATER, WATER, WATER ; 3d
 	tilecoll WATER, WATER, WATER, WATER ; 3e
 	tilecoll FLOOR, FLOOR, PIT, FLOOR ; 3f
+	tilecoll NAP, NAP, FLOOR, FLOOR ; 40 (hack: bench on block 02, tools/hack/route_benches.py)
+	tilecoll NAP, NAP, FLOOR, FLOOR ; 41 (hack: bench on block 09, tools/hack/route_benches.py)
