@@ -272,7 +272,8 @@ def main():
         p.step((), 120)
         p.shot('continued')
         before = p.pos()
-        moved = p.walk('left') or p.in_battle()  # really playing again: take a step in the grass
+        # really playing again: take a step (any way: a wandering NPC may stand next to the player)
+        moved = any(p.walk(d) or p.in_battle() for d in ('left', 'down', 'right', 'up'))
         check('the game continues where it was saved (%s, then %s)' % (before, p.pos()),
               p.map() == p.maps['ROUTE_29'] and before == saved_at and moved)
         species = p.species_index(p.ram('wPartySpecies'))

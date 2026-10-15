@@ -220,3 +220,33 @@ seats and sofas, `facility` sofas (Mr. Pokémon's house, Silph Co., the Ruins re
 the National Park bench. The Fast Ship beds keep their own script (full heal, arrival).
 `tools/hack/tileset_blocks.py NAME OUT.png` draws a tileset's blocks, numbered, to find
 furniture; `map_ascii.py` shows nap tiles as Z. Test: `tools/hacktest/nap_test.py`.
+
+## Route benches
+
+`tools/hack/route_benches.py gfx` added the National Park bench to the Johto and Kanto
+tilesets (8 seat tiles, and legs + a block for each kind of ground: Johto blocks $80-$82 on
+ground $01/$02/$71, Kanto $80-$84 on $31/$01/$0a/$2c/$55; Kanto got its second VRAM bank of
+tiles for them). `route_benches.py place` put one bench on 43 of the 45 routes (Routes 21 and
+37 have no safe spot): next to a cave entrance when there is one, else near the middle; only
+on plain ground, away from events and objects, and only where every place that could be
+reached still can. The seat is nap furniture (`COLL_NAP`).
+Fixed Crystal's bug "LoadMetatiles wraps around past 128 blocks" (`home/map.asm`).
+
+## DVs (how they work, for reference)
+
+Each Pokémon has four DVs (0-15) in two bytes: Attack/Defense, Speed/Special; the HP DV is
+made from their lowest bits (Atk, Def, Spd, Spc). From them come:
+* stats (with stat experience)
+* shininess: Defense, Speed and Special 10, Attack 2/3/6/7/10/11/14/15 (1 in 8192 for wild
+  Pokémon) - `CheckShininess`, engine/gfx/color.asm
+* gender: Attack DV (high nibble) and Speed DV against the species' gender ratio; a low Attack
+  DV is female, so a female of a 1-in-8-female species can't be shiny - `GetGender`
+* Hidden Power: type from the low 2 bits of Attack and Defense (16 types, Fighting to Dark;
+  never Normal or Fairy), power 31-70 from the top bits and Special - engine/battle/hidden_power.asm
+* Unown's letter (middle 2 bits of each DV); Magikarp's length (with the trainer ID)
+* (hack) Wurmple's evolution: the parity of the Attack DV
+Wild DVs are random; trainers' are fixed per trainer class (data/trainers/dvs.asm); Red
+Gyarados is forced shiny ($EA, $AA); roamers keep theirs. Eggs: Attack and Speed random,
+Defense copied and Special copied (top bit random) from a parent (the one of the egg's species,
+or the mother / the non-Ditto) - so a shiny parent gives 1 in 64. There are no abilities in
+this game (they came with Generation 3's personality values).

@@ -84,6 +84,8 @@ def main():
     check((after - before) % 24 == 3, 'clock set 3 hours on (%d:xx -> %d:xx)' % (before, after))
     cur, top, status, before, after = nap(rom, sym, out, where=('PLAYERS_HOUSE_2F', 1, 5, 'left'))
     check(cur == want and (after - before) % 24 == 3, 'nap in the bed at home: HP %d, %d:xx -> %d:xx' % (cur, before, after))
+    cur, top, status, before, after = nap(rom, sym, out, where=('ROUTE_29', 24, 11, 'up'))
+    check(cur == want and (after - before) % 24 == 3, 'nap on the bench on Route 29: HP %d, %d:xx -> %d:xx' % (cur, before, after))
     cur, top, status, before, after = nap(rom, sym, out, take=False)
     check(cur == 1 and (after - before) % 24 == 0, 'saying NO: nothing happens (HP %d, %d:xx -> %d:xx)' % (cur, before, after))
     return 0 if all(results) else 1

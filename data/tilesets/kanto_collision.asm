@@ -126,3 +126,8 @@
 	tilecoll WALL, WALL, WALL, WALL ; 7d
 	tilecoll WALL, WALL, WALL, WALL ; 7e
 	tilecoll WALL, WALL, WALL, WALL ; 7f
+	tilecoll NAP, NAP, FLOOR, FLOOR ; 80 (hack: bench on block 31, tools/hack/route_benches.py)
+	tilecoll NAP, NAP, FLOOR, FLOOR ; 81 (hack: bench on block 01, tools/hack/route_benches.py)
+	tilecoll NAP, NAP, FLOOR, FLOOR ; 82 (hack: bench on block 0a, tools/hack/route_benches.py)
+	tilecoll NAP, NAP, FLOOR, FLOOR ; 83 (hack: bench on block 2c, tools/hack/route_benches.py)
+	tilecoll NAP, NAP, FLOOR, FLOOR ; 84 (hack: bench on block 55, tools/hack/route_benches.py)
