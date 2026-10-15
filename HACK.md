@@ -43,3 +43,16 @@ runs the ROM on a libretro core (`D:\AI\tools\libretro`) and saves screenshots.
 `tools/hacktest/route_starter.py ROM SYM OUT_DIR` plays from power-on with an autopilot
 (`autopilot.py`: walks to map coordinates read from RAM, presses through dialogue): new game,
 Elm's lab, Cyndaquil, Route 29, first wild battle; checks the 16-bit species indexes.
+
+## Types
+
+Modern (Generation 6+) type chart: the Fairy type (`FAIRY`, after `DARK`, so it's a special
+type like the other non-physical ones), and Steel no longer resists Ghost and Dark.
+Retyped like the modern games: Clefairy, Clefable, Cleffa, Togepi, Snubbull, Granbull (Fairy),
+Jigglypuff, Wigglytuff, Igglybuff (Normal/Fairy), Mr. Mime (Psychic/Fairy), Togetic
+(Fairy/Flying), Marill, Azumarill (Water/Fairy); moves Sweet Kiss, Charm and Moonlight are
+Fairy. Hidden Power can't be Fairy (as in the modern games); Conversion 2 can pick it.
+
+`tools/hacktest/type_chart_test.py ROM SYM` runs the battle engine's lookup on the ROM's table
+for every attacking type against all 171 single/dual defending types (with and without
+Foresight) and compares with an independently typed modern chart.
