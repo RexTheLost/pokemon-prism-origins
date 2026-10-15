@@ -324,6 +324,8 @@ ROMX $82
 	"Pics 1"
 ROMX $83
 	"Enemy Trainer Parties 2"
+ROMX $84
+	"Move Descriptions"
 WRAM0
 	"Stack"
 	"Audio RAM"

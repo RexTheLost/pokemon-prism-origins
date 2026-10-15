@@ -1,0 +1,384 @@
+#!/usr/bin/env python3
+"""
+The moves added for the Generation 3+ Pokémon's modern learnsets (hack), and a generator
+that writes them into the game's move tables from PokéAPI's data (power, accuracy, PP,
+type, category) plus the hand-made choices below (effect, name, animation, description).
+
+Usage: new_moves.py POKEAPI_CSV_DIR
+Writes the generated blocks (between "; hack: generated moves" markers) in:
+  constants/move_constants.asm, data/moves/{names,moves,descriptions,animations}.asm,
+  data/moves/critical_hit_moves.asm
+
+Effects: an EFFECT_* name. Effects marked with * in NEW_EFFECTS are hack additions; until
+one is implemented, FALLBACK gives the existing effect used meanwhile.
+"""
+import csv
+import os
+import re
+import sys
+
+ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
+
+# identifier: (effect, animation, description line 1, line 2)  [name override optional]
+# Animations are existing BattleAnim_* names.
+MOVES = {
+    'fake-out':        ('FAKE_OUT', 'Doubleslap', 'Hits first; makes', 'the foe flinch.'),
+    'uproar':          ('NORMAL_HIT', 'Screech', 'An uproar that', 'damages the foe.'),
+    'stockpile':       ('STOCKPILE', 'DefenseCurl', 'Stores power: ups', 'DEF and SPCL.DEF.'),
+    'spit-up':         ('NORMAL_HIT', 'HyperBeam', 'Releases stored', 'power at the foe.'),
+    'swallow':         ('HEAL', 'Recover', 'Swallows stored', 'power to heal.'),
+    'heat-wave':       ('BURN_HIT', 'FireSpin', 'A hot wind that', 'may burn the foe.'),
+    'hail':            ('HAIL', 'Blizzard', 'A hailstorm that', 'hurts all but ICE.'),
+    'torment':         ('DISABLE', 'Leer', 'Stops the foe from', 'repeating moves.'),
+    'flatter':         ('FLATTER', 'Charm', 'Confuses the foe,', 'but ups SPCL.ATK.'),
+    'will-o-wisp':     ('BURN', 'Ember', 'A ghostly flame', 'that burns.'),
+    'memento':         ('MEMENTO', 'Selfdestruct', 'The user faints to', 'sharply cut stats.'),
+    'facade':          ('FACADE', 'BodySlam', 'Doubles in power', 'if user has status'),
+    'focus-punch':     ('NORMAL_HIT', 'MegaPunch', 'A powerful punch', 'that comes last.'),
+    'charge':          ('SP_DEF_UP', 'ThunderWave', 'Charges power and', 'raises SPCL.DEF.', 'CHARGE'),
+    'taunt':           ('DISABLE', 'Leer', 'Taunts the foe to', 'stop its moves.'),
+    'helping-hand':    ('FAIL', 'Growth', 'Helps an ally.', 'Fails alone.'),
+    'trick':           ('TRICK', 'Kinesis', 'Swaps held items', 'with the foe.'),
+    'role-play':       ('PSYCH_UP', 'PsychUp', 'Mimics the foe\'s', 'stat changes.'),
+    'wish':            ('HEAL', 'Moonlight', 'A wish that', 'restores HP.'),
+    'ingrain':         ('AQUA_RING', 'Absorb', 'Roots to restore', 'HP every turn.'),
+    'superpower':      ('SUPERPOWER', 'MegaPunch', 'Strong, but lowers', 'ATTACK & DEFENSE.'),
+    'magic-coat':      ('FAIL', 'Reflect', 'Reflects moves.', 'Fails here.'),
+    'recycle':         ('FAIL', 'Recover', 'Recycles an item.', 'Fails here.'),
+    'brick-break':     ('BRICK_BREAK', 'KarateChop', 'Breaks barriers', 'like REFLECT.'),
+    'yawn':            ('YAWN', 'Sing', 'Makes the foe fall', 'asleep next turn.'),
+    'knock-off':       ('KNOCK_OFF', 'Slam', 'Knocks away the', 'foe\'s held item.'),
+    'endeavor':        ('ENDEAVOR', 'TakeDown', 'Cuts the foe\'s HP', 'to equal user\'s.'),
+    'eruption':        ('ERUPTION', 'FireBlast', 'Stronger the more', 'HP the user has.'),
+    'skill-swap':      ('HEART_SWAP', 'PsychUp', 'Swaps stat changes', 'with the foe.'),
+    'imprison':        ('FAIL', 'Leer', 'Seals moves.', 'Fails here.'),
+    'grudge':          ('FAIL', 'Spite', 'A grudge on the', 'foe. Fails here.'),
+    'dive':            ('FLY', 'Surf', 'Dives on the 1st,', 'hits on the 2nd.'),
+    'arm-thrust':      ('MULTI_HIT', 'CometPunch', 'Thrusts 2 to 5', 'times in a row.'),
+    'tail-glow':       ('TAIL_GLOW', 'Flash', 'Drastically raises', 'SPCL.ATK.'),
+    'luster-purge':    ('SP_DEF_DOWN_HIT', 'Psybeam', 'A light that may', 'cut SPCL.DEF.'),
+    'mist-ball':       ('SP_ATK_DOWN_HIT', 'Psybeam', 'A mist that may', 'cut SPCL.ATK.'),
+    'feather-dance':   ('ATTACK_DOWN_2', 'Gust', 'Sharply lowers', 'the foe\'s ATTACK.', 'FEATHERDANCE'),
+    'teeter-dance':    ('CONFUSE', 'Supersonic', 'A wobbly dance', 'that confuses.', 'TEETERDANCE'),
+    'blaze-kick':      ('BURN_HIT', 'FirePunch', 'A kick that may', 'burn. High crits.'),
+    'slack-off':       ('HEAL', 'Recover', 'Slacks off to', 'restore HP.'),
+    'hyper-voice':     ('NORMAL_HIT', 'Screech', 'A loud, damaging', 'shout.'),
+    'poison-fang':     ('POISON_HIT', 'Bite', 'A bite that may', 'poison the foe.'),
+    'crush-claw':      ('DEFENSE_DOWN_HIT', 'Slash', 'A claw that may', 'cut DEFENSE.'),
+    'meteor-mash':     ('METEOR_MASH', 'MegaPunch', 'A punch that may', 'raise ATTACK.'),
+    'astonish':        ('FLINCH_HIT', 'Lick', 'Startles; may make', 'the foe flinch.'),
+    'weather-ball':    ('WEATHER_BALL', 'Swift', 'Its type changes', 'with the weather.', 'WEATHER BALL'),
+    'aromatherapy':    ('HEAL_BELL', 'SweetScent', 'A scent that heals', 'party status.', 'AROMATHERAPY'),
+    'fake-tears':      ('SP_DEF_DOWN_2', 'Charm', 'Fake crying that', 'cuts SPCL.DEF.'),
+    'air-cutter':      ('NORMAL_HIT', 'RazorWind', 'Wind blades with', 'high crit ratio.'),
+    'rock-tomb':       ('SPEED_DOWN_HIT', 'RockSlide', 'Rocks that hit and', 'cut SPEED.'),
+    'metal-sound':     ('SP_DEF_DOWN_2', 'Screech', 'A screech: sharply', 'cuts SPCL.DEF.'),
+    'tickle':          ('TICKLE', 'Charm', 'Tickles to cut', 'ATTACK & DEFENSE.'),
+    'cosmic-power':    ('COSMIC_POWER', 'Moonlight', 'Raises DEFENSE and', 'SPCL.DEF.', 'COSMIC POWER'),
+    'water-spout':     ('ERUPTION', 'HydroPump', 'Stronger the more', 'HP the user has.'),
+    'shadow-punch':    ('ALWAYS_HIT', 'MegaPunch', 'A shadowy punch', 'that never misses.'),
+    'extrasensory':    ('FLINCH_HIT', 'Psybeam', 'An odd power that', 'may cause flinch.', 'EXTRASENSORY'),
+    'sand-tomb':       ('TRAP_TARGET', 'SandAttack', 'Traps the foe in', 'sand 2-5 turns.'),
+    'sheer-cold':      ('OHKO', 'Blizzard', 'A one-hit KO if', 'it hits.'),
+    'muddy-water':     ('ACCURACY_DOWN_HIT', 'Surf', 'Muddy water that', 'may cut accuracy.', 'MUDDY WATER'),
+    'bullet-seed':     ('MULTI_HIT', 'RazorLeaf', 'Shoots seeds 2-5', 'times in a row.'),
+    'aerial-ace':      ('ALWAYS_HIT', 'WingAttack', 'A fast attack that', 'never misses.'),
+    'iron-defense':    ('DEFENSE_UP_2', 'Harden', 'Hardens the body:', 'sharply ups DEF.', 'IRON DEFENSE'),
+    'block':           ('MEAN_LOOK', 'Leer', 'Blocks the way so', 'the foe can\'t run.'),
+    'howl':            ('ATTACK_UP', 'Roar', 'A howl that raises', 'ATTACK.'),
+    'dragon-claw':     ('NORMAL_HIT', 'Slash', 'Slashes with sharp', 'claws.'),
+    'bulk-up':         ('BULK_UP', 'Harden', 'Raises ATTACK and', 'DEFENSE.'),
+    'bounce':          ('FLY', 'Fly', 'Bounces up, then', 'lands on the foe.'),
+    'mud-shot':        ('SPEED_DOWN_HIT', 'MudSlap', 'Hurls mud that', 'cuts SPEED.'),
+    'poison-tail':     ('POISON_HIT', 'Slam', 'May poison. High', 'crit ratio.'),
+    'covet':           ('THIEF', 'Charm', 'Steals the foe\'s', 'held item.'),
+    'magical-leaf':    ('ALWAYS_HIT', 'RazorLeaf', 'Leaves that never', 'miss.', 'MAGICAL LEAF'),
+    'calm-mind':       ('CALM_MIND', 'Amnesia', 'Raises SPCL.ATK', 'and SPCL.DEF.'),
+    'leaf-blade':      ('NORMAL_HIT', 'Slash', 'A leaf blade with', 'high crit ratio.'),
+    'dragon-dance':    ('DRAGON_DANCE', 'Agility', 'Raises ATTACK and', 'SPEED.', 'DRAGON DANCE'),
+    'rock-blast':      ('MULTI_HIT', 'RockThrow', 'Hurls rocks 2-5', 'times in a row.'),
+    'shock-wave':      ('ALWAYS_HIT', 'Thundershock', 'A jolt that never', 'misses.'),
+    'water-pulse':     ('CONFUSE_HIT', 'Bubblebeam', 'A pulse that may', 'confuse the foe.'),
+    'doom-desire':     ('FUTURE_SIGHT', 'FutureSight', 'Strikes the foe', '2 turns later.'),
+    'psycho-boost':    ('PSYCHO_BOOST', 'PsychicM', 'Strong, but cuts', 'the user\'s SP.ATK.', 'PSYCHO BOOST'),
+    'roost':           ('HEAL', 'Fly', 'Lands to rest and', 'restore HP.'),
+    'gravity':         ('FAIL', 'PsychicM', 'Strong gravity.', 'Fails here.'),
+    'hammer-arm':      ('HAMMER_ARM', 'MegaPunch', 'A heavy fist that', "cuts user's SPEED."),
+    'healing-wish':    ('FAIL', 'Moonlight', 'A wish to heal an', 'ally. Fails here.', 'HEALING WISH'),
+    'brine':           ('BRINE', 'WaterGun', 'Doubles in power', 'on a weak foe.'),
+    'feint':           ('PRIORITY_HIT', 'QuickAttack', 'A quick feint', 'attack.'),
+    'pluck':           ('NORMAL_HIT', 'Peck', 'Pecks at the foe.', ''),
+    'tailwind':        ('SPEED_UP_2', 'Gust', 'A tailwind that', 'sharply ups SPEED.'),
+    'acupressure':     ('ACUPRESSURE', 'Swift', 'Sharply raises a', 'random stat.', 'ACUPRESSURE'),
+    'metal-burst':     ('METAL_BURST', 'MirrorCoat', 'Returns damage', 'with more power.', 'METAL BURST'),
+    'close-combat':    ('CLOSE_COMBAT', 'CrossChop', 'Strong, but cuts', 'user\'s DEF/SP.DEF.', 'CLOSE COMBAT'),
+    'payback':         ('PAYBACK', 'Bite', 'Stronger if the', 'user moves last.'),
+    'assurance':       ('NORMAL_HIT', 'Slam', 'An attack that', 'ensures damage.'),
+    'fling':           ('NORMAL_HIT', 'RockThrow', 'Flings an object', 'at the foe.'),
+    'psycho-shift':    ('PSYCHO_SHIFT', 'PsychicM', 'Passes the user\'s', 'status to the foe.', 'PSYCHO SHIFT'),
+    'power-trick':     ('POWER_TRICK', 'Agility', 'Swaps ATTACK and', 'DEFENSE.', 'POWER TRICK'),
+    'gastro-acid':     ('FAIL', 'Acid', 'Stops abilities.', 'Fails here.', 'GASTRO ACID'),
+    'copycat':         ('MIRROR_MOVE', 'MirrorMove', 'Copies the foe\'s', 'last move.'),
+    'power-swap':      ('POWER_SWAP', 'PsychUp', 'Swaps ATK & SP.ATK', 'changes with foe.'),
+    'guard-swap':      ('GUARD_SWAP', 'PsychUp', 'Swaps DEF & SP.DEF', 'changes with foe.'),
+    'last-resort':     ('NORMAL_HIT', 'HyperBeam', 'A strong last-', 'resort attack.', 'LAST RESORT'),
+    'worry-seed':      ('FAIL', 'LeechSeed', 'Plants a seed that', 'worries. Fails.'),
+    'sucker-punch':    ('PRIORITY_HIT', 'CometPunch', 'Strikes first with', 'a sneaky punch.', 'SUCKER PUNCH'),
+    'toxic-spikes':    ('SPIKES', 'Spikes', 'Scatters spikes', 'around the foe.', 'TOXIC SPIKES'),
+    'aqua-ring':       ('AQUA_RING', 'Bubble', 'A veil of water', 'heals each turn.'),
+    'magnet-rise':     ('FAIL', 'Thundershock', 'Levitates with', 'magnetism. Fails.', 'MAGNET RISE'),
+    'flare-blitz':     ('RECOIL_33', 'FlameWheel', 'A fiery charge.', 'Hurts the user.'),
+    'force-palm':      ('PARALYZE_HIT', 'KarateChop', 'A shock wave that', 'may paralyze.'),
+    'rock-polish':     ('SPEED_UP_2', 'Agility', 'Polishes the body:', 'sharply ups SPEED.', 'ROCK POLISH'),
+    'poison-jab':      ('POISON_HIT', 'PoisonSting', 'A stab that may', 'poison the foe.'),
+    'night-slash':     ('NORMAL_HIT', 'Slash', 'A slash with high', 'crit ratio.', 'NIGHT SLASH'),
+    'aqua-tail':       ('NORMAL_HIT', 'Waterfall', 'Swings its tail', 'like a wave.'),
+    'seed-bomb':       ('NORMAL_HIT', 'EggBomb', 'Slams down a hard', 'seed shell.'),
+    'air-slash':       ('FLINCH_HIT', 'RazorWind', 'An air blade that', 'may cause flinch.'),
+    'x-scissor':       ('NORMAL_HIT', 'FurySwipes', 'Slashes in a', 'cross shape.'),
+    'bug-buzz':        ('SP_DEF_DOWN_HIT', 'Screech', 'A buzz that may', 'cut SPCL.DEF.'),
+    'dragon-pulse':    ('NORMAL_HIT', 'Dragonbreath', 'A shock wave from', 'its mouth.', 'DRAGON PULSE'),
+    'dragon-rush':     ('FLINCH_HIT', 'TakeDown', 'A tackle that may', 'cause flinching.'),
+    'power-gem':       ('NORMAL_HIT', 'Swift', 'Gem light that', 'damages the foe.'),
+    'energy-ball':     ('SP_DEF_DOWN_HIT', 'Solarbeam', 'Nature power that', 'may cut SPCL.DEF.', 'ENERGY BALL'),
+    'brave-bird':      ('RECOIL_33', 'SkyAttack', 'A low dive. Hurts', 'the user too.'),
+    'earth-power':     ('SP_DEF_DOWN_HIT', 'Earthquake', 'The ground erupts;', 'may cut SPCL.DEF.', 'EARTH POWER'),
+    'switcheroo':      ('TRICK', 'Agility', 'Swaps held items', 'very fast.'),
+    'nasty-plot':      ('SP_ATK_UP_2', 'PsychUp', 'Plots to sharply', 'raise SPCL.ATK.'),
+    'bullet-punch':    ('PRIORITY_HIT', 'MachPunch', 'A fast punch that', 'strikes first.', 'BULLET PUNCH'),
+    'ice-shard':       ('PRIORITY_HIT', 'PowderSnow', 'Ice chunks that', 'strike first.'),
+    'shadow-claw':     ('NORMAL_HIT', 'FurySwipes', 'A shadow claw with', 'high crit ratio.', 'SHADOW CLAW'),
+    'thunder-fang':    ('PARALYZE_HIT', 'Bite', 'A bite that may', 'paralyze.', 'THUNDER FANG'),
+    'ice-fang':        ('FREEZE_HIT', 'Bite', 'A bite that may', 'freeze the foe.'),
+    'fire-fang':       ('BURN_HIT', 'Bite', 'A bite that may', 'burn the foe.'),
+    'shadow-sneak':    ('PRIORITY_HIT', 'Lick', 'A shadow that', 'strikes first.', 'SHADOW SNEAK'),
+    'psycho-cut':      ('NORMAL_HIT', 'Slash', 'Mind blades with', 'high crit ratio.'),
+    'zen-headbutt':    ('FLINCH_HIT', 'Headbutt', 'A focused butt;', 'may cause flinch.', 'ZEN HEADBUTT'),
+    'flash-cannon':    ('SP_DEF_DOWN_HIT', 'ZapCannon', 'Light that may', 'cut SPCL.DEF.', 'FLASH CANNON'),
+    'defog':           ('EVASION_DOWN', 'Whirlwind', 'Blows fog away to', 'cut evasion.'),
+    'discharge':       ('PARALYZE_HIT', 'Thunderbolt', 'A flare of power', 'that may paralyze.'),
+    'lava-plume':      ('BURN_HIT', 'FireBlast', 'Scarlet flames', 'that may burn.'),
+    'leaf-storm':      ('LEAF_STORM', 'PetalDance', 'Strong, but cuts', 'SPCL.ATK sharply.'),
+    'gunk-shot':       ('POISON_HIT', 'Sludge', 'Filthy junk that', 'may poison.'),
+    'iron-head':       ('FLINCH_HIT', 'Headbutt', 'A hard headbutt;', 'may cause flinch.'),
+    'stone-edge':      ('NORMAL_HIT', 'RockSlide', 'Sharp stones with', 'high crit ratio.', 'STONE EDGE'),
+    'bug-bite':        ('NORMAL_HIT', 'Bite', 'A biting attack.', ''),
+    'charge-beam':     ('CHARGE_BEAM', 'ZapCannon', 'An electric beam;', 'may raise SP.ATK.', 'CHARGE BEAM'),
+    'aqua-jet':        ('PRIORITY_HIT', 'Waterfall', 'A water jet that', 'strikes first.'),
+    'head-smash':      ('RECOIL_50', 'Headbutt', 'A huge headbutt.', 'Badly hurts user.'),
+    'double-hit':      ('DOUBLE_HIT', 'Doubleslap', 'Hits the foe twice', 'in a row.'),
+    'hone-claws':      ('HONE_CLAWS', 'Sharpen', 'Ups ATTACK and', 'accuracy.'),
+    'wide-guard':      ('FAIL', 'Protect', 'Guards allies.', 'Fails here.'),
+    'guard-split':     ('GUARD_SWAP', 'PsychUp', 'Shares DEF & SPDEF', 'changes with foe.', 'GUARD SPLIT'),
+    'power-split':     ('POWER_SWAP', 'PsychUp', 'Shares ATK & SPATK', 'changes with foe.', 'POWER SPLIT'),
+    'wonder-room':     ('FAIL', 'PsychicM', 'A bizarre room.', 'Fails here.', 'WONDER ROOM'),
+    'psyshock':        ('NORMAL_HIT', 'PsychicM', 'Odd waves that hit', 'the foe\'s DEFENSE.'),
+    'venoshock':       ('VENOSHOCK', 'Sludge', 'Twice as strong on', 'a poisoned foe.'),
+    'autotomize':      ('SPEED_UP_2', 'Agility', 'Sheds parts to', 'sharply up SPEED.', 'AUTOTOMIZE'),
+    'magic-room':      ('FAIL', 'PsychicM', 'A bizarre room.', 'Fails here.'),
+    'smack-down':      ('NORMAL_HIT', 'RockThrow', 'Throws a stone at', 'the foe.', 'SMACK DOWN'),
+    'quiver-dance':    ('QUIVER_DANCE', 'Agility', 'Ups SPCL.ATK, SP.', 'DEF and SPEED.', 'QUIVER DANCE'),
+    'heavy-slam':      ('HEAVY_SLAM', 'BodySlam', 'Stronger the more', 'the user weighs.'),
+    'electro-ball':    ('ELECTRO_BALL', 'ZapCannon', 'Stronger if user', 'is faster.', 'ELECTRO BALL'),
+    'soak':            ('SOAK', 'WaterGun', 'Drenches the foe:', 'it becomes WATER.'),
+    'flame-charge':    ('FLAME_CHARGE', 'FlameWheel', 'Flames that hit', 'and raise SPEED.', 'FLAME CHARGE'),
+    'coil':            ('COIL', 'Wrap', 'Ups ATTACK, DEF.', 'and accuracy.'),
+    'acid-spray':      ('ACID_SPRAY', 'Acid', 'Acid that sharply', 'cuts SPCL.DEF.'),
+    'foul-play':       ('NORMAL_HIT', 'Pursuit', 'Uses the foe\'s', 'power against it.'),
+    'simple-beam':     ('FAIL', 'Psybeam', 'Changes ability.', 'Fails here.', 'SIMPLE BEAM'),
+    'entrainment':     ('FAIL', 'Teleport', 'Changes ability.', 'Fails here.', 'ENTRAINMENT'),
+    'after-you':       ('FAIL', 'Teleport', 'Lets the foe go.', 'Fails here.'),
+    'round':           ('NORMAL_HIT', 'Sing', 'A song that hurts', 'the foe.'),
+    'echoed-voice':    ('NORMAL_HIT', 'Screech', 'An echoing voice.', '', 'ECHOED VOICE'),
+    'clear-smog':      ('CLEAR_SMOG', 'Smog', 'Smog that removes', 'stat changes.'),
+    'stored-power':    ('STORED_POWER', 'PsychicM', 'Stronger the more', 'stats are up.', 'STORED POWER'),
+    'quick-guard':     ('FAIL', 'Protect', 'Guards allies.', 'Fails here.', 'QUICK GUARD'),
+    'ally-switch':     ('FAIL', 'Teleport', 'Swaps with ally.', 'Fails here.', 'ALLY SWITCH'),
+    'shell-smash':     ('SHELL_SMASH', 'Harden', 'Cuts DEFs, sharply', 'ups ATK/SPA/SPE.', 'SHELL SMASH'),
+    'heal-pulse':      ('HEAL', 'Recover', 'A pulse that', 'restores HP.'),
+    'hex':             ('HEX', 'NightShade', 'Twice as strong if', 'foe has status.'),
+    'circle-throw':    ('NORMAL_HIT', 'SeismicToss', 'Throws the foe; it', 'goes last.', 'CIRCLE THROW'),
+    'incinerate':      ('NORMAL_HIT', 'Flamethrower', 'Flames that hit', 'the foe.', 'INCINERATE'),
+    'quash':           ('FAIL', 'Leer', 'Delays the foe.', 'Fails here.'),
+    'reflect-type':    ('REFLECT_TYPE', 'PsychUp', 'Copies the foe\'s', 'types.', 'REFLECT TYPE'),
+    'final-gambit':    ('FINAL_GAMBIT', 'Selfdestruct', 'Risks all: damage', 'equals user\'s HP.', 'FINAL GAMBIT'),
+    'inferno':         ('BURN_HIT', 'FireBlast', 'Intense fire that', 'always burns.'),
+    'struggle-bug':    ('SP_ATK_DOWN_HIT', 'FurySwipes', 'Resists and cuts', 'SPCL.ATK.', 'STRUGGLE BUG'),
+    'bulldoze':        ('SPEED_DOWN_HIT', 'Magnitude', 'Stomps the ground', 'and cuts SPEED.'),
+    'frost-breath':    ('NORMAL_HIT', 'IcyWind', 'A cold breath that', 'often crits.', 'FROST BREATH'),
+    'dragon-tail':     ('NORMAL_HIT', 'Slam', 'A tail swing; it', 'goes last.', 'DRAGON TAIL'),
+    'work-up':         ('WORK_UP', 'Growth', 'Raises ATTACK and', 'SPCL.ATK.'),
+    'wild-charge':     ('RECOIL_HIT', 'Spark', 'An electric rush.', 'Hurts the user.', 'WILD CHARGE'),
+    'razor-shell':     ('DEFENSE_DOWN_HIT', 'Clamp', 'Sharp shells that', 'may cut DEFENSE.', 'RAZOR SHELL'),
+    'cotton-guard':    ('COTTON_GUARD', 'CottonSpore', 'Cotton that very', 'sharply ups DEF.', 'COTTON GUARD'),
+    'hurricane':       ('CONFUSE_HIT', 'Twister', 'A fierce wind that', 'may confuse.'),
+    'snarl':           ('SP_ATK_DOWN_HIT', 'Roar', 'A snarl that cuts', 'SPCL.ATK.'),
+    'icicle-crash':    ('FLINCH_HIT', 'IcyWind', 'Icicles that may', 'cause flinching.', 'ICICLE CRASH'),
+    'belch':           ('NORMAL_HIT', 'Sludge', 'A powerful belch.', ''),
+    'sticky-web':      ('FAIL', 'SpiderWeb', 'A web for switch-', 'ins. Fails here.'),
+    'fell-stinger':    ('NORMAL_HIT', 'PoisonSting', 'A sharp stinger.', '', 'FELL STINGER'),
+    'phantom-force':   ('FLY', 'NightShade', 'Vanishes, then', 'strikes.', 'PHANTOMFORCE'),
+    'noble-roar':      ('NOBLE_ROAR', 'Roar', 'Cuts the foe\'s', 'ATTACK & SPCL.ATK.'),
+    'petal-blizzard':  ('NORMAL_HIT', 'PetalDance', 'A storm of petals.', '', 'PETAL BLIZZD'),
+    'freeze-dry':      ('FREEZE_HIT', 'IcyWind', 'May freeze. Strong', 'against WATER.', 'FREEZE-DRY'),
+    'boomburst':       ('NORMAL_HIT', 'Screech', 'A destructive', 'sound.'),
+    'play-nice':       ('ATTACK_DOWN', 'Charm', 'Befriends the foe', 'to cut ATTACK.'),
+    'mystical-fire':   ('SP_ATK_DOWN_HIT', 'Flamethrower', 'Magic fire that', 'cuts SPCL.ATK.', 'MYSTIC FIRE'),
+    'spiky-shield':    ('PROTECT', 'Protect', 'Protects with', 'spikes.', 'SPIKY SHIELD'),
+    'misty-terrain':   ('SAFEGUARD', 'Mist', 'A mist that blocks', 'status problems.', 'MISTY TERRN'),
+    'electric-terrain': ('SAFEGUARD', 'Thundershock', 'Electricity that', 'blocks sleep.', 'ELEC.TERRAIN'),
+    'baby-doll-eyes':  ('ATTACK_DOWN', 'Charm', 'Cute eyes that cut', 'ATTACK first.', 'BABYDOLLEYES'),
+    'nuzzle':          ('PARALYZE_HIT', 'Charm', 'Cheeks that always', 'paralyze.'),
+    'infestation':     ('TRAP_TARGET', 'StringShot', 'Bugs that trap the', 'foe 2-5 turns.', 'INFESTATION'),
+    'power-up-punch':  ('POWER_UP_PUNCH', 'MegaPunch', 'A punch that ups', 'the user\'s ATTACK.', 'POWERUPPUNCH'),
+    'origin-pulse':    ('NORMAL_HIT', 'HydroPump', 'Beams of glowing', 'blue light.', 'ORIGIN PULSE'),
+    'precipice-blades': ('NORMAL_HIT', 'Earthquake', 'Blades of stone', 'from the ground.', 'PRECIPICE BL'),
+    'dragon-ascent':   ('CLOSE_COMBAT', 'SkyAttack', 'Strong, but cuts', 'user\'s DEF/SP.DEF.', 'DRAGONASCENT'),
+    'first-impression': ('PRIORITY_HIT', 'QuickAttack', 'A strong first', 'strike.', 'FIRST IMPRES'),
+    'leafage':         ('NORMAL_HIT', 'RazorLeaf', 'Leaves that strike', 'the foe.'),
+    'throat-chop':     ('NORMAL_HIT', 'KarateChop', 'A chop to the', 'throat.', 'THROAT CHOP'),
+    'lunge':           ('ATTACK_DOWN_HIT', 'TakeDown', 'A lunge that cuts', 'ATTACK.'),
+    'power-trip':      ('STORED_POWER', 'MegaPunch', 'Stronger the more', 'stats are up.'),
+    'liquidation':     ('DEFENSE_DOWN_HIT', 'Waterfall', 'Water that may cut', 'DEFENSE.', 'LIQUIDATION'),
+    'stuff-cheeks':    ('DEFENSE_UP_2', 'DefenseCurl', 'Eats to sharply', 'raise DEFENSE.', 'STUFF CHEEKS'),
+    'life-dew':        ('HEAL', 'Bubble', 'Water that', 'restores HP.'),
+    'dual-wingbeat':   ('DOUBLE_HIT', 'WingAttack', 'Strikes with wings', 'twice in a row.', 'DUALWINGBEAT'),
+    'headlong-rush':   ('CLOSE_COMBAT', 'TakeDown', 'Strong, but cuts', 'user\'s DEF/SP.DEF.', 'HEADLONGRUSH'),
+    'axe-kick':        ('CONFUSE_HIT', 'HiJumpKick', 'A heel drop that', 'may confuse.'),
+    'shed-tail':       ('SUBSTITUTE', 'Substitute', 'Makes a decoy with', 'its own HP.'),
+    'snowscape':       ('HAIL', 'Blizzard', 'A snowstorm that', 'hurts all but ICE.'),
+}
+
+# The moves added earlier by hand (data/moves: FAIRY_WIND ... MOONBLAST); skipped here.
+EXISTING = {'fairy-wind', 'disarming-voice', 'draining-kiss', 'dazzling-gleam', 'play-rough', 'moonblast'}
+
+HIGH_CRIT = {'blaze-kick', 'air-cutter', 'leaf-blade', 'poison-tail', 'night-slash', 'shadow-claw',
+             'psycho-cut', 'stone-edge', 'frost-breath'}
+
+# Effects added by the hack and not implemented yet -> the existing effect used meanwhile.
+FALLBACK = {
+    'STOCKPILE': 'DEFENSE_UP', 'HAIL': 'SANDSTORM', 'FLATTER': 'SWAGGER', 'BURN': 'BURN_HIT',
+    'MEMENTO': 'ATTACK_DOWN_2', 'FACADE': 'NORMAL_HIT', 'FAIL': 'SPLASH', 'TRICK': 'SPLASH',
+    'AQUA_RING': 'HEAL', 'SUPERPOWER': 'NORMAL_HIT', 'BRICK_BREAK': 'NORMAL_HIT', 'YAWN': 'SLEEP',
+    'KNOCK_OFF': 'NORMAL_HIT', 'ENDEAVOR': 'SUPER_FANG', 'ERUPTION': 'NORMAL_HIT',
+    'HEART_SWAP': 'PSYCH_UP', 'TAIL_GLOW': 'SP_ATK_UP_2', 'METEOR_MASH': 'ATTACK_UP_HIT',
+    'WEATHER_BALL': 'NORMAL_HIT', 'TICKLE': 'ATTACK_DOWN', 'COSMIC_POWER': 'DEFENSE_UP',
+    'BULK_UP': 'ATTACK_UP', 'CALM_MIND': 'SP_ATK_UP', 'DRAGON_DANCE': 'SPEED_UP',
+    'PSYCHO_BOOST': 'NORMAL_HIT', 'BRINE': 'NORMAL_HIT', 'ACUPRESSURE': 'ATTACK_UP_2',
+    'METAL_BURST': 'COUNTER', 'CLOSE_COMBAT': 'NORMAL_HIT', 'PAYBACK': 'NORMAL_HIT',
+    'PSYCHO_SHIFT': 'SPLASH', 'POWER_TRICK': 'SPLASH', 'POWER_SWAP': 'PSYCH_UP',
+    'GUARD_SWAP': 'PSYCH_UP', 'RECOIL_33': 'RECOIL_HIT', 'RECOIL_50': 'RECOIL_HIT',
+    'LEAF_STORM': 'NORMAL_HIT', 'CHARGE_BEAM': 'NORMAL_HIT', 'HONE_CLAWS': 'ATTACK_UP',
+    'VENOSHOCK': 'NORMAL_HIT', 'QUIVER_DANCE': 'SP_ATK_UP', 'HEAVY_SLAM': 'NORMAL_HIT',
+    'ELECTRO_BALL': 'NORMAL_HIT', 'SOAK': 'SPLASH', 'FLAME_CHARGE': 'NORMAL_HIT', 'COIL': 'ATTACK_UP',
+    'ACID_SPRAY': 'SP_DEF_DOWN_HIT', 'CLEAR_SMOG': 'NORMAL_HIT', 'STORED_POWER': 'NORMAL_HIT',
+    'SHELL_SMASH': 'ATTACK_UP_2', 'HEX': 'NORMAL_HIT', 'REFLECT_TYPE': 'SPLASH',
+    'FINAL_GAMBIT': 'SUPER_FANG', 'WORK_UP': 'ATTACK_UP', 'COTTON_GUARD': 'DEFENSE_UP_2',
+    'NOBLE_ROAR': 'ATTACK_DOWN', 'POWER_UP_PUNCH': 'ATTACK_UP_HIT', 'HAMMER_ARM': 'NORMAL_HIT',
+}
+
+# Constants that would clash with assembler keywords
+CONST_OVERRIDES = {'round': 'ROUND_M'}
+
+NAME_OVERRIDES = {}
+
+
+def constant(ident):
+    return CONST_OVERRIDES.get(ident, ident.upper().replace('-', '_'))
+
+
+def default_name(ident, given):
+    name = given or ident.upper().replace('-', ' ')
+    if len(name) > 12:
+        name = name.replace(' ', '')
+    assert len(name) <= 12, (ident, name)
+    return name
+
+
+def camel(c):
+    return ''.join(w.capitalize() for w in c.split('_'))
+
+
+def rows(d, name):
+    with open(os.path.join(d, name + '.csv'), encoding='utf-8') as f:
+        return list(csv.DictReader(f))
+
+
+def effect_name(eff, implemented):
+    return eff if eff in implemented else FALLBACK.get(eff, eff)
+
+
+def implemented_effects():
+    s = open(os.path.join(ROOT, 'constants', 'move_effect_constants.asm'), encoding='utf-8').read()
+    return set(re.findall(r'const EFFECT_(\w+)', s))
+
+
+def replace_block(path, block, anchor_before):
+    """Replace the generated block in PATH, or insert it before ANCHOR_BEFORE."""
+    s = open(path, encoding='utf-8', newline='').read()
+    begin, end = '; hack: generated moves (tools/hack/new_moves.py)\n', '; hack: end of generated moves\n'
+    text = begin + block + end
+    if begin in s:
+        a = s.index(begin)
+        b = s.index(end, a) + len(end)
+        s = s[:a] + text + s[b:]
+    else:
+        assert s.count(anchor_before) == 1, (path, anchor_before)
+        s = s.replace(anchor_before, text + anchor_before)
+    open(path, 'w', encoding='utf-8', newline='').write(s)
+
+
+def main():
+    d = sys.argv[1]
+    moves = {r['identifier']: r for r in rows(d, 'moves')}
+    types = {r['id']: r['identifier'].upper() for r in rows(d, 'types')}
+    types['14'] = 'PSYCHIC_TYPE'
+    cats = {'1': 'STATUS', '2': 'PHYSICAL', '3': 'SPECIAL'}
+    impl = implemented_effects()
+    order = sorted((m for m in MOVES if m not in EXISTING), key=lambda m: int(moves[m]['id']))
+
+    consts, names, attrs, descptrs, descs, anims = [], [], [], [], [], []
+    for i, m in enumerate(order):
+        eff, anim, d1, d2, *nm = MOVES[m]
+        r = moves[m]
+        c = constant(m)
+        consts.append('\tconst %-16s ; %x\n' % (c, 0x102 + i))
+        names.append('\tli "%s"\n' % default_name(m, nm[0] if nm else None))
+        power = int(r['power'] or 0)
+        acc = int(r['accuracy'] or 100)
+        cat = cats[r['damage_class_id']]
+        if cat == 'STATUS':
+            power = 0
+        elif power == 0:
+            power = 1                  # variable-power moves (power computed in battle)
+        chance = int(r['effect_chance'] or 0)
+        attrs.append('\tmove EFFECT_%-21s %3d, %-13s %3d, %2d, %3d, %-8s ;%s\n'
+                     % (effect_name(eff, impl) + ',', power, types[r['type_id']] + ',', acc,
+                        int(r['pp']), chance, cat, c))
+        descptrs.append('\tdw %sDescription\n' % camel(c))
+        for line in (d1, d2):
+            assert len(line) <= 18, (m, line)
+        descs.append('%sDescription:\n\tdb   "%s"\n\tnext "%s@"\n\n' % (camel(c), d1, d2))
+        anims.append('\tdw BattleAnim_%s\n' % anim)
+
+    mv = os.path.join(ROOT, 'data', 'moves')
+    replace_block(os.path.join(ROOT, 'constants', 'move_constants.asm'), ''.join(consts),
+                  'DEF NUM_ATTACKS EQU const_value - 1\n')
+    replace_block(os.path.join(mv, 'names.asm'), ''.join(names), '\tassert_list_length NUM_ATTACKS\n')
+    replace_block(os.path.join(mv, 'moves.asm'), ''.join(attrs), '.IndirectEnd::\n')
+    replace_block(os.path.join(mv, 'descriptions.asm'), ''.join(descptrs), '.IndirectEnd::\n')
+    s = open(os.path.join(mv, 'descriptions.asm'), encoding='utf-8', newline='').read()
+    begin = '; hack: generated move descriptions (tools/hack/new_moves.py)\n'
+    if begin in s:
+        s = s[:s.index(begin)]
+    s = s.rstrip('\n') + '\n\n' + begin + ''.join(descs)
+    open(os.path.join(mv, 'descriptions.asm'), 'w', encoding='utf-8', newline='').write(s)
+    replace_block(os.path.join(mv, 'animations.asm'), ''.join(anims), '\tassert_table_length NUM_ATTACKS + 1\n')
+    crit = ''.join('\tdw %s\n' % constant(m) for m in sorted(HIGH_CRIT, key=lambda m: int(moves[m]['id'])))
+    replace_block(os.path.join(mv, 'critical_hit_moves.asm'), crit, '\tdw -1\n')
+    pending = sorted({MOVES[m][0] for m in order} - impl)
+    print('%d moves generated; %d effects still use a fallback: %s' % (len(order), len(pending), ' '.join(pending)))
+
+
+if __name__ == '__main__':
+    main()

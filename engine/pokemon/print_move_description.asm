@@ -16,4 +16,4 @@ PrintMoveDescription:
 	pop hl
 	jp FarPlaceString
 
-INCLUDE "data/moves/descriptions.asm"
+; hack: the descriptions have their own section (main.asm)

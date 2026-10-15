@@ -192,7 +192,9 @@ def main():
             # Crystal's old rule, the type decides, and both would hit Special Defense.)
             mem = p.emu.memory(2)
             for name, value in (('wEnemyMonHP', 999), ('wEnemyMonMaxHP', 999),
-                                ('wEnemyMonDefense', 999), ('wEnemyMonSpclDef', 1)):
+                                ('wEnemyMonDefense', 999), ('wEnemyMonSpclDef', 1),
+                                # (the unmodified copies stats are recalculated from)
+                                ('wEnemyDefense', 999), ('wEnemySpDef', 1)):
                 mem[p.L[name]], mem[p.L[name] + 1] = value >> 8, value & 0xff
 
             shown = {}

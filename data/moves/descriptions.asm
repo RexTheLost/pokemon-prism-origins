@@ -262,6 +262,233 @@ MoveDescriptions1:
 	dw DazzlingGleamDescription
 	dw PlayRoughDescription
 	dw MoonblastDescription
+; hack: generated moves (tools/hack/new_moves.py)
+	dw FakeOutDescription
+	dw UproarDescription
+	dw StockpileDescription
+	dw SpitUpDescription
+	dw SwallowDescription
+	dw HeatWaveDescription
+	dw HailDescription
+	dw TormentDescription
+	dw FlatterDescription
+	dw WillOWispDescription
+	dw MementoDescription
+	dw FacadeDescription
+	dw FocusPunchDescription
+	dw ChargeDescription
+	dw TauntDescription
+	dw HelpingHandDescription
+	dw TrickDescription
+	dw RolePlayDescription
+	dw WishDescription
+	dw IngrainDescription
+	dw SuperpowerDescription
+	dw MagicCoatDescription
+	dw RecycleDescription
+	dw BrickBreakDescription
+	dw YawnDescription
+	dw KnockOffDescription
+	dw EndeavorDescription
+	dw EruptionDescription
+	dw SkillSwapDescription
+	dw ImprisonDescription
+	dw GrudgeDescription
+	dw DiveDescription
+	dw ArmThrustDescription
+	dw TailGlowDescription
+	dw LusterPurgeDescription
+	dw MistBallDescription
+	dw FeatherDanceDescription
+	dw TeeterDanceDescription
+	dw BlazeKickDescription
+	dw SlackOffDescription
+	dw HyperVoiceDescription
+	dw PoisonFangDescription
+	dw CrushClawDescription
+	dw MeteorMashDescription
+	dw AstonishDescription
+	dw WeatherBallDescription
+	dw AromatherapyDescription
+	dw FakeTearsDescription
+	dw AirCutterDescription
+	dw RockTombDescription
+	dw MetalSoundDescription
+	dw TickleDescription
+	dw CosmicPowerDescription
+	dw WaterSpoutDescription
+	dw ShadowPunchDescription
+	dw ExtrasensoryDescription
+	dw SandTombDescription
+	dw SheerColdDescription
+	dw MuddyWaterDescription
+	dw BulletSeedDescription
+	dw AerialAceDescription
+	dw IronDefenseDescription
+	dw BlockDescription
+	dw HowlDescription
+	dw DragonClawDescription
+	dw BulkUpDescription
+	dw BounceDescription
+	dw MudShotDescription
+	dw PoisonTailDescription
+	dw CovetDescription
+	dw MagicalLeafDescription
+	dw CalmMindDescription
+	dw LeafBladeDescription
+	dw DragonDanceDescription
+	dw RockBlastDescription
+	dw ShockWaveDescription
+	dw WaterPulseDescription
+	dw DoomDesireDescription
+	dw PsychoBoostDescription
+	dw RoostDescription
+	dw GravityDescription
+	dw HammerArmDescription
+	dw HealingWishDescription
+	dw BrineDescription
+	dw FeintDescription
+	dw PluckDescription
+	dw TailwindDescription
+	dw AcupressureDescription
+	dw MetalBurstDescription
+	dw CloseCombatDescription
+	dw PaybackDescription
+	dw AssuranceDescription
+	dw FlingDescription
+	dw PsychoShiftDescription
+	dw PowerTrickDescription
+	dw GastroAcidDescription
+	dw CopycatDescription
+	dw PowerSwapDescription
+	dw GuardSwapDescription
+	dw LastResortDescription
+	dw WorrySeedDescription
+	dw SuckerPunchDescription
+	dw ToxicSpikesDescription
+	dw AquaRingDescription
+	dw MagnetRiseDescription
+	dw FlareBlitzDescription
+	dw ForcePalmDescription
+	dw RockPolishDescription
+	dw PoisonJabDescription
+	dw NightSlashDescription
+	dw AquaTailDescription
+	dw SeedBombDescription
+	dw AirSlashDescription
+	dw XScissorDescription
+	dw BugBuzzDescription
+	dw DragonPulseDescription
+	dw DragonRushDescription
+	dw PowerGemDescription
+	dw EnergyBallDescription
+	dw BraveBirdDescription
+	dw EarthPowerDescription
+	dw SwitcherooDescription
+	dw NastyPlotDescription
+	dw BulletPunchDescription
+	dw IceShardDescription
+	dw ShadowClawDescription
+	dw ThunderFangDescription
+	dw IceFangDescription
+	dw FireFangDescription
+	dw ShadowSneakDescription
+	dw PsychoCutDescription
+	dw ZenHeadbuttDescription
+	dw FlashCannonDescription
+	dw DefogDescription
+	dw DischargeDescription
+	dw LavaPlumeDescription
+	dw LeafStormDescription
+	dw GunkShotDescription
+	dw IronHeadDescription
+	dw StoneEdgeDescription
+	dw BugBiteDescription
+	dw ChargeBeamDescription
+	dw AquaJetDescription
+	dw HeadSmashDescription
+	dw DoubleHitDescription
+	dw HoneClawsDescription
+	dw WideGuardDescription
+	dw GuardSplitDescription
+	dw PowerSplitDescription
+	dw WonderRoomDescription
+	dw PsyshockDescription
+	dw VenoshockDescription
+	dw AutotomizeDescription
+	dw MagicRoomDescription
+	dw SmackDownDescription
+	dw QuiverDanceDescription
+	dw HeavySlamDescription
+	dw ElectroBallDescription
+	dw SoakDescription
+	dw FlameChargeDescription
+	dw CoilDescription
+	dw AcidSprayDescription
+	dw FoulPlayDescription
+	dw SimpleBeamDescription
+	dw EntrainmentDescription
+	dw AfterYouDescription
+	dw RoundMDescription
+	dw EchoedVoiceDescription
+	dw ClearSmogDescription
+	dw StoredPowerDescription
+	dw QuickGuardDescription
+	dw AllySwitchDescription
+	dw ShellSmashDescription
+	dw HealPulseDescription
+	dw HexDescription
+	dw CircleThrowDescription
+	dw IncinerateDescription
+	dw QuashDescription
+	dw ReflectTypeDescription
+	dw FinalGambitDescription
+	dw InfernoDescription
+	dw StruggleBugDescription
+	dw BulldozeDescription
+	dw FrostBreathDescription
+	dw DragonTailDescription
+	dw WorkUpDescription
+	dw WildChargeDescription
+	dw RazorShellDescription
+	dw CottonGuardDescription
+	dw HurricaneDescription
+	dw SnarlDescription
+	dw IcicleCrashDescription
+	dw BelchDescription
+	dw StickyWebDescription
+	dw FellStingerDescription
+	dw PhantomForceDescription
+	dw NobleRoarDescription
+	dw PetalBlizzardDescription
+	dw FreezeDryDescription
+	dw MistyTerrainDescription
+	dw BoomburstDescription
+	dw PlayNiceDescription
+	dw MysticalFireDescription
+	dw SpikyShieldDescription
+	dw ElectricTerrainDescription
+	dw BabyDollEyesDescription
+	dw NuzzleDescription
+	dw InfestationDescription
+	dw PowerUpPunchDescription
+	dw OriginPulseDescription
+	dw PrecipiceBladesDescription
+	dw DragonAscentDescription
+	dw FirstImpressionDescription
+	dw LeafageDescription
+	dw ThroatChopDescription
+	dw LungeDescription
+	dw PowerTripDescription
+	dw LiquidationDescription
+	dw StuffCheeksDescription
+	dw LifeDewDescription
+	dw DualWingbeatDescription
+	dw HeadlongRushDescription
+	dw AxeKickDescription
+	dw ShedTailDescription
+	dw SnowscapeDescription
+; hack: end of generated moves
 .IndirectEnd::
 
 InvalidMoveDescription:
@@ -1294,3 +1521,905 @@ PlayRoughDescription:
 MoonblastDescription:
 	db   "Moon power. May"
 	next "lower SPCL.ATK.@"
+
+; hack: generated move descriptions (tools/hack/new_moves.py)
+FakeOutDescription:
+	db   "Hits first; makes"
+	next "the foe flinch.@"
+
+UproarDescription:
+	db   "An uproar that"
+	next "damages the foe.@"
+
+StockpileDescription:
+	db   "Stores power: ups"
+	next "DEF and SPCL.DEF.@"
+
+SpitUpDescription:
+	db   "Releases stored"
+	next "power at the foe.@"
+
+SwallowDescription:
+	db   "Swallows stored"
+	next "power to heal.@"
+
+HeatWaveDescription:
+	db   "A hot wind that"
+	next "may burn the foe.@"
+
+HailDescription:
+	db   "A hailstorm that"
+	next "hurts all but ICE.@"
+
+TormentDescription:
+	db   "Stops the foe from"
+	next "repeating moves.@"
+
+FlatterDescription:
+	db   "Confuses the foe,"
+	next "but ups SPCL.ATK.@"
+
+WillOWispDescription:
+	db   "A ghostly flame"
+	next "that burns.@"
+
+MementoDescription:
+	db   "The user faints to"
+	next "sharply cut stats.@"
+
+FacadeDescription:
+	db   "Doubles in power"
+	next "if user has status@"
+
+FocusPunchDescription:
+	db   "A powerful punch"
+	next "that comes last.@"
+
+ChargeDescription:
+	db   "Charges power and"
+	next "raises SPCL.DEF.@"
+
+TauntDescription:
+	db   "Taunts the foe to"
+	next "stop its moves.@"
+
+HelpingHandDescription:
+	db   "Helps an ally."
+	next "Fails alone.@"
+
+TrickDescription:
+	db   "Swaps held items"
+	next "with the foe.@"
+
+RolePlayDescription:
+	db   "Mimics the foe's"
+	next "stat changes.@"
+
+WishDescription:
+	db   "A wish that"
+	next "restores HP.@"
+
+IngrainDescription:
+	db   "Roots to restore"
+	next "HP every turn.@"
+
+SuperpowerDescription:
+	db   "Strong, but lowers"
+	next "ATTACK & DEFENSE.@"
+
+MagicCoatDescription:
+	db   "Reflects moves."
+	next "Fails here.@"
+
+RecycleDescription:
+	db   "Recycles an item."
+	next "Fails here.@"
+
+BrickBreakDescription:
+	db   "Breaks barriers"
+	next "like REFLECT.@"
+
+YawnDescription:
+	db   "Makes the foe fall"
+	next "asleep next turn.@"
+
+KnockOffDescription:
+	db   "Knocks away the"
+	next "foe's held item.@"
+
+EndeavorDescription:
+	db   "Cuts the foe's HP"
+	next "to equal user's.@"
+
+EruptionDescription:
+	db   "Stronger the more"
+	next "HP the user has.@"
+
+SkillSwapDescription:
+	db   "Swaps stat changes"
+	next "with the foe.@"
+
+ImprisonDescription:
+	db   "Seals moves."
+	next "Fails here.@"
+
+GrudgeDescription:
+	db   "A grudge on the"
+	next "foe. Fails here.@"
+
+DiveDescription:
+	db   "Dives on the 1st,"
+	next "hits on the 2nd.@"
+
+ArmThrustDescription:
+	db   "Thrusts 2 to 5"
+	next "times in a row.@"
+
+TailGlowDescription:
+	db   "Drastically raises"
+	next "SPCL.ATK.@"
+
+LusterPurgeDescription:
+	db   "A light that may"
+	next "cut SPCL.DEF.@"
+
+MistBallDescription:
+	db   "A mist that may"
+	next "cut SPCL.ATK.@"
+
+FeatherDanceDescription:
+	db   "Sharply lowers"
+	next "the foe's ATTACK.@"
+
+TeeterDanceDescription:
+	db   "A wobbly dance"
+	next "that confuses.@"
+
+BlazeKickDescription:
+	db   "A kick that may"
+	next "burn. High crits.@"
+
+SlackOffDescription:
+	db   "Slacks off to"
+	next "restore HP.@"
+
+HyperVoiceDescription:
+	db   "A loud, damaging"
+	next "shout.@"
+
+PoisonFangDescription:
+	db   "A bite that may"
+	next "poison the foe.@"
+
+CrushClawDescription:
+	db   "A claw that may"
+	next "cut DEFENSE.@"
+
+MeteorMashDescription:
+	db   "A punch that may"
+	next "raise ATTACK.@"
+
+AstonishDescription:
+	db   "Startles; may make"
+	next "the foe flinch.@"
+
+WeatherBallDescription:
+	db   "Its type changes"
+	next "with the weather.@"
+
+AromatherapyDescription:
+	db   "A scent that heals"
+	next "party status.@"
+
+FakeTearsDescription:
+	db   "Fake crying that"
+	next "cuts SPCL.DEF.@"
+
+AirCutterDescription:
+	db   "Wind blades with"
+	next "high crit ratio.@"
+
+RockTombDescription:
+	db   "Rocks that hit and"
+	next "cut SPEED.@"
+
+MetalSoundDescription:
+	db   "A screech: sharply"
+	next "cuts SPCL.DEF.@"
+
+TickleDescription:
+	db   "Tickles to cut"
+	next "ATTACK & DEFENSE.@"
+
+CosmicPowerDescription:
+	db   "Raises DEFENSE and"
+	next "SPCL.DEF.@"
+
+WaterSpoutDescription:
+	db   "Stronger the more"
+	next "HP the user has.@"
+
+ShadowPunchDescription:
+	db   "A shadowy punch"
+	next "that never misses.@"
+
+ExtrasensoryDescription:
+	db   "An odd power that"
+	next "may cause flinch.@"
+
+SandTombDescription:
+	db   "Traps the foe in"
+	next "sand 2-5 turns.@"
+
+SheerColdDescription:
+	db   "A one-hit KO if"
+	next "it hits.@"
+
+MuddyWaterDescription:
+	db   "Muddy water that"
+	next "may cut accuracy.@"
+
+BulletSeedDescription:
+	db   "Shoots seeds 2-5"
+	next "times in a row.@"
+
+AerialAceDescription:
+	db   "A fast attack that"
+	next "never misses.@"
+
+IronDefenseDescription:
+	db   "Hardens the body:"
+	next "sharply ups DEF.@"
+
+BlockDescription:
+	db   "Blocks the way so"
+	next "the foe can't run.@"
+
+HowlDescription:
+	db   "A howl that raises"
+	next "ATTACK.@"
+
+DragonClawDescription:
+	db   "Slashes with sharp"
+	next "claws.@"
+
+BulkUpDescription:
+	db   "Raises ATTACK and"
+	next "DEFENSE.@"
+
+BounceDescription:
+	db   "Bounces up, then"
+	next "lands on the foe.@"
+
+MudShotDescription:
+	db   "Hurls mud that"
+	next "cuts SPEED.@"
+
+PoisonTailDescription:
+	db   "May poison. High"
+	next "crit ratio.@"
+
+CovetDescription:
+	db   "Steals the foe's"
+	next "held item.@"
+
+MagicalLeafDescription:
+	db   "Leaves that never"
+	next "miss.@"
+
+CalmMindDescription:
+	db   "Raises SPCL.ATK"
+	next "and SPCL.DEF.@"
+
+LeafBladeDescription:
+	db   "A leaf blade with"
+	next "high crit ratio.@"
+
+DragonDanceDescription:
+	db   "Raises ATTACK and"
+	next "SPEED.@"
+
+RockBlastDescription:
+	db   "Hurls rocks 2-5"
+	next "times in a row.@"
+
+ShockWaveDescription:
+	db   "A jolt that never"
+	next "misses.@"
+
+WaterPulseDescription:
+	db   "A pulse that may"
+	next "confuse the foe.@"
+
+DoomDesireDescription:
+	db   "Strikes the foe"
+	next "2 turns later.@"
+
+PsychoBoostDescription:
+	db   "Strong, but cuts"
+	next "the user's SP.ATK.@"
+
+RoostDescription:
+	db   "Lands to rest and"
+	next "restore HP.@"
+
+GravityDescription:
+	db   "Strong gravity."
+	next "Fails here.@"
+
+HammerArmDescription:
+	db   "A heavy fist that"
+	next "cuts user's SPEED.@"
+
+HealingWishDescription:
+	db   "A wish to heal an"
+	next "ally. Fails here.@"
+
+BrineDescription:
+	db   "Doubles in power"
+	next "on a weak foe.@"
+
+FeintDescription:
+	db   "A quick feint"
+	next "attack.@"
+
+PluckDescription:
+	db   "Pecks at the foe."
+	next "@"
+
+TailwindDescription:
+	db   "A tailwind that"
+	next "sharply ups SPEED.@"
+
+AcupressureDescription:
+	db   "Sharply raises a"
+	next "random stat.@"
+
+MetalBurstDescription:
+	db   "Returns damage"
+	next "with more power.@"
+
+CloseCombatDescription:
+	db   "Strong, but cuts"
+	next "user's DEF/SP.DEF.@"
+
+PaybackDescription:
+	db   "Stronger if the"
+	next "user moves last.@"
+
+AssuranceDescription:
+	db   "An attack that"
+	next "ensures damage.@"
+
+FlingDescription:
+	db   "Flings an object"
+	next "at the foe.@"
+
+PsychoShiftDescription:
+	db   "Passes the user's"
+	next "status to the foe.@"
+
+PowerTrickDescription:
+	db   "Swaps ATTACK and"
+	next "DEFENSE.@"
+
+GastroAcidDescription:
+	db   "Stops abilities."
+	next "Fails here.@"
+
+CopycatDescription:
+	db   "Copies the foe's"
+	next "last move.@"
+
+PowerSwapDescription:
+	db   "Swaps ATK & SP.ATK"
+	next "changes with foe.@"
+
+GuardSwapDescription:
+	db   "Swaps DEF & SP.DEF"
+	next "changes with foe.@"
+
+LastResortDescription:
+	db   "A strong last-"
+	next "resort attack.@"
+
+WorrySeedDescription:
+	db   "Plants a seed that"
+	next "worries. Fails.@"
+
+SuckerPunchDescription:
+	db   "Strikes first with"
+	next "a sneaky punch.@"
+
+ToxicSpikesDescription:
+	db   "Scatters spikes"
+	next "around the foe.@"
+
+AquaRingDescription:
+	db   "A veil of water"
+	next "heals each turn.@"
+
+MagnetRiseDescription:
+	db   "Levitates with"
+	next "magnetism. Fails.@"
+
+FlareBlitzDescription:
+	db   "A fiery charge."
+	next "Hurts the user.@"
+
+ForcePalmDescription:
+	db   "A shock wave that"
+	next "may paralyze.@"
+
+RockPolishDescription:
+	db   "Polishes the body:"
+	next "sharply ups SPEED.@"
+
+PoisonJabDescription:
+	db   "A stab that may"
+	next "poison the foe.@"
+
+NightSlashDescription:
+	db   "A slash with high"
+	next "crit ratio.@"
+
+AquaTailDescription:
+	db   "Swings its tail"
+	next "like a wave.@"
+
+SeedBombDescription:
+	db   "Slams down a hard"
+	next "seed shell.@"
+
+AirSlashDescription:
+	db   "An air blade that"
+	next "may cause flinch.@"
+
+XScissorDescription:
+	db   "Slashes in a"
+	next "cross shape.@"
+
+BugBuzzDescription:
+	db   "A buzz that may"
+	next "cut SPCL.DEF.@"
+
+DragonPulseDescription:
+	db   "A shock wave from"
+	next "its mouth.@"
+
+DragonRushDescription:
+	db   "A tackle that may"
+	next "cause flinching.@"
+
+PowerGemDescription:
+	db   "Gem light that"
+	next "damages the foe.@"
+
+EnergyBallDescription:
+	db   "Nature power that"
+	next "may cut SPCL.DEF.@"
+
+BraveBirdDescription:
+	db   "A low dive. Hurts"
+	next "the user too.@"
+
+EarthPowerDescription:
+	db   "The ground erupts;"
+	next "may cut SPCL.DEF.@"
+
+SwitcherooDescription:
+	db   "Swaps held items"
+	next "very fast.@"
+
+NastyPlotDescription:
+	db   "Plots to sharply"
+	next "raise SPCL.ATK.@"
+
+BulletPunchDescription:
+	db   "A fast punch that"
+	next "strikes first.@"
+
+IceShardDescription:
+	db   "Ice chunks that"
+	next "strike first.@"
+
+ShadowClawDescription:
+	db   "A shadow claw with"
+	next "high crit ratio.@"
+
+ThunderFangDescription:
+	db   "A bite that may"
+	next "paralyze.@"
+
+IceFangDescription:
+	db   "A bite that may"
+	next "freeze the foe.@"
+
+FireFangDescription:
+	db   "A bite that may"
+	next "burn the foe.@"
+
+ShadowSneakDescription:
+	db   "A shadow that"
+	next "strikes first.@"
+
+PsychoCutDescription:
+	db   "Mind blades with"
+	next "high crit ratio.@"
+
+ZenHeadbuttDescription:
+	db   "A focused butt;"
+	next "may cause flinch.@"
+
+FlashCannonDescription:
+	db   "Light that may"
+	next "cut SPCL.DEF.@"
+
+DefogDescription:
+	db   "Blows fog away to"
+	next "cut evasion.@"
+
+DischargeDescription:
+	db   "A flare of power"
+	next "that may paralyze.@"
+
+LavaPlumeDescription:
+	db   "Scarlet flames"
+	next "that may burn.@"
+
+LeafStormDescription:
+	db   "Strong, but cuts"
+	next "SPCL.ATK sharply.@"
+
+GunkShotDescription:
+	db   "Filthy junk that"
+	next "may poison.@"
+
+IronHeadDescription:
+	db   "A hard headbutt;"
+	next "may cause flinch.@"
+
+StoneEdgeDescription:
+	db   "Sharp stones with"
+	next "high crit ratio.@"
+
+BugBiteDescription:
+	db   "A biting attack."
+	next "@"
+
+ChargeBeamDescription:
+	db   "An electric beam;"
+	next "may raise SP.ATK.@"
+
+AquaJetDescription:
+	db   "A water jet that"
+	next "strikes first.@"
+
+HeadSmashDescription:
+	db   "A huge headbutt."
+	next "Badly hurts user.@"
+
+DoubleHitDescription:
+	db   "Hits the foe twice"
+	next "in a row.@"
+
+HoneClawsDescription:
+	db   "Ups ATTACK and"
+	next "accuracy.@"
+
+WideGuardDescription:
+	db   "Guards allies."
+	next "Fails here.@"
+
+GuardSplitDescription:
+	db   "Shares DEF & SPDEF"
+	next "changes with foe.@"
+
+PowerSplitDescription:
+	db   "Shares ATK & SPATK"
+	next "changes with foe.@"
+
+WonderRoomDescription:
+	db   "A bizarre room."
+	next "Fails here.@"
+
+PsyshockDescription:
+	db   "Odd waves that hit"
+	next "the foe's DEFENSE.@"
+
+VenoshockDescription:
+	db   "Twice as strong on"
+	next "a poisoned foe.@"
+
+AutotomizeDescription:
+	db   "Sheds parts to"
+	next "sharply up SPEED.@"
+
+MagicRoomDescription:
+	db   "A bizarre room."
+	next "Fails here.@"
+
+SmackDownDescription:
+	db   "Throws a stone at"
+	next "the foe.@"
+
+QuiverDanceDescription:
+	db   "Ups SPCL.ATK, SP."
+	next "DEF and SPEED.@"
+
+HeavySlamDescription:
+	db   "Stronger the more"
+	next "the user weighs.@"
+
+ElectroBallDescription:
+	db   "Stronger if user"
+	next "is faster.@"
+
+SoakDescription:
+	db   "Drenches the foe:"
+	next "it becomes WATER.@"
+
+FlameChargeDescription:
+	db   "Flames that hit"
+	next "and raise SPEED.@"
+
+CoilDescription:
+	db   "Ups ATTACK, DEF."
+	next "and accuracy.@"
+
+AcidSprayDescription:
+	db   "Acid that sharply"
+	next "cuts SPCL.DEF.@"
+
+FoulPlayDescription:
+	db   "Uses the foe's"
+	next "power against it.@"
+
+SimpleBeamDescription:
+	db   "Changes ability."
+	next "Fails here.@"
+
+EntrainmentDescription:
+	db   "Changes ability."
+	next "Fails here.@"
+
+AfterYouDescription:
+	db   "Lets the foe go."
+	next "Fails here.@"
+
+RoundMDescription:
+	db   "A song that hurts"
+	next "the foe.@"
+
+EchoedVoiceDescription:
+	db   "An echoing voice."
+	next "@"
+
+ClearSmogDescription:
+	db   "Smog that removes"
+	next "stat changes.@"
+
+StoredPowerDescription:
+	db   "Stronger the more"
+	next "stats are up.@"
+
+QuickGuardDescription:
+	db   "Guards allies."
+	next "Fails here.@"
+
+AllySwitchDescription:
+	db   "Swaps with ally."
+	next "Fails here.@"
+
+ShellSmashDescription:
+	db   "Cuts DEFs, sharply"
+	next "ups ATK/SPA/SPE.@"
+
+HealPulseDescription:
+	db   "A pulse that"
+	next "restores HP.@"
+
+HexDescription:
+	db   "Twice as strong if"
+	next "foe has status.@"
+
+CircleThrowDescription:
+	db   "Throws the foe; it"
+	next "goes last.@"
+
+IncinerateDescription:
+	db   "Flames that hit"
+	next "the foe.@"
+
+QuashDescription:
+	db   "Delays the foe."
+	next "Fails here.@"
+
+ReflectTypeDescription:
+	db   "Copies the foe's"
+	next "types.@"
+
+FinalGambitDescription:
+	db   "Risks all: damage"
+	next "equals user's HP.@"
+
+InfernoDescription:
+	db   "Intense fire that"
+	next "always burns.@"
+
+StruggleBugDescription:
+	db   "Resists and cuts"
+	next "SPCL.ATK.@"
+
+BulldozeDescription:
+	db   "Stomps the ground"
+	next "and cuts SPEED.@"
+
+FrostBreathDescription:
+	db   "A cold breath that"
+	next "often crits.@"
+
+DragonTailDescription:
+	db   "A tail swing; it"
+	next "goes last.@"
+
+WorkUpDescription:
+	db   "Raises ATTACK and"
+	next "SPCL.ATK.@"
+
+WildChargeDescription:
+	db   "An electric rush."
+	next "Hurts the user.@"
+
+RazorShellDescription:
+	db   "Sharp shells that"
+	next "may cut DEFENSE.@"
+
+CottonGuardDescription:
+	db   "Cotton that very"
+	next "sharply ups DEF.@"
+
+HurricaneDescription:
+	db   "A fierce wind that"
+	next "may confuse.@"
+
+SnarlDescription:
+	db   "A snarl that cuts"
+	next "SPCL.ATK.@"
+
+IcicleCrashDescription:
+	db   "Icicles that may"
+	next "cause flinching.@"
+
+BelchDescription:
+	db   "A powerful belch."
+	next "@"
+
+StickyWebDescription:
+	db   "A web for switch-"
+	next "ins. Fails here.@"
+
+FellStingerDescription:
+	db   "A sharp stinger."
+	next "@"
+
+PhantomForceDescription:
+	db   "Vanishes, then"
+	next "strikes.@"
+
+NobleRoarDescription:
+	db   "Cuts the foe's"
+	next "ATTACK & SPCL.ATK.@"
+
+PetalBlizzardDescription:
+	db   "A storm of petals."
+	next "@"
+
+FreezeDryDescription:
+	db   "May freeze. Strong"
+	next "against WATER.@"
+
+MistyTerrainDescription:
+	db   "A mist that blocks"
+	next "status problems.@"
+
+BoomburstDescription:
+	db   "A destructive"
+	next "sound.@"
+
+PlayNiceDescription:
+	db   "Befriends the foe"
+	next "to cut ATTACK.@"
+
+MysticalFireDescription:
+	db   "Magic fire that"
+	next "cuts SPCL.ATK.@"
+
+SpikyShieldDescription:
+	db   "Protects with"
+	next "spikes.@"
+
+ElectricTerrainDescription:
+	db   "Electricity that"
+	next "blocks sleep.@"
+
+BabyDollEyesDescription:
+	db   "Cute eyes that cut"
+	next "ATTACK first.@"
+
+NuzzleDescription:
+	db   "Cheeks that always"
+	next "paralyze.@"
+
+InfestationDescription:
+	db   "Bugs that trap the"
+	next "foe 2-5 turns.@"
+
+PowerUpPunchDescription:
+	db   "A punch that ups"
+	next "the user's ATTACK.@"
+
+OriginPulseDescription:
+	db   "Beams of glowing"
+	next "blue light.@"
+
+PrecipiceBladesDescription:
+	db   "Blades of stone"
+	next "from the ground.@"
+
+DragonAscentDescription:
+	db   "Strong, but cuts"
+	next "user's DEF/SP.DEF.@"
+
+FirstImpressionDescription:
+	db   "A strong first"
+	next "strike.@"
+
+LeafageDescription:
+	db   "Leaves that strike"
+	next "the foe.@"
+
+ThroatChopDescription:
+	db   "A chop to the"
+	next "throat.@"
+
+LungeDescription:
+	db   "A lunge that cuts"
+	next "ATTACK.@"
+
+PowerTripDescription:
+	db   "Stronger the more"
+	next "stats are up.@"
+
+LiquidationDescription:
+	db   "Water that may cut"
+	next "DEFENSE.@"
+
+StuffCheeksDescription:
+	db   "Eats to sharply"
+	next "raise DEFENSE.@"
+
+LifeDewDescription:
+	db   "Water that"
+	next "restores HP.@"
+
+DualWingbeatDescription:
+	db   "Strikes with wings"
+	next "twice in a row.@"
+
+HeadlongRushDescription:
+	db   "Strong, but cuts"
+	next "user's DEF/SP.DEF.@"
+
+AxeKickDescription:
+	db   "A heel drop that"
+	next "may confuse.@"
+
+ShedTailDescription:
+	db   "Makes a decoy with"
+	next "its own HP.@"
+
+SnowscapeDescription:
+	db   "A snowstorm that"
+	next "hurts all but ICE.@"
+
