@@ -257,6 +257,13 @@
 	const ROCK_SMASH   ; f9
 	const WHIRLPOOL    ; fa
 	const BEAT_UP      ; fb
+; hack: Fairy attacks (Generation 6+)
+	const FAIRY_WIND      ; fc
+	const DISARMING_VOICE ; fd
+	const DRAINING_KISS   ; fe
+	const DAZZLING_GLEAM  ; ff
+	const PLAY_ROUGH      ; 100
+	const MOONBLAST       ; 101
 DEF NUM_ATTACKS EQU const_value - 1
 
 DEF CANNOT_MOVE EQU $ff

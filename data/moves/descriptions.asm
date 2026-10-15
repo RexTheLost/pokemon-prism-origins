@@ -256,6 +256,12 @@ MoveDescriptions1:
 	dw RockSmashDescription
 	dw WhirlpoolDescription
 	dw BeatUpDescription
+	dw FairyWindDescription
+	dw DisarmingVoiceDescription
+	dw DrainingKissDescription
+	dw DazzlingGleamDescription
+	dw PlayRoughDescription
+	dw MoonblastDescription
 .IndirectEnd::
 
 InvalidMoveDescription:
@@ -1264,3 +1270,27 @@ WhirlpoolDescription:
 BeatUpDescription:
 	db   "Party #MON join"
 	next "in the attack.@"
+
+FairyWindDescription:
+	db   "A gust of fairy"
+	next "wind.@"
+
+DisarmingVoiceDescription:
+	db   "A charming cry"
+	next "that never misses.@"
+
+DrainingKissDescription:
+	db   "A kiss that steals"
+	next "the foe's HP.@"
+
+DazzlingGleamDescription:
+	db   "A powerful flash"
+	next "of light.@"
+
+PlayRoughDescription:
+	db   "An attack that may"
+	next "lower ATTACK.@"
+
+MoonblastDescription:
+	db   "Moon power. May"
+	next "lower SPCL.ATK.@"

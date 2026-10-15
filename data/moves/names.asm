@@ -251,4 +251,10 @@ MoveNames::
 	li "ROCK SMASH"
 	li "WHIRLPOOL"
 	li "BEAT UP"
+	li "FAIRY WIND"
+	li "DISARM VOICE"
+	li "DRAIN KISS"
+	li "DAZZLINGLEAM"
+	li "PLAY ROUGH"
+	li "MOONBLAST"
 	assert_list_length NUM_ATTACKS

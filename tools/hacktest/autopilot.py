@@ -86,6 +86,28 @@ class Autopilot:
         mem = self.emu.memory(MEMORY_SYSTEM_RAM)
         return int(mem[base]) | int(mem[base + 1]) << 8
 
+    def screen_text(self):
+        """The text on screen (from wTilemap), as rows of 20 characters (letters, digits, spaces)."""
+        mem = self.emu.memory(MEMORY_SYSTEM_RAM)
+        base = self.L['wTilemap']
+        rows = []
+        for y in range(18):
+            row = ''
+            for x in range(20):
+                c = int(mem[base + y * 20 + x])
+                if 0x80 <= c <= 0x99:
+                    row += chr(ord('A') + c - 0x80)
+                elif 0xf6 <= c <= 0xff:
+                    row += chr(ord('0') + c - 0xf6)
+                else:
+                    row += ' '
+            rows.append(row)
+        return '\n'.join(rows)
+
+    def wait_text(self, text, limit=1500, button='b'):
+        """Press a button (B by default) until the text appears on screen."""
+        self.wait_until(lambda: text in self.screen_text(), limit, button, 'text ' + repr(text))
+
     # ---- running ----
     MAX_FRAMES = 120000     # hard stop (about 33 minutes of game time)
 

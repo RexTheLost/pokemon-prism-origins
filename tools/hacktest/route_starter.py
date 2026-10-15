@@ -16,6 +16,21 @@ from autopilot import Autopilot  # noqa: E402
 
 CYNDAQUIL = 155
 TACKLE, LEER = 33, 43
+MOONBLAST = 257          # new Fairy move (past the original 251)
+
+
+def open_fight_menu(p):
+    """From the battle menu, open the move list (A on FIGHT, retried until it shows)."""
+    p.wait_text('FIGHT')
+    for _ in range(10):
+        p.step((), 20)
+        p.step(('a',), 4)
+        for _ in range(12):
+            p.step((), 5)
+            if 'TACKLE' in p.screen_text():
+                p.step((), 10)
+                return
+    raise RuntimeError('the move list did not open')
 
 
 def main():
@@ -96,7 +111,7 @@ def main():
         check('a wild battle started', p.in_battle())
         p.step((), 240)
         p.shot('battle_start')
-        p.mash(480, button='b')     # through "Wild X appeared!" / "Go! CYNDAQUIL!" to the menu
+        p.wait_text('FIGHT')        # through "Wild X appeared!" / "Go! CYNDAQUIL!" to the menu
         p.shot('battle_menu')
         enemy = p.species_index(p.ram('wEnemyMonSpecies'))
         mine = p.species_index(p.ram('wBattleMonSpecies'))
@@ -107,8 +122,7 @@ def main():
 
         # FIGHT -> Tackle; the wild Pokémon should lose HP
         hp = p.ram('wEnemyMonHP') << 8 | p.ram('wEnemyMonHP', 1)
-        p.step(('a',), 4)
-        p.step((), 60)
+        open_fight_menu(p)
         p.shot('fight_menu')
         p.step(('a',), 4)
         hit = False
@@ -120,6 +134,38 @@ def main():
         p.shot('after_tackle')
         check('Tackle hits the wild Pokémon (HP %d -> %d)'
               % (hp, p.ram('wEnemyMonHP') << 8 | p.ram('wEnemyMonHP', 1)), hit)
+
+        # Teach Cyndaquil Moonblast (move 3) by allocating an 8-bit ID in the move index
+        # table, as the game would, then use it: checks a move numbered past 255 works.
+        if p.in_battle():
+            mem = p.emu.memory(0 + 2)       # system RAM
+            used = p.L['wMoveIndexTableUsedSlots']
+            new_id = int(mem[used]) + 1
+            entry = p.L['wMoveIndexTableEntries'] + (new_id - 1) * 2
+            mem[entry], mem[entry + 1] = MOONBLAST & 0xff, MOONBLAST >> 8
+            mem[used] = new_id
+            for moves, pp in (('wBattleMonMoves', 'wBattleMonPP'), ('wPartyMon1Moves', 'wPartyMon1PP')):
+                mem[p.L[moves] + 2] = new_id
+                mem[p.L[pp] + 2] = 15
+            hp = p.ram('wEnemyMonHP') << 8 | p.ram('wEnemyMonHP', 1)
+            open_fight_menu(p)
+            p.step(('down',), 4)
+            p.step((), 10)
+            p.step(('down',), 4)
+            p.step((), 20)
+            p.shot('moonblast_menu')
+            check('the move menu shows MOONBLAST, type FAIRY',
+                  'MOONBLAST' in p.screen_text() and 'FAIRY' in p.screen_text())
+            p.step(('a',), 4)
+            hit = False
+            for _ in range(80):
+                p.step((), 10)
+                if (p.ram('wEnemyMonHP') << 8 | p.ram('wEnemyMonHP', 1)) < hp or not p.in_battle():
+                    hit = True
+                    break
+            p.shot('after_moonblast')
+            check('Moonblast (move #%d) is usable and hits' % p.move_index(p.ram('wBattleMonMoves', 2)),
+                  hit and p.move_index(p.ram('wPartyMon1Moves', 2)) == MOONBLAST)
     except RuntimeError as e:
         print('FAIL  ' + str(e))
         results.append(False)

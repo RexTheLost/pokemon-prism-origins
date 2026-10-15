@@ -63,3 +63,9 @@ Also from pokecrystal16 (branch `expand-move-ID`, 14 commits): moves stay 8-bit 
 game, mapped to 16-bit move numbers by `wMoveIndexTable` (saved to SRAM), so moves past the
 original 251 can be added. The move table format changed (`data/moves/moves.asm`: no
 animation column, the move name is a comment).
+
+New moves (after BEAT_UP, Generation 6+ stats; animations borrowed from existing moves for
+now): Fairy Wind, Disarming Voice, Draining Kiss (drains half, as Crystal's draining moves
+do), Dazzling Gleam, Play Rough, Moonblast. Nothing learns them yet (modern learnsets come
+with the new Pokémon). Fairy is a "special" type in this engine (physical/special by type),
+so Play Rough is special here.

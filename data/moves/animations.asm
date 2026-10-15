@@ -279,6 +279,12 @@ BattleAnimations::
 	dw BattleAnim_RockSmash
 	dw BattleAnim_Whirlpool
 	dw BattleAnim_BeatUp
+	dw BattleAnim_Gust
+	dw BattleAnim_Growl
+	dw BattleAnim_SweetKiss
+	dw BattleAnim_Flash
+	dw BattleAnim_FurySwipes
+	dw BattleAnim_Swift
 	assert_table_length NUM_ATTACKS + 1
 	dw BattleAnim_SweetScent2
 
