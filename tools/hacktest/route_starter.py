@@ -166,6 +166,41 @@ def main():
             p.shot('after_moonblast')
             check('Moonblast (move #%d) is usable and hits' % p.move_index(p.ram('wBattleMonMoves', 2)),
                   hit and p.move_index(p.ram('wPartyMon1Moves', 2)) == MOONBLAST)
+
+        # Finish the battle, save, restart the console and continue the file: the party and
+        # the 16-bit index tables must come back from the save file.
+        p.wait_until(lambda: not p.in_battle(), 3000, 'b', 'end of battle')
+        p.mash(300, button='b')
+        p.step(('start',), 4)
+        p.wait_text('SAVE', 300, button=None)
+        for _ in range(3):              # the cursor wraps: EXIT, OPTION, SAVE
+            p.step((), 10)
+            p.step(('up',), 4)
+        p.step((), 10)
+        p.step(('a',), 4)
+        p.wait_text('YES', 600, button=None)    # "Would you like to save the game?"
+        p.mash(600)                     # YES, then the saving messages
+        p.shot('saved')
+        sram = p.save_ram()
+        p.close()
+
+        p = Autopilot(a.rom, a.sym, a.out, a.core, sram=sram)
+        p.step((), 600)
+        p.step(('start',), 4)
+        p.wait_text('CONTINUE', 2000, button='start')
+        p.step((), 20)
+        p.step(('a',), 4)               # CONTINUE
+        p.mash(240)                     # confirm the player info box
+        p.step((), 120)
+        p.shot('continued')
+        before = p.pos()
+        moved = p.walk('left') or p.in_battle()  # really playing again: take a step in the grass
+        check('the game continues where it was saved (%s, then %s)' % (before, p.pos()),
+              p.map() == p.maps['ROUTE_29'] and before == (49, 12) and moved)
+        species = p.species_index(p.ram('wPartySpecies'))
+        moves = [p.move_index(p.ram('wPartyMon1Moves', i)) for i in range(4)]
+        check('after reloading the save: Cyndaquil (%d) with Tackle, Leer, Moonblast %s'
+              % (species, moves), species == CYNDAQUIL and moves[:3] == [TACKLE, LEER, MOONBLAST])
     except RuntimeError as e:
         print('FAIL  ' + str(e))
         results.append(False)

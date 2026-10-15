@@ -11,7 +11,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from retro import Retro, MEMORY_SYSTEM_RAM  # noqa: E402
+from retro import Retro, MEMORY_SYSTEM_RAM, MEMORY_SAVE_RAM  # noqa: E402
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
 
@@ -48,8 +48,10 @@ DIRS = {'up': (0, -1), 'down': (0, 1), 'left': (-1, 0), 'right': (1, 0)}
 
 
 class Autopilot:
-    def __init__(self, rom, sym, out, core='sameboy'):
+    def __init__(self, rom, sym, out, core='sameboy', sram=None):
         self.emu = Retro(rom, core=core)
+        if sram is not None:        # a save file from an earlier run (see save_ram)
+            self.emu.memory(MEMORY_SAVE_RAM)[:] = list(sram)
         self.L = load_symbols(sym)
         self.maps = load_maps()
         self.out = out
@@ -107,6 +109,9 @@ class Autopilot:
     def wait_text(self, text, limit=1500, button='b'):
         """Press a button (B by default) until the text appears on screen."""
         self.wait_until(lambda: text in self.screen_text(), limit, button, 'text ' + repr(text))
+
+    def save_ram(self):
+        return bytes(self.emu.memory(MEMORY_SAVE_RAM))
 
     # ---- running ----
     MAX_FRAMES = 120000     # hard stop (about 33 minutes of game time)
