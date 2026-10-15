@@ -161,3 +161,14 @@ item), Strength Sap (heals by the foe's Attack, then lowers it), Aurora Veil (Re
 Screen at once, only in hail); Grassy Terrain heals like Aqua Ring; Follow Me and Rage Powder
 fail in single battles. Their descriptions are in their own section (`descriptions_2.asm`).
 The egg move and learnset sections now float (layout.link) because they grew.
+
+## Trainers' hand-picked movesets
+
+`tools/hack/modern_trainer_moves.py PokeAPI_DIR` updates the 350 Pokémon with hand-picked moves
+(`TRAINERTYPE_MOVES`/`TRAINERTYPE_ITEM_MOVES`: gym leaders, Elite Four, rival, rematches...;
+176 changed). A move stays in its slot if the Pokémon or what it evolved from can learn it in
+its modern games (level-up at or below its level, TM, tutor, egg move). Other moves (removed
+ones like Return, Pursuit, Faint Attack; no longer learnable ones) and empty slots get a
+level-up move of its line at its level: the strongest attack for an attack, the newest status
+move for a status move; moves useless in single battles aren't picked. Smeargle and Ditto
+keep theirs. The other trainers' Pokémon get their moves from the (modern) learnsets.
