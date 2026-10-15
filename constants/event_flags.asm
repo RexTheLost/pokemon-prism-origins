@@ -1463,7 +1463,10 @@
 ; shown again after each Elite Four win until caught; see engine/events/gen3_legendaries.asm)
 	const EVENT_MT_MOON_SQUARE_DEOXYS
 	const EVENT_DRAGONS_DEN_B1F_RAYQUAZA
-; Unused: next 46 events
+	const EVENT_RUINS_OF_ALPH_REGIROCK
+	const EVENT_RUINS_OF_ALPH_REGISTEEL
+	const EVENT_RUINS_OF_ALPH_REGICE
+; Unused: next 43 events
 
 	const_next 2048
 DEF NUM_EVENTS EQU const_value ; 800

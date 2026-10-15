@@ -486,3 +486,12 @@ INCLUDE "maps/SilverCaveOutside.asm"
 INCLUDE "maps/Route10North.asm"
 
 ENDSECTION
+
+
+SECTION "Map Scripts Hack", ROMX ; hack: new maps
+
+INCLUDE "maps/RuinsOfAlphRegirockChamber.asm"
+INCLUDE "maps/RuinsOfAlphRegisteelChamber.asm"
+INCLUDE "maps/RuinsOfAlphRegiceChamber.asm"
+
+ENDSECTION

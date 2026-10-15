@@ -4,6 +4,9 @@
 	const RUINSOFALPHOUTSIDE_FISHER
 	const RUINSOFALPHOUTSIDE_YOUNGSTER2
 	const RUINSOFALPHOUTSIDE_YOUNGSTER3
+	const RUINSOFALPHOUTSIDE_REGIROCK_GUARD
+	const RUINSOFALPHOUTSIDE_REGISTEEL_GUARD
+	const RUINSOFALPHOUTSIDE_REGICE_GUARD
 
 RuinsOfAlphOutside_MapScripts:
 	def_scene_scripts
@@ -278,6 +281,20 @@ RuinsOfAlphOutsideYoungster2Text:
 	line "message!"
 	done
 
+RuinsOfAlphOutsideChamberGuardScript:
+	jumptextfaceplayer RuinsOfAlphOutsideChamberGuardText
+
+RuinsOfAlphOutsideChamberGuardText:
+	text "This chamber has"
+	line "been sealed since"
+	cont "ancient times."
+
+	para "Only trainers who"
+	line "have beaten the"
+	cont "ELITE FOUR may"
+	cont "enter."
+	done
+
 RuinsOfAlphOutside_MapEvents:
 	db 0, 0 ; filler
 
@@ -294,6 +311,10 @@ RuinsOfAlphOutside_MapEvents:
 	warp_event 13, 20, ROUTE_32_RUINS_OF_ALPH_GATE, 1
 	warp_event 13, 21, ROUTE_32_RUINS_OF_ALPH_GATE, 2
 
+	warp_event  4, 41, RUINS_OF_ALPH_REGIROCK_CHAMBER, 1 ; hack
+	warp_event 14, 41, RUINS_OF_ALPH_REGISTEEL_CHAMBER, 1 ; hack
+	warp_event 10, 47, RUINS_OF_ALPH_REGICE_CHAMBER, 1 ; hack
+
 	def_coord_events
 	coord_event 11, 14, SCENE_RUINSOFALPHOUTSIDE_GET_UNOWN_DEX, RuinsOfAlphOutsideScientistScene1
 	coord_event 10, 15, SCENE_RUINSOFALPHOUTSIDE_GET_UNOWN_DEX, RuinsOfAlphOutsideScientistScene2
@@ -309,3 +330,6 @@ RuinsOfAlphOutside_MapEvents:
 	object_event 13, 17, SPRITE_FISHER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphOutsideFisherScript, EVENT_RUINS_OF_ALPH_OUTSIDE_TOURIST_FISHER
 	object_event 14, 11, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphOutsideYoungster1Script, EVENT_RUINS_OF_ALPH_OUTSIDE_TOURIST_YOUNGSTERS
 	object_event 12,  8, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphOutsideYoungster2Script, EVENT_RUINS_OF_ALPH_OUTSIDE_TOURIST_YOUNGSTERS
+	object_event  4, 42, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphOutsideChamberGuardScript, EVENT_BEAT_ELITE_FOUR ; hack
+	object_event 14, 42, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphOutsideChamberGuardScript, EVENT_BEAT_ELITE_FOUR ; hack
+	object_event 10, 48, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphOutsideChamberGuardScript, EVENT_BEAT_ELITE_FOUR ; hack

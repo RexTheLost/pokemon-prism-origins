@@ -1047,3 +1047,11 @@ GoldenrodDeptStoreRoof_Blocks:
 	INCBIN "maps/GoldenrodDeptStoreRoof.blk"
 
 ENDSECTION
+
+
+SECTION "Map Blocks Hack", ROMX ; hack: new maps
+
+RuinsOfAlphRegirockChamber_Blocks:
+RuinsOfAlphRegisteelChamber_Blocks:
+RuinsOfAlphRegiceChamber_Blocks:
+	INCBIN "maps/RuinsOfAlphRegiChamber.blk"

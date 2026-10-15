@@ -84,7 +84,7 @@ ENDM
 	map_const RADIO_TOWER_3F,                               9,  4 ; 19
 	map_const RADIO_TOWER_4F,                               9,  4 ; 20
 	map_const RADIO_TOWER_5F,                               9,  4 ; 21
-	map_const RUINS_OF_ALPH_OUTSIDE,                       10, 18 ; 22
+	map_const RUINS_OF_ALPH_OUTSIDE,                       10, 25 ; 22 (hack: 18 -> 25 rows, Regi chambers)
 	map_const RUINS_OF_ALPH_HO_OH_CHAMBER,                  4,  5 ; 23
 	map_const RUINS_OF_ALPH_KABUTO_CHAMBER,                 4,  5 ; 24
 	map_const RUINS_OF_ALPH_OMANYTE_CHAMBER,                4,  5 ; 25
@@ -154,6 +154,9 @@ ENDM
 	map_const SAFARI_ZONE_FUCHSIA_GATE_BETA,                5,  4 ; 89
 	map_const SAFARI_ZONE_BETA,                            10, 18 ; 90
 	map_const VICTORY_ROAD,                                10, 36 ; 91
+	map_const RUINS_OF_ALPH_REGIROCK_CHAMBER,               4,  5 ; 92 (hack)
+	map_const RUINS_OF_ALPH_REGISTEEL_CHAMBER,              4,  5 ; 93 (hack)
+	map_const RUINS_OF_ALPH_REGICE_CHAMBER,                 4,  5 ; 94 (hack)
 	endgroup
 
 	newgroup ECRUTEAK                                             ;  4

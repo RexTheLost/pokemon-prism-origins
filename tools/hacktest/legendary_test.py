@@ -21,7 +21,35 @@ import teleport as tp  # noqa: E402
 STATICS = {
     'DEOXYS':   ('MOUNT_MOON_SQUARE', 9, 8, (9, 9), 'up', 30, 'EVENT_MT_MOON_SQUARE_DEOXYS'),
     'RAYQUAZA': ('DRAGONS_DEN_B1F', 17, 25, (17, 26), 'up', 70, 'EVENT_DRAGONS_DEN_B1F_RAYQUAZA'),
+    'REGIROCK': ('RUINS_OF_ALPH_REGIROCK_CHAMBER', 3, 3, (3, 4), 'up', 40, 'EVENT_RUINS_OF_ALPH_REGIROCK'),
+    'REGISTEEL': ('RUINS_OF_ALPH_REGISTEEL_CHAMBER', 3, 3, (3, 4), 'up', 40, 'EVENT_RUINS_OF_ALPH_REGISTEEL'),
+    'REGICE': ('RUINS_OF_ALPH_REGICE_CHAMBER', 3, 3, (3, 4), 'up', 40, 'EVENT_RUINS_OF_ALPH_REGICE'),
 }
+
+# doors blocked by a trainer until the Elite Four is beaten: name: (map, door x, y, inside map)
+GUARDED = {
+    'REGIROCK': ('RUINS_OF_ALPH_OUTSIDE', 4, 41, 'RUINS_OF_ALPH_REGIROCK_CHAMBER'),
+    'REGISTEEL': ('RUINS_OF_ALPH_OUTSIDE', 14, 41, 'RUINS_OF_ALPH_REGISTEEL_CHAMBER'),
+    'REGICE': ('RUINS_OF_ALPH_OUTSIDE', 10, 47, 'RUINS_OF_ALPH_REGICE_CHAMBER'),
+}
+
+
+def enter_door(rom, sym, out, name, beaten):
+    """Stand two steps below the door and walk up: do we get inside?"""
+    mp, x, y, inside = GUARDED[name]
+
+    def setup(p):
+        tp.set_event(p, 'EVENT_BEAT_ELITE_FOUR', beaten)
+    p = tp.teleport(rom, sym, out, mp, x, y + 2, setup)
+    try:
+        for _ in range(3):
+            p.walk('up')
+            p.mash(30, button='b')
+        p.step((), 120)
+        p.shot('%s_door_%s' % (name.lower(), 'after' if beaten else 'before'))
+        return p.map() == p.maps[inside]
+    finally:
+        p.close()
 
 
 def encounter(rom, sym, out, name, beaten):
@@ -97,6 +125,9 @@ def main():
     check(not shown['RAYQUAZA'] and shown['DEOXYS'] and roaming['LATIAS'] and not roaming['LATIOS'],
           'with Rayquaza and Latios caught, only the others come (back): %s %s' % (shown, roaming))
     for name in names:
+        if name in GUARDED:
+            check(not enter_door(rom, sym, out, name, False), '%s: a trainer blocks the door before the Elite Four' % name)
+            check(enter_door(rom, sym, out, name, True), '%s: the door can be entered after the Elite Four' % name)
         species, level = encounter(rom, sym, out, name, True)
         want = STATICS[name][5]
         check(species == name and level == want, '%s: battle after the Elite Four (%s, level %s)' % (name, species, level))

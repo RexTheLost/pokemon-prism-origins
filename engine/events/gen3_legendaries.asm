@@ -73,8 +73,30 @@ Gen3Legendaries:
 	ld [wRoamMon4HP], a
 	ret
 
+HideGen3Legendaries:
+; New game: the static ones are hidden (their object event flags set).
+	ld hl, Gen3StaticLegendaries
+.loop
+	ld a, [hli]
+	and [hl]
+	inc a
+	ret z
+	inc hl
+	ld a, [hli]
+	ld e, a
+	ld a, [hli]
+	ld d, a
+	push hl
+	ld b, SET_FLAG
+	call EventFlagAction
+	pop hl
+	jr .loop
+
 Gen3StaticLegendaries:
 ; species, object event flag
 	dw DEOXYS, EVENT_MT_MOON_SQUARE_DEOXYS
 	dw RAYQUAZA, EVENT_DRAGONS_DEN_B1F_RAYQUAZA
+	dw REGIROCK, EVENT_RUINS_OF_ALPH_REGIROCK
+	dw REGISTEEL, EVENT_RUINS_OF_ALPH_REGISTEEL
+	dw REGICE, EVENT_RUINS_OF_ALPH_REGICE
 	dw -1

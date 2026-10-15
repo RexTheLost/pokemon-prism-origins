@@ -714,3 +714,10 @@ ENDM
 	map_attributes Route30BerryHouse, ROUTE_30_BERRY_HOUSE, $00
 	map_attributes MrPokemonsHouse, MR_POKEMONS_HOUSE, $00
 	map_attributes Route31VioletGate, ROUTE_31_VIOLET_GATE, $00
+
+
+SECTION "Map Attributes Hack", ROMX ; hack: new maps (the "Maps" bank is full)
+
+	map_attributes RuinsOfAlphRegirockChamber, RUINS_OF_ALPH_REGIROCK_CHAMBER, $00 ; hack
+	map_attributes RuinsOfAlphRegisteelChamber, RUINS_OF_ALPH_REGISTEEL_CHAMBER, $00 ; hack
+	map_attributes RuinsOfAlphRegiceChamber, RUINS_OF_ALPH_REGICE_CHAMBER, $00 ; hack

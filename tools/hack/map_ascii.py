@@ -53,7 +53,9 @@ def render(label):
     tileset = m.group(1)[len('TILESET_'):]
     const = re.search(r'map_attributes %s, (\w+)' % label, read('data', 'maps', 'attributes.asm')).group(1)
     w, h = map(int, re.search(r'map_const %s,\s*(\d+),\s*(\d+)' % const, read('constants', 'map_constants.asm')).groups())
-    blocks = open(os.path.join(ROOT, 'maps', label + '.blk'), 'rb').read()
+    s = read('data', 'maps', 'blocks.asm')
+    blk = re.search(r'%s_Blocks:\n(?:\w+_Blocks:\n)*\tINCBIN "([^"]+)"' % label, s).group(1)
+    blocks = open(os.path.join(ROOT, blk), 'rb').read()
     coll = collision(tileset)
     grid = [[' '] * (w * 2) for _ in range(h * 2)]
     for by in range(h):
