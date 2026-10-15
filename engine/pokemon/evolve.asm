@@ -145,7 +145,7 @@ EvolveAfterBattle_MasterLoop:
 
 	call GetNextEvoAttackByte
 	cp TR_ANYTIME
-	jr z, .proceed
+	jp z, .proceed
 	cp TR_MORNDAY
 	jr z, .happiness_daylight
 
@@ -153,18 +153,18 @@ EvolveAfterBattle_MasterLoop:
 	ld a, [wTimeOfDay]
 	cp NITE_F
 	jp nz, .skip_evolution_species
-	jr .proceed
+	jp .proceed
 
 .happiness_daylight
 	ld a, [wTimeOfDay]
 	cp NITE_F
 	jp z, .skip_evolution_species
-	jr .proceed
+	jp .proceed
 
 .trade
 	ld a, [wLinkMode]
 	and a
-	jp z, .skip_evolution_species_parameter
+	jr z, .trade_by_level ; hack
 
 	call IsMonHoldingEverstone
 	jp z, .skip_evolution_species_parameter
@@ -182,6 +182,28 @@ EvolveAfterBattle_MasterLoop:
 	cp b
 	jp nz, .skip_evolution_species
 
+	xor a
+	ld [wTempMonItem], a
+	jr .proceed
+
+.trade_by_level
+; hack: trade evolutions also happen on level-up from TRADE_EVOLVE_LEVEL; if the trade
+; needs a held item, the Pokémon must hold it, and it's used up
+	ld a, [wForceEvolution]
+	and a
+	jp nz, .skip_evolution_species_parameter
+	ld a, [wTempMonLevel]
+	cp TRADE_EVOLVE_LEVEL
+	jp c, .skip_evolution_species_parameter
+	call IsMonHoldingEverstone
+	jp z, .skip_evolution_species_parameter
+	call GetNextEvoAttackByte
+	ld b, a
+	inc a
+	jr z, .proceed
+	ld a, [wTempMonItem]
+	cp b
+	jp nz, .skip_evolution_species
 	xor a
 	ld [wTempMonItem], a
 	jr .proceed
@@ -209,6 +231,8 @@ EvolveAfterBattle_MasterLoop:
 	jp c, .skip_evolution_species
 	call IsMonHoldingEverstone
 	jp z, .skip_evolution_species
+	call IsHeldItemForLaterTradeEvo ; hack
+	jp c, .skip_evolution_species
 
 .proceed
 	ld a, [wTempMonLevel]
@@ -859,3 +883,42 @@ ShedinjaAppearedText:
 	text "A #MON appeared"
 	line "in the empty BALL!"
 	prompt
+
+IsHeldItemForLaterTradeEvo:
+; hack: carry if the Pokémon holds the item that one of the following evolutions of its
+; list needs (EVOLVE_TRADE), so a Slowpoke holding a King's Rock waits for Slowking
+; instead of becoming Slowbro. hl points to the current evolution's species.
+	ld a, [wTempMonItem]
+	and a
+	ret z
+	ld c, a
+	push hl
+	inc hl
+	inc hl
+.loop
+	call GetNextEvoAttackByte
+	and a
+	jr z, .no
+	ld b, a
+	call GetNextEvoAttackByte ; first parameter
+	ld e, a
+	ld a, b
+	cp EVOLVE_STAT ; EVOLVE_STAT and later types have two parameters
+	jr c, .one_parameter
+	inc hl
+.one_parameter
+	inc hl
+	inc hl
+	ld a, b
+	cp EVOLVE_TRADE
+	jr nz, .loop
+	ld a, e
+	cp c
+	jr nz, .loop
+	pop hl
+	scf
+	ret
+.no
+	pop hl
+	and a
+	ret

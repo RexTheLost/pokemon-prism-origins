@@ -161,6 +161,9 @@ DEF NUM_HOF_TEAMS EQU 30
 	const EVOLVE_PERSONALITY ; hack: level, parity of the Attack DV, species (Wurmple)
 ; (types from EVOLVE_STAT on have a second parameter)
 
+; hack: EVOLVE_TRADE also happens on level-up from this level (holding the item, if any)
+DEF TRADE_EVOLVE_LEVEL EQU 40
+
 ; EVOLVE_HAPPINESS triggers
 	const_def 1
 	const TR_ANYTIME

@@ -558,13 +558,60 @@ def run_effect_test(lab, name):
         p.close()
 
 
+def moonblast_damage(lab, item, wait):
+    p = lab.start()
+    try:
+        lab.teach(p, 'MOONBLAST')
+        defenses(50, 1)(lab, p)
+        put16(p, 'wEnemyMonHP', 999)
+        put16(p, 'wEnemyMonMaxHP', 999)
+        put8(p, 'wBattleMonItem', item)
+        level, spatk = p.ram('wBattleMonLevel'), hp16(p, 'wBattleMonSpclAtk')
+        p.step((), wait)     # different random numbers each time
+        rs.use_move(p, 2)
+        return (None if p.ram('wCriticalHit') else 999 - hp16(p, 'wEnemyMonHP')), level, spatk
+    finally:
+        p.close()
+
+
+def run_fairy_feather_test(lab, name):
+    """Moonblast (power 95, neutral, no STAB, foe Special Defense 1) with and without a Fairy
+    Feather, six times each. Crystal's formula: (level*2/5+2) * power * SpAtk / SpDef / 50,
+    the held item's boost (+10%), +2, then the random roll (217-255 / 255). Every hit must be
+    in its range, and some boosted hits above anything possible without the item."""
+    feather = item_numbers()['FAIRY_FEATHER']
+    runs = [(item, moonblast_damage(lab, item, 1 + w * 7)) for item in (0, feather) for w in range(6)]
+    level, spatk = runs[0][1][1:]
+    base = (level * 2 // 5 + 2) * 95 * spatk // 1 // 50
+    top = {0: base + 2, feather: base * 110 // 100 + 2}
+    hits = {i: [d for item, (d, _, _) in runs if item == i and d] for i in top}
+    ok = (all(top[i] * 217 // 255 <= d <= top[i] for i in top for d in hits[i])
+          and max(hits[feather]) > top[0])
+    return ok, 'Moonblast damage %s without (range %d-%d), %s holding FAIRY_FEATHER (range %d-%d)' % (
+        hits[0], top[0] * 217 // 255, top[0], hits[feather], top[feather] * 217 // 255, top[feather])
+
+
+def item_numbers():
+    nums, v = {}, None
+    for ln in open(os.path.join(ROOT, 'constants', 'item_constants.asm'), encoding='utf-8'):
+        m = re.match(r'\s*const_def\s*(\d*)', ln)
+        if m and v is None:
+            v = int(m.group(1) or 0)
+            continue
+        m = re.match(r'\s*const (\w+)', ln)
+        if m and v is not None:
+            nums[m.group(1)] = v
+            v += 1
+    return nums
+
+
 def main():
     rom, sym, out = sys.argv[1:4]
     only = set(sys.argv[4:])
     lab = Lab(rom, sym, out)
     fails = 0
     tests = ([(n, run_stat_test) for n in STAT_TESTS] + [(n, run_hit_test) for n in HIT_TESTS]
-             + [(n, run_effect_test) for n in EFFECT_TESTS])
+             + [(n, run_effect_test) for n in EFFECT_TESTS] + [('FAIRY_FEATHER', run_fairy_feather_test)])
     for name, run in tests:
         if only and name not in only:
             continue

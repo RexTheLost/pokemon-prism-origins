@@ -120,7 +120,7 @@ ItemDescriptions:
 	dw MiracleSeedDesc
 	dw ThickClubDesc
 	dw FocusBandDesc
-	dw QuestionMarkDesc
+	dw FairyFeatherDesc
 	dw EnergyPowderDesc
 	dw EnergyRootDesc
 	dw HealPowderDesc
@@ -936,3 +936,7 @@ SeaIncenseDesc:
 LaxIncenseDesc:
 	db   "Lowers the foe's"
 	next "accuracy.@"
+
+FairyFeatherDesc:
+	db   "Powers up FAIRY-"
+	next "type moves.@"

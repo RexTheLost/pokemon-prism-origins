@@ -102,7 +102,7 @@ MartGoldenrod2F1:
 	db -1 ; end
 
 MartGoldenrod2F2:
-	db 10 ; # items
+	db 11 ; # items
 	db POKE_BALL
 	db GREAT_BALL
 	db ESCAPE_ROPE
@@ -113,6 +113,7 @@ MartGoldenrod2F2:
 	db FLOWER_MAIL
 	db SEA_INCENSE ; hack: gen 3 evolution item
 	db LAX_INCENSE ; hack: gen 3 evolution item
+	db FAIRY_FEATHER ; hack
 	db -1 ; end
 
 MartGoldenrod3F:

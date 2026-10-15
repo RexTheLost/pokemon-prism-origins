@@ -6,6 +6,9 @@ then uses a Rare Candy from the bag through the menus, and checks the result.
   - Wurmple (level 6, even Attack DV) -> Silcoon; (odd Attack DV) -> Cascoon
   - Nincada (level 19) with Poké Balls in the bag -> Ninjask, and Shedinja joins the party
     (one Poké Ball used up)
+  - trade evolutions happen at level 40 (holding the trade's item, which is used up):
+    Kadabra, Onix with/without Metal Coat, Clamperl with Deep Sea Scale, Slowpoke with a
+    King's Rock (Slowking at 40, and no Slowbro at 37 while holding it)
 
 Uses a cached snapshot of the overworld on Route 29 (after the first battle, run away).
 
@@ -20,6 +23,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from autopilot import Autopilot, ROOT  # noqa: E402
 import route_starter as rs  # noqa: E402
 from species_viewer import run_away, species_numbers  # noqa: E402
+from battle_lab import item_numbers  # noqa: E402
 
 CACHE = os.path.join(os.path.dirname(__file__), 'cache')
 RARE_CANDY, POKE_BALL = 0x20, 0x05
@@ -55,7 +59,7 @@ def alloc_species(p, index):
     return new_id
 
 
-def setup(p, species_index, level, exp, dvs, balls):
+def setup(p, species_index, level, exp, dvs, balls, item=0):
     mem = p.emu.memory(2)
     sid = alloc_species(p, species_index)
     w = lambda name, v, o=0: mem.__setitem__(p.L[name] + o, v)  # noqa: E731
@@ -64,6 +68,7 @@ def setup(p, species_index, level, exp, dvs, balls):
     w('wPartySpecies', 0xff, 1)
     w('wPartyMon1Species', sid)
     w('wPartyMon1Level', level)
+    w('wPartyMon1Item', item)
     for i in range(3):
         w('wPartyMon1Exp', (exp >> (8 * (2 - i))) & 0xff, i)
     w('wPartyMon1DVs', dvs >> 8)
@@ -129,11 +134,11 @@ def main():
         results.append(ok)
         print('%s  %s (%s)' % ('PASS' if ok else 'FAIL', name, info), flush=True)
 
-    def run(case, species, level, exp, dvs, balls):
+    def run(case, species, level, exp, dvs, balls, item=0):
         p = Autopilot(rom, sym, out)
         p.step((), 2)
         p.emu.load_state(state)
-        setup(p, nums[species], level, exp, dvs, balls)
+        setup(p, nums[species], level, exp, dvs, balls, item)
         use_rare_candy(p)
         p.shot(case)
         count = p.ram('wPartyCount')
@@ -141,19 +146,37 @@ def main():
         names = [next((k for k, v in nums.items() if v == x), str(x)) for x in party]
         ball_count = p.ram('wBalls', 1) if p.ram('wNumBalls') else 0
         candies = p.ram('wItems', 1) if p.ram('wNumItems') else 0
+        held = p.ram('wPartyMon1Item')
         p.close()
-        return names, (ball_count, candies)
+        return names, (ball_count, candies, held)
 
     names, _ = run('wurmple_even', 'WURMPLE', 6, 216, 0x20aa, 0)
     check('Wurmple with an even Attack DV evolves into Silcoon', names == ['SILCOON'], 'party %s' % names)
     names, _ = run('wurmple_odd', 'WURMPLE', 6, 216, 0x30aa, 0)
     check('Wurmple with an odd Attack DV evolves into Cascoon', names == ['CASCOON'], 'party %s' % names)
-    names, (balls, candies) = run('nincada', 'NINCADA', 19, 5487, 0x8888, 3)
+    names, (balls, candies, _) = run('nincada', 'NINCADA', 19, 5487, 0x8888, 3)
     check('Nincada evolves into Ninjask and Shedinja joins, using a Poké Ball',
           names == ['NINJASK', 'SHEDINJA'] and balls == 2 and candies == 0,
           'party %s, balls left %d, rare candies left %d' % (names, balls, candies))
     names, balls = run('nincada_no_ball', 'NINCADA', 19, 5487, 0x8888, 0)
     check('Without a Poké Ball, only Ninjask', names == ['NINJASK'], 'party %s' % names)
+
+    items = item_numbers()
+    exp = 100000   # (Rare Candy sets the Experience for the new level)
+    for case, species, level, item, want, want_item in (
+            ('kadabra_40', 'KADABRA', 39, None, 'ALAKAZAM', 0),
+            ('kadabra_39', 'KADABRA', 38, None, 'KADABRA', 0),
+            ('onix_coat', 'ONIX', 39, 'METAL_COAT', 'STEELIX', 0),
+            ('onix_no_coat', 'ONIX', 39, None, 'ONIX', 0),
+            ('onix_coat_39', 'ONIX', 38, 'METAL_COAT', 'ONIX', 'METAL_COAT'),
+            ('clamperl_scale', 'CLAMPERL', 39, 'DEEP_SEA_SCALE', 'GOREBYSS', 0),
+            ('slowpoke_rock_40', 'SLOWPOKE', 39, 'KINGS_ROCK', 'SLOWKING', 0),
+            ('slowpoke_rock_37', 'SLOWPOKE', 36, 'KINGS_ROCK', 'SLOWPOKE', 'KINGS_ROCK'),
+            ('slowpoke_37', 'SLOWPOKE', 36, None, 'SLOWBRO', 0)):
+        names, (_, _, held) = run(case, species, level, exp, 0x8888, 0, items[item] if item else 0)
+        want_held = items[want_item] if want_item else 0
+        check('%s reaching level %d%s -> %s' % (species, level + 1, ' holding %s' % item if item else '', want),
+              names == [want] and held == want_held, 'party %s, held item %d (want %d)' % (names, held, want_held))
     return 0 if all(results) else 1
 
 

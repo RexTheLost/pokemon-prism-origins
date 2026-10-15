@@ -190,7 +190,7 @@ def item_const(identifier):
             'thunder-stone': 'THUNDERSTONE', 'moon-stone': 'MOON_STONE', 'sun-stone': 'SUN_STONE',
             'kings-rock': 'KINGS_ROCK', 'metal-coat': 'METAL_COAT', 'dragon-scale': 'DRAGON_SCALE',
             'up-grade': 'UP_GRADE', 'deep-sea-tooth': 'DEEP_SEA_TOOTH', 'deep-sea-scale': 'DEEP_SEA_SCALE',
-            'prism-scale': 'PRISM_SCALE'}.get(identifier)
+            'prism-scale': 'PRISM_SCALE'}.get(identifier, identifier.upper().replace('-', '_'))
 
 
 HELD_RENAMES = {
@@ -257,6 +257,8 @@ def evolutions(data, sid, first, last, skipped):
             else:
                 skipped.append((sid, to, 'item %s' % data.items[int(r['trigger_item_id'])]))
         elif trig == '2':
+            # trades (also with a given partner, like Karrablast/Shelmet) become EVOLVE_TRADE: the
+            # game also does them on level-up from TRADE_EVOLVE_LEVEL (40), holding the item if any
             held = item_const(data.items[int(r['held_item_id'])]) if r['held_item_id'] else None
             if r['held_item_id'] and not (held and item_exists(held)):
                 skipped.append((sid, to, 'trade holding %s' % data.items[int(r['held_item_id'])]))

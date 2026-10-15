@@ -122,3 +122,19 @@ Carvanha/Sharpedo may hold a Deep Sea Tooth and Relicanth a Deep Sea Scale.
 
 Tests: `species_viewer.py` (meet given species in battle), `evolution_test.py` (Wurmple,
 Nincada/Shedinja), `wild_check.py` (meets Route 29's wild Pokémon).
+
+## Fairy Feather; trade evolutions by level
+
+`FAIRY_FEATHER` (item $78, `HELD_FAIRY_BOOST`): +10% to Fairy moves, like Crystal's other
+type items (Pink Bow, Charcoal...). Sold at Goldenrod Dept. Store 2F. `battle_lab.py`
+checks Moonblast's damage with and without it against Crystal's formula.
+
+Every trade evolution (`EVOLVE_TRADE`) also happens on level-up from level 40
+(`TRADE_EVOLVE_LEVEL`): Kadabra, Machoke, Graveler, Haunter; holding the trade's item, which
+is used up: Onix/Scyther (Metal Coat), Poliwhirl/Slowpoke (King's Rock), Seadra (Dragon
+Scale), Porygon (Up-Grade), Clamperl (Deep Sea Tooth/Scale), Feebas (Prism Scale). Trading
+still works too. A plain level evolution is skipped while the Pokémon holds the item of a
+later trade evolution in its list (Slowpoke holding a King's Rock waits for Slowking at 40
+instead of becoming Slowbro at 37). New generations get this automatically:
+`new_pokemon.py` writes their trades (including Karrablast/Shelmet's) as `EVOLVE_TRADE`.
+`evolution_test.py` checks Kadabra, Onix, Clamperl and Slowpoke.
