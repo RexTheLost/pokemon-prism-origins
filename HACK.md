@@ -18,7 +18,7 @@ Since the 16-bit port the build no longer matches the original (expected).
 
 Ported from pokecrystal16 (AX6 / vulcandth, https://github.com/vulcandth/pokecrystal16),
 branch `expand-mon-ID` (51 commits replayed onto pret/pokecrystal 3bc8daa; reference copy
-in D:\AIef\pokecrystal16, git remote `pc16`). Species stay 8-bit inside the game; an
+in `D:\AI\ref\pokecrystal16`, git remote `pc16`). Species stay 8-bit inside the game; an
 index table (`wPokemonIndexTable`, saved to SRAM) maps them to 16-bit species numbers, so
 the game can have up to 65535 species. Note: pokecrystal16 drops the version differences
 and builds a single `pokecrystal.gbc`.
