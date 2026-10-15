@@ -31,42 +31,42 @@ FishGroups:
 .Shore_Good:
 	dbbw  35 percent,     20, MAGIKARP
 	dbbw  70 percent,     20, KRABBY
-	dbbw  90 percent + 1, 20, KRABBY
+	dbbw  90 percent + 1, 20, CORPHISH ; hack: gen3_wild
 	dbbw 100 percent,     0, TIME_GROUP
 .Shore_Super:
 	dbbw  40 percent,     40, KRABBY
 	dbbw  70 percent,     1, TIME_GROUP
-	dbbw  90 percent + 1, 40, KRABBY
+	dbbw  90 percent + 1, 40, CRAWDAUNT ; hack: gen3_wild
 	dbbw 100 percent,     40, KINGLER
 
 .Ocean_Old:
 	dbbw  70 percent + 1, 10, MAGIKARP
-	dbbw  85 percent + 1, 10, MAGIKARP
+	dbbw  85 percent + 1, 10, LUVDISC ; hack: gen3_wild
 	dbbw 100 percent,     10, TENTACOOL
 .Ocean_Good:
-	dbbw  35 percent,     20, MAGIKARP
+	dbbw  35 percent,     20, WAILMER ; hack: gen3_wild
 	dbbw  70 percent,     20, TENTACOOL
 	dbbw  90 percent + 1, 20, CHINCHOU
 	dbbw 100 percent,     2, TIME_GROUP
 .Ocean_Super:
 	dbbw  40 percent,     40, CHINCHOU
 	dbbw  70 percent,     3, TIME_GROUP
-	dbbw  90 percent + 1, 40, TENTACRUEL
+	dbbw  90 percent + 1, 40, SHARPEDO ; hack: gen3_wild
 	dbbw 100 percent,     40, LANTURN
 
 .Lake_Old:
 	dbbw  70 percent + 1, 10, MAGIKARP
-	dbbw  85 percent + 1, 10, MAGIKARP
+	dbbw  85 percent + 1, 10, BARBOACH ; hack: gen3_wild
 	dbbw 100 percent,     10, GOLDEEN
 .Lake_Good:
 	dbbw  35 percent,     20, MAGIKARP
 	dbbw  70 percent,     20, GOLDEEN
-	dbbw  90 percent + 1, 20, GOLDEEN
+	dbbw  90 percent + 1, 20, BARBOACH ; hack: gen3_wild
 	dbbw 100 percent,     4, TIME_GROUP
 .Lake_Super:
 	dbbw  40 percent,     40, GOLDEEN
 	dbbw  70 percent,     5, TIME_GROUP
-	dbbw  90 percent + 1, 40, MAGIKARP
+	dbbw  90 percent + 1, 40, WHISCASH ; hack: gen3_wild
 	dbbw 100 percent,     40, SEAKING
 
 .Pond_Old:
@@ -76,13 +76,13 @@ FishGroups:
 .Pond_Good:
 	dbbw  35 percent,     20, MAGIKARP
 	dbbw  70 percent,     20, POLIWAG
-	dbbw  90 percent + 1, 20, POLIWAG
+	dbbw  90 percent + 1, 20, CORPHISH ; hack: gen3_wild
 	dbbw 100 percent,     6, TIME_GROUP
 .Pond_Super:
 	dbbw  40 percent,     40, POLIWAG
 	dbbw  70 percent,     7, TIME_GROUP
 	dbbw  90 percent + 1, 40, MAGIKARP
-	dbbw 100 percent,     40, POLIWAG
+	dbbw 100 percent,     40, CRAWDAUNT ; hack: gen3_wild
 
 .Dratini_Old:
 	dbbw  70 percent + 1, 10, MAGIKARP
@@ -136,12 +136,12 @@ FishGroups:
 .Gyarados_Good:
 	dbbw  35 percent,     20, MAGIKARP
 	dbbw  70 percent,     20, MAGIKARP
-	dbbw  90 percent + 1, 20, MAGIKARP
+	dbbw  90 percent + 1, 20, FEEBAS ; hack: gen3_wild
 	dbbw 100 percent,     14, TIME_GROUP
 .Gyarados_Super:
 	dbbw  40 percent,     40, MAGIKARP
 	dbbw  70 percent,     15, TIME_GROUP
-	dbbw  90 percent + 1, 40, MAGIKARP
+	dbbw  90 percent + 1, 40, FEEBAS ; hack: gen3_wild
 	dbbw 100 percent,     40, MAGIKARP
 
 .Dratini_2_Old:
@@ -166,12 +166,12 @@ FishGroups:
 .WhirlIslands_Good:
 	dbbw  35 percent,     20, MAGIKARP
 	dbbw  70 percent,     20, KRABBY
-	dbbw  90 percent + 1, 20, KRABBY
+	dbbw  90 percent + 1, 20, CLAMPERL ; hack: gen3_wild
 	dbbw 100 percent,     18, TIME_GROUP
 .WhirlIslands_Super:
 	dbbw  40 percent,     40, KRABBY
 	dbbw  70 percent,     19, TIME_GROUP
-	dbbw  90 percent + 1, 40, KINGLER
+	dbbw  90 percent + 1, 40, RELICANTH ; hack: gen3_wild
 	dbbw 100 percent,     40, SEADRA
 
 .Qwilfish_NoSwarm_Old:

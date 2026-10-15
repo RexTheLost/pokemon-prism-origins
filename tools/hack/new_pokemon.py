@@ -158,6 +158,9 @@ class Data:
         self.colors = {r['id']: r['identifier'] for r in rows(d, 'pokemon_colors')}
         self.habitats = {r['id']: r['identifier'] for r in rows(d, 'pokemon_habitats')}
         self.items = {int(r['id']): r['identifier'] for r in rows(d, 'items')}
+        self.held = collections.defaultdict(list)
+        for r in rows(d, 'pokemon_items'):
+            self.held[int(r['pokemon_id'])].append(r)
         self.evos = collections.defaultdict(list)   # from species -> [row]
         for r in rows(d, 'pokemon_evolution'):
             to = int(r['evolved_species_id'])
@@ -188,6 +191,42 @@ def item_const(identifier):
             'kings-rock': 'KINGS_ROCK', 'metal-coat': 'METAL_COAT', 'dragon-scale': 'DRAGON_SCALE',
             'up-grade': 'UP_GRADE', 'deep-sea-tooth': 'DEEP_SEA_TOOTH', 'deep-sea-scale': 'DEEP_SEA_SCALE',
             'prism-scale': 'PRISM_SCALE'}.get(identifier)
+
+
+HELD_RENAMES = {
+    'thunder-stone': 'THUNDERSTONE', 'silver-powder': 'SILVERPOWDER', 'bright-powder': 'BRIGHTPOWDER',
+    'twisted-spoon': 'TWISTEDSPOON', 'never-melt-ice': 'NEVERMELTICE', 'black-glasses': 'BLACKGLASSES',
+    'tiny-mushroom': 'TINYMUSHROOM', 'oran-berry': 'BERRY', 'sitrus-berry': 'GOLD_BERRY',
+    'cheri-berry': 'PRZCUREBERRY', 'chesto-berry': 'MINT_BERRY', 'pecha-berry': 'PSNCUREBERRY',
+    'rawst-berry': 'BURNT_BERRY', 'aspear-berry': 'ICE_BERRY', 'leppa-berry': 'MYSTERYBERRY',
+    'persim-berry': 'BITTER_BERRY', 'lum-berry': 'MIRACLEBERRY', 'kings-rock': 'KINGS_ROCK',
+}
+HELD_VERSIONS = (9, 7, 8, 10, 11)   # Emerald, Ruby, Sapphire, FireRed, LeafGreen
+# hack additions, so the Clamperl evolution items can also be found on wild Pokémon
+HELD_EXTRA = {'carvanha': 'DEEP_SEA_TOOTH', 'sharpedo': 'DEEP_SEA_TOOTH', 'relicanth': 'DEEP_SEA_SCALE'}
+
+
+def held_items(data, pid):
+    """(common, rare) wild held items: Gen 3 rarity 50 -> common slot, 5 -> rare, 100 -> both."""
+    extra = HELD_EXTRA.get(data.species[pid]['identifier'])
+    if extra:
+        return 'NO_ITEM', extra
+    for v in HELD_VERSIONS:
+        found = [(int(r['rarity']), data.items[int(r['item_id'])]) for r in data.held[pid] if int(r['version_id']) == v]
+        if found:
+            break
+    common = rare = 'NO_ITEM'
+    for rarity, ident in found:
+        const = HELD_RENAMES.get(ident, ident.upper().replace('-', '_'))
+        if not item_exists(const):
+            continue
+        if rarity >= 100:
+            common = rare = const
+        elif rarity >= 50:
+            common = const
+        else:
+            rare = const
+    return common, rare
 
 
 def item_exists(const):
@@ -360,7 +399,7 @@ def main():
             '\tdb %s, %s ; type\n'
             '\tdb %d ; catch rate\n'
             '\tdb %d ; base exp\n'
-            '\tdb NO_ITEM, NO_ITEM ; items\n'
+            '\tdb %s, %s ; items\n'
             '\tdb %s ; gender ratio\n'
             '\tdb 100 ; unknown 1\n'
             '\tdb %d ; step cycles to hatch\n'
@@ -371,7 +410,8 @@ def main():
             '\tdn %s, %s ; egg groups\n\n'
             '\t; tm/hm learnset\n'
             '\ttmhm %s\n'
-            '\t; end\n') % tuple(st + t + [int(sp['capture_rate']), min(255, int(pk['base_experience'] or 50)),
+            '\t; end\n') % tuple(st + t + [int(sp['capture_rate']), min(255, int(pk['base_experience'] or 50))]
+                                      + list(held_items(data, i)) + [
                                       GENDER[int(sp['gender_rate'])], int(sp['hatch_counter']), name,
                                       GROWTH[data.growth[sp['growth_rate_id']]], eggs[0], eggs[1],
                                       ', '.join(tmhm)]))

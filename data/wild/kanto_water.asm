@@ -12,7 +12,7 @@ KantoWaterWildMons:
 	def_water_wildmons VERMILION_PORT
 	db 2 percent ; encounter rate
 	dbw 35, TENTACOOL
-	dbw 30, TENTACOOL
+	dbw 30, PELIPPER ; hack: gen3_wild
 	dbw 35, TENTACRUEL
 	end_water_wildmons
 
@@ -33,7 +33,7 @@ KantoWaterWildMons:
 	def_water_wildmons ROUTE_9
 	db 4 percent ; encounter rate
 	dbw 15, GOLDEEN
-	dbw 10, GOLDEEN
+	dbw 10, BARBOACH ; hack: gen3_wild
 	dbw 15, SEAKING
 	end_water_wildmons
 
@@ -61,35 +61,35 @@ KantoWaterWildMons:
 	def_water_wildmons ROUTE_19
 	db 6 percent ; encounter rate
 	dbw 35, TENTACOOL
-	dbw 30, TENTACOOL
+	dbw 30, WAILMER ; hack: gen3_wild
 	dbw 35, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_20
 	db 6 percent ; encounter rate
 	dbw 35, TENTACOOL
-	dbw 30, TENTACOOL
+	dbw 30, WAILMER ; hack: gen3_wild
 	dbw 35, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_21
 	db 6 percent ; encounter rate
 	dbw 35, TENTACOOL
-	dbw 30, TENTACOOL
+	dbw 30, PELIPPER ; hack: gen3_wild
 	dbw 35, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_22
 	db 2 percent ; encounter rate
 	dbw 10, POLIWAG
-	dbw 5, POLIWAG
+	dbw 5, LOTAD ; hack: gen3_wild
 	dbw 10, POLIWHIRL
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_24
 	db 4 percent ; encounter rate
 	dbw 10, GOLDEEN
-	dbw 5, GOLDEEN
+	dbw 5, BARBOACH ; hack: gen3_wild
 	dbw 10, SEAKING
 	end_water_wildmons
 
@@ -103,35 +103,35 @@ KantoWaterWildMons:
 	def_water_wildmons ROUTE_26
 	db 6 percent ; encounter rate
 	dbw 30, TENTACOOL
-	dbw 25, TENTACOOL
+	dbw 25, CARVANHA ; hack: gen3_wild
 	dbw 30, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_27
 	db 6 percent ; encounter rate
 	dbw 20, TENTACOOL
-	dbw 15, TENTACOOL
+	dbw 15, LUVDISC ; hack: gen3_wild
 	dbw 20, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_28
 	db 2 percent ; encounter rate
 	dbw 40, POLIWAG
-	dbw 35, POLIWAG
+	dbw 35, LOMBRE ; hack: gen3_wild
 	dbw 40, POLIWHIRL
 	end_water_wildmons
 
 	def_water_wildmons PALLET_TOWN
 	db 6 percent ; encounter rate
 	dbw 35, TENTACOOL
-	dbw 30, TENTACOOL
+	dbw 30, WAILMER ; hack: gen3_wild
 	dbw 35, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons VIRIDIAN_CITY
 	db 2 percent ; encounter rate
 	dbw 10, POLIWAG
-	dbw 5, POLIWAG
+	dbw 5, LOTAD ; hack: gen3_wild
 	dbw 10, POLIWHIRL
 	end_water_wildmons
 
@@ -167,7 +167,7 @@ KantoWaterWildMons:
 	db 6 percent ; encounter rate
 	dbw 35, TENTACOOL
 	dbw 30, TENTACOOL
-	dbw 35, TENTACRUEL
+	dbw 35, SHARPEDO ; hack: gen3_wild
 	end_water_wildmons
 
 	db -1 ; end

@@ -6,7 +6,7 @@
 	db STEEL, PSYCHIC_TYPE ; type
 	db 3 ; catch rate
 	db 255 ; base exp
-	db NO_ITEM, NO_ITEM ; items
+	db STAR_PIECE, STAR_PIECE ; items
 	db GENDER_UNKNOWN ; gender ratio
 	db 100 ; unknown 1
 	db 120 ; step cycles to hatch

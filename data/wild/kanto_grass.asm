@@ -37,7 +37,7 @@ KantoGrassWildMons:
 	dbw 8, GEODUDE
 	dbw 8, SANDSHREW
 	dbw 12, PARAS
-	dbw 10, GEODUDE
+	dbw 10, SOLROCK ; hack: gen3_wild
 	dbw 8, CLEFAIRY
 	dbw 8, CLEFAIRY
 	; day
@@ -45,7 +45,7 @@ KantoGrassWildMons:
 	dbw 8, GEODUDE
 	dbw 8, SANDSHREW
 	dbw 12, PARAS
-	dbw 10, GEODUDE
+	dbw 10, SOLROCK ; hack: gen3_wild
 	dbw 8, CLEFAIRY
 	dbw 8, CLEFAIRY
 	; nite
@@ -53,7 +53,7 @@ KantoGrassWildMons:
 	dbw 8, GEODUDE
 	dbw 8, CLEFAIRY
 	dbw 12, PARAS
-	dbw 10, GEODUDE
+	dbw 10, LUNATONE ; hack: gen3_wild
 	dbw 12, CLEFAIRY
 	dbw 12, CLEFAIRY
 	end_grass_wildmons
@@ -64,7 +64,7 @@ KantoGrassWildMons:
 	dbw 10, CUBONE
 	dbw 11, GEODUDE
 	dbw 12, MACHOP
-	dbw 12, ZUBAT
+	dbw 12, ARON ; hack: gen3_wild
 	dbw 15, MACHOKE
 	dbw 12, MAROWAK
 	dbw 12, MAROWAK
@@ -72,7 +72,7 @@ KantoGrassWildMons:
 	dbw 10, CUBONE
 	dbw 11, GEODUDE
 	dbw 12, MACHOP
-	dbw 12, ZUBAT
+	dbw 12, ARON ; hack: gen3_wild
 	dbw 15, MACHOKE
 	dbw 12, MAROWAK
 	dbw 12, MAROWAK
@@ -81,7 +81,7 @@ KantoGrassWildMons:
 	dbw 11, GEODUDE
 	dbw 12, GEODUDE
 	dbw 17, HAUNTER
-	dbw 15, ZUBAT
+	dbw 15, SABLEYE ; hack: gen3_wild
 	dbw 15, ZUBAT
 	dbw 15, ZUBAT
 	end_grass_wildmons
@@ -92,7 +92,7 @@ KantoGrassWildMons:
 	dbw 12, CUBONE
 	dbw 14, GEODUDE
 	dbw 16, ONIX
-	dbw 12, ZUBAT
+	dbw 14, MAWILE ; hack: gen3_wild
 	dbw 15, MAROWAK
 	dbw 15, KANGASKHAN
 	dbw 15, KANGASKHAN
@@ -100,7 +100,7 @@ KantoGrassWildMons:
 	dbw 12, CUBONE
 	dbw 14, GEODUDE
 	dbw 16, ONIX
-	dbw 12, ZUBAT
+	dbw 14, MAWILE ; hack: gen3_wild
 	dbw 15, MAROWAK
 	dbw 15, KANGASKHAN
 	dbw 15, KANGASKHAN
@@ -120,24 +120,24 @@ KantoGrassWildMons:
 	dbw 34, GRAVELER
 	dbw 32, RHYHORN
 	dbw 33, ONIX
-	dbw 34, GOLBAT
+	dbw 34, LAIRON ; hack: gen3_wild
 	dbw 35, SANDSLASH
-	dbw 35, RHYDON
+	dbw 32, BAGON ; hack: gen3_wild
 	dbw 35, RHYDON
 	; day
 	dbw 34, GRAVELER
 	dbw 32, RHYHORN
 	dbw 33, ONIX
-	dbw 34, GOLBAT
+	dbw 34, LAIRON ; hack: gen3_wild
 	dbw 35, SANDSLASH
-	dbw 35, RHYDON
+	dbw 32, BAGON ; hack: gen3_wild
 	dbw 35, RHYDON
 	; nite
 	dbw 34, GOLBAT
 	dbw 34, GRAVELER
 	dbw 32, ONIX
 	dbw 36, GRAVELER
-	dbw 38, GRAVELER
+	dbw 38, CAMERUPT ; hack: gen3_wild
 	dbw 40, GRAVELER
 	dbw 40, GRAVELER
 	end_grass_wildmons
@@ -175,7 +175,7 @@ KantoGrassWildMons:
 	; morn
 	dbw 2, PIDGEY
 	dbw 2, RATTATA
-	dbw 3, SENTRET
+	dbw 3, ZIGZAGOON ; hack: gen3_wild
 	dbw 3, PIDGEY
 	dbw 6, FURRET
 	dbw 4, PIDGEY
@@ -183,7 +183,7 @@ KantoGrassWildMons:
 	; day
 	dbw 2, PIDGEY
 	dbw 2, RATTATA
-	dbw 3, SENTRET
+	dbw 3, ZIGZAGOON ; hack: gen3_wild
 	dbw 3, PIDGEY
 	dbw 6, FURRET
 	dbw 4, PIDGEY
@@ -233,7 +233,7 @@ KantoGrassWildMons:
 	dbw 5, RATTATA
 	dbw 8, EKANS
 	dbw 10, RATICATE
-	dbw 10, ARBOK
+	dbw 10, TRAPINCH ; hack: gen3_wild
 	dbw 10, SANDSHREW
 	dbw 10, SANDSHREW
 	; day
@@ -241,7 +241,7 @@ KantoGrassWildMons:
 	dbw 5, RATTATA
 	dbw 8, EKANS
 	dbw 10, RATICATE
-	dbw 10, ARBOK
+	dbw 10, TRAPINCH ; hack: gen3_wild
 	dbw 10, SANDSHREW
 	dbw 10, SANDSHREW
 	; nite
@@ -261,7 +261,7 @@ KantoGrassWildMons:
 	dbw 5, RATTATA
 	dbw 8, EKANS
 	dbw 10, RATICATE
-	dbw 10, ARBOK
+	dbw 10, CACNEA ; hack: gen3_wild
 	dbw 10, SANDSHREW
 	dbw 10, SANDSHREW
 	; day
@@ -269,7 +269,7 @@ KantoGrassWildMons:
 	dbw 5, RATTATA
 	dbw 8, EKANS
 	dbw 10, RATICATE
-	dbw 10, ARBOK
+	dbw 10, CACNEA ; hack: gen3_wild
 	dbw 10, SANDSHREW
 	dbw 10, SANDSHREW
 	; nite
@@ -290,7 +290,7 @@ KantoGrassWildMons:
 	dbw 15, PIDGEOTTO
 	dbw 12, ABRA
 	dbw 14, JIGGLYPUFF
-	dbw 14, ABRA
+	dbw 14, RALTS ; hack: gen3_wild
 	dbw 14, ABRA
 	; day
 	dbw 13, PIDGEY
@@ -298,7 +298,7 @@ KantoGrassWildMons:
 	dbw 15, PIDGEOTTO
 	dbw 12, ABRA
 	dbw 14, JIGGLYPUFF
-	dbw 14, ABRA
+	dbw 14, RALTS ; hack: gen3_wild
 	dbw 14, ABRA
 	; nite
 	dbw 13, HOOTHOOT
@@ -316,7 +316,7 @@ KantoGrassWildMons:
 	dbw 13, RATTATA
 	dbw 13, SNUBBULL
 	dbw 14, MAGNEMITE
-	dbw 15, RATICATE
+	dbw 14, ZIGZAGOON ; hack: gen3_wild
 	dbw 12, JIGGLYPUFF
 	dbw 15, GRANBULL
 	dbw 15, GRANBULL
@@ -324,7 +324,7 @@ KantoGrassWildMons:
 	dbw 13, RATTATA
 	dbw 13, SNUBBULL
 	dbw 14, MAGNEMITE
-	dbw 15, RATICATE
+	dbw 14, ZIGZAGOON ; hack: gen3_wild
 	dbw 12, JIGGLYPUFF
 	dbw 15, GRANBULL
 	dbw 15, GRANBULL
@@ -360,7 +360,7 @@ KantoGrassWildMons:
 	dbw 17, MEOWTH
 	dbw 17, MURKROW
 	dbw 18, HOUNDOUR
-	dbw 18, PERSIAN
+	dbw 18, MIGHTYENA ; hack: gen3_wild
 	dbw 18, JIGGLYPUFF
 	dbw 16, ABRA
 	dbw 16, ABRA
@@ -428,7 +428,7 @@ KantoGrassWildMons:
 	dbw 15, SPEAROW
 	dbw 17, VOLTORB
 	dbw 15, RATICATE
-	dbw 15, FEAROW
+	dbw 15, ELECTRIKE ; hack: gen3_wild
 	dbw 15, MAROWAK
 	dbw 16, ELECTABUZZ
 	dbw 16, ELECTABUZZ
@@ -436,7 +436,7 @@ KantoGrassWildMons:
 	dbw 15, SPEAROW
 	dbw 17, VOLTORB
 	dbw 15, RATICATE
-	dbw 15, FEAROW
+	dbw 15, ELECTRIKE ; hack: gen3_wild
 	dbw 15, MAROWAK
 	dbw 18, ELECTABUZZ
 	dbw 18, ELECTABUZZ
@@ -457,7 +457,7 @@ KantoGrassWildMons:
 	dbw 13, RATICATE
 	dbw 15, MAGNEMITE
 	dbw 16, PIDGEOTTO
-	dbw 16, RATTATA
+	dbw 16, PLUSLE ; hack: gen3_wild
 	dbw 16, HOPPIP
 	dbw 16, HOPPIP
 	; day
@@ -465,7 +465,7 @@ KantoGrassWildMons:
 	dbw 13, RATICATE
 	dbw 15, MAGNEMITE
 	dbw 16, PIDGEOTTO
-	dbw 16, RATTATA
+	dbw 16, MINUN ; hack: gen3_wild
 	dbw 16, HOPPIP
 	dbw 16, HOPPIP
 	; nite
@@ -484,7 +484,7 @@ KantoGrassWildMons:
 	dbw 23, NIDORINO
 	dbw 23, NIDORINA
 	dbw 25, PIDGEOTTO
-	dbw 25, HOPPIP
+	dbw 25, LINOONE ; hack: gen3_wild
 	dbw 27, HOPPIP
 	dbw 27, HOPPIP
 	dbw 25, CHANSEY
@@ -492,7 +492,7 @@ KantoGrassWildMons:
 	dbw 23, NIDORINO
 	dbw 23, NIDORINA
 	dbw 25, PIDGEOTTO
-	dbw 25, HOPPIP
+	dbw 25, LINOONE ; hack: gen3_wild
 	dbw 27, HOPPIP
 	dbw 27, HOPPIP
 	dbw 25, CHANSEY
@@ -512,7 +512,7 @@ KantoGrassWildMons:
 	dbw 26, NIDORINO
 	dbw 26, NIDORINA
 	dbw 28, PIDGEOTTO
-	dbw 28, HOPPIP
+	dbw 28, SWELLOW ; hack: gen3_wild
 	dbw 30, SKIPLOOM
 	dbw 30, SKIPLOOM
 	dbw 28, CHANSEY
@@ -520,7 +520,7 @@ KantoGrassWildMons:
 	dbw 26, NIDORINO
 	dbw 26, NIDORINA
 	dbw 28, PIDGEOTTO
-	dbw 28, HOPPIP
+	dbw 28, SWELLOW ; hack: gen3_wild
 	dbw 30, SKIPLOOM
 	dbw 30, SKIPLOOM
 	dbw 28, CHANSEY
@@ -556,7 +556,7 @@ KantoGrassWildMons:
 	dbw 23, VENONAT
 	dbw 23, QUAGSIRE
 	dbw 25, NOCTOWL
-	dbw 25, VENOMOTH
+	dbw 25, MIGHTYENA ; hack: gen3_wild
 	dbw 25, QUAGSIRE
 	dbw 25, QUAGSIRE
 	dbw 25, CHANSEY
@@ -583,7 +583,7 @@ KantoGrassWildMons:
 	; nite
 	dbw 26, GRIMER
 	dbw 27, GRIMER
-	dbw 28, GRIMER
+	dbw 27, GULPIN ; hack: gen3_wild
 	dbw 29, MURKROW
 	dbw 29, MURKROW
 	dbw 30, MUK
@@ -596,7 +596,7 @@ KantoGrassWildMons:
 	dbw 30, FEAROW
 	dbw 29, GRIMER
 	dbw 31, GRIMER
-	dbw 32, FEAROW
+	dbw 32, SWELLOW ; hack: gen3_wild
 	dbw 33, GRIMER
 	dbw 33, MUK
 	dbw 33, MUK
@@ -604,7 +604,7 @@ KantoGrassWildMons:
 	dbw 30, FEAROW
 	dbw 29, SLUGMA
 	dbw 29, GRIMER
-	dbw 32, FEAROW
+	dbw 32, SWELLOW ; hack: gen3_wild
 	dbw 32, SLUGMA
 	dbw 33, MUK
 	dbw 33, MUK
@@ -612,7 +612,7 @@ KantoGrassWildMons:
 	dbw 30, GRIMER
 	dbw 29, GRIMER
 	dbw 31, GRIMER
-	dbw 32, GRIMER
+	dbw 32, SWALOT ; hack: gen3_wild
 	dbw 33, GRIMER
 	dbw 33, MUK
 	dbw 33, MUK
@@ -639,7 +639,7 @@ KantoGrassWildMons:
 	; nite
 	dbw 26, GRIMER
 	dbw 27, GRIMER
-	dbw 28, GRIMER
+	dbw 27, GULPIN ; hack: gen3_wild
 	dbw 29, GRIMER
 	dbw 29, GRIMER
 	dbw 30, MUK
@@ -652,7 +652,7 @@ KantoGrassWildMons:
 	dbw 30, TANGELA
 	dbw 25, RATTATA
 	dbw 35, TANGELA
-	dbw 20, RATICATE
+	dbw 30, BRELOOM ; hack: gen3_wild
 	dbw 30, MR__MIME
 	dbw 28, MR__MIME
 	dbw 28, MR__MIME
@@ -660,7 +660,7 @@ KantoGrassWildMons:
 	dbw 30, TANGELA
 	dbw 25, RATTATA
 	dbw 35, TANGELA
-	dbw 20, RATICATE
+	dbw 30, BRELOOM ; hack: gen3_wild
 	dbw 28, MR__MIME
 	dbw 30, MR__MIME
 	dbw 30, MR__MIME
@@ -668,7 +668,7 @@ KantoGrassWildMons:
 	dbw 30, TANGELA
 	dbw 25, RATTATA
 	dbw 35, TANGELA
-	dbw 20, RATICATE
+	dbw 30, NUZLEAF ; hack: gen3_wild
 	dbw 30, TANGELA
 	dbw 28, TANGELA
 	dbw 28, TANGELA
@@ -707,7 +707,7 @@ KantoGrassWildMons:
 	; morn
 	dbw 8, CATERPIE
 	dbw 10, CATERPIE
-	dbw 12, METAPOD
+	dbw 10, WURMPLE ; hack: gen3_wild
 	dbw 12, ABRA
 	dbw 10, BELLSPROUT
 	dbw 14, BUTTERFREE
@@ -715,7 +715,7 @@ KantoGrassWildMons:
 	; day
 	dbw 8, CATERPIE
 	dbw 12, SUNKERN
-	dbw 10, CATERPIE
+	dbw 10, WURMPLE ; hack: gen3_wild
 	dbw 12, ABRA
 	dbw 10, BELLSPROUT
 	dbw 14, BUTTERFREE
@@ -724,7 +724,7 @@ KantoGrassWildMons:
 	dbw 10, VENONAT
 	dbw 10, ODDISH
 	dbw 12, ODDISH
-	dbw 12, ABRA
+	dbw 12, SHROOMISH ; hack: gen3_wild
 	dbw 10, BELLSPROUT
 	dbw 14, GLOOM
 	dbw 14, GLOOM
@@ -736,7 +736,7 @@ KantoGrassWildMons:
 	dbw 10, CATERPIE
 	dbw 10, PIDGEY
 	dbw 12, PIDGEOTTO
-	dbw 12, METAPOD
+	dbw 12, BEAUTIFLY ; hack: gen3_wild
 	dbw 10, BELLSPROUT
 	dbw 14, BUTTERFREE
 	dbw 14, BUTTERFREE
@@ -752,7 +752,7 @@ KantoGrassWildMons:
 	dbw 10, ODDISH
 	dbw 10, HOOTHOOT
 	dbw 10, VENONAT
-	dbw 12, NOCTOWL
+	dbw 12, DUSTOX ; hack: gen3_wild
 	dbw 10, BELLSPROUT
 	dbw 14, NOCTOWL
 	dbw 14, NOCTOWL
@@ -765,7 +765,7 @@ KantoGrassWildMons:
 	dbw 28, SANDSLASH
 	dbw 32, PONYTA
 	dbw 30, RATICATE
-	dbw 30, DODUO
+	dbw 30, TRAPINCH ; hack: gen3_wild
 	dbw 30, ARBOK
 	dbw 30, ARBOK
 	; day
@@ -773,7 +773,7 @@ KantoGrassWildMons:
 	dbw 28, SANDSLASH
 	dbw 32, PONYTA
 	dbw 30, RATICATE
-	dbw 30, DODUO
+	dbw 30, TRAPINCH ; hack: gen3_wild
 	dbw 30, ARBOK
 	dbw 30, ARBOK
 	; nite
@@ -793,7 +793,7 @@ KantoGrassWildMons:
 	dbw 28, ARBOK
 	dbw 30, RATICATE
 	dbw 30, DODUO
-	dbw 32, PONYTA
+	dbw 30, HARIYAMA ; hack: gen3_wild
 	dbw 30, DODRIO
 	dbw 30, DODRIO
 	; day
@@ -801,7 +801,7 @@ KantoGrassWildMons:
 	dbw 28, ARBOK
 	dbw 30, RATICATE
 	dbw 30, DODUO
-	dbw 32, PONYTA
+	dbw 30, HARIYAMA ; hack: gen3_wild
 	dbw 30, DODRIO
 	dbw 30, DODRIO
 	; nite
@@ -820,7 +820,7 @@ KantoGrassWildMons:
 	dbw 39, TANGELA
 	dbw 40, PONYTA
 	dbw 40, RAPIDASH
-	dbw 42, ARBOK
+	dbw 40, MANECTRIC ; hack: gen3_wild
 	dbw 41, DODUO
 	dbw 43, DODRIO
 	dbw 43, DODRIO
@@ -828,7 +828,7 @@ KantoGrassWildMons:
 	dbw 39, TANGELA
 	dbw 40, PONYTA
 	dbw 40, RAPIDASH
-	dbw 42, ARBOK
+	dbw 40, MANECTRIC ; hack: gen3_wild
 	dbw 41, DODUO
 	dbw 43, DODRIO
 	dbw 43, DODRIO

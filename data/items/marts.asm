@@ -102,7 +102,7 @@ MartGoldenrod2F1:
 	db -1 ; end
 
 MartGoldenrod2F2:
-	db 8 ; # items
+	db 10 ; # items
 	db POKE_BALL
 	db GREAT_BALL
 	db ESCAPE_ROPE
@@ -111,6 +111,8 @@ MartGoldenrod2F2:
 	db FULL_HEAL
 	db POKE_DOLL
 	db FLOWER_MAIL
+	db SEA_INCENSE ; hack: gen 3 evolution item
+	db LAX_INCENSE ; hack: gen 3 evolution item
 	db -1 ; end
 
 MartGoldenrod3F:
@@ -166,7 +168,7 @@ MartGoldenrod5F4:
 	db -1 ; end
 
 MartOlivine:
-	db 9 ; # items
+	db 11 ; # items
 	db GREAT_BALL
 	db SUPER_POTION
 	db HYPER_POTION
@@ -176,6 +178,8 @@ MartOlivine:
 	db ICE_HEAL
 	db SUPER_REPEL
 	db SURF_MAIL
+	db DEEP_SEA_TOOTH ; hack: gen 3 evolution item
+	db DEEP_SEA_SCALE ; hack: gen 3 evolution item
 	db -1 ; end
 
 MartEcruteak:
@@ -201,7 +205,7 @@ MartMahogany1:
 	db -1 ; end
 
 MartMahogany2:
-	db 9 ; # items
+	db 10 ; # items
 	db RAGECANDYBAR
 	db GREAT_BALL
 	db SUPER_POTION
@@ -211,6 +215,7 @@ MartMahogany2:
 	db SUPER_REPEL
 	db REVIVE
 	db FLOWER_MAIL
+	db PRISM_SCALE ; hack: gen 3 evolution item
 	db -1 ; end
 
 MartBlackthorn:

@@ -75,14 +75,14 @@ JohtoWaterWildMons:
 	def_water_wildmons WHIRL_ISLAND_SW
 	db 4 percent ; encounter rate
 	dbw 20, TENTACOOL
-	dbw 15, HORSEA
+	dbw 15, SPHEAL ; hack: gen3_wild
 	dbw 20, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons WHIRL_ISLAND_B2F
 	db 4 percent ; encounter rate
 	dbw 15, HORSEA
-	dbw 20, HORSEA
+	dbw 20, SPHEAL ; hack: gen3_wild
 	dbw 20, TENTACRUEL
 	end_water_wildmons
 
@@ -124,21 +124,21 @@ JohtoWaterWildMons:
 	def_water_wildmons OLIVINE_PORT
 	db 2 percent ; encounter rate
 	dbw 20, TENTACOOL
-	dbw 15, TENTACOOL
+	dbw 15, WAILMER ; hack: gen3_wild
 	dbw 20, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_30
 	db 2 percent ; encounter rate
 	dbw 20, POLIWAG
-	dbw 15, POLIWAG
+	dbw 15, LOTAD ; hack: gen3_wild
 	dbw 20, POLIWHIRL
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_31
 	db 2 percent ; encounter rate
 	dbw 20, POLIWAG
-	dbw 15, POLIWAG
+	dbw 15, SURSKIT ; hack: gen3_wild
 	dbw 20, POLIWHIRL
 	end_water_wildmons
 
@@ -146,41 +146,41 @@ JohtoWaterWildMons:
 	db 6 percent ; encounter rate
 	dbw 15, TENTACOOL
 	dbw 20, QUAGSIRE
-	dbw 20, TENTACRUEL
+	dbw 20, CARVANHA ; hack: gen3_wild
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_34
 	db 6 percent ; encounter rate
 	dbw 20, TENTACOOL
-	dbw 15, TENTACOOL
+	dbw 15, CARVANHA ; hack: gen3_wild
 	dbw 20, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_35
 	db 4 percent ; encounter rate
 	dbw 20, PSYDUCK
-	dbw 15, PSYDUCK
+	dbw 15, SURSKIT ; hack: gen3_wild
 	dbw 20, GOLDUCK
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_40
 	db 6 percent ; encounter rate
 	dbw 20, TENTACOOL
-	dbw 15, TENTACOOL
+	dbw 15, WINGULL ; hack: gen3_wild
 	dbw 20, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_41
 	db 6 percent ; encounter rate
 	dbw 20, TENTACOOL
-	dbw 20, TENTACRUEL
+	dbw 20, WAILMER ; hack: gen3_wild
 	dbw 20, MANTINE
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_42
 	db 4 percent ; encounter rate
 	dbw 20, GOLDEEN
-	dbw 15, GOLDEEN
+	dbw 15, BARBOACH ; hack: gen3_wild
 	dbw 20, SEAKING
 	end_water_wildmons
 
@@ -195,7 +195,7 @@ JohtoWaterWildMons:
 	db 2 percent ; encounter rate
 	dbw 25, POLIWAG
 	dbw 20, POLIWAG
-	dbw 25, POLIWHIRL
+	dbw 25, LOMBRE ; hack: gen3_wild
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_45
@@ -208,42 +208,42 @@ JohtoWaterWildMons:
 	def_water_wildmons NEW_BARK_TOWN
 	db 6 percent ; encounter rate
 	dbw 20, TENTACOOL
-	dbw 15, TENTACOOL
+	dbw 15, WINGULL ; hack: gen3_wild
 	dbw 20, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons CHERRYGROVE_CITY
 	db 6 percent ; encounter rate
 	dbw 20, TENTACOOL
-	dbw 15, TENTACOOL
+	dbw 15, WINGULL ; hack: gen3_wild
 	dbw 20, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons VIOLET_CITY
 	db 2 percent ; encounter rate
 	dbw 20, POLIWAG
-	dbw 15, POLIWAG
+	dbw 15, LOTAD ; hack: gen3_wild
 	dbw 20, POLIWHIRL
 	end_water_wildmons
 
 	def_water_wildmons CIANWOOD_CITY
 	db 6 percent ; encounter rate
 	dbw 20, TENTACOOL
-	dbw 15, TENTACOOL
-	dbw 20, TENTACRUEL
+	dbw 15, WINGULL ; hack: gen3_wild
+	dbw 25, PELIPPER ; hack: gen3_wild
 	end_water_wildmons
 
 	def_water_wildmons OLIVINE_CITY
 	db 6 percent ; encounter rate
 	dbw 20, TENTACOOL
-	dbw 15, TENTACOOL
+	dbw 15, WINGULL ; hack: gen3_wild
 	dbw 20, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons ECRUTEAK_CITY
 	db 2 percent ; encounter rate
 	dbw 20, POLIWAG
-	dbw 15, POLIWAG
+	dbw 15, SURSKIT ; hack: gen3_wild
 	dbw 20, POLIWHIRL
 	end_water_wildmons
 
