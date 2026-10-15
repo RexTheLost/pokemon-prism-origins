@@ -87,6 +87,10 @@ DoMove:
 	cp endturn_command
 	ret nc
 
+; hack: commands from FIRST_HACK_COMMAND on are in another bank
+	cp FIRST_HACK_COMMAND
+	jr nc, .hack_command
+
 ; The rest of the commands (01-af) are read from BattleCommandPointers.
 	push bc
 	dec a
@@ -102,6 +106,11 @@ DoMove:
 
 	call .DoMoveEffectCommand
 
+	jr .ReadMoveEffectCommand
+
+.hack_command
+	ld e, a
+	farcall DoHackBattleCommand
 	jr .ReadMoveEffectCommand
 
 .DoMoveEffectCommand:
@@ -4395,6 +4404,7 @@ BattleCommand_EvasionDown2:
 
 BattleCommand_StatDown:
 	ld [wLoweredStat], a
+StatDownFromLoweredStat: ; hack: for BattleCommand_StatChanges
 
 	call CheckMist
 	jp nz, .Mist
@@ -4734,6 +4744,7 @@ ResetMiss:
 
 LowerStat:
 	ld [wLoweredStat], a
+LowerStatFromLoweredStat: ; hack: for BattleCommand_StatChanges
 
 	ld hl, wPlayerStatLevels
 	ldh a, [hBattleTurn]

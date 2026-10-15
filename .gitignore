@@ -37,3 +37,6 @@ gfx/pokemon/*/frames.asm
 *.sn*
 *.sa*
 *.sg1
+
+# hack: battle_lab snapshots
+tools/hacktest/cache/

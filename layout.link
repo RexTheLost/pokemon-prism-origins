@@ -326,6 +326,8 @@ ROMX $83
 	"Enemy Trainer Parties 2"
 ROMX $84
 	"Move Descriptions"
+ROMX $85
+	"Hack Battle Commands"
 WRAM0
 	"Stack"
 	"Audio RAM"

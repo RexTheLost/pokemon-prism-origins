@@ -158,4 +158,29 @@ MoveEffectsPointers:
 	dw BeatUp
 	dw Fly
 	dw DefenseCurl
+; hack: new move effects
+	dw BulkUp
+	dw CalmMind
+	dw DragonDance
+	dw CosmicPower
+	dw Stockpile
+	dw QuiverDance
+	dw Coil
+	dw HoneClaws
+	dw WorkUp
+	dw ShellSmash
+	dw TailGlow
+	dw CottonGuard
+	dw Tickle
+	dw NobleRoar
+	dw Superpower
+	dw CloseCombat
+	dw PsychoBoost
+	dw LeafStorm
+	dw HammerArm
+	dw FlameCharge
+	dw PowerUpPunch
+	dw AcidSpray
+	dw MeteorMash
+	dw ChargeBeam
 	assert_table_length NUM_MOVE_EFFECTS

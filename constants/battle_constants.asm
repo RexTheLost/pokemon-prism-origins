@@ -45,6 +45,13 @@ DEF BASE_AI_SWITCH_SCORE EQU 10
 	const ABILITY ; used for BattleCommand_Curse
 DEF NUM_LEVEL_STATS EQU const_value
 
+; hack: StatChangeEffects entries (data/moves/stat_change_effects.asm)
+DEF STATCHANGE_STAT_MASK EQU %1111
+	const_def 4
+	shift_const STATCHANGE_SHARPLY ; 4: two stages
+	shift_const STATCHANGE_DOWN    ; 5: lower (else raise)
+	shift_const STATCHANGE_FOE     ; 6: the foe (else the user)
+
 ; move struct members (see data/moves/moves.asm)
 rsreset
 DEF MOVE_ANIM   rb ; 0

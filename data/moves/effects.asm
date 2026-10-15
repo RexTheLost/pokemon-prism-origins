@@ -2077,3 +2077,357 @@ DefenseCurl:
 	statupmessage
 	statupfailtext
 	endmove
+
+; hack: new move effects (stat changes: data/moves/stat_change_effects.asm)
+
+BulkUp:
+	checkobedience
+	usedmovetext
+	doturn
+	lowersub
+	moveanimnosub
+	raisesub
+	statchanges
+	endmove
+
+CalmMind:
+	checkobedience
+	usedmovetext
+	doturn
+	lowersub
+	moveanimnosub
+	raisesub
+	statchanges
+	endmove
+
+DragonDance:
+	checkobedience
+	usedmovetext
+	doturn
+	lowersub
+	moveanimnosub
+	raisesub
+	statchanges
+	endmove
+
+CosmicPower:
+	checkobedience
+	usedmovetext
+	doturn
+	lowersub
+	moveanimnosub
+	raisesub
+	statchanges
+	endmove
+
+Stockpile:
+	checkobedience
+	usedmovetext
+	doturn
+	lowersub
+	moveanimnosub
+	raisesub
+	statchanges
+	endmove
+
+QuiverDance:
+	checkobedience
+	usedmovetext
+	doturn
+	lowersub
+	moveanimnosub
+	raisesub
+	statchanges
+	endmove
+
+Coil:
+	checkobedience
+	usedmovetext
+	doturn
+	lowersub
+	moveanimnosub
+	raisesub
+	statchanges
+	endmove
+
+HoneClaws:
+	checkobedience
+	usedmovetext
+	doturn
+	lowersub
+	moveanimnosub
+	raisesub
+	statchanges
+	endmove
+
+WorkUp:
+	checkobedience
+	usedmovetext
+	doturn
+	lowersub
+	moveanimnosub
+	raisesub
+	statchanges
+	endmove
+
+ShellSmash:
+	checkobedience
+	usedmovetext
+	doturn
+	lowersub
+	moveanimnosub
+	raisesub
+	statchanges
+	endmove
+
+TailGlow:
+	checkobedience
+	usedmovetext
+	doturn
+	lowersub
+	moveanimnosub
+	raisesub
+	statchanges
+	endmove
+
+CottonGuard:
+	checkobedience
+	usedmovetext
+	doturn
+	lowersub
+	moveanimnosub
+	raisesub
+	statchanges
+	endmove
+
+Tickle:
+	checkobedience
+	usedmovetext
+	doturn
+	checkhit
+	moveanim
+	failuretext
+	statchanges
+	endmove
+
+NobleRoar:
+	checkobedience
+	usedmovetext
+	doturn
+	checkhit
+	moveanim
+	failuretext
+	statchanges
+	endmove
+
+Superpower:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	statchanges
+	kingsrock
+	endmove
+
+CloseCombat:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	statchanges
+	kingsrock
+	endmove
+
+PsychoBoost:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	statchanges
+	kingsrock
+	endmove
+
+LeafStorm:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	statchanges
+	kingsrock
+	endmove
+
+HammerArm:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	statchanges
+	kingsrock
+	endmove
+
+FlameCharge:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	statchanges
+	kingsrock
+	endmove
+
+PowerUpPunch:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	statchanges
+	kingsrock
+	endmove
+
+AcidSpray:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	statchanges
+	kingsrock
+	endmove
+
+MeteorMash:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	effectchance
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	statchanges
+	kingsrock
+	endmove
+
+ChargeBeam:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	effectchance
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	statchanges
+	kingsrock
+	endmove
