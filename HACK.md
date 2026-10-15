@@ -23,7 +23,7 @@ or flash carts without MBC30 support. The Stadium 2 checksums still cover only t
 ## Testing
 
 `tools/hacktest/run.py ROM FRAMES OUT_DIR [--inputs FILE] [--shots ..] [--every N] [--core mgba]`
-runs the ROM on a libretro core (D:\AI	ools\libretro) and saves screenshots.
+runs the ROM on a libretro core (`D:\AI\tools\libretro`) and saves screenshots.
 
 ## Plans
 
