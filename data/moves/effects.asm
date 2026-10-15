@@ -2688,3 +2688,253 @@ ClearSmog:
 	clearsmog
 	kingsrock
 	endmove
+
+; hack: more new move effects (engine/battle/hack_commands_2.asm)
+
+FailInSingles:
+	checkobedience
+	usedmovetext
+	doturn
+	butitfailed
+	endmove
+
+Burn:
+	checkobedience
+	usedmovetext
+	doturn
+	checkhit
+	stab
+	checksafeguard
+	burnstatus
+	endmove
+
+Recoil33:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	recoilthird
+	checkfaint
+	buildopponentrage
+	kingsrock
+	endmove
+
+Recoil50:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	recoilhalf
+	checkfaint
+	buildopponentrage
+	kingsrock
+	endmove
+
+Hail:
+	checkobedience
+	usedmovetext
+	doturn
+	starthail
+	endmove
+
+WeatherBall:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	variablepower
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	kingsrock
+	endmove
+
+Yawn:
+	checkobedience
+	usedmovetext
+	doturn
+	checksafeguard
+	yawn
+	endmove
+
+AquaRing:
+	checkobedience
+	usedmovetext
+	doturn
+	aquaring
+	endmove
+
+Ingrain:
+	checkobedience
+	usedmovetext
+	doturn
+	aquaring
+	endmove
+
+HeartSwap:
+	checkobedience
+	usedmovetext
+	doturn
+	swapstats
+	endmove
+
+PowerSwap:
+	checkobedience
+	usedmovetext
+	doturn
+	swapstats
+	endmove
+
+GuardSwap:
+	checkobedience
+	usedmovetext
+	doturn
+	swapstats
+	endmove
+
+PowerTrick:
+	checkobedience
+	usedmovetext
+	doturn
+	powertrick
+	endmove
+
+Soak:
+	checkobedience
+	usedmovetext
+	doturn
+	checkhit
+	soak
+	endmove
+
+ReflectType:
+	checkobedience
+	usedmovetext
+	doturn
+	reflecttype
+	endmove
+
+Acupressure:
+	checkobedience
+	usedmovetext
+	doturn
+	acupressure
+	endmove
+
+PsychoShift:
+	checkobedience
+	usedmovetext
+	doturn
+	checkhit
+	psychoshift
+	endmove
+
+Memento:
+	checkobedience
+	usedmovetext
+	doturn
+	checkhit
+	moveanim
+	failuretext
+	statchanges
+	faintuser
+	endmove
+
+Endeavor:
+	checkobedience
+	usedmovetext
+	doturn
+	endeavor
+	checkhit
+	resettypematchup
+	moveanim
+	failuretext
+	applydamage
+	checkfaint
+	buildopponentrage
+	kingsrock
+	endmove
+
+FinalGambit:
+	checkobedience
+	usedmovetext
+	doturn
+	finalgambit
+	checkhit
+	resettypematchup
+	moveanim
+	failuretext
+	applydamage
+	faintuser
+	checkfaint
+	buildopponentrage
+	kingsrock
+	endmove
+
+MetalBurst:
+	checkobedience
+	usedmovetext
+	doturn
+	metalburst
+	moveanim
+	failuretext
+	applydamage
+	checkfaint
+	buildopponentrage
+	kingsrock
+	endmove
+
+Trick:
+	checkobedience
+	usedmovetext
+	doturn
+	checkhit
+	trick
+	endmove
+
+Flatter:
+	checkobedience
+	usedmovetext
+	doturn
+	checkhit
+	switchturn
+	specialattackup
+	switchturn
+	lowersub
+	statupanim
+	raisesub
+	failuretext
+	switchturn
+	statupmessage
+	switchturn
+	confusetarget
+	endmove

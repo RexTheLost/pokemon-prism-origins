@@ -62,6 +62,10 @@ class Lab:
         mem = p.emu.memory(2)
         for name, value in (('wEnemyMonHP', 999), ('wEnemyMonMaxHP', 999)):
             mem[p.L[name]], mem[p.L[name] + 1] = value >> 8, value & 0xff
+        # no held items (Cyndaquil's Berry would heal it mid-test)
+        mem[p.L['wBattleMonItem']] = 0
+        mem[p.L['wPartyMon1Item']] = 0
+        mem[p.L['wEnemyMonItem']] = 0
         splash = self.alloc(p, self.moves['SPLASH'])
         for i in range(4):
             mem[p.L['wEnemyMonMoves'] + i] = splash if i == 0 else 0
@@ -249,12 +253,256 @@ def run_hit_test(lab, name):
     return all(ok for ok, _ in results), '; '.join(i for _, i in results)
 
 
+WATER_T, ICE_T = 21, 25
+WEATHER_RAIN, WEATHER_HAIL = 1, 4
+
+
+def hp16(p, name):
+    return p.ram(name) << 8 | p.ram(name, 1)
+
+
+def stat_levels_changed(p, lab, side):
+    return {s: c for s, c in lab.levels(p, side).items() if c}
+
+
+def enemy_moves(lab, p, names, pp=30):
+    mem = p.emu.memory(2)
+    for i in range(4):
+        mid = lab.alloc(p, lab.moves[names[i]]) if i < len(names) else 0
+        mem[p.L['wEnemyMonMoves'] + i] = mid
+        mem[p.L['wEnemyMonPP'] + i] = pp if mid else 0
+
+
+# name -> (setup(lab, p) -> context, [move slots to use], check(lab, p, ctx) -> (ok, info))
+def t_fail(lab, p, ctx):
+    return hp16(p, 'wEnemyMonHP') == 999 and p.in_battle(), 'foe HP %d' % hp16(p, 'wEnemyMonHP')
+
+
+def t_burn(lab, p, ctx):
+    return p.ram('wEnemyMonStatus') & BRN != 0, 'foe status %02x' % p.ram('wEnemyMonStatus')
+
+
+def recoil_setup(lab, p):
+    put16(p, 'wBattleMonHP', 19)
+    return {}
+
+
+def t_recoil(div):
+    def check(lab, p, ctx):
+        dealt = 999 - hp16(p, 'wEnemyMonHP')
+        lost = 19 - hp16(p, 'wBattleMonHP')
+        want = max(1, dealt // div)
+        return dealt > 0 and abs(lost - want) <= 1, 'dealt %d, recoil %d (want about %d)' % (dealt, lost, want)
+    return check
+
+
+def t_hail(lab, p, ctx):
+    w = p.ram('wBattleWeather')
+    lost = ctx['hp'] - hp16(p, 'wBattleMonHP')
+    return w == WEATHER_HAIL and lost >= 1, 'weather %d, user lost %d HP to hail' % (w, lost)
+
+
+def weather_rain(lab, p):
+    put8(p, 'wBattleWeather', WEATHER_RAIN)
+    put8(p, 'wWeatherCount', 5)
+    return {}
+
+
+def t_weather_ball(lab, p, ctx):
+    power, typ = p.ram('wPlayerMoveStructPower'), p.ram('wPlayerMoveStructType')
+    return power == 100 and typ == WATER_T, 'in rain: power %d, type %d' % (power, typ)
+
+
+def t_yawn(lab, p, ctx):
+    asleep = p.ram('wEnemyMonStatus') & 7
+    return asleep != 0 and ctx.get('after_first') == 0, 'asleep after turn 1: %s, after turn 2: %s' % (
+        bool(ctx.get('after_first')), bool(asleep))
+
+
+def low_hp(lab, p):
+    put16(p, 'wBattleMonHP', 5)
+    return {}
+
+
+def t_aqua(ingrain):
+    def check(lab, p, ctx):
+        hp = hp16(p, 'wBattleMonHP')
+        ok = hp > 5
+        info = 'HP 5 -> %d' % hp
+        if ingrain:
+            cant = p.ram('wPlayerSubStatus5') & 0x80
+            ok = ok and cant != 0
+            info += ', can\'t switch: %s' % bool(cant)
+        return ok, info
+    return check
+
+
+def boosts(player, foe):
+    def setup(lab, p):
+        for stat, lv in player.items():
+            put8(p, 'wPlayerStatLevels', 7 + lv, STATS.index(stat))
+        for stat, lv in foe.items():
+            put8(p, 'wEnemyStatLevels', 7 + lv, STATS.index(stat))
+        return {}
+    return setup
+
+
+def t_swap(want_player, want_foe):
+    def check(lab, p, ctx):
+        pl, fo = stat_levels_changed(p, lab, 'user'), stat_levels_changed(p, lab, 'foe')
+        return pl == want_player and fo == want_foe, 'user %s, foe %s' % (pl, fo)
+    return check
+
+
+def power_trick_setup(lab, p):
+    return {'atk': hp16(p, 'wBattleMonAttack'), 'def': hp16(p, 'wBattleMonDefense')}
+
+
+def t_power_trick(lab, p, ctx):
+    a, d = hp16(p, 'wBattleMonAttack'), hp16(p, 'wBattleMonDefense')
+    return (a, d) == (ctx['def'], ctx['atk']), 'ATK/DEF %d/%d -> %d/%d' % (ctx['atk'], ctx['def'], a, d)
+
+
+def t_soak(lab, p, ctx):
+    t = (p.ram('wEnemyMonType1'), p.ram('wEnemyMonType1', 1))
+    return t == (WATER_T, WATER_T), 'foe types %s' % (t,)
+
+
+def t_reflect_type(lab, p, ctx):
+    u, f = (p.ram('wBattleMonType1'), p.ram('wBattleMonType1', 1)), (p.ram('wEnemyMonType1'), p.ram('wEnemyMonType1', 1))
+    return u == f, 'user types %s, foe %s' % (u, f)
+
+
+def t_acupressure(lab, p, ctx):
+    ch = stat_levels_changed(p, lab, 'user')
+    return list(ch.values()) == [2], 'user %s' % ch
+
+
+def poisoned_user(lab, p):
+    put8(p, 'wBattleMonStatus', PSN)
+    return {}
+
+
+def t_psycho_shift(lab, p, ctx):
+    u, f = p.ram('wBattleMonStatus'), p.ram('wEnemyMonStatus')
+    return u == 0 and f == PSN, 'user status %02x, foe %02x' % (u, f)
+
+
+def t_memento(lab, p, ctx):
+    fo = stat_levels_changed(p, lab, 'foe')
+    hp = hp16(p, 'wBattleMonHP')
+    return fo == {'atk': -2, 'spa': -2} and hp == 0, 'foe %s, user HP %d' % (fo, hp)
+
+
+def endeavor_setup(lab, p):
+    put16(p, 'wEnemyMonHP', 500)
+    put16(p, 'wBattleMonHP', 10)
+    return {}
+
+
+def t_endeavor(lab, p, ctx):
+    return hp16(p, 'wEnemyMonHP') == 10, 'foe HP 500 -> %d (user HP 10)' % hp16(p, 'wEnemyMonHP')
+
+
+def gambit_setup(lab, p):
+    put16(p, 'wBattleMonHP', 15)
+    return {}
+
+
+def t_final_gambit(lab, p, ctx):
+    f, u = hp16(p, 'wEnemyMonHP'), hp16(p, 'wBattleMonHP')
+    return f == 999 - 15 and u == 0, 'foe HP 999 -> %d, user HP %d' % (f, u)
+
+
+def metal_burst_setup(lab, p):
+    enemy_moves(lab, p, ['TACKLE'])
+    speeds(5, 500)(p)
+    return {'hp': hp16(p, 'wBattleMonHP')}
+
+
+def t_metal_burst(lab, p, ctx):
+    taken = ctx['hp_before'] - hp16(p, 'wBattleMonHP')
+    dealt = ctx['foe_before'] - hp16(p, 'wEnemyMonHP')
+    return taken > 0 and dealt == taken * 3 // 2, 'took %d, returned %d' % (taken, dealt)
+
+
+def items_setup(lab, p):
+    put8(p, 'wBattleMonItem', 1)
+    put8(p, 'wEnemyMonItem', 2)
+    return {}
+
+
+def t_trick(lab, p, ctx):
+    u, f = p.ram('wBattleMonItem'), p.ram('wEnemyMonItem')
+    return (u, f) == (2, 1), 'items user %d, foe %d' % (u, f)
+
+
+def t_flatter(lab, p, ctx):
+    conf = p.ram('wEnemySubStatus3') & 0x80
+    fo = stat_levels_changed(p, lab, 'foe')
+    return conf != 0 and fo == {'spa': 1}, 'foe confused: %s, foe %s' % (bool(conf), fo)
+
+
+def hp_ctx(lab, p):
+    return {'hp': hp16(p, 'wBattleMonHP')}
+
+
+EFFECT_TESTS = {
+    'HELPING_HAND':  (lambda lab, p: {}, [2], t_fail),
+    'WILL_O_WISP':   (lambda lab, p: {}, [2, 2, 2], t_burn),
+    'BRAVE_BIRD':    (recoil_setup, [2], t_recoil(3)),
+    'HEAD_SMASH':    (recoil_setup, [2, 2], t_recoil(2)),
+    'HAIL':          (hp_ctx, [2], t_hail),
+    'WEATHER_BALL':  (weather_rain, [2], t_weather_ball),
+    'YAWN':          (lambda lab, p: {}, [2, 1], t_yawn),
+    'AQUA_RING':     (low_hp, [2], t_aqua(False)),
+    'INGRAIN':       (low_hp, [2], t_aqua(True)),
+    'SKILL_SWAP':    (boosts({'atk': 2}, {'def': -1}), [2], t_swap({'def': -1}, {'atk': 2})),
+    'POWER_SWAP':    (boosts({'atk': 2, 'spa': 1, 'def': 1}, {}), [2], t_swap({'def': 1}, {'atk': 2, 'spa': 1})),
+    'GUARD_SWAP':    (boosts({'def': 1, 'atk': 1}, {'spd': -1}), [2], t_swap({'atk': 1, 'spd': -1}, {'def': 1})),
+    'POWER_TRICK':   (power_trick_setup, [2], t_power_trick),
+    'SOAK':          (lambda lab, p: {}, [2], t_soak),
+    'REFLECT_TYPE':  (lambda lab, p: {}, [2], t_reflect_type),
+    'ACUPRESSURE':   (lambda lab, p: {}, [2], t_acupressure),
+    'PSYCHO_SHIFT':  (poisoned_user, [2], t_psycho_shift),
+    'MEMENTO':       (lambda lab, p: {}, [2], t_memento),
+    'ENDEAVOR':      (endeavor_setup, [2], t_endeavor),
+    'FINAL_GAMBIT':  (gambit_setup, [2], t_final_gambit),
+    'METAL_BURST':   (metal_burst_setup, [2, 2, 2], t_metal_burst),
+    'TRICK':         (items_setup, [2], t_trick),
+    'FLATTER':       (lambda lab, p: {}, [2, 2, 2], t_flatter),
+}
+
+
+def run_effect_test(lab, name):
+    setup, slots, check = EFFECT_TESTS[name]
+    p = lab.start()
+    try:
+        lab.teach(p, name)
+        ctx = setup(lab, p)
+        ok, info = False, 'not run'
+        for i, slot in enumerate(slots):
+            ctx['hp_before'], ctx['foe_before'] = hp16(p, 'wBattleMonHP'), hp16(p, 'wEnemyMonHP')
+            rs.use_move(p, slot)
+            if name == 'YAWN' and i == 0:
+                ctx['after_first'] = p.ram('wEnemyMonStatus') & 7
+                continue
+            ok, info = check(lab, p, ctx)
+            if ok:
+                break
+        p.shot(name.lower())
+        return ok, info
+    finally:
+        p.close()
+
+
 def main():
     rom, sym, out = sys.argv[1:4]
     only = set(sys.argv[4:])
     lab = Lab(rom, sym, out)
     fails = 0
-    tests = [(n, run_stat_test) for n in STAT_TESTS] + [(n, run_hit_test) for n in HIT_TESTS]
+    tests = ([(n, run_stat_test) for n in STAT_TESTS] + [(n, run_hit_test) for n in HIT_TESTS]
+             + [(n, run_effect_test) for n in EFFECT_TESTS])
     for name, run in tests:
         if only and name not in only:
             continue

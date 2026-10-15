@@ -24,6 +24,24 @@ HackBattleCommandPointers:
 	dw BattleCommand_KnockOff
 	dw BattleCommand_BrickBreak
 	dw BattleCommand_ClearSmog
+	dw BattleCommand_ButItFailed
+	dw BattleCommand_BurnStatus
+	dw BattleCommand_RecoilThird
+	dw BattleCommand_RecoilHalf
+	dw BattleCommand_StartHail
+	dw BattleCommand_Yawn
+	dw BattleCommand_AquaRing
+	dw BattleCommand_SwapStats
+	dw BattleCommand_PowerTrick
+	dw BattleCommand_Soak
+	dw BattleCommand_ReflectType
+	dw BattleCommand_Acupressure
+	dw BattleCommand_PsychoShift
+	dw BattleCommand_FaintUser
+	dw BattleCommand_Endeavor
+	dw BattleCommand_FinalGambit
+	dw BattleCommand_MetalBurst
+	dw BattleCommand_Trick
 	assert_table_length NUM_HACK_COMMANDS
 
 BattleCommand_StatChanges:
@@ -58,11 +76,12 @@ BattleCommand_StatChanges:
 	cp -1
 	ret z
 	push hl
-	call .Apply
+	call StatChangesApply
 	pop hl
 	jr .loop
 
-.Apply:
+StatChangesApply:
+; Apply stat change a (a StatChangeEffects entry).
 	ld c, a
 	and STATCHANGE_STAT_MASK | STATCHANGE_SHARPLY
 	ld [wLoweredStat], a
@@ -215,6 +234,7 @@ BattleCommand_VariablePower:
 	dbw EFFECT_ELECTRO_BALL, .ElectroBall
 	dbw EFFECT_HEAVY_SLAM,   .HeavySlam
 	dbw EFFECT_KNOCK_OFF,    .KnockOff
+	dbw EFFECT_WEATHER_BALL, .WeatherBall
 	db -1
 
 .Facade:
@@ -409,6 +429,27 @@ BattleCommand_VariablePower:
 	ret c
 	ld [hl], a
 	ret
+
+.WeatherBall:
+; In weather: type of the weather, power 100
+	ld a, [wBattleWeather]
+	ld hl, .WeatherBallTypes
+	ld e, 2
+	call IsInArray
+	ret nc
+	inc hl
+	ld b, [hl]
+	ld a, BATTLE_VARS_MOVE_TYPE
+	call GetBattleVarAddr
+	ld [hl], b
+	jp DoubleUserMovePower
+
+.WeatherBallTypes:
+	db WEATHER_RAIN,      WATER
+	db WEATHER_SUN,       FIRE
+	db WEATHER_SANDSTORM, ROCK
+	db WEATHER_HAIL,      ICE
+	db -1
 
 Ratio:
 ; e = how many times bc fits in hl (0-5).

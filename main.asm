@@ -690,6 +690,7 @@ SECTION "Stadium 2 Checksums", ROMX[$7DE0], BANK[$7F]
 SECTION "Hack Battle Commands", ROMX
 
 INCLUDE "engine/battle/hack_commands.asm"
+INCLUDE "engine/battle/hack_commands_2.asm"
 
 
 SECTION "Move Descriptions", ROMX ; hack: grew with the new moves

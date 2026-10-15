@@ -189,6 +189,24 @@ DEF FIRST_HACK_COMMAND EQU const_value
 	command knockoff                ; b2
 	command brickbreak              ; b3
 	command clearsmog               ; b4
+	command butitfailed             ; b5
+	command burnstatus              ; b6
+	command recoilthird             ; b7
+	command recoilhalf              ; b8
+	command starthail               ; b9
+	command yawn                    ; ba
+	command aquaring                ; bb
+	command swapstats               ; bc
+	command powertrick              ; bd
+	command soak                    ; be
+	command reflecttype             ; bf
+	command acupressure             ; c0
+	command psychoshift             ; c1
+	command faintuser               ; c2
+	command endeavor                ; c3
+	command finalgambit             ; c4
+	command metalburst              ; c5
+	command trick                   ; c6
 DEF NUM_HACK_COMMANDS EQU const_value - FIRST_HACK_COMMAND
 
 	const_def -1, -1

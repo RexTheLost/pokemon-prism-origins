@@ -195,4 +195,27 @@ MoveEffectsPointers:
 	dw KnockOff
 	dw BrickBreak
 	dw ClearSmog
+	dw FailInSingles
+	dw Burn
+	dw Recoil33
+	dw Recoil50
+	dw Hail
+	dw WeatherBall
+	dw Yawn
+	dw AquaRing
+	dw Ingrain
+	dw HeartSwap
+	dw PowerSwap
+	dw GuardSwap
+	dw PowerTrick
+	dw Soak
+	dw ReflectType
+	dw Acupressure
+	dw PsychoShift
+	dw Memento
+	dw Endeavor
+	dw FinalGambit
+	dw MetalBurst
+	dw Trick
+	dw Flatter
 	assert_table_length NUM_MOVE_EFFECTS

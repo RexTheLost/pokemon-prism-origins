@@ -138,4 +138,9 @@ StatChangeEffects:
 	foe_down2 SP_DEFENSE
 	db -1
 
+	db EFFECT_MEMENTO
+	foe_down2 ATTACK
+	foe_down2 SP_ATTACK
+	db -1
+
 	db -1 ; end

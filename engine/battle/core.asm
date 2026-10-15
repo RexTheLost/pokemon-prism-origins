@@ -284,6 +284,7 @@ HandleBetweenTurnEffects:
 	ret c
 
 .NoMoreFaintingConditions:
+	farcall HandleHackResidualEffects ; hack: Aqua Ring, Ingrain, Yawn
 	call HandleLeftovers
 	call HandleMysteryberry
 	call HandleDefrost
@@ -1724,6 +1725,11 @@ HandleWeather:
 	ld a, [wBattleWeather]
 	cp WEATHER_NONE
 	ret z
+	cp WEATHER_HAIL ; hack
+	jr nz, .not_hail
+	farcall HandleHail
+	ret
+.not_hail
 
 	ld hl, wWeatherCount
 	dec [hl]

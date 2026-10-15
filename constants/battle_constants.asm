@@ -196,6 +196,9 @@ DEF ALL_STATUS EQU (1 << PSN) | (1 << BRN) | (1 << FRZ) | (1 << PAR) | SLP_MASK
 ; wPlayerSubStatus2 or wEnemySubStatus2 bit flags
 	const_def
 	const SUBSTATUS_CURLED
+	const SUBSTATUS_AQUA_RING ; hack: Aqua Ring, Ingrain
+	const SUBSTATUS_YAWN_NEW  ; hack: Yawn, used this turn
+	const SUBSTATUS_YAWN      ; hack: Yawn, falls asleep at the end of this turn
 
 ; wPlayerSubStatus3 or wEnemySubStatus3 bit flags
 	const_def
@@ -246,6 +249,7 @@ DEF ALL_STATUS EQU (1 << PSN) | (1 << BRN) | (1 << FRZ) | (1 << PAR) | SLP_MASK
 	const WEATHER_SUN
 	const WEATHER_SANDSTORM
 DEF NUM_WEATHERS EQU const_value - 1
+DEF WEATHER_HAIL EQU NUM_WEATHERS + 1 ; hack (handled by HandleHail, not the message tables)
 
 ; wBattleAction
 	const_def

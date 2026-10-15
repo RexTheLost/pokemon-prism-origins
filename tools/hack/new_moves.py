@@ -41,7 +41,7 @@ MOVES = {
     'trick':           ('TRICK', 'Kinesis', 'Swaps held items', 'with the foe.'),
     'role-play':       ('PSYCH_UP', 'PsychUp', 'Mimics the foe\'s', 'stat changes.'),
     'wish':            ('HEAL', 'Moonlight', 'A wish that', 'restores HP.'),
-    'ingrain':         ('AQUA_RING', 'Absorb', 'Roots to restore', 'HP every turn.'),
+    'ingrain':         ('INGRAIN', 'Absorb', 'Roots to restore', 'HP every turn.'),
     'superpower':      ('SUPERPOWER', 'MegaPunch', 'Strong, but lowers', 'ATTACK & DEFENSE.'),
     'magic-coat':      ('FAIL', 'Reflect', 'Reflects moves.', 'Fails here.'),
     'recycle':         ('FAIL', 'Recover', 'Recycles an item.', 'Fails here.'),
