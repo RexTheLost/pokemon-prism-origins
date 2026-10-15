@@ -13,6 +13,18 @@ make crystal11 CC=gcc             # -> pokecrystal11.gbc
 
 Before the first change, `make crystal11` was verified to reproduce the original ROM exactly.
 
+## Cartridge
+
+4 MB MBC30 (MBC3 with the real-time clock, 256 ROM banks): same header type as the original
+(MBC3+TIMER+RAM+BATTERY); emulators treat an MBC3 ROM over 2 MB as MBC30. Banks $80-$ff are
+new space (`layout.link`). Works in SameBoy and mGBA (also BGB/Emulicious); not in emulators
+or flash carts without MBC30 support. The Stadium 2 checksums still cover only the first 2 MB.
+
+## Testing
+
+`tools/hacktest/run.py ROM FRAMES OUT_DIR [--inputs FILE] [--shots ..] [--every N] [--core mgba]`
+runs the ROM on a libretro core (D:\AI	ools\libretro) and saves screenshots.
+
 ## Plans
 
 * All current Pokémon (beyond the 251), with their types

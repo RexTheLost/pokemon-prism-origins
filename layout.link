@@ -183,7 +183,6 @@ ROMX $42
 	"Intro Logo"
 	"Credits"
 ROMX $43
-	"Title"
 ROMX $44
 	"Mobile Adapter SDK"
 ROMX $45
@@ -314,6 +313,10 @@ ROMX $7e
 ROMX $7f
 	org $7de0
 	"Stadium 2 Checksums"
+; Hack: the cartridge is a 4 MB MBC30 (MBC3 with the real-time clock and 256 banks).
+; Banks $80-$ff are new space.
+ROMX $80
+	"Title"
 WRAM0
 	"Stack"
 	"Audio RAM"
