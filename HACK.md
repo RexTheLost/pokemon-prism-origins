@@ -56,3 +56,10 @@ Fairy. Hidden Power can't be Fairy (as in the modern games); Conversion 2 can pi
 `tools/hacktest/type_chart_test.py ROM SYM` runs the battle engine's lookup on the ROM's table
 for every attacking type against all 171 single/dual defending types (with and without
 Foresight) and compares with an independently typed modern chart.
+
+## 16-bit move numbers
+
+Also from pokecrystal16 (branch `expand-move-ID`, 14 commits): moves stay 8-bit inside the
+game, mapped to 16-bit move numbers by `wMoveIndexTable` (saved to SRAM), so moves past the
+original 251 can be added. The move table format changed (`data/moves/moves.asm`: no
+animation column, the move name is a comment).

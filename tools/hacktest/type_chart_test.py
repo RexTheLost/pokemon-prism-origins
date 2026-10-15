@@ -150,7 +150,7 @@ def main():
         check(m and (m.group(1), m.group(2)) == types, '%s types %s' % (mon, m and m.groups()))
     moves = open(os.path.join(ROOT, 'data', 'moves', 'moves.asm'), encoding='utf-8').read()
     for mv in FAIRY_MOVES:
-        m = re.search(r'move %s,\s*\w+,\s*\d+, (\w+),' % mv, moves)
+        m = re.search(r'move \w+,\s*\d+, (\w+),.*;%s\s*$' % mv, moves, re.M)
         check(m and m.group(1) == 'FAIRY', '%s type %s' % (mv, m and m.group(1)))
     print('%s  Fairy name, Pokédex search, %d retyped Pokémon, %d Fairy moves'
           % ('PASS' if len(fails) == n0 else 'FAIL', len(RETYPED), len(FAIRY_MOVES)))

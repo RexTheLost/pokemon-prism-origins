@@ -78,6 +78,14 @@ class Autopilot:
         mem = self.emu.memory(MEMORY_SYSTEM_RAM)
         return int(mem[base]) | int(mem[base + 1]) << 8
 
+    def move_index(self, slot_id):
+        """16-bit move index for an 8-bit move ID (via the move index table in WRAM)."""
+        if slot_id == 0:
+            return 0
+        base = self.L['wMoveIndexTableEntries'] + (slot_id - 1) * 2
+        mem = self.emu.memory(MEMORY_SYSTEM_RAM)
+        return int(mem[base]) | int(mem[base + 1]) << 8
+
     # ---- running ----
     MAX_FRAMES = 120000     # hard stop (about 33 minutes of game time)
 

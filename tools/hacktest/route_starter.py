@@ -15,6 +15,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from autopilot import Autopilot  # noqa: E402
 
 CYNDAQUIL = 155
+TACKLE, LEER = 33, 43
 
 
 def main():
@@ -95,12 +96,30 @@ def main():
         check('a wild battle started', p.in_battle())
         p.step((), 240)
         p.shot('battle_start')
-        p.mash(240)
+        p.mash(480, button='b')     # through "Wild X appeared!" / "Go! CYNDAQUIL!" to the menu
         p.shot('battle_menu')
         enemy = p.species_index(p.ram('wEnemyMonSpecies'))
         mine = p.species_index(p.ram('wBattleMonSpecies'))
         check('wild Pokémon has a valid 16-bit index (%d)' % enemy, 1 <= enemy <= 251)
         check('battle uses Cyndaquil (%d)' % mine, mine == CYNDAQUIL)
+        moves = [p.move_index(p.ram('wBattleMonMoves', i)) for i in range(4)]
+        check("Cyndaquil's moves are Tackle and Leer (%s)" % moves, moves[:2] == [TACKLE, LEER])
+
+        # FIGHT -> Tackle; the wild Pokémon should lose HP
+        hp = p.ram('wEnemyMonHP') << 8 | p.ram('wEnemyMonHP', 1)
+        p.step(('a',), 4)
+        p.step((), 60)
+        p.shot('fight_menu')
+        p.step(('a',), 4)
+        hit = False
+        for _ in range(60):
+            p.step((), 10)
+            if (p.ram('wEnemyMonHP') << 8 | p.ram('wEnemyMonHP', 1)) < hp or not p.in_battle():
+                hit = True
+                break
+        p.shot('after_tackle')
+        check('Tackle hits the wild Pokémon (HP %d -> %d)'
+              % (hp, p.ram('wEnemyMonHP') << 8 | p.ram('wEnemyMonHP', 1)), hit)
     except RuntimeError as e:
         print('FAIL  ' + str(e))
         results.append(False)
