@@ -211,6 +211,8 @@ DEF FIRST_HACK_COMMAND EQU const_value
 	command foulplay                ; c8
 	command foulplaydone            ; c9
 	command freezedry               ; ca
+	command strengthsap             ; cb
+	command auroraveil              ; cc
 DEF NUM_HACK_COMMANDS EQU const_value - FIRST_HACK_COMMAND
 
 	const_def -1, -1

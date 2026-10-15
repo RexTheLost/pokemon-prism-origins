@@ -71,7 +71,12 @@ def use_move(p, slot):
     open_fight_menu(p)
     select_move(p, slot)
     hp = p.ram('wEnemyMonHP') << 8 | p.ram('wEnemyMonHP', 1)
-    p.step(('a',), 4)
+    for _ in range(4):
+        p.step(('a',), 4)
+        p.step((), 10)
+        text = p.screen_text()
+        if not ('TACKLE' in text and 'LEER' in text):   # the move list has closed
+            break
     for i in range(80):
         p.step((), 10)
         if 'FIGHT' in p.screen_text() or not p.in_battle():

@@ -3005,3 +3005,46 @@ FreezeDry:
 	freezetarget
 	kingsrock
 	endmove
+
+GyroBall:
+Acrobatics:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	variablepower
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	kingsrock
+	endmove
+
+StrengthSap:
+	checkobedience
+	usedmovetext
+	doturn
+	checkhit
+	strengthsap
+	attackdown
+	lowersub
+	statdownanim
+	raisesub
+	statdownmessage
+	statdownfailtext
+	endmove
+
+AuroraVeil:
+	checkobedience
+	usedmovetext
+	doturn
+	auroraveil
+	endmove

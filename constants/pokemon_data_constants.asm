@@ -164,6 +164,10 @@ DEF NUM_HOF_TEAMS EQU 30
 ; hack: EVOLVE_TRADE also happens on level-up from this level (holding the item, if any)
 DEF TRADE_EVOLVE_LEVEL EQU 40
 
+; hack: level of the level-up moves learned when evolving (data/pokemon/evos_attacks*.asm);
+; higher than any level, so they are only taught by the evolution itself
+DEF EVOLUTION_MOVE EQU $ff
+
 ; EVOLVE_HAPPINESS triggers
 	const_def 1
 	const TR_ANYTIME

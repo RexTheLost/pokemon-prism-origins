@@ -490,6 +490,55 @@
 	const AXE_KICK         ; 1e0
 	const SHED_TAIL        ; 1e1
 	const SNOWSCAPE        ; 1e2
+	const FOLLOW_ME        ; 1e3
+	const NATURE_POWER     ; 1e4
+	const REVENGE          ; 1e5
+	const OVERHEAT         ; 1e6
+	const ICICLE_SPEAR     ; 1e7
+	const GYRO_BALL        ; 1e8
+	const U_TURN           ; 1e9
+	const AURA_SPHERE      ; 1ea
+	const DARK_PULSE       ; 1eb
+	const DRAIN_PUNCH      ; 1ec
+	const VACUUM_WAVE      ; 1ed
+	const GIGA_IMPACT      ; 1ee
+	const POWER_WHIP       ; 1ef
+	const CROSS_POISON     ; 1f0
+	const STEALTH_ROCK     ; 1f1
+	const WOOD_HAMMER      ; 1f2
+	const RAGE_POWDER      ; 1f3
+	const STORM_THROW      ; 1f4
+	const SLUDGE_WAVE      ; 1f5
+	const LOW_SWEEP        ; 1f6
+	const ACROBATICS       ; 1f7
+	const RETALIATE        ; 1f8
+	const ELECTROWEB       ; 1f9
+	const DRILL_RUN        ; 1fa
+	const DUAL_CHOP        ; 1fb
+	const PSYSTRIKE        ; 1fc
+	const GRASSY_TERRAIN   ; 1fd
+	const EERIE_IMPULSE    ; 1fe
+	const MAGNETIC_FLUX    ; 1ff
+	const SPARKLING_ARIA   ; 200
+	const HIGH_HORSEPOWER  ; 201
+	const STRENGTH_SAP     ; 202
+	const TOXIC_THREAD     ; 203
+	const LASER_FOCUS      ; 204
+	const SMART_STRIKE     ; 205
+	const AURORA_VEIL      ; 206
+	const STOMPING_TANTRUM ; 207
+	const TEARFUL_LOOK     ; 208
+	const PSYSHIELD_BASH   ; 209
+	const RAGING_FURY      ; 20a
+	const WAVE_CRASH       ; 20b
+	const BARB_BARRAGE     ; 20c
+	const RAGING_BULL      ; 20d
+	const CHILLY_RECEPTION ; 20e
+	const TIDY_UP          ; 20f
+	const HYPER_DRILL      ; 210
+	const TWIN_BEAM        ; 211
+	const RAGE_FIST        ; 212
+	const COMEUPPANCE      ; 213
 ; hack: end of generated moves
 DEF NUM_ATTACKS EQU const_value - 1
 

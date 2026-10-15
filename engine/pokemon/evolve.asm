@@ -337,7 +337,18 @@ EvolveAfterBattle_MasterLoop:
 	ld [wTempSpecies], a
 	xor a
 	ld [wMonType], a
+	ld a, [wEvolutionOldSpecies] ; hack: the move menus share its RAM (TryShedinja needs it)
+	push af
+	ld a, [wCurPartyLevel] ; hack: first the moves learned on evolution (level EVOLUTION_MOVE)
+	push af
+	ld a, EVOLUTION_MOVE
+	ld [wCurPartyLevel], a
 	call LearnLevelMoves
+	pop af
+	ld [wCurPartyLevel], a
+	call LearnLevelMoves
+	pop af
+	ld [wEvolutionOldSpecies], a
 	ld a, [wTempSpecies]
 	call SetSeenAndCaughtMon
 

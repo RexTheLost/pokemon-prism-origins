@@ -138,3 +138,26 @@ later trade evolution in its list (Slowpoke holding a King's Rock waits for Slow
 instead of becoming Slowbro at 37). New generations get this automatically:
 `new_pokemon.py` writes their trades (including Karrablast/Shelmet's) as `EVOLVE_TRADE`.
 `evolution_test.py` checks Kadabra, Onix, Clamperl and Slowpoke.
+
+## Modern learnsets for the original 251
+
+`tools/hack/modern_learnsets.py PokeAPI_DIR` gives Pokémon #1-251 the learnsets of the newest
+games that have them (Scarlet/Violet for 181 of them, else Sword/Shield or Brilliant
+Diamond/Shining Pearl), with the same rules `new_pokemon.py` uses for the newer species
+(shared functions there): level-up moves; moves learned on evolution; egg moves for the
+species eggs hatch into (also Marill/Wobbuffet, which hatch without an incense); TM/HM/tutor
+compatibility = what the Pokémon can learn in Generation 3 or later. Evolutions are kept.
+Running it again changes nothing unless the data changed.
+
+Moves learned on evolution are stored as `dbw EVOLUTION_MOVE, move` (level $ff, after the
+other level-up moves): `engine/pokemon/evolve.asm` teaches them right after evolving, then the
+moves of the current level. Silcoon -> Beautifly learns Gust (`evolution_test.py`).
+
+49 more moves (#483-531, a second batch in `new_moves.py`, `MOVES_2`, so earlier move
+numbers don't change), among them Overheat, Dark Pulse, Drain Punch, Giga Impact, Stealth
+Rock (works like Spikes), U-turn (no switch), Aura Sphere, Wood Hammer, Psystrike. New effects:
+Gyro Ball (25 x foe's Speed / user's Speed + 1, at most 150), Acrobatics (x2 without a held
+item), Strength Sap (heals by the foe's Attack, then lowers it), Aurora Veil (Reflect and Light
+Screen at once, only in hail); Grassy Terrain heals like Aqua Ring; Follow Me and Rage Powder
+fail in single battles. Their descriptions are in their own section (`descriptions_2.asm`).
+The egg move and learnset sections now float (layout.link) because they grew.

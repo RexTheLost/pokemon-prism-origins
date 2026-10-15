@@ -249,10 +249,66 @@ MOVES = {
     'snowscape':       ('HAIL', 'Blizzard', 'A snowstorm that', 'hurts all but ICE.'),
 }
 
+# Second batch: the moves the original 251 Pokémon's modern learnsets need. Numbered after
+# the first batch (#483 on) so the earlier moves keep their numbers.
+MOVES_2 = {
+    'follow-me':       ('FAIL', 'Attract', 'Draws attacks;', 'fails alone.'),
+    'nature-power':    ('NORMAL_HIT', 'TriAttack', 'An attack using', 'nature\'s power.', 'NATURE POWER'),
+    'overheat':        ('LEAF_STORM', 'FireBlast', 'Strong, but cuts', 'SPCL.ATK sharply.'),
+    'revenge':         ('PAYBACK', 'Counter', 'Stronger if hit', 'first this turn.'),
+    'icicle-spear':    ('MULTI_HIT', 'IcyWind', 'Shoots icicles 2-5', 'times in a row.', 'ICICLE SPEAR'),
+    'gyro-ball':       ('GYRO_BALL', 'RapidSpin', 'Stronger if user', 'is slower.'),
+    'u-turn':          ('NORMAL_HIT', 'Fly', 'An attack before', 'darting back.'),
+    'dark-pulse':      ('FLINCH_HIT', 'FaintAttack', 'Dark waves that', 'may cause flinch.'),
+    'vacuum-wave':     ('PRIORITY_HIT', 'Swift', 'A vacuum that', 'always hits first.', 'VACUUM WAVE'),
+    'aura-sphere':     ('ALWAYS_HIT', 'ZapCannon', 'A blast of aura', 'that never misses.', 'AURA SPHERE'),
+    'drain-punch':     ('LEECH_HIT', 'MegaDrain', 'A punch that', 'drains HP.', 'DRAIN PUNCH'),
+    'giga-impact':     ('HYPER_BEAM', 'HyperBeam', 'Powerful, but the', 'user must rest.', 'GIGA IMPACT'),
+    'power-whip':      ('NORMAL_HIT', 'VineWhip', 'Violently whirls', 'vines at the foe.'),
+    'cross-poison':    ('POISON_HIT', 'Slash', 'May poison. High', 'crit ratio.', 'CROSS POISON'),
+    'stealth-rock':    ('SPIKES', 'RockThrow', 'Floats rocks', 'around the foe.', 'STEALTH ROCK'),
+    'wood-hammer':     ('RECOIL_33', 'Slam', 'Heavy slam. Hurts', 'the user too.'),
+    'rage-powder':     ('FAIL', 'Poisonpowder', 'Draws attacks;', 'fails alone.', 'RAGE POWDER'),
+    'low-sweep':       ('SPEED_DOWN_HIT', 'LowKick', 'A low kick that', 'cuts SPEED.'),
+    'sludge-wave':     ('POISON_HIT', 'Surf', 'A wave of sludge', 'that may poison.', 'SLUDGE WAVE'),
+    'acrobatics':      ('ACROBATICS', 'WingAttack', 'Stronger if the', 'user has no item.', 'ACROBATICS'),
+    'retaliate':       ('NORMAL_HIT', 'Slash', 'Avenges a fainted', 'ally.'),
+    'electroweb':      ('SPEED_DOWN_HIT', 'SpiderWeb', 'An electric net', 'that cuts SPEED.', 'ELECTROWEB'),
+    'drill-run':       ('NORMAL_HIT', 'HornDrill', 'A spinning drill.', 'High crit ratio.'),
+    'dual-chop':       ('DOUBLE_HIT', 'KarateChop', 'Chops the foe', 'twice in a row.'),
+    'psystrike':       ('PSYSHOCK', 'PsychicM', 'Psychic waves that', 'hit DEFENSE.'),
+    'grassy-terrain':  ('AQUA_RING', 'Growth', 'A grassy field', 'restores HP.', 'GRASSY TERRN'),
+    'magnetic-flux':   ('COSMIC_POWER', 'ThunderWave', 'Raises DEFENSE and', 'SPCL.DEF.', 'MAGNETICFLUX'),
+    'eerie-impulse':   ('SP_ATK_DOWN_2', 'Supersonic', 'Waves that sharply', 'cut SPCL.ATK.', 'EERIEIMPULSE'),
+    'sparkling-aria':  ('NORMAL_HIT', 'Sing', 'A song that sends', 'bubbles out.', 'SPARKLE ARIA'),
+    'high-horsepower': ('NORMAL_HIT', 'Stomp', 'A fierce charge', 'at the foe.', 'HIGHHORSEPWR'),
+    'strength-sap':    ('STRENGTH_SAP', 'GigaDrain', 'Heals by the foe\'s', 'ATK, then cuts it.', 'STRENGTH SAP'),
+    'toxic-thread':    ('POISON', 'StringShot', 'Poison threads', 'that poison.', 'TOXIC THREAD'),
+    'laser-focus':     ('FOCUS_ENERGY', 'FocusEnergy', 'Focuses to land', 'critical hits.', 'LASER FOCUS'),
+    'smart-strike':    ('ALWAYS_HIT', 'HornAttack', 'A sharp horn that', 'never misses.', 'SMART STRIKE'),
+    'stomping-tantrum': ('NORMAL_HIT', 'Stomp', 'A furious stomping', 'attack.', 'STOMPTANTRUM'),
+    'tearful-look':    ('NOBLE_ROAR', 'Charm', 'Cuts the foe\'s', 'ATK and SPCL.ATK.', 'TEARFUL LOOK'),
+    'aurora-veil':     ('AURORA_VEIL', 'AuroraBeam', 'Cuts damage taken.', 'Needs hail.', 'AURORA VEIL'),
+    'wave-crash':      ('RECOIL_33', 'Waterfall', 'Water slam. Hurts', 'the user too.'),
+    'psyshield-bash':  ('DEFENSE_UP_HIT', 'Headbutt', 'A psychic rush;', 'raises DEFENSE.', 'PSYSHLD BASH'),
+    'barb-barrage':    ('POISON_HIT', 'PinMissile', 'Barbs that may', 'poison.', 'BARB BARRAGE'),
+    'raging-fury':     ('RAMPAGE', 'Thrash', 'Rampages 2-3 turns', 'and then confuses.'),
+    'chilly-reception': ('HAIL', 'PowderSnow', 'A bad joke that', 'brings on snow.', 'CHILLY RECEP'),
+    'tidy-up':         ('DRAGON_DANCE', 'Sharpen', 'Tidies up: ups', 'ATTACK and SPEED.'),
+    'hyper-drill':     ('NORMAL_HIT', 'HornDrill', 'A spinning drill', 'that pierces.', 'HYPER DRILL'),
+    'twin-beam':       ('DOUBLE_HIT', 'Psybeam', 'Beams that hit', 'twice in a row.'),
+    'rage-fist':       ('NORMAL_HIT', 'MegaPunch', 'A punch of pure', 'rage.'),
+    'raging-bull':     ('BRICK_BREAK', 'TakeDown', 'A charge that', 'breaks screens.', 'RAGING BULL'),
+    'comeuppance':     ('METAL_BURST', 'Counter', 'Returns damage', 'with more power.', 'COMEUPPANCE'),
+    'storm-throw':     ('NORMAL_HIT', 'SeismicToss', 'A throw. High crit', 'ratio.', 'STORM THROW'),
+}
+
+ALL_MOVES = {**MOVES, **MOVES_2}
+
 # The moves added earlier by hand (data/moves: FAIRY_WIND ... MOONBLAST); skipped here.
 EXISTING = {'fairy-wind', 'disarming-voice', 'draining-kiss', 'dazzling-gleam', 'play-rough', 'moonblast'}
 
-HIGH_CRIT = {'blaze-kick', 'air-cutter', 'leaf-blade', 'poison-tail', 'night-slash', 'shadow-claw',
+HIGH_CRIT = {'cross-poison', 'drill-run', 'storm-throw', 'blaze-kick', 'air-cutter', 'leaf-blade', 'poison-tail', 'night-slash', 'shadow-claw',
              'psycho-cut', 'stone-edge', 'frost-breath'}
 
 # Effects added by the hack and not implemented yet -> the existing effect used meanwhile.
@@ -278,7 +334,9 @@ FALLBACK = {
 }
 
 # Power for moves PokéAPI lists without one, where the hack uses a fixed power
-POWER_OVERRIDES = {'spit-up': 100, 'fling': 50}
+POWER_OVERRIDES = {'spit-up': 100, 'fling': 50, 'nature-power': 80}
+# Category for moves the hack treats differently from PokéAPI
+CATEGORY_OVERRIDES = {'nature-power': 'SPECIAL'}
 
 # Constants that would clash with assembler keywords
 CONST_OVERRIDES = {'round': 'ROUND_M'}
@@ -338,18 +396,20 @@ def main():
     types['14'] = 'PSYCHIC_TYPE'
     cats = {'1': 'STATUS', '2': 'PHYSICAL', '3': 'SPECIAL'}
     impl = implemented_effects()
-    order = sorted((m for m in MOVES if m not in EXISTING), key=lambda m: int(moves[m]['id']))
+    order = (sorted((m for m in MOVES if m not in EXISTING), key=lambda m: int(moves[m]['id']))
+             + sorted(MOVES_2, key=lambda m: int(moves[m]['id'])))
 
     consts, names, attrs, descptrs, descs, anims = [], [], [], [], [], []
+    descptrs2, descs2 = [], []   # second batch: own table and section (data/moves/descriptions_2.asm)
     for i, m in enumerate(order):
-        eff, anim, d1, d2, *nm = MOVES[m]
+        eff, anim, d1, d2, *nm = ALL_MOVES[m]
         r = moves[m]
         c = constant(m)
         consts.append('\tconst %-16s ; %x\n' % (c, 0x102 + i))
         names.append('\tli "%s"\n' % default_name(m, nm[0] if nm else None))
         power = POWER_OVERRIDES.get(m, int(r['power'] or 0))
         acc = int(r['accuracy'] or 100)
-        cat = cats[r['damage_class_id']]
+        cat = CATEGORY_OVERRIDES.get(m, cats[r['damage_class_id']])
         if cat == 'STATUS':
             power = 0
         elif power == 0:
@@ -358,10 +418,10 @@ def main():
         attrs.append('\tmove EFFECT_%-21s %3d, %-13s %3d, %2d, %3d, %-8s ;%s\n'
                      % (effect_name(eff, impl) + ',', power, types[r['type_id']] + ',', acc,
                         int(r['pp']), chance, cat, c))
-        descptrs.append('\tdw %sDescription\n' % camel(c))
+        (descptrs if m in MOVES else descptrs2).append('\tdw %sDescription\n' % camel(c))
         for line in (d1, d2):
             assert len(line) <= 18, (m, line)
-        descs.append('%sDescription:\n\tdb   "%s"\n\tnext "%s@"\n\n' % (camel(c), d1, d2))
+        (descs if m in MOVES else descs2).append('%sDescription:\n\tdb   "%s"\n\tnext "%s@"\n\n' % (camel(c), d1, d2))
         anims.append('\tdw BattleAnim_%s\n' % anim)
 
     mv = os.path.join(ROOT, 'data', 'moves')
@@ -376,10 +436,13 @@ def main():
         s = s[:s.index(begin)]
     s = s.rstrip('\n') + '\n\n' + begin + ''.join(descs)
     open(os.path.join(mv, 'descriptions.asm'), 'w', encoding='utf-8', newline='').write(s)
+    with open(os.path.join(mv, 'descriptions_2.asm'), 'w', encoding='utf-8', newline='') as f:
+        f.write('; hack: generated by tools/hack/new_moves.py (moves from FOLLOW_ME on)\n\n'
+                'MoveDescriptions2:\n' + ''.join(descptrs2) + '.IndirectEnd::\n\n' + ''.join(descs2))
     replace_block(os.path.join(mv, 'animations.asm'), ''.join(anims), '\tassert_table_length NUM_ATTACKS + 1\n')
     crit = ''.join('\tdw %s\n' % constant(m) for m in sorted(HIGH_CRIT, key=lambda m: int(moves[m]['id'])))
     replace_block(os.path.join(mv, 'critical_hit_moves.asm'), crit, '\tdw -1\n')
-    pending = sorted({MOVES[m][0] for m in order} - impl)
+    pending = sorted({ALL_MOVES[m][0] for m in order} - impl)
     print('%d moves generated; %d effects still use a fallback: %s' % (len(order), len(pending), ' '.join(pending)))
 
 

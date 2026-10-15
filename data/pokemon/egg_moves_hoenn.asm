@@ -64,7 +64,7 @@ EggMovePointers3::
 	dw MinunEggMoves
 	dw VolbeatEggMoves
 	dw IllumiseEggMoves
-	dw NoEggMoves3
+	dw RoseliaEggMoves
 	dw GulpinEggMoves
 	dw NoEggMoves3
 	dw CarvanhaEggMoves
@@ -107,7 +107,7 @@ EggMovePointers3::
 	dw DuskullEggMoves
 	dw NoEggMoves3
 	dw TropiusEggMoves
-	dw NoEggMoves3
+	dw ChimechoEggMoves
 	dw AbsolEggMoves
 	dw NoEggMoves3
 	dw SnoruntEggMoves
@@ -403,6 +403,14 @@ IllumiseEggMoves:
 	dw ROOST
 	dw -1 ; end
 
+RoseliaEggMoves:
+	dw RAZOR_LEAF
+	dw SLEEP_POWDER
+	dw COTTON_SPORE
+	dw EXTRASENSORY
+	dw LIFE_DEW
+	dw -1 ; end
+
 GulpinEggMoves:
 	dw SMOG
 	dw ACID_ARMOR
@@ -628,6 +636,17 @@ TropiusEggMoves:
 	dw CURSE
 	dw LEAF_BLADE
 	dw DRAGON_DANCE
+	dw -1 ; end
+
+ChimechoEggMoves:
+	dw DISABLE
+	dw HYPNOSIS
+	dw RECOVER
+	dw CURSE
+	dw WISH
+	dw RECYCLE
+	dw COSMIC_POWER
+	dw ALLY_SWITCH
 	dw -1 ; end
 
 AbsolEggMoves:

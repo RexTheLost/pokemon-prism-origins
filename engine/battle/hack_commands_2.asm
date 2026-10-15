@@ -925,3 +925,65 @@ BattleCommand_Trick:
 	line "items with"
 	cont "<TARGET>!"
 	prompt
+
+BattleCommand_StrengthSap:
+; Strength Sap: the user regains as much HP as the foe's Attack stat (before the
+; attackdown that follows in the move's script lowers it)
+	ld a, [wAttackMissed]
+	and a
+	ret nz
+	call GetUserAndFoeMons
+	ld hl, BMON_ATTACK
+	add hl, de
+	ld a, [hli]
+	ld b, a
+	ld c, [hl]
+	farcall SwitchTurnCore
+	farcall RestoreHP
+	farcall SwitchTurnCore
+	call UpdateUserInParty
+	call RefreshBattleHuds
+	ld hl, .RegainedText
+	jp BattleTextbox
+
+.RegainedText:
+	text "<USER>"
+	line "regained health!"
+	prompt
+
+BattleCommand_AuroraVeil:
+; Aurora Veil: REFLECT and LIGHT SCREEN at once for 5 turns; only works in hail
+	ld a, [wBattleWeather]
+	cp WEATHER_HAIL
+	jr nz, .failed
+	ld hl, wPlayerScreens
+	ld bc, wPlayerLightScreenCount
+	ldh a, [hBattleTurn]
+	and a
+	jr z, .got_screens
+	ld hl, wEnemyScreens
+	ld bc, wEnemyLightScreenCount
+.got_screens
+	ld a, [hl]
+	and (1 << SCREENS_LIGHT_SCREEN) | (1 << SCREENS_REFLECT)
+	cp (1 << SCREENS_LIGHT_SCREEN) | (1 << SCREENS_REFLECT)
+	jr z, .failed
+	set SCREENS_LIGHT_SCREEN, [hl]
+	set SCREENS_REFLECT, [hl]
+	ld a, 5
+	ld [bc], a              ; light screen count
+	inc bc
+	ld [bc], a              ; reflect count
+	farcall AnimateCurrentMove
+	ld hl, .VeilText
+	jp BattleTextbox
+
+.failed
+	farcall AnimateFailedMove
+	farcall PrintButItFailed
+	ret
+
+.VeilText:
+	text "An aurora shields"
+	line "<USER>!"
+	prompt

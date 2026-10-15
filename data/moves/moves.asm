@@ -502,5 +502,54 @@ Moves1:
 	move EFFECT_CONFUSE_HIT,          120, FIGHTING,      90, 10,   0, PHYSICAL ;AXE_KICK
 	move EFFECT_SUBSTITUTE,             0, NORMAL,       100, 10,   0, STATUS   ;SHED_TAIL
 	move EFFECT_HAIL,                   0, ICE,          100, 10,   0, STATUS   ;SNOWSCAPE
+	move EFFECT_FAIL,                   0, NORMAL,       100, 20,   0, STATUS   ;FOLLOW_ME
+	move EFFECT_NORMAL_HIT,            80, NORMAL,       100, 20,   0, SPECIAL  ;NATURE_POWER
+	move EFFECT_PAYBACK,               60, FIGHTING,     100, 10,   0, PHYSICAL ;REVENGE
+	move EFFECT_LEAF_STORM,           130, FIRE,          90,  5, 100, SPECIAL  ;OVERHEAT
+	move EFFECT_MULTI_HIT,             25, ICE,          100, 30,   0, PHYSICAL ;ICICLE_SPEAR
+	move EFFECT_GYRO_BALL,              1, STEEL,        100,  5,   0, PHYSICAL ;GYRO_BALL
+	move EFFECT_NORMAL_HIT,            70, BUG,          100, 20,   0, PHYSICAL ;U_TURN
+	move EFFECT_ALWAYS_HIT,            80, FIGHTING,     100, 20,   0, SPECIAL  ;AURA_SPHERE
+	move EFFECT_FLINCH_HIT,            80, DARK,         100, 15,  20, SPECIAL  ;DARK_PULSE
+	move EFFECT_LEECH_HIT,             75, FIGHTING,     100, 10,   0, PHYSICAL ;DRAIN_PUNCH
+	move EFFECT_PRIORITY_HIT,          40, FIGHTING,     100, 30,   0, SPECIAL  ;VACUUM_WAVE
+	move EFFECT_HYPER_BEAM,           150, NORMAL,        90,  5,   0, PHYSICAL ;GIGA_IMPACT
+	move EFFECT_NORMAL_HIT,           120, GRASS,         85, 10,   0, PHYSICAL ;POWER_WHIP
+	move EFFECT_POISON_HIT,            70, POISON,       100, 20,  10, PHYSICAL ;CROSS_POISON
+	move EFFECT_SPIKES,                 0, ROCK,         100, 20,   0, STATUS   ;STEALTH_ROCK
+	move EFFECT_RECOIL_33,            120, GRASS,        100, 15,   0, PHYSICAL ;WOOD_HAMMER
+	move EFFECT_FAIL,                   0, BUG,          100, 20,   0, STATUS   ;RAGE_POWDER
+	move EFFECT_NORMAL_HIT,            60, FIGHTING,     100, 10,   0, PHYSICAL ;STORM_THROW
+	move EFFECT_POISON_HIT,            95, POISON,       100, 10,  10, SPECIAL  ;SLUDGE_WAVE
+	move EFFECT_SPEED_DOWN_HIT,        65, FIGHTING,     100, 20, 100, PHYSICAL ;LOW_SWEEP
+	move EFFECT_ACROBATICS,            55, FLYING,       100, 15,   0, PHYSICAL ;ACROBATICS
+	move EFFECT_NORMAL_HIT,            70, NORMAL,       100,  5,   0, PHYSICAL ;RETALIATE
+	move EFFECT_SPEED_DOWN_HIT,        55, ELECTRIC,      95, 15, 100, SPECIAL  ;ELECTROWEB
+	move EFFECT_NORMAL_HIT,            80, GROUND,        95, 10,   0, PHYSICAL ;DRILL_RUN
+	move EFFECT_DOUBLE_HIT,            40, DRAGON,        90, 15,   0, PHYSICAL ;DUAL_CHOP
+	move EFFECT_PSYSHOCK,             100, PSYCHIC_TYPE, 100, 10,   0, SPECIAL  ;PSYSTRIKE
+	move EFFECT_AQUA_RING,              0, GRASS,        100, 10,   0, STATUS   ;GRASSY_TERRAIN
+	move EFFECT_SP_ATK_DOWN_2,          0, ELECTRIC,     100, 15,   0, STATUS   ;EERIE_IMPULSE
+	move EFFECT_COSMIC_POWER,           0, ELECTRIC,     100, 20,   0, STATUS   ;MAGNETIC_FLUX
+	move EFFECT_NORMAL_HIT,            90, WATER,        100, 10,   0, SPECIAL  ;SPARKLING_ARIA
+	move EFFECT_NORMAL_HIT,            95, GROUND,        95, 10,   0, PHYSICAL ;HIGH_HORSEPOWER
+	move EFFECT_STRENGTH_SAP,           0, GRASS,        100, 10, 100, STATUS   ;STRENGTH_SAP
+	move EFFECT_POISON,                 0, POISON,       100, 20, 100, STATUS   ;TOXIC_THREAD
+	move EFFECT_FOCUS_ENERGY,           0, NORMAL,       100, 30,   0, STATUS   ;LASER_FOCUS
+	move EFFECT_ALWAYS_HIT,            70, STEEL,        100, 10,   0, PHYSICAL ;SMART_STRIKE
+	move EFFECT_AURORA_VEIL,            0, ICE,          100, 20,   0, STATUS   ;AURORA_VEIL
+	move EFFECT_NORMAL_HIT,            75, GROUND,       100, 10,   0, PHYSICAL ;STOMPING_TANTRUM
+	move EFFECT_NOBLE_ROAR,             0, NORMAL,       100, 20, 100, STATUS   ;TEARFUL_LOOK
+	move EFFECT_DEFENSE_UP_HIT,        70, PSYCHIC_TYPE,  90, 10,   0, PHYSICAL ;PSYSHIELD_BASH
+	move EFFECT_RAMPAGE,              120, FIRE,         100, 10,   0, PHYSICAL ;RAGING_FURY
+	move EFFECT_RECOIL_33,            120, WATER,        100, 10,   0, PHYSICAL ;WAVE_CRASH
+	move EFFECT_POISON_HIT,            60, POISON,       100, 10,   0, PHYSICAL ;BARB_BARRAGE
+	move EFFECT_BRICK_BREAK,           90, NORMAL,       100, 10,   0, PHYSICAL ;RAGING_BULL
+	move EFFECT_HAIL,                   0, ICE,          100, 10,   0, STATUS   ;CHILLY_RECEPTION
+	move EFFECT_DRAGON_DANCE,           0, NORMAL,       100, 10,   0, STATUS   ;TIDY_UP
+	move EFFECT_NORMAL_HIT,           100, NORMAL,       100,  5,   0, PHYSICAL ;HYPER_DRILL
+	move EFFECT_DOUBLE_HIT,            40, PSYCHIC_TYPE, 100, 10,   0, SPECIAL  ;TWIN_BEAM
+	move EFFECT_NORMAL_HIT,            50, GHOST,        100, 10,   0, PHYSICAL ;RAGE_FIST
+	move EFFECT_METAL_BURST,            1, DARK,         100, 10,   0, PHYSICAL ;COMEUPPANCE
 ; hack: end of generated moves
 .IndirectEnd::

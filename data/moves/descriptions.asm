@@ -1,7 +1,8 @@
 MoveDescriptions::
 ; entries correspond to move ids (see constants/move_constants.asm)
 	indirect_table 2, 1
-	indirect_entries NUM_ATTACKS, MoveDescriptions1
+	indirect_entries FOLLOW_ME - 1, MoveDescriptions1
+	indirect_entries NUM_ATTACKS, MoveDescriptions2 ; hack: data/moves/descriptions_2.asm
 	indirect_table_end
 
 MoveDescriptions1:

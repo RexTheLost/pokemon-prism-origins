@@ -511,6 +511,55 @@ BattleAnimations::
 	dw BattleAnim_HiJumpKick
 	dw BattleAnim_Substitute
 	dw BattleAnim_Blizzard
+	dw BattleAnim_Attract
+	dw BattleAnim_TriAttack
+	dw BattleAnim_Counter
+	dw BattleAnim_FireBlast
+	dw BattleAnim_IcyWind
+	dw BattleAnim_RapidSpin
+	dw BattleAnim_Fly
+	dw BattleAnim_ZapCannon
+	dw BattleAnim_FaintAttack
+	dw BattleAnim_MegaDrain
+	dw BattleAnim_Swift
+	dw BattleAnim_HyperBeam
+	dw BattleAnim_VineWhip
+	dw BattleAnim_Slash
+	dw BattleAnim_RockThrow
+	dw BattleAnim_Slam
+	dw BattleAnim_Poisonpowder
+	dw BattleAnim_SeismicToss
+	dw BattleAnim_Surf
+	dw BattleAnim_LowKick
+	dw BattleAnim_WingAttack
+	dw BattleAnim_Slash
+	dw BattleAnim_SpiderWeb
+	dw BattleAnim_HornDrill
+	dw BattleAnim_KarateChop
+	dw BattleAnim_PsychicM
+	dw BattleAnim_Growth
+	dw BattleAnim_Supersonic
+	dw BattleAnim_ThunderWave
+	dw BattleAnim_Sing
+	dw BattleAnim_Stomp
+	dw BattleAnim_GigaDrain
+	dw BattleAnim_StringShot
+	dw BattleAnim_FocusEnergy
+	dw BattleAnim_HornAttack
+	dw BattleAnim_AuroraBeam
+	dw BattleAnim_Stomp
+	dw BattleAnim_Charm
+	dw BattleAnim_Headbutt
+	dw BattleAnim_Thrash
+	dw BattleAnim_Waterfall
+	dw BattleAnim_PinMissile
+	dw BattleAnim_TakeDown
+	dw BattleAnim_PowderSnow
+	dw BattleAnim_Sharpen
+	dw BattleAnim_HornDrill
+	dw BattleAnim_Psybeam
+	dw BattleAnim_MegaPunch
+	dw BattleAnim_Counter
 ; hack: end of generated moves
 	assert_table_length NUM_ATTACKS + 1
 	dw BattleAnim_SweetScent2

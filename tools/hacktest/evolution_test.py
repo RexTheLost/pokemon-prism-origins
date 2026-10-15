@@ -129,6 +129,7 @@ def main():
     nums = species_numbers()
     state = overworld_snapshot(rom, sym, out)
     results = []
+    moves = []   # the first Pokémon's moves after the last run (16-bit move numbers)
 
     def check(name, ok, info):
         results.append(ok)
@@ -147,6 +148,7 @@ def main():
         ball_count = p.ram('wBalls', 1) if p.ram('wNumBalls') else 0
         candies = p.ram('wItems', 1) if p.ram('wNumItems') else 0
         held = p.ram('wPartyMon1Item')
+        moves[:] = [p.move_index(p.ram('wPartyMon1Moves', k)) for k in range(4) if p.ram('wPartyMon1Moves', k)]
         p.close()
         return names, (ball_count, candies, held)
 
@@ -177,7 +179,25 @@ def main():
         want_held = items[want_item] if want_item else 0
         check('%s reaching level %d%s -> %s' % (species, level + 1, ' holding %s' % item if item else '', want),
               names == [want] and held == want_held, 'party %s, held item %d (want %d)' % (names, held, want_held))
+    # moves learned on evolution (level EVOLUTION_MOVE): Silcoon -> Beautifly learns Gust
+    move_nums = {name: k for k, name in enumerate(move_names())}
+    names, _ = run('silcoon', 'SILCOON', 9, exp, 0x8888, 0)
+    check('Silcoon evolving into Beautifly learns Gust', names == ['BEAUTIFLY'] and move_nums['GUST'] in moves,
+          'party %s, moves %s' % (names, moves))
     return 0 if all(results) else 1
+
+
+def move_names():
+    out, seen = [], False
+    for ln in open(os.path.join(ROOT, 'constants', 'move_constants.asm'), encoding='utf-8'):
+        ln = ln.split(';')[0].strip()
+        if ln.startswith('const_def'):
+            if seen:
+                break
+            seen = True
+        elif ln.startswith('const ') and seen:
+            out.append(ln.split()[1])
+    return out
 
 
 if __name__ == '__main__':

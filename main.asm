@@ -695,6 +695,11 @@ SECTION "Move Descriptions", ROMX ; hack: grew with the new moves
 INCLUDE "data/moves/descriptions.asm"
 
 
+SECTION "Move Descriptions 2", ROMX ; hack: second batch of new moves
+
+INCLUDE "data/moves/descriptions_2.asm"
+
+
 SECTION "16-bit ID stuff", ROMX
 
 INCLUDE "engine/16/table_functions.asm"

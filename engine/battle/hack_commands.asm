@@ -46,6 +46,8 @@ HackBattleCommandPointers:
 	dw BattleCommand_FoulPlay
 	dw BattleCommand_FoulPlayDone
 	dw BattleCommand_FreezeDry
+	dw BattleCommand_StrengthSap
+	dw BattleCommand_AuroraVeil
 	assert_table_length NUM_HACK_COMMANDS
 
 BattleCommand_StatChanges:
@@ -173,6 +175,7 @@ INCLUDE "data/moves/stat_change_effects.asm"
 DEF BMON_ITEM  EQU 1
 DEF BMON_HP    EQU 16
 DEF BMON_MAXHP EQU 18
+DEF BMON_ATTACK EQU 20
 DEF BMON_SPEED EQU 24
 
 GetUserAndFoeMons:
@@ -239,6 +242,8 @@ BattleCommand_VariablePower:
 	dbw EFFECT_HEAVY_SLAM,   .HeavySlam
 	dbw EFFECT_KNOCK_OFF,    .KnockOff
 	dbw EFFECT_WEATHER_BALL, .WeatherBall
+	dbw EFFECT_GYRO_BALL,   .GyroBall
+	dbw EFFECT_ACROBATICS,  .Acrobatics
 	db -1
 
 .Facade:
@@ -446,6 +451,51 @@ BattleCommand_VariablePower:
 	ld a, BATTLE_VARS_MOVE_TYPE
 	call GetBattleVarAddr
 	ld [hl], b
+	jp DoubleUserMovePower
+
+.GyroBall:
+; 25 * foe's Speed / user's Speed + 1, at most 150
+	call GetUserAndFoeMons
+	push hl
+	ld hl, BMON_SPEED
+	add hl, de
+	xor a
+	ldh [hMultiplicand + 0], a
+	ld a, [hli]
+	ldh [hMultiplicand + 1], a
+	ld a, [hl]
+	ldh [hMultiplicand + 2], a
+	ld a, 25
+	ldh [hMultiplier], a
+	call Multiply
+	pop hl
+	ld de, BMON_SPEED
+	add hl, de
+	ld a, [hli]
+	ld b, a
+	ld c, [hl]
+	call DivideByBC
+	ldh a, [hQuotient + 2]
+	and a
+	jr nz, .gyro_max
+	ldh a, [hQuotient + 3]
+	inc a
+	jr z, .gyro_max
+	cp 150 + 1
+	jr c, .gyro_ok
+.gyro_max
+	ld a, 150
+.gyro_ok
+	jp SetUserMovePower
+
+.Acrobatics:
+; x2 if the user holds no item
+	call GetUserAndFoeMons
+	ld de, BMON_ITEM
+	add hl, de
+	ld a, [hl]
+	and a
+	ret nz
 	jp DoubleUserMovePower
 
 .WeatherBallTypes:

@@ -175,14 +175,59 @@ class Data:
                 self.learn[pid][int(r['version_group_id'])].append(r)
 
     def learnset(self, pid):
+        """(version group, [(level, move)], [evolution moves], [egg moves]) from the newest games
+        that have the Pokémon (Scarlet/Violet first). Level 0 = learned when it evolves."""
         vg = next(g for g in PREF if any(x['pokemon_move_method_id'] == '1' for x in self.learn[pid][g]))
-        lv = sorted({(max(1, int(x['level'])), int(x['move_id'])) for x in self.learn[pid][vg]
-                     if x['pokemon_move_method_id'] == '1'})
+        ups = [x for x in self.learn[pid][vg] if x['pokemon_move_method_id'] == '1']
+        lv = sorted({(int(x['level']), int(x['move_id'])) for x in ups if int(x['level']) > 0})
+        evo = sorted({int(x['move_id']) for x in ups if int(x['level']) == 0})
+        if not self.species[pid]['evolves_from_species_id']:
+            lv = sorted(set(lv) | {(1, m) for m in evo})   # (nothing to evolve from)
+            evo = []
         egg = sorted({int(x['move_id']) for x in self.learn[pid][vg] if x['pokemon_move_method_id'] == '2'})
-        return vg, lv, egg
+        return vg, lv, evo, egg
 
     def can_learn_ever(self, pid):
         return {int(x['move_id']) for g, xs in self.learn[pid].items() if g in GEN3_PLUS for x in xs}
+
+
+# Babies that only hatch when a parent holds an incense: without it, the egg is the next stage,
+# which then needs its own egg moves.
+INCENSE_BABIES = {'azurill', 'wynaut', 'munchlax', 'happiny', 'mime-jr', 'bonsly', 'chingling',
+                  'budew', 'mantyke'}
+
+
+def hatches_from_egg(data, sid, last):
+    """Can eggs hatch into this species (in a game with species 1..last)?"""
+    pre = data.species[sid]['evolves_from_species_id']
+    return (not pre or int(pre) > last or data.species[sid]['identifier'] in INCENSE_BABIES
+            or data.species[int(pre)]['identifier'] in INCENSE_BABIES)
+
+
+def learnset_lines(data, sid, move_const):
+    """The level-up part of an EvosAttacks entry: modern level-up moves, then the moves learned
+    on evolution (level EVOLUTION_MOVE), then the end marker."""
+    _, lv, evo, _ = data.learnset(sid)
+    lines = []
+    for level, m in lv:
+        c = move_const(m)
+        if c:
+            lines.append('\tdbw %d, %s\n' % (level, c))
+    for m in evo:
+        c = move_const(m)
+        if c:
+            lines.append('\tdbw EVOLUTION_MOVE, %s\n' % c)
+    return lines + ['\tdb 0 ; no more level-up moves\n']
+
+
+def egg_move_consts(data, sid, move_const, last):
+    if not hatches_from_egg(data, sid, last):
+        return []
+    eggs = data.learnset(sid)[3]
+    pre = data.species[sid]['evolves_from_species_id']
+    if not eggs and pre and data.species[int(pre)]['identifier'] in INCENSE_BABIES:
+        eggs = data.learnset(int(pre))[3]     # (listed under the baby: Marill's are Azurill's)
+    return [c for c in (move_const(m) for m in eggs) if c]
 
 
 def item_const(identifier):
@@ -427,19 +472,15 @@ def main():
             '\tpage "%s"\n\tnext "%s"\n\tnext "%s@"\n') % (
                 genus, feet_inches(int(pk['height'])), pounds10(int(pk['weight'])), *l1, *l2))
         # ---- evolutions & learnsets ----
-        vg, lv, egg = data.learnset(i)
         evo = evolutions(data, i, first, last, skipped)
-        lines = ['%sEvosAttacks:\n' % camel(name)] + evo + ['\tdb 0 ; no more evolutions\n']
-        for level, m in lv:
-            c = move_const(m)
-            if c:
-                lines.append('\tdbw %d, %s\n' % (level, c))
-        lines.append('\tdb 0 ; no more level-up moves\n\n')
+        lines = (['%sEvosAttacks:\n' % camel(name)] + evo + ['\tdb 0 ; no more evolutions\n']
+                 + learnset_lines(data, i, move_const) + ['\n'])
         blocks['evos'] += ''.join(lines)
         blocks['evo_ptrs'] += '\tdw %sEvosAttacks\n' % camel(name)
-        if egg and not sp['evolves_from_species_id']:
+        egg = egg_move_consts(data, i, move_const, last)
+        if egg:
             blocks['eggs'] += '%sEggMoves:\n' % camel(name) + ''.join(
-                '\tdw %s\n' % c for c in (move_const(m) for m in egg) if c) + '\tdw -1 ; end\n\n'
+                '\tdw %s\n' % c for c in egg) + '\tdw -1 ; end\n\n'
             blocks['egg_ptrs'] += '\tdw %sEggMoves\n' % camel(name)
         else:
             blocks['egg_ptrs'] += '\tdw NoEggMoves3\n'

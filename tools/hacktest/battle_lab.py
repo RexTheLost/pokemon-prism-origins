@@ -228,6 +228,10 @@ HIT_TESTS = {
                                                        info + ', item now %d' % p.ram('wEnemyMonItem')))(*power_is(97)(p, lab))))],
     'BRICK_BREAK': [('foe has REFLECT and LIGHT SCREEN', lambda p: put8(p, 'wEnemyScreens', (1 << 4) | (1 << 3)),
                      lambda p, lab: (p.ram('wEnemyScreens') & 0x18 == 0, 'screens %02x' % p.ram('wEnemyScreens')))],
+    'GYRO_BALL': [('user 4x slower', speeds(20, 80), power_is(101)),
+                  ('user much slower', speeds(5, 500), power_is(150))],
+    'ACROBATICS': [('no item', nothing, power_is(110)),
+                   ('holds an item', lambda p: put8(p, 'wBattleMonItem', 1), power_is(55))],
     'CLEAR_SMOG': [('foe ATK+2', lambda p: put8(p, 'wEnemyStatLevels', 9, 0),
                     lambda p, lab: (lab.levels(p, 'foe')['atk'] == 0, 'foe levels %s' % lab.levels(p, 'foe')))],
 }
@@ -283,6 +287,8 @@ def t_burn(lab, p, ctx):
 
 
 def recoil_setup(lab, p):
+    enemy_moves(lab, p, ['SPLASH'])
+    put8(p, 'wPlayerStatLevels', 7 + 6, STATS.index('acc'))   # accuracy +6: no misses (Head Smash 80%)
     put16(p, 'wBattleMonHP', 19)
     return {}
 
@@ -335,6 +341,32 @@ def t_aqua(ingrain):
             info += ', can\'t switch: %s' % bool(cant)
         return ok, info
     return check
+
+
+def strength_sap_setup(lab, p):
+    enemy_moves(lab, p, ['SPLASH'])
+    put16(p, 'wBattleMonHP', 5)
+    put16(p, 'wEnemyMonAttack', 8)
+    put16(p, 'wEnemyStats', 8)
+    return {}
+
+
+def t_strength_sap(lab, p, ctx):
+    hp, top = hp16(p, 'wBattleMonHP'), hp16(p, 'wBattleMonMaxHP')
+    atk = lab.levels(p, 'foe')['atk']
+    return hp == min(top, 5 + 8) and atk == -1, 'HP 5 -> %d (foe Attack 8), foe ATK %+d' % (hp, atk)
+
+
+def hail_setup(lab, p):
+    enemy_moves(lab, p, ['SPLASH'])
+    put8(p, 'wBattleWeather', WEATHER_HAIL)
+    put8(p, 'wWeatherCount', 5)
+    return {}
+
+
+def t_aurora_veil(lab, p, ctx):
+    screens = p.ram('wPlayerScreens') & 0x18
+    return screens == 0x18, 'in hail: REFLECT and LIGHT SCREEN %s' % ('up' if screens == 0x18 else '%02x' % screens)
 
 
 def boosts(player, foe):
@@ -533,6 +565,8 @@ EFFECT_TESTS.update({
     'PSYSHOCK':         (defenses(999, 1), [2, 2], t_damage(1, 3)),
     'FOUL_PLAY':        (foul_play_setup, [2, 2], t_damage(60, 999)),
     'FREEZE_DRY':       (water_foe, [2], t_freeze_dry),
+    'STRENGTH_SAP':     (strength_sap_setup, [2], t_strength_sap),
+    'AURORA_VEIL':      (hail_setup, [2], t_aurora_veil),
 })
 
 
@@ -569,7 +603,7 @@ def moonblast_damage(lab, item, wait):
         level, spatk = p.ram('wBattleMonLevel'), hp16(p, 'wBattleMonSpclAtk')
         p.step((), wait)     # different random numbers each time
         rs.use_move(p, 2)
-        return (None if p.ram('wCriticalHit') else 999 - hp16(p, 'wEnemyMonHP')), level, spatk
+        return 999 - hp16(p, 'wEnemyMonHP'), level, spatk
     finally:
         p.close()
 
@@ -584,7 +618,8 @@ def run_fairy_feather_test(lab, name):
     level, spatk = runs[0][1][1:]
     base = (level * 2 // 5 + 2) * 95 * spatk // 1 // 50
     top = {0: base + 2, feather: base * 110 // 100 + 2}
-    hits = {i: [d for item, (d, _, _) in runs if item == i and d] for i in top}
+    # critical hits (about double damage) are left out
+    hits = {i: [d for item, (d, _, _) in runs if item == i and 0 < d <= top[i] * 3 // 2] for i in top}
     ok = (all(top[i] * 217 // 255 <= d <= top[i] for i in top for d in hits[i])
           and max(hits[feather]) > top[0])
     return ok, 'Moonblast damage %s without (range %d-%d), %s holding FAIRY_FEATHER (range %d-%d)' % (

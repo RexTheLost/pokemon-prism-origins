@@ -13,6 +13,7 @@ SECTION "Evolutions and Attacks Pointers", ROMX
 ; - db 0 ; no more evolutions
 ; - Learnset (in increasing level order):
 ;    * dbw level, move
+;    * dbw EVOLUTION_MOVE, move (hack: learned when it evolves; after the others)
 ; - db 0 ; no more level-up moves
 
 EvosAttacksPointers::

@@ -183,7 +183,6 @@ SceptileEvosAttacks:
 	dbw 1, POUND
 	dbw 1, LEER
 	dbw 1, QUICK_ATTACK
-	dbw 1, LEAF_BLADE
 	dbw 1, LEAFAGE
 	dbw 5, MEGA_DRAIN
 	dbw 12, DETECT
@@ -195,6 +194,7 @@ SceptileEvosAttacks:
 	dbw 42, SCREECH
 	dbw 49, ENDEAVOR
 	dbw 56, LEAF_STORM
+	dbw EVOLUTION_MOVE, LEAF_BLADE
 	db 0 ; no more level-up moves
 
 TorchicEvosAttacks:
@@ -221,7 +221,6 @@ CombuskenEvosAttacks:
 	dbbw EVOLVE_LEVEL, 36, BLAZIKEN
 	db 0 ; no more evolutions
 	dbw 1, SCRATCH
-	dbw 1, DOUBLE_KICK
 	dbw 1, GROWL
 	dbw 1, EMBER
 	dbw 1, QUICK_ATTACK
@@ -236,6 +235,7 @@ CombuskenEvosAttacks:
 	dbw 45, BULK_UP
 	dbw 50, REVERSAL
 	dbw 55, FLARE_BLITZ
+	dbw EVOLUTION_MOVE, DOUBLE_KICK
 	db 0 ; no more level-up moves
 
 BlazikenEvosAttacks:
@@ -244,7 +244,6 @@ BlazikenEvosAttacks:
 	dbw 1, DOUBLE_KICK
 	dbw 1, GROWL
 	dbw 1, QUICK_ATTACK
-	dbw 1, BLAZE_KICK
 	dbw 9, FLAME_CHARGE
 	dbw 12, DETECT
 	dbw 15, SAND_ATTACK
@@ -256,6 +255,7 @@ BlazikenEvosAttacks:
 	dbw 49, REVERSAL
 	dbw 56, FLARE_BLITZ
 	dbw 63, BRAVE_BIRD
+	dbw EVOLUTION_MOVE, BLAZE_KICK
 	db 0 ; no more level-up moves
 
 MudkipEvosAttacks:
@@ -284,7 +284,6 @@ MarshtompEvosAttacks:
 	dbw 1, TACKLE
 	dbw 1, GROWL
 	dbw 1, WATER_GUN
-	dbw 1, MUD_SHOT
 	dbw 9, ROCK_THROW
 	dbw 12, PROTECT
 	dbw 15, SUPERSONIC
@@ -296,6 +295,7 @@ MarshtompEvosAttacks:
 	dbw 45, SCREECH
 	dbw 50, ENDEAVOR
 	dbw 55, HYDRO_PUMP
+	dbw EVOLUTION_MOVE, MUD_SHOT
 	db 0 ; no more level-up moves
 
 SwampertEvosAttacks:
@@ -347,7 +347,6 @@ MightyenaEvosAttacks:
 	dbw 1, THUNDER_FANG
 	dbw 1, ICE_FANG
 	dbw 1, FIRE_FANG
-	dbw 1, SNARL
 	dbw 13, LEER
 	dbw 13, HOWL
 	dbw 16, ROAR
@@ -359,6 +358,7 @@ MightyenaEvosAttacks:
 	dbw 48, TAKE_DOWN
 	dbw 52, SUCKER_PUNCH
 	dbw 56, PLAY_ROUGH
+	dbw EVOLUTION_MOVE, SNARL
 	db 0 ; no more level-up moves
 
 ZigzagoonEvosAttacks:
@@ -401,6 +401,7 @@ LinooneEvosAttacks:
 	dbw 38, FLAIL
 	dbw 43, BELLY_DRUM
 	dbw 48, DOUBLE_EDGE
+	dbw EVOLUTION_MOVE, SLASH
 	db 0 ; no more level-up moves
 
 WurmpleEvosAttacks:
@@ -417,6 +418,7 @@ SilcoonEvosAttacks:
 	dbbw EVOLVE_LEVEL, 10, BEAUTIFLY
 	db 0 ; no more evolutions
 	dbw 1, HARDEN
+	dbw EVOLUTION_MOVE, HARDEN
 	db 0 ; no more level-up moves
 
 BeautiflyEvosAttacks:
@@ -439,12 +441,14 @@ BeautiflyEvosAttacks:
 	dbw 35, BUG_BUZZ
 	dbw 37, PROTECT
 	dbw 40, QUIVER_DANCE
+	dbw EVOLUTION_MOVE, GUST
 	db 0 ; no more level-up moves
 
 CascoonEvosAttacks:
 	dbbw EVOLVE_LEVEL, 10, DUSTOX
 	db 0 ; no more evolutions
 	dbw 1, HARDEN
+	dbw EVOLUTION_MOVE, HARDEN
 	db 0 ; no more level-up moves
 
 DustoxEvosAttacks:
@@ -467,6 +471,7 @@ DustoxEvosAttacks:
 	dbw 35, BUG_BUZZ
 	dbw 37, PROTECT
 	dbw 40, QUIVER_DANCE
+	dbw EVOLUTION_MOVE, GUST
 	db 0 ; no more level-up moves
 
 LotadEvosAttacks:
@@ -539,7 +544,6 @@ NuzleafEvosAttacks:
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 1, ABSORB
-	dbw 1, RAZOR_LEAF
 	dbw 1, HARDEN
 	dbw 1, EXPLOSION
 	dbw 1, SWAGGER
@@ -556,15 +560,16 @@ NuzleafEvosAttacks:
 	dbw 43, EXTRASENSORY
 	dbw 50, SUCKER_PUNCH
 	dbw 57, LEAF_BLADE
+	dbw EVOLUTION_MOVE, RAZOR_LEAF
 	db 0 ; no more level-up moves
 
 ShiftryEvosAttacks:
 	db 0 ; no more evolutions
 	dbw 1, SUNNY_DAY
 	dbw 1, AIR_CUTTER
-	dbw 1, LEAF_BLADE
 	dbw 1, PAYBACK
 	dbw 1, HURRICANE
+	dbw EVOLUTION_MOVE, LEAF_BLADE
 	db 0 ; no more level-up moves
 
 TaillowEvosAttacks:
@@ -697,7 +702,6 @@ GardevoirEvosAttacks:
 	dbw 1, DISARMING_VOICE
 	dbw 1, MISTY_TERRAIN
 	dbw 1, MYSTICAL_FIRE
-	dbw 1, DAZZLING_GLEAM
 	dbw 9, HYPNOSIS
 	dbw 12, DRAINING_KISS
 	dbw 15, TELEPORT
@@ -709,6 +713,7 @@ GardevoirEvosAttacks:
 	dbw 49, MOONBLAST
 	dbw 56, DREAM_EATER
 	dbw 63, FUTURE_SIGHT
+	dbw EVOLUTION_MOVE, DAZZLING_GLEAM
 	db 0 ; no more level-up moves
 
 SurskitEvosAttacks:
@@ -769,7 +774,6 @@ BreloomEvosAttacks:
 	dbw 1, POISONPOWDER
 	dbw 1, STUN_SPORE
 	dbw 1, TOXIC
-	dbw 1, MACH_PUNCH
 	dbw 12, MEGA_DRAIN
 	dbw 15, HEADBUTT
 	dbw 19, FEINT
@@ -780,6 +784,7 @@ BreloomEvosAttacks:
 	dbw 44, SEED_BOMB
 	dbw 50, DYNAMICPUNCH
 	dbw 55, FOCUS_PUNCH
+	dbw EVOLUTION_MOVE, MACH_PUNCH
 	db 0 ; no more level-up moves
 
 SlakothEvosAttacks:
@@ -817,7 +822,6 @@ VigorothEvosAttacks:
 SlakingEvosAttacks:
 	db 0 ; no more evolutions
 	dbw 1, SCRATCH
-	dbw 1, SWAGGER
 	dbw 1, ENCORE
 	dbw 1, YAWN
 	dbw 1, SLACK_OFF
@@ -830,6 +834,7 @@ SlakingEvosAttacks:
 	dbw 45, FLING
 	dbw 52, MEGA_KICK
 	dbw 63, HAMMER_ARM
+	dbw EVOLUTION_MOVE, SWAGGER
 	db 0 ; no more level-up moves
 
 NincadaEvosAttacks:
@@ -869,6 +874,9 @@ NinjaskEvosAttacks:
 	dbw 50, SLASH
 	dbw 57, SWORDS_DANCE
 	dbw 64, X_SCISSOR
+	dbw EVOLUTION_MOVE, SCREECH
+	dbw EVOLUTION_MOVE, DOUBLE_TEAM
+	dbw EVOLUTION_MOVE, FURY_CUTTER
 	db 0 ; no more level-up moves
 
 ShedinjaEvosAttacks:
@@ -925,6 +933,7 @@ LoudredEvosAttacks:
 	dbw 43, UPROAR
 	dbw 50, SCREECH
 	dbw 57, HYPER_VOICE
+	dbw EVOLUTION_MOVE, BITE
 	db 0 ; no more level-up moves
 
 ExploudEvosAttacks:
@@ -948,6 +957,7 @@ ExploudEvosAttacks:
 	dbw 63, HYPER_VOICE
 	dbw 72, BOOMBURST
 	dbw 81, HYPER_BEAM
+	dbw EVOLUTION_MOVE, CRUNCH
 	db 0 ; no more level-up moves
 
 MakuhitaEvosAttacks:
@@ -1360,6 +1370,7 @@ RoseliaEvosAttacks:
 	dbw 50, AROMATHERAPY
 	dbw 55, INGRAIN
 	dbw 60, PETAL_DANCE
+	dbw EVOLUTION_MOVE, POISON_STING
 	db 0 ; no more level-up moves
 
 GulpinEvosAttacks:
@@ -1386,7 +1397,6 @@ GulpinEvosAttacks:
 SwalotEvosAttacks:
 	db 0 ; no more evolutions
 	dbw 1, POUND
-	dbw 1, BODY_SLAM
 	dbw 1, SLUDGE
 	dbw 1, POISON_GAS
 	dbw 1, YAWN
@@ -1401,6 +1411,7 @@ SwalotEvosAttacks:
 	dbw 37, SLUDGE_BOMB
 	dbw 42, GASTRO_ACID
 	dbw 49, BELCH
+	dbw EVOLUTION_MOVE, BODY_SLAM
 	db 0 ; no more level-up moves
 
 CarvanhaEvosAttacks:
@@ -1438,6 +1449,7 @@ SharpedoEvosAttacks:
 	dbw 40, AGILITY
 	dbw 46, LIQUIDATION
 	dbw 52, TAKE_DOWN
+	dbw EVOLUTION_MOVE, SLASH
 	db 0 ; no more level-up moves
 
 WailmerEvosAttacks:
@@ -1509,7 +1521,6 @@ CameruptEvosAttacks:
 	dbw 1, EMBER
 	dbw 1, FISSURE
 	dbw 1, FOCUS_ENERGY
-	dbw 1, ROCK_SLIDE
 	dbw 1, ERUPTION
 	dbw 12, BULLDOZE
 	dbw 15, INCINERATE
@@ -1520,6 +1531,7 @@ CameruptEvosAttacks:
 	dbw 31, TAKE_DOWN
 	dbw 39, YAWN
 	dbw 46, EARTHQUAKE
+	dbw EVOLUTION_MOVE, ROCK_SLIDE
 	db 0 ; no more level-up moves
 
 TorkoalEvosAttacks:
@@ -1567,7 +1579,6 @@ GrumpigEvosAttacks:
 	dbw 1, PSYBEAM
 	dbw 1, CONFUSION
 	dbw 1, SPLASH
-	dbw 1, TEETER_DANCE
 	dbw 1, BELCH
 	dbw 18, PSYCH_UP
 	dbw 22, CONFUSE_RAY
@@ -1579,6 +1590,7 @@ GrumpigEvosAttacks:
 	dbw 46, PAYBACK
 	dbw 52, PSYCHIC_M
 	dbw 60, BOUNCE
+	dbw EVOLUTION_MOVE, TEETER_DANCE
 	db 0 ; no more level-up moves
 
 SpindaEvosAttacks:
@@ -1622,7 +1634,6 @@ VibravaEvosAttacks:
 	dbw 1, SAND_ATTACK
 	dbw 1, BITE
 	dbw 1, DIG
-	dbw 1, DRAGONBREATH
 	dbw 12, MUD_SLAP
 	dbw 16, SAND_TOMB
 	dbw 20, DRAGON_TAIL
@@ -1634,6 +1645,7 @@ VibravaEvosAttacks:
 	dbw 50, UPROAR
 	dbw 56, DRAGON_RUSH
 	dbw 62, BOOMBURST
+	dbw EVOLUTION_MOVE, DRAGONBREATH
 	db 0 ; no more level-up moves
 
 FlygonEvosAttacks:
@@ -1641,7 +1653,6 @@ FlygonEvosAttacks:
 	dbw 1, SAND_ATTACK
 	dbw 1, SUPERSONIC
 	dbw 1, DRAGONBREATH
-	dbw 1, DRAGON_CLAW
 	dbw 1, BULLDOZE
 	dbw 12, MUD_SLAP
 	dbw 16, SAND_TOMB
@@ -1654,6 +1665,7 @@ FlygonEvosAttacks:
 	dbw 52, UPROAR
 	dbw 60, DRAGON_RUSH
 	dbw 68, BOOMBURST
+	dbw EVOLUTION_MOVE, DRAGON_CLAW
 	db 0 ; no more level-up moves
 
 CacneaEvosAttacks:
@@ -1685,7 +1697,6 @@ CacturneEvosAttacks:
 	dbw 1, ABSORB
 	dbw 1, GROWTH
 	dbw 1, DESTINY_BOND
-	dbw 1, SPIKY_SHIELD
 	dbw 10, LEECH_SEED
 	dbw 13, SAND_ATTACK
 	dbw 16, BULLET_SEED
@@ -1698,6 +1709,7 @@ CacturneEvosAttacks:
 	dbw 44, ENERGY_BALL
 	dbw 49, COTTON_SPORE
 	dbw 54, SANDSTORM
+	dbw EVOLUTION_MOVE, SPIKY_SHIELD
 	db 0 ; no more level-up moves
 
 SwabluEvosAttacks:
@@ -1724,7 +1736,6 @@ AltariaEvosAttacks:
 	dbw 1, MIST
 	dbw 1, PECK
 	dbw 1, PLUCK
-	dbw 1, DRAGON_PULSE
 	dbw 1, DISARMING_VOICE
 	dbw 12, FURY_ATTACK
 	dbw 16, ROUND_M
@@ -1736,6 +1747,7 @@ AltariaEvosAttacks:
 	dbw 44, MOONBLAST
 	dbw 50, PERISH_SONG
 	dbw 56, SKY_ATTACK
+	dbw EVOLUTION_MOVE, DRAGON_PULSE
 	db 0 ; no more level-up moves
 
 ZangooseEvosAttacks:
@@ -1837,7 +1849,6 @@ BarboachEvosAttacks:
 
 WhiscashEvosAttacks:
 	db 0 ; no more evolutions
-	dbw 1, THRASH
 	dbw 1, WATER_GUN
 	dbw 1, REST
 	dbw 1, SNORE
@@ -1852,6 +1863,7 @@ WhiscashEvosAttacks:
 	dbw 40, EARTHQUAKE
 	dbw 48, FUTURE_SIGHT
 	dbw 56, FISSURE
+	dbw EVOLUTION_MOVE, THRASH
 	db 0 ; no more level-up moves
 
 CorphishEvosAttacks:
@@ -1879,7 +1891,6 @@ CrawdauntEvosAttacks:
 	dbw 1, LEER
 	dbw 1, WATER_GUN
 	dbw 1, HARDEN
-	dbw 1, SWIFT
 	dbw 1, TAUNT
 	dbw 12, BUBBLEBEAM
 	dbw 16, KNOCK_OFF
@@ -1892,6 +1903,7 @@ CrawdauntEvosAttacks:
 	dbw 52, CRABHAMMER
 	dbw 58, ENDEAVOR
 	dbw 64, GUILLOTINE
+	dbw EVOLUTION_MOVE, SWIFT
 	db 0 ; no more level-up moves
 
 BaltoyEvosAttacks:
@@ -1937,6 +1949,7 @@ ClaydolEvosAttacks:
 	dbw 38, POWER_SPLIT
 	dbw 43, SANDSTORM
 	dbw 48, EXPLOSION
+	dbw EVOLUTION_MOVE, HYPER_BEAM
 	db 0 ; no more level-up moves
 
 LileepEvosAttacks:
@@ -2029,7 +2042,6 @@ MiloticEvosAttacks:
 	dbw 1, WATER_GUN
 	dbw 1, SPLASH
 	dbw 1, FLAIL
-	dbw 1, WATER_PULSE
 	dbw 4, DISARMING_VOICE
 	dbw 8, TWISTER
 	dbw 12, AQUA_RING
@@ -2043,6 +2055,7 @@ MiloticEvosAttacks:
 	dbw 44, RAIN_DANCE
 	dbw 48, COIL
 	dbw 52, HYDRO_PUMP
+	dbw EVOLUTION_MOVE, WATER_PULSE
 	db 0 ; no more level-up moves
 
 CastformEvosAttacks:
@@ -2108,7 +2121,6 @@ BanetteEvosAttacks:
 	dbw 1, NIGHT_SHADE
 	dbw 1, SCREECH
 	dbw 1, SPITE
-	dbw 1, KNOCK_OFF
 	dbw 16, WILL_O_WISP
 	dbw 19, SHADOW_SNEAK
 	dbw 22, HEX
@@ -2118,6 +2130,7 @@ BanetteEvosAttacks:
 	dbw 40, SUCKER_PUNCH
 	dbw 46, TRICK
 	dbw 53, PHANTOM_FORCE
+	dbw EVOLUTION_MOVE, KNOCK_OFF
 	db 0 ; no more level-up moves
 
 DuskullEvosAttacks:
@@ -2147,7 +2160,6 @@ DusclopsEvosAttacks:
 	dbw 1, LEER
 	dbw 1, DISABLE
 	dbw 1, ASTONISH
-	dbw 1, SHADOW_PUNCH
 	dbw 1, GRAVITY
 	dbw 1, SHADOW_SNEAK
 	dbw 12, CONFUSE_RAY
@@ -2159,6 +2171,7 @@ DusclopsEvosAttacks:
 	dbw 36, CURSE
 	dbw 42, SHADOW_BALL
 	dbw 48, FUTURE_SIGHT
+	dbw EVOLUTION_MOVE, SHADOW_PUNCH
 	db 0 ; no more level-up moves
 
 TropiusEvosAttacks:
@@ -2256,7 +2269,6 @@ GlalieEvosAttacks:
 	dbw 1, POWDER_SNOW
 	dbw 1, ASTONISH
 	dbw 1, SHEER_COLD
-	dbw 1, FREEZE_DRY
 	dbw 15, ICE_SHARD
 	dbw 20, PROTECT
 	dbw 25, ICY_WIND
@@ -2267,6 +2279,7 @@ GlalieEvosAttacks:
 	dbw 54, WEATHER_BALL
 	dbw 61, CRUNCH
 	dbw 68, BLIZZARD
+	dbw EVOLUTION_MOVE, FREEZE_DRY
 	db 0 ; no more level-up moves
 
 SphealEvosAttacks:
@@ -2308,6 +2321,7 @@ SealeoEvosAttacks:
 	dbw 52, BLIZZARD
 	dbw 58, HAIL
 	dbw 64, SHEER_COLD
+	dbw EVOLUTION_MOVE, SWAGGER
 	db 0 ; no more level-up moves
 
 WalreinEvosAttacks:
@@ -2447,7 +2461,6 @@ ShelgonEvosAttacks:
 	dbw 1, LEER
 	dbw 1, BITE
 	dbw 1, EMBER
-	dbw 1, PROTECT
 	dbw 1, DRAGONBREATH
 	dbw 15, HEADBUTT
 	dbw 20, SCARY_FACE
@@ -2458,11 +2471,11 @@ ShelgonEvosAttacks:
 	dbw 53, FLAMETHROWER
 	dbw 60, OUTRAGE
 	dbw 67, DOUBLE_EDGE
+	dbw EVOLUTION_MOVE, PROTECT
 	db 0 ; no more level-up moves
 
 SalamenceEvosAttacks:
 	db 0 ; no more evolutions
-	dbw 1, FLY
 	dbw 1, LEER
 	dbw 1, BITE
 	dbw 1, EMBER
@@ -2479,6 +2492,7 @@ SalamenceEvosAttacks:
 	dbw 46, FOCUS_ENERGY
 	dbw 55, FLAMETHROWER
 	dbw 73, DOUBLE_EDGE
+	dbw EVOLUTION_MOVE, FLY
 	db 0 ; no more level-up moves
 
 BeldumEvosAttacks:
@@ -2491,8 +2505,6 @@ MetangEvosAttacks:
 	dbbw EVOLVE_LEVEL, 45, METAGROSS
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
-	dbw 1, CONFUSION
-	dbw 1, METAL_CLAW
 	dbw 1, BULLET_PUNCH
 	dbw 1, HONE_CLAWS
 	dbw 6, ZEN_HEADBUTT
@@ -2505,6 +2517,8 @@ MetangEvosAttacks:
 	dbw 58, IRON_DEFENSE
 	dbw 66, AGILITY
 	dbw 74, HYPER_BEAM
+	dbw EVOLUTION_MOVE, CONFUSION
+	dbw EVOLUTION_MOVE, METAL_CLAW
 	db 0 ; no more level-up moves
 
 MetagrossEvosAttacks:
@@ -2512,7 +2526,6 @@ MetagrossEvosAttacks:
 	dbw 1, TACKLE
 	dbw 1, CONFUSION
 	dbw 1, METAL_CLAW
-	dbw 1, HAMMER_ARM
 	dbw 1, BULLET_PUNCH
 	dbw 6, ZEN_HEADBUTT
 	dbw 12, MAGNET_RISE
@@ -2524,6 +2537,7 @@ MetagrossEvosAttacks:
 	dbw 62, IRON_DEFENSE
 	dbw 72, AGILITY
 	dbw 82, HYPER_BEAM
+	dbw EVOLUTION_MOVE, HAMMER_ARM
 	db 0 ; no more level-up moves
 
 RegirockEvosAttacks:

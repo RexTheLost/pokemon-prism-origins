@@ -81,7 +81,7 @@ EggMovePointers1:
 	dw NoEggMoves1
 	dw SlowpokeEggMoves
 	dw NoEggMoves1
-	dw NoEggMoves1
+	dw MagnemiteEggMoves
 	dw NoEggMoves1
 	dw FarfetchDEggMoves
 	dw DoduoEggMoves
@@ -100,7 +100,7 @@ EggMovePointers1:
 	dw NoEggMoves1
 	dw KrabbyEggMoves
 	dw NoEggMoves1
-	dw NoEggMoves1
+	dw VoltorbEggMoves
 	dw NoEggMoves1
 	dw ExeggcuteEggMoves
 	dw NoEggMoves1
@@ -128,7 +128,7 @@ EggMovePointers1:
 	dw NoEggMoves1
 	dw NoEggMoves1
 	dw PinsirEggMoves
-	dw NoEggMoves1
+	dw TaurosEggMoves
 	dw NoEggMoves1
 	dw NoEggMoves1
 	dw LaprasEggMoves
@@ -155,432 +155,574 @@ EggMovePointers1:
 .IndirectEnd::
 
 BulbasaurEggMoves:
-	dw LIGHT_SCREEN
-	dw SKULL_BASH
-	dw SAFEGUARD
-	dw RAZOR_WIND
 	dw PETAL_DANCE
+	dw TOXIC
+	dw CURSE
+	dw INGRAIN
 	dw -1 ; end
 
 CharmanderEggMoves:
-	dw BELLY_DRUM
-	dw ANCIENTPOWER
-	dw ROCK_SLIDE
 	dw BITE
-	dw OUTRAGE
-	dw BEAT_UP
+	dw COUNTER
+	dw BELLY_DRUM
+	dw IRON_TAIL
+	dw METAL_CLAW
+	dw ANCIENTPOWER
+	dw DRAGON_RUSH
+	dw DRAGON_TAIL
 	dw -1 ; end
 
 SquirtleEggMoves:
-	dw MIRROR_COAT
-	dw HAZE
 	dw MIST
-	dw CONFUSION
-	dw FORESIGHT
 	dw FLAIL
+	dw MIRROR_COAT
+	dw FAKE_OUT
+	dw YAWN
+	dw WATER_SPOUT
+	dw AQUA_RING
+	dw AQUA_JET
+	dw LIFE_DEW
 	dw -1 ; end
 
 PidgeyEggMoves:
-	dw PURSUIT
-	dw FAINT_ATTACK
-	dw FORESIGHT
+	dw UPROAR
+	dw AIR_CUTTER
+	dw AIR_SLASH
+	dw BRAVE_BIRD
 	dw -1 ; end
 
 RattataEggMoves:
-	dw SCREECH
-	dw FLAME_WHEEL
-	dw FURY_SWIPES
 	dw BITE
 	dw COUNTER
+	dw SCREECH
+	dw FURY_SWIPES
+	dw FLAME_WHEEL
 	dw REVERSAL
+	dw UPROAR
+	dw REVENGE
+	dw LAST_RESORT
+	dw FINAL_GAMBIT
 	dw -1 ; end
 
 SpearowEggMoves:
-	dw FAINT_ATTACK
-	dw FALSE_SWIPE
-	dw SCARY_FACE
+	dw WHIRLWIND
 	dw QUICK_ATTACK
+	dw SKY_ATTACK
 	dw TRI_ATTACK
+	dw SCARY_FACE
+	dw UPROAR
+	dw FEATHER_DANCE
+	dw ASTONISH
 	dw -1 ; end
 
 EkansEggMoves:
-	dw PURSUIT
-	dw SLAM
 	dw SPITE
-	dw BEAT_UP
-	dw CRUNCH
+	dw SCARY_FACE
+	dw POISON_FANG
+	dw POISON_TAIL
+	dw SUCKER_PUNCH
+	dw SWITCHEROO
 	dw -1 ; end
 
 SandshrewEggMoves:
-	dw FLAIL
-	dw SAFEGUARD
 	dw COUNTER
-	dw RAPID_SPIN
+	dw FLAIL
+	dw MUD_SLAP
 	dw METAL_CLAW
+	dw NIGHT_SLASH
+	dw HONE_CLAWS
 	dw -1 ; end
 
 NidoranFEggMoves:
+	dw TAKE_DOWN
 	dw SUPERSONIC
 	dw DISABLE
-	dw TAKE_DOWN
-	dw FOCUS_ENERGY
-	dw CHARM
 	dw COUNTER
-	dw BEAT_UP
+	dw SKULL_BASH
+	dw POISON_FANG
+	dw POISON_TAIL
 	dw -1 ; end
 
 NidoranMEggMoves:
+	dw HORN_DRILL
+	dw TAKE_DOWN
+	dw THRASH
 	dw SUPERSONIC
 	dw DISABLE
-	dw TAKE_DOWN
-	dw CONFUSION
-	dw AMNESIA
 	dw COUNTER
-	dw BEAT_UP
+	dw CONFUSION
+	dw POISON_TAIL
+	dw SUCKER_PUNCH
+	dw HEAD_SMASH
 	dw -1 ; end
 
 VulpixEggMoves:
-	dw FAINT_ATTACK
+	dw ROAR
 	dw HYPNOSIS
 	dw FLAIL
-	dw SPITE
-	dw DISABLE
+	dw MEMENTO
+	dw HOWL
+	dw HEALING_WISH
+	dw FLAME_CHARGE
+	dw BABY_DOLL_EYES
 	dw -1 ; end
 
 ZubatEggMoves:
-	dw QUICK_ATTACK
-	dw PURSUIT
-	dw FAINT_ATTACK
 	dw GUST
+	dw WING_ATTACK
 	dw WHIRLWIND
+	dw HYPNOSIS
+	dw QUICK_ATTACK
+	dw CURSE
+	dw DEFOG
 	dw -1 ; end
 
 OddishEggMoves:
-	dw SWORDS_DANCE
+	dw LEECH_SEED
 	dw RAZOR_LEAF
 	dw FLAIL
 	dw SYNTHESIS
+	dw INGRAIN
+	dw TEETER_DANCE
+	dw TICKLE
+	dw AFTER_YOU
+	dw STRENGTH_SAP
 	dw -1 ; end
 
 ParasEggMoves:
-	dw FALSE_SWIPE
-	dw SCREECH
-	dw COUNTER
 	dw PSYBEAM
+	dw COUNTER
+	dw LEECH_SEED
+	dw AGILITY
+	dw SCREECH
 	dw FLAIL
-	dw LIGHT_SCREEN
-	dw PURSUIT
+	dw SWEET_SCENT
+	dw METAL_CLAW
+	dw CROSS_POISON
+	dw BUG_BITE
+	dw WIDE_GUARD
+	dw FELL_STINGER
+	dw GRASSY_TERRAIN
 	dw -1 ; end
 
 VenonatEggMoves:
-	dw BATON_PASS
+	dw AGILITY
 	dw SCREECH
-	dw GIGA_DRAIN
+	dw BATON_PASS
+	dw MORNING_SUN
+	dw TOXIC_SPIKES
+	dw BUG_BITE
+	dw VENOSHOCK
+	dw RAGE_POWDER
 	dw -1 ; end
 
 DiglettEggMoves:
-	dw FAINT_ATTACK
-	dw SCREECH
+	dw HEADBUTT
 	dw ANCIENTPOWER
-	dw PURSUIT
-	dw BEAT_UP
+	dw MEMENTO
+	dw HONE_CLAWS
+	dw FINAL_GAMBIT
 	dw -1 ; end
 
 MeowthEggMoves:
-	dw SPITE
-	dw CHARM
+	dw TAIL_WHIP
 	dw HYPNOSIS
-	dw AMNESIA
+	dw FLAIL
+	dw SPITE
+	dw COVET
+	dw LAST_RESORT
 	dw -1 ; end
 
 PsyduckEggMoves:
-	dw ICE_BEAM
-	dw HYPNOSIS
 	dw PSYBEAM
-	dw FORESIGHT
-	dw LIGHT_SCREEN
-	dw FUTURE_SIGHT
-	dw PSYCHIC_M
+	dw HYPNOSIS
+	dw CONFUSE_RAY
 	dw CROSS_CHOP
+	dw YAWN
+	dw SIMPLE_BEAM
+	dw CLEAR_SMOG
 	dw -1 ; end
 
 MankeyEggMoves:
-	dw ROCK_SLIDE
-	dw FORESIGHT
-	dw MEDITATE
 	dw COUNTER
-	dw REVERSAL
+	dw CURSE
+	dw SPITE
+	dw ENCORE
 	dw BEAT_UP
+	dw NIGHT_SLASH
 	dw -1 ; end
 
 GrowlitheEggMoves:
-	dw BODY_SLAM
-	dw SAFEGUARD
-	dw CRUNCH
+	dw DOUBLE_KICK
 	dw THRASH
-	dw FIRE_SPIN
+	dw DOUBLE_EDGE
+	dw MORNING_SUN
+	dw COVET
+	dw RAGING_FURY
 	dw -1 ; end
 
 PoliwagEggMoves:
 	dw MIST
 	dw SPLASH
-	dw BUBBLEBEAM
-	dw HAZE
-	dw MIND_READER
+	dw ENDEAVOR
+	dw MUDDY_WATER
+	dw WATER_PULSE
 	dw -1 ; end
 
 AbraEggMoves:
-	dw LIGHT_SCREEN
-	dw ENCORE
-	dw BARRIER
+	dw CONFUSION
+	dw MAGIC_COAT
+	dw GUARD_SPLIT
 	dw -1 ; end
 
 MachopEggMoves:
-	dw LIGHT_SCREEN
-	dw MEDITATE
-	dw ROLLING_KICK
-	dw ENCORE
+	dw SUBMISSION
+	dw COUNTER
+	dw TICKLE
+	dw BULLET_PUNCH
+	dw QUICK_GUARD
 	dw -1 ; end
 
 BellsproutEggMoves:
-	dw SWORDS_DANCE
-	dw ENCORE
-	dw REFLECT
 	dw SYNTHESIS
-	dw LEECH_LIFE
+	dw INGRAIN
+	dw TICKLE
+	dw WORRY_SEED
+	dw SUCKER_PUNCH
+	dw CLEAR_SMOG
+	dw STRENGTH_SAP
 	dw -1 ; end
 
 TentacoolEggMoves:
 	dw AURORA_BEAM
-	dw MIRROR_COAT
-	dw RAPID_SPIN
+	dw CONFUSE_RAY
 	dw HAZE
-	dw SAFEGUARD
+	dw RAPID_SPIN
+	dw MIRROR_COAT
+	dw KNOCK_OFF
+	dw TICKLE
+	dw ACUPRESSURE
+	dw AQUA_RING
 	dw -1 ; end
 
 GeodudeEggMoves:
 	dw MEGA_PUNCH
-	dw ROCK_SLIDE
+	dw CURSE
+	dw FLAIL
+	dw DYNAMICPUNCH
+	dw BLOCK
+	dw HAMMER_ARM
+	dw WIDE_GUARD
 	dw -1 ; end
 
 PonytaEggMoves:
-	dw FLAME_WHEEL
-	dw THRASH
 	dw DOUBLE_KICK
+	dw HORN_DRILL
+	dw THRASH
+	dw DOUBLE_EDGE
 	dw HYPNOSIS
-	dw CHARM
-	dw QUICK_ATTACK
+	dw MORNING_SUN
 	dw -1 ; end
 
 SlowpokeEggMoves:
-	dw SAFEGUARD
-	dw BELLY_DRUM
-	dw FUTURE_SIGHT
 	dw STOMP
+	dw BELLY_DRUM
+	dw BLOCK
+	dw BELCH
+	dw -1 ; end
+
+MagnemiteEggMoves:
+	dw EXPLOSION
+	dw ELECTROWEB
 	dw -1 ; end
 
 FarfetchDEggMoves:
-	dw FORESIGHT
-	dw MIRROR_MOVE
 	dw GUST
 	dw QUICK_ATTACK
+	dw SKY_ATTACK
+	dw CURSE
 	dw FLAIL
+	dw FEATHER_DANCE
+	dw COVET
+	dw ROOST
+	dw FEINT
+	dw NIGHT_SLASH
+	dw SIMPLE_BEAM
+	dw FINAL_GAMBIT
+	dw FIRST_IMPRESSION
 	dw -1 ; end
 
 DoduoEggMoves:
-	dw QUICK_ATTACK
-	dw SUPERSONIC
-	dw HAZE
-	dw FAINT_ATTACK
+	dw WHIRLWIND
+	dw SKY_ATTACK
 	dw FLAIL
+	dw ASSURANCE
 	dw -1 ; end
 
 SeelEggMoves:
+	dw HORN_DRILL
+	dw DISABLE
 	dw LICK
 	dw PERISH_SONG
-	dw DISABLE
-	dw PECK
-	dw SLAM
-	dw ENCORE
+	dw FAKE_OUT
+	dw STOCKPILE
+	dw SPIT_UP
+	dw SWALLOW
+	dw ENTRAINMENT
+	dw BELCH
 	dw -1 ; end
 
 GrimerEggMoves:
 	dw HAZE
+	dw CURSE
 	dw MEAN_LOOK
-	dw LICK
+	dw STOCKPILE
+	dw SPIT_UP
+	dw SWALLOW
+	dw SHADOW_PUNCH
+	dw SHADOW_SNEAK
+	dw ACID_SPRAY
 	dw -1 ; end
 
 ShellderEggMoves:
 	dw BUBBLEBEAM
-	dw TAKE_DOWN
-	dw BARRIER
-	dw RAPID_SPIN
-	dw SCREECH
+	dw WATER_PULSE
+	dw AQUA_RING
+	dw LIFE_DEW
 	dw -1 ; end
 
 GastlyEggMoves:
-	dw PSYWAVE
-	dw PERISH_SONG
+	dw DISABLE
+	dw TOXIC
 	dw HAZE
+	dw SMOG
+	dw PERISH_SONG
+	dw ASTONISH
+	dw CLEAR_SMOG
+	dw REFLECT_TYPE
 	dw -1 ; end
 
 OnixEggMoves:
-	dw ROCK_SLIDE
+	dw DEFENSE_CURL
 	dw FLAIL
+	dw ROLLOUT
+	dw BLOCK
+	dw HEAD_SMASH
+	dw WIDE_GUARD
+	dw DRAGON_TAIL
 	dw -1 ; end
 
 DrowzeeEggMoves:
-	dw LIGHT_SCREEN
-	dw BARRIER
+	dw FIRE_PUNCH
+	dw ICE_PUNCH
+	dw THUNDERPUNCH
+	dw FLATTER
+	dw ROLE_PLAY
+	dw GUARD_SWAP
+	dw PSYCHO_CUT
+	dw POWER_SPLIT
 	dw -1 ; end
 
 KrabbyEggMoves:
-	dw DIG
-	dw HAZE
-	dw AMNESIA
-	dw FLAIL
-	dw SLAM
+	dw SLASH
+	dw ANCIENTPOWER
+	dw KNOCK_OFF
+	dw HAMMER_ARM
+	dw NIGHT_SLASH
+	dw -1 ; end
+
+VoltorbEggMoves:
+	dw RECYCLE
+	dw METAL_SOUND
 	dw -1 ; end
 
 ExeggcuteEggMoves:
-	dw SYNTHESIS
+	dw POISONPOWDER
+	dw STUN_SPORE
+	dw SLEEP_POWDER
+	dw CURSE
 	dw MOONLIGHT
-	dw REFLECT
-	dw MEGA_DRAIN
 	dw ANCIENTPOWER
+	dw INGRAIN
+	dw BLOCK
 	dw -1 ; end
 
 CuboneEggMoves:
-	dw ROCK_SLIDE
-	dw ANCIENTPOWER
-	dw BELLY_DRUM
-	dw SCREECH
+	dw DOUBLE_KICK
+	dw LEER
 	dw SKULL_BASH
+	dw CURSE
+	dw BELLY_DRUM
 	dw PERISH_SONG
-	dw SWORDS_DANCE
+	dw DETECT
+	dw ANCIENTPOWER
 	dw -1 ; end
 
 LickitungEggMoves:
-	dw BELLY_DRUM
-	dw MAGNITUDE
-	dw BODY_SLAM
+	dw THRASH
+	dw CURSE
+	dw HAMMER_ARM
+	dw BELCH
 	dw -1 ; end
 
 KoffingEggMoves:
-	dw SCREECH
-	dw PSYWAVE
-	dw PSYBEAM
-	dw DESTINY_BOND
+	dw CURSE
+	dw SPITE
 	dw PAIN_SPLIT
+	dw STOCKPILE
+	dw SPIT_UP
+	dw SWALLOW
 	dw -1 ; end
 
 RhyhornEggMoves:
-	dw CRUNCH
-	dw REVERSAL
-	dw ROCK_SLIDE
-	dw THRASH
-	dw PURSUIT
 	dw COUNTER
-	dw MAGNITUDE
+	dw CURSE
+	dw METAL_BURST
+	dw ROCK_POLISH
+	dw DRAGON_RUSH
+	dw GUARD_SPLIT
 	dw -1 ; end
 
 ChanseyEggMoves:
-	dw PRESENT
-	dw METRONOME
+	dw SEISMIC_TOSS
 	dw HEAL_BELL
+	dw PRESENT
+	dw GRAVITY
 	dw -1 ; end
 
 TangelaEggMoves:
-	dw FLAIL
+	dw LEECH_SEED
 	dw CONFUSION
-	dw MEGA_DRAIN
-	dw REFLECT
-	dw AMNESIA
+	dw FLAIL
+	dw NATURE_POWER
+	dw ENDEAVOR
+	dw RAGE_POWDER
 	dw -1 ; end
 
 KangaskhanEggMoves:
-	dw STOMP
-	dw FORESIGHT
-	dw FOCUS_ENERGY
-	dw SAFEGUARD
+	dw DOUBLE_EDGE
 	dw DISABLE
+	dw COUNTER
+	dw ENDEAVOR
+	dw HAMMER_ARM
+	dw CIRCLE_THROW
 	dw -1 ; end
 
 HorseaEggMoves:
-	dw FLAIL
-	dw AURORA_BEAM
-	dw OCTAZOOKA
 	dw DISABLE
+	dw AURORA_BEAM
 	dw SPLASH
-	dw DRAGON_RAGE
+	dw FLAIL
+	dw CLEAR_SMOG
 	dw -1 ; end
 
 GoldeenEggMoves:
 	dw PSYBEAM
 	dw HAZE
-	dw HYDRO_PUMP
+	dw MUD_SLAP
+	dw ACUPRESSURE
+	dw AQUA_TAIL
 	dw -1 ; end
 
 MrMimeEggMoves:
-	dw FUTURE_SIGHT
 	dw HYPNOSIS
-	dw MIMIC
+	dw CONFUSE_RAY
+	dw FAKE_OUT
+	dw TICKLE
+	dw POWER_SPLIT
 	dw -1 ; end
 
 ScytherEggMoves:
 	dw COUNTER
-	dw SAFEGUARD
-	dw BATON_PASS
-	dw RAZOR_WIND
-	dw REVERSAL
-	dw LIGHT_SCREEN
+	dw FEINT
+	dw NIGHT_SLASH
+	dw DEFOG
+	dw QUICK_GUARD
 	dw -1 ; end
 
 PinsirEggMoves:
 	dw FURY_ATTACK
+	dw THRASH
+	dw QUICK_ATTACK
 	dw FLAIL
+	dw FEINT
+	dw -1 ; end
+
+TaurosEggMoves:
+	dw CURSE
+	dw ENDEAVOR
 	dw -1 ; end
 
 LaprasEggMoves:
-	dw AURORA_BEAM
-	dw FORESIGHT
+	dw HORN_DRILL
+	dw FISSURE
+	dw CURSE
+	dw ANCIENTPOWER
+	dw TICKLE
+	dw FREEZE_DRY
+	dw SPARKLING_ARIA
 	dw -1 ; end
 
 EeveeEggMoves:
+	dw DOUBLE_KICK
+	dw CURSE
 	dw FLAIL
-	dw CHARM
+	dw MUD_SLAP
+	dw DETECT
+	dw WISH
+	dw YAWN
+	dw TICKLE
 	dw -1 ; end
 
 OmanyteEggMoves:
+	dw SLAM
+	dw BITE
+	dw SUPERSONIC
 	dw BUBBLEBEAM
 	dw AURORA_BEAM
-	dw SLAM
-	dw SUPERSONIC
 	dw HAZE
+	dw KNOCK_OFF
+	dw TICKLE
+	dw WATER_PULSE
+	dw REFLECT_TYPE
 	dw -1 ; end
 
 KabutoEggMoves:
+	dw TAKE_DOWN
 	dw BUBBLEBEAM
 	dw AURORA_BEAM
-	dw RAPID_SPIN
-	dw DIG
+	dw MEGA_DRAIN
+	dw CONFUSE_RAY
 	dw FLAIL
+	dw RAPID_SPIN
+	dw KNOCK_OFF
 	dw -1 ; end
 
 AerodactylEggMoves:
 	dw WHIRLWIND
-	dw PURSUIT
-	dw FORESIGHT
+	dw CURSE
+	dw DRAGONBREATH
+	dw ROOST
+	dw TAILWIND
+	dw WIDE_GUARD
 	dw -1 ; end
 
 SnorlaxEggMoves:
-	dw LICK
+	dw DOUBLE_EDGE
+	dw COUNTER
+	dw FISSURE
+	dw CURSE
+	dw BELCH
 	dw -1 ; end
 
 DratiniEggMoves:
-	dw LIGHT_SCREEN
-	dw MIST
-	dw HAZE
 	dw SUPERSONIC
+	dw MIST
+	dw DRAGONBREATH
+	dw EXTREMESPEED
+	dw WATER_PULSE
+	dw AQUA_JET
+	dw -1 ; end
+
 NoEggMoves1:
 	dw -1 ; end

@@ -49,7 +49,6 @@ ROMX $08
 	"Clock Reset"
 	"Tileset Data 3"
 	"Egg Move Pointers"
-	"Egg Moves 1"
 ROMX $09
 	"bank9"
 ROMX $0a
@@ -71,8 +70,6 @@ ROMX $11
 	"bank11"
 ROMX $12
 	"Crystal Features 1"
-	"Egg Moves 2"
-	"Evolutions and Attacks 2"
 ROMX $13
 	"bank13"
 	"Shrink Pics"
@@ -141,7 +138,6 @@ ROMX $31
 	"Sprites 2"
 ROMX $32
 	"bank32"
-	"The End"
 ROMX $33
 	"Move Animations"
 	"Extra Songs 2"

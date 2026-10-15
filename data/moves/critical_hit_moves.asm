@@ -14,7 +14,10 @@ CriticalHitMoves:
 	dw NIGHT_SLASH
 	dw SHADOW_CLAW
 	dw PSYCHO_CUT
+	dw CROSS_POISON
 	dw STONE_EDGE
+	dw STORM_THROW
 	dw FROST_BREATH
+	dw DRILL_RUN
 ; hack: end of generated moves
 	dw -1

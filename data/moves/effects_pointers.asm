@@ -221,4 +221,8 @@ MoveEffectsPointers:
 	dw Psyshock
 	dw FoulPlay
 	dw FreezeDry
+	dw GyroBall
+	dw Acrobatics
+	dw StrengthSap
+	dw AuroraVeil
 	assert_table_length NUM_MOVE_EFFECTS
