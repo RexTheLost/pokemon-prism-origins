@@ -147,16 +147,119 @@ def run_stat_test(lab, name):
         p.close()
 
 
+PSN, BRN, PAR = 1 << 3, 1 << 4, 1 << 6
+
+
+def put16(p, name, value, offset=0):
+    mem = p.emu.memory(2)
+    mem[p.L[name] + offset], mem[p.L[name] + offset + 1] = value >> 8, value & 0xff
+
+
+def put8(p, name, value, offset=0):
+    p.emu.memory(2)[p.L[name] + offset] = value
+
+
+def weights():
+    out = {}
+    for ln in open(os.path.join(ROOT, 'data', 'pokemon', 'weights.asm'), encoding='utf-8'):
+        m = re.match(r'\tdw\s+(\d+) ; (\d+)', ln)
+        if m:
+            out[int(m.group(2))] = int(m.group(1))
+    return out
+
+
+def heavy_slam_power(p):
+    w = weights()
+    user = w[p.species_index(p.ram('wBattleMonSpecies'))]
+    foe = w[p.species_index(p.ram('wEnemyMonSpecies'))]
+    r = min(user // max(foe, 1), 5)
+    return [40, 40, 60, 80, 100, 120][r]
+
+
+# Variable power and other hit effects: name -> [(description, setup(p), check(p, lab) -> (ok, info))]
+def power_is(n):
+    def check(p, lab):
+        got = p.ram('wPlayerMoveStructPower')
+        want = n(p) if callable(n) else n
+        return got == want, 'power %d (want %d)' % (got, want)
+    return check
+
+
+def speeds(user, foe):
+    def setup(p):
+        put16(p, 'wBattleMonSpeed', user)
+        put16(p, 'wEnemyMonSpeed', foe)
+        put16(p, 'wPlayerStats', user, 4)     # (the copies stats are recalculated from)
+        put16(p, 'wEnemyStats', foe, 4)
+    return setup
+
+
+def nothing(p):
+    pass
+
+
+HIT_TESTS = {
+    'FACADE': [('no status', nothing, power_is(70)),
+               ('user poisoned', lambda p: put8(p, 'wBattleMonStatus', PSN), power_is(140))],
+    'HEX': [('foe healthy', nothing, power_is(65)),
+            ('foe paralyzed', lambda p: put8(p, 'wEnemyMonStatus', PAR), power_is(130))],
+    'VENOSHOCK': [('foe paralyzed', lambda p: put8(p, 'wEnemyMonStatus', PAR), power_is(65)),
+                  ('foe poisoned', lambda p: put8(p, 'wEnemyMonStatus', PSN), power_is(130))],
+    'BRINE': [('foe full HP', nothing, power_is(65)),
+              ('foe at 40%', lambda p: put16(p, 'wEnemyMonHP', 400), power_is(130))],
+    'PAYBACK': [('user faster', speeds(500, 5), power_is(50)),
+                ('foe faster', speeds(5, 500), power_is(100))],
+    'ERUPTION': [('full HP', nothing, power_is(150)),
+                 ('9 HP', lambda p: put16(p, 'wBattleMonHP', 9),
+                  power_is(lambda p: max(1, 150 * 9 // (p.ram('wBattleMonMaxHP') << 8 | p.ram('wBattleMonMaxHP', 1)))))],
+    'STORED_POWER': [('no boosts', nothing, power_is(20)),
+                     ('ATK+2, SPA+1', lambda p: (put8(p, 'wPlayerStatLevels', 9, 0), put8(p, 'wPlayerStatLevels', 8, 3)), power_is(80))],
+    'ELECTRO_BALL': [('5x faster', speeds(100, 20), power_is(150)),
+                     ('as fast', speeds(60, 60), power_is(60)),
+                     ('slower', speeds(20, 100), power_is(40))],
+    'HEAVY_SLAM': [('real weights', nothing, power_is(heavy_slam_power))],
+    'KNOCK_OFF': [('no item', nothing, power_is(65)),
+                  ('foe holds an item', lambda p: put8(p, 'wEnemyMonItem', 1),
+                   lambda p, lab: ((lambda ok, info: (ok and p.ram('wEnemyMonItem') == 0,
+                                                       info + ', item now %d' % p.ram('wEnemyMonItem')))(*power_is(97)(p, lab))))],
+    'BRICK_BREAK': [('foe has REFLECT and LIGHT SCREEN', lambda p: put8(p, 'wEnemyScreens', (1 << 4) | (1 << 3)),
+                     lambda p, lab: (p.ram('wEnemyScreens') & 0x18 == 0, 'screens %02x' % p.ram('wEnemyScreens')))],
+    'CLEAR_SMOG': [('foe ATK+2', lambda p: put8(p, 'wEnemyStatLevels', 9, 0),
+                    lambda p, lab: (lab.levels(p, 'foe')['atk'] == 0, 'foe levels %s' % lab.levels(p, 'foe')))],
+}
+
+
+def run_hit_test(lab, name):
+    results = []
+    for desc, setup, check in HIT_TESTS[name]:
+        p = lab.start()
+        try:
+            lab.teach(p, name)
+            setup(p)
+            ok, info = False, 'missed'
+            for _ in range(3):
+                dealt = rs.use_move(p, 2)
+                ok, info = check(p, lab)
+                if ok:
+                    break
+            p.shot('%s_%s' % (name.lower(), desc.split()[0]))
+            results.append((ok, '%s: %s' % (desc, info)))
+        finally:
+            p.close()
+    return all(ok for ok, _ in results), '; '.join(i for _, i in results)
+
+
 def main():
     rom, sym, out = sys.argv[1:4]
     only = set(sys.argv[4:])
     lab = Lab(rom, sym, out)
     fails = 0
-    for name in STAT_TESTS:
+    tests = [(n, run_stat_test) for n in STAT_TESTS] + [(n, run_hit_test) for n in HIT_TESTS]
+    for name, run in tests:
         if only and name not in only:
             continue
         try:
-            ok, info = run_stat_test(lab, name)
+            ok, info = run(lab, name)
         except RuntimeError as e:
             ok, info = False, str(e)
         fails += not ok

@@ -185,6 +185,10 @@ DEF NUM_EFFECT_COMMANDS EQU const_value - 1
 ; hack: commands in their own bank (engine/battle/hack_commands.asm)
 DEF FIRST_HACK_COMMAND EQU const_value
 	command statchanges             ; b0
+	command variablepower           ; b1
+	command knockoff                ; b2
+	command brickbreak              ; b3
+	command clearsmog               ; b4
 DEF NUM_HACK_COMMANDS EQU const_value - FIRST_HACK_COMMAND
 
 	const_def -1, -1

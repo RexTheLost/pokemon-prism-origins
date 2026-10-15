@@ -277,6 +277,9 @@ FALLBACK = {
     'NOBLE_ROAR': 'ATTACK_DOWN', 'POWER_UP_PUNCH': 'ATTACK_UP_HIT', 'HAMMER_ARM': 'NORMAL_HIT',
 }
 
+# Power for moves PokéAPI lists without one, where the hack uses a fixed power
+POWER_OVERRIDES = {'spit-up': 100, 'fling': 50}
+
 # Constants that would clash with assembler keywords
 CONST_OVERRIDES = {'round': 'ROUND_M'}
 
@@ -344,7 +347,7 @@ def main():
         c = constant(m)
         consts.append('\tconst %-16s ; %x\n' % (c, 0x102 + i))
         names.append('\tli "%s"\n' % default_name(m, nm[0] if nm else None))
-        power = int(r['power'] or 0)
+        power = POWER_OVERRIDES.get(m, int(r['power'] or 0))
         acc = int(r['accuracy'] or 100)
         cat = cats[r['damage_class_id']]
         if cat == 'STATUS':

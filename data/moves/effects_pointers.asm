@@ -183,4 +183,16 @@ MoveEffectsPointers:
 	dw AcidSpray
 	dw MeteorMash
 	dw ChargeBeam
+	dw Facade
+	dw Hex
+	dw Venoshock
+	dw Brine
+	dw Payback
+	dw Eruption
+	dw StoredPower
+	dw ElectroBall
+	dw HeavySlam
+	dw KnockOff
+	dw BrickBreak
+	dw ClearSmog
 	assert_table_length NUM_MOVE_EFFECTS

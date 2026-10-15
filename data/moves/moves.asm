@@ -280,7 +280,7 @@ Moves1:
 	move EFFECT_FAKE_OUT,              40, NORMAL,       100, 10, 100, PHYSICAL ;FAKE_OUT
 	move EFFECT_NORMAL_HIT,            90, NORMAL,       100, 10,   0, SPECIAL  ;UPROAR
 	move EFFECT_STOCKPILE,              0, NORMAL,       100, 20,   0, STATUS   ;STOCKPILE
-	move EFFECT_NORMAL_HIT,             1, NORMAL,       100, 10,   0, SPECIAL  ;SPIT_UP
+	move EFFECT_NORMAL_HIT,           100, NORMAL,       100, 10,   0, SPECIAL  ;SPIT_UP
 	move EFFECT_HEAL,                   0, NORMAL,       100, 10,   0, STATUS   ;SWALLOW
 	move EFFECT_BURN_HIT,              95, FIRE,          90, 10,  10, SPECIAL  ;HEAT_WAVE
 	move EFFECT_SANDSTORM,              0, ICE,          100, 10,   0, STATUS   ;HAIL
@@ -288,7 +288,7 @@ Moves1:
 	move EFFECT_SWAGGER,                0, DARK,         100, 15,   0, STATUS   ;FLATTER
 	move EFFECT_BURN_HIT,               0, FIRE,          85, 15,   0, STATUS   ;WILL_O_WISP
 	move EFFECT_ATTACK_DOWN_2,          0, DARK,         100, 10,   0, STATUS   ;MEMENTO
-	move EFFECT_NORMAL_HIT,            70, NORMAL,       100, 20,   0, PHYSICAL ;FACADE
+	move EFFECT_FACADE,                70, NORMAL,       100, 20,   0, PHYSICAL ;FACADE
 	move EFFECT_NORMAL_HIT,           150, FIGHTING,     100, 20,   0, PHYSICAL ;FOCUS_PUNCH
 	move EFFECT_SP_DEF_UP,              0, ELECTRIC,     100, 20,   0, STATUS   ;CHARGE
 	move EFFECT_DISABLE,                0, DARK,         100, 20,   0, STATUS   ;TAUNT
@@ -300,11 +300,11 @@ Moves1:
 	move EFFECT_SUPERPOWER,           120, FIGHTING,     100,  5, 100, PHYSICAL ;SUPERPOWER
 	move EFFECT_SPLASH,                 0, PSYCHIC_TYPE, 100, 15,   0, STATUS   ;MAGIC_COAT
 	move EFFECT_SPLASH,                 0, NORMAL,       100, 10,   0, STATUS   ;RECYCLE
-	move EFFECT_NORMAL_HIT,            75, FIGHTING,     100, 15,   0, PHYSICAL ;BRICK_BREAK
+	move EFFECT_BRICK_BREAK,           75, FIGHTING,     100, 15,   0, PHYSICAL ;BRICK_BREAK
 	move EFFECT_SLEEP,                  0, NORMAL,       100, 10,   0, STATUS   ;YAWN
-	move EFFECT_NORMAL_HIT,            65, DARK,         100, 20,   0, PHYSICAL ;KNOCK_OFF
+	move EFFECT_KNOCK_OFF,             65, DARK,         100, 20,   0, PHYSICAL ;KNOCK_OFF
 	move EFFECT_SUPER_FANG,             1, NORMAL,       100,  5,   0, PHYSICAL ;ENDEAVOR
-	move EFFECT_NORMAL_HIT,           150, FIRE,         100,  5,   0, SPECIAL  ;ERUPTION
+	move EFFECT_ERUPTION,             150, FIRE,         100,  5,   0, SPECIAL  ;ERUPTION
 	move EFFECT_PSYCH_UP,               0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;SKILL_SWAP
 	move EFFECT_SPLASH,                 0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;IMPRISON
 	move EFFECT_SPLASH,                 0, GHOST,        100,  5,   0, STATUS   ;GRUDGE
@@ -330,7 +330,7 @@ Moves1:
 	move EFFECT_SP_DEF_DOWN_2,          0, STEEL,         85, 40,   0, STATUS   ;METAL_SOUND
 	move EFFECT_TICKLE,                 0, NORMAL,       100, 20,   0, STATUS   ;TICKLE
 	move EFFECT_COSMIC_POWER,           0, PSYCHIC_TYPE, 100, 20,   0, STATUS   ;COSMIC_POWER
-	move EFFECT_NORMAL_HIT,           150, WATER,        100,  5,   0, SPECIAL  ;WATER_SPOUT
+	move EFFECT_ERUPTION,             150, WATER,        100,  5,   0, SPECIAL  ;WATER_SPOUT
 	move EFFECT_ALWAYS_HIT,            60, GHOST,        100, 20,   0, PHYSICAL ;SHADOW_PUNCH
 	move EFFECT_FLINCH_HIT,            80, PSYCHIC_TYPE, 100, 20,  10, SPECIAL  ;EXTRASENSORY
 	move EFFECT_TRAP_TARGET,           35, GROUND,        85, 15, 100, PHYSICAL ;SAND_TOMB
@@ -360,16 +360,16 @@ Moves1:
 	move EFFECT_SPLASH,                 0, PSYCHIC_TYPE, 100,  5,   0, STATUS   ;GRAVITY
 	move EFFECT_HAMMER_ARM,           100, FIGHTING,      90, 10, 100, PHYSICAL ;HAMMER_ARM
 	move EFFECT_SPLASH,                 0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;HEALING_WISH
-	move EFFECT_NORMAL_HIT,            65, WATER,        100, 10,   0, SPECIAL  ;BRINE
+	move EFFECT_BRINE,                 65, WATER,        100, 10,   0, SPECIAL  ;BRINE
 	move EFFECT_PRIORITY_HIT,          30, NORMAL,       100, 10,   0, PHYSICAL ;FEINT
 	move EFFECT_NORMAL_HIT,            60, FLYING,       100, 20,   0, PHYSICAL ;PLUCK
 	move EFFECT_SPEED_UP_2,             0, FLYING,       100, 15,   0, STATUS   ;TAILWIND
 	move EFFECT_ATTACK_UP_2,            0, NORMAL,       100, 30,   0, STATUS   ;ACUPRESSURE
 	move EFFECT_COUNTER,                1, STEEL,        100, 10,   0, PHYSICAL ;METAL_BURST
 	move EFFECT_CLOSE_COMBAT,         120, FIGHTING,     100,  5, 100, PHYSICAL ;CLOSE_COMBAT
-	move EFFECT_NORMAL_HIT,            50, DARK,         100, 10,   0, PHYSICAL ;PAYBACK
+	move EFFECT_PAYBACK,               50, DARK,         100, 10,   0, PHYSICAL ;PAYBACK
 	move EFFECT_NORMAL_HIT,            60, DARK,         100, 10,   0, PHYSICAL ;ASSURANCE
-	move EFFECT_NORMAL_HIT,             1, DARK,         100, 10,   0, PHYSICAL ;FLING
+	move EFFECT_NORMAL_HIT,            50, DARK,         100, 10,   0, PHYSICAL ;FLING
 	move EFFECT_SPLASH,                 0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;PSYCHO_SHIFT
 	move EFFECT_SPLASH,                 0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;POWER_TRICK
 	move EFFECT_SPLASH,                 0, POISON,       100, 10,   0, STATUS   ;GASTRO_ACID
@@ -428,13 +428,13 @@ Moves1:
 	move EFFECT_PSYCH_UP,               0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;POWER_SPLIT
 	move EFFECT_SPLASH,                 0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;WONDER_ROOM
 	move EFFECT_NORMAL_HIT,            80, PSYCHIC_TYPE, 100, 10,   0, SPECIAL  ;PSYSHOCK
-	move EFFECT_NORMAL_HIT,            65, POISON,       100, 10,   0, SPECIAL  ;VENOSHOCK
+	move EFFECT_VENOSHOCK,             65, POISON,       100, 10,   0, SPECIAL  ;VENOSHOCK
 	move EFFECT_SPEED_UP_2,             0, STEEL,        100, 15,   0, STATUS   ;AUTOTOMIZE
 	move EFFECT_SPLASH,                 0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;MAGIC_ROOM
 	move EFFECT_NORMAL_HIT,            50, ROCK,         100, 15, 100, PHYSICAL ;SMACK_DOWN
 	move EFFECT_QUIVER_DANCE,           0, BUG,          100, 20,   0, STATUS   ;QUIVER_DANCE
-	move EFFECT_NORMAL_HIT,             1, STEEL,        100, 10,   0, PHYSICAL ;HEAVY_SLAM
-	move EFFECT_NORMAL_HIT,             1, ELECTRIC,     100, 10,   0, SPECIAL  ;ELECTRO_BALL
+	move EFFECT_HEAVY_SLAM,             1, STEEL,        100, 10,   0, PHYSICAL ;HEAVY_SLAM
+	move EFFECT_ELECTRO_BALL,           1, ELECTRIC,     100, 10,   0, SPECIAL  ;ELECTRO_BALL
 	move EFFECT_SPLASH,                 0, WATER,        100, 20,   0, STATUS   ;SOAK
 	move EFFECT_FLAME_CHARGE,          50, FIRE,         100, 20, 100, PHYSICAL ;FLAME_CHARGE
 	move EFFECT_COIL,                   0, POISON,       100, 20,   0, STATUS   ;COIL
@@ -445,13 +445,13 @@ Moves1:
 	move EFFECT_SPLASH,                 0, NORMAL,       100, 15,   0, STATUS   ;AFTER_YOU
 	move EFFECT_NORMAL_HIT,            60, NORMAL,       100, 15,   0, SPECIAL  ;ROUND_M
 	move EFFECT_NORMAL_HIT,            40, NORMAL,       100, 15,   0, SPECIAL  ;ECHOED_VOICE
-	move EFFECT_NORMAL_HIT,            50, POISON,       100, 15,   0, SPECIAL  ;CLEAR_SMOG
-	move EFFECT_NORMAL_HIT,            20, PSYCHIC_TYPE, 100, 10,   0, SPECIAL  ;STORED_POWER
+	move EFFECT_CLEAR_SMOG,            50, POISON,       100, 15,   0, SPECIAL  ;CLEAR_SMOG
+	move EFFECT_STORED_POWER,          20, PSYCHIC_TYPE, 100, 10,   0, SPECIAL  ;STORED_POWER
 	move EFFECT_SPLASH,                 0, FIGHTING,     100, 15,   0, STATUS   ;QUICK_GUARD
 	move EFFECT_SPLASH,                 0, PSYCHIC_TYPE, 100, 15,   0, STATUS   ;ALLY_SWITCH
 	move EFFECT_SHELL_SMASH,            0, NORMAL,       100, 15,   0, STATUS   ;SHELL_SMASH
 	move EFFECT_HEAL,                   0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;HEAL_PULSE
-	move EFFECT_NORMAL_HIT,            65, GHOST,        100, 10,   0, SPECIAL  ;HEX
+	move EFFECT_HEX,                   65, GHOST,        100, 10,   0, SPECIAL  ;HEX
 	move EFFECT_NORMAL_HIT,            60, FIGHTING,      90, 10,   0, PHYSICAL ;CIRCLE_THROW
 	move EFFECT_NORMAL_HIT,            60, FIRE,         100, 15,   0, SPECIAL  ;INCINERATE
 	move EFFECT_SPLASH,                 0, DARK,         100, 15,   0, STATUS   ;QUASH
@@ -493,7 +493,7 @@ Moves1:
 	move EFFECT_NORMAL_HIT,            40, GRASS,        100, 40,   0, PHYSICAL ;LEAFAGE
 	move EFFECT_NORMAL_HIT,            80, DARK,         100, 15, 100, PHYSICAL ;THROAT_CHOP
 	move EFFECT_ATTACK_DOWN_HIT,       80, BUG,          100, 15, 100, PHYSICAL ;LUNGE
-	move EFFECT_NORMAL_HIT,            20, DARK,         100, 10,   0, PHYSICAL ;POWER_TRIP
+	move EFFECT_STORED_POWER,          20, DARK,         100, 10,   0, PHYSICAL ;POWER_TRIP
 	move EFFECT_DEFENSE_DOWN_HIT,      85, WATER,        100, 10,  20, PHYSICAL ;LIQUIDATION
 	move EFFECT_DEFENSE_UP_2,           0, NORMAL,       100, 10, 100, STATUS   ;STUFF_CHEEKS
 	move EFFECT_HEAL,                   0, WATER,        100, 10, 100, STATUS   ;LIFE_DEW
