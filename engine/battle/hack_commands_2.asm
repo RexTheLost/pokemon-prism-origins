@@ -1,6 +1,179 @@
 ; hack: more battle commands for the new moves (status, weather, swaps and others).
 ; Included in the "Hack Battle Commands" section after hack_commands.asm.
 
+GetHackMovePriority:
+; If move b is in HackMovePriorities, return its priority in c, with carry.
+	ld a, b
+	call GetMoveIndexFromID
+	ld d, h
+	ld e, l
+	ld hl, HackMovePriorities
+.loop
+	ld a, [hli]
+	ld c, a
+	ld a, [hli]
+	ld b, a
+	and c
+	inc a
+	jr z, .not_found    ; -1
+	ld a, [hli]
+	push af
+	ld a, b
+	cp d
+	jr nz, .next
+	ld a, c
+	cp e
+	jr nz, .next
+	pop af
+	ld c, a
+	scf
+	ret
+.next
+	pop af
+	jr .loop
+.not_found
+	and a
+	ret
+
+INCLUDE "data/moves/hack_priorities.asm"
+
+BattleCommand_SwapAttackStats:
+; Psyshock: around damagestats/damagecalc, swap the user's Attack and Special Attack and
+; make the move physical, so the user's Special Attack hits the foe's Defense.
+; Used twice (before and after), which undoes it.
+	ld hl, wBattleMonAttack
+	ld de, wPlayerStats
+	ld bc, wPlayerMoveStructCategory
+	ldh a, [hBattleTurn]
+	and a
+	jr z, .go
+	ld hl, wEnemyMonAttack
+	ld de, wEnemyStats
+	ld bc, wEnemyMoveStructCategory
+.go
+	ld a, [bc]
+	xor PHYSICAL ^ SPECIAL
+	ld [bc], a
+	call .Swap
+	ld h, d
+	ld l, e
+.Swap:
+; swap the words at hl (Attack) and hl+6 (Special Attack)
+	ld b, 2
+.swap_loop
+	push hl
+	ld a, [hl]
+	ld c, a
+	ld a, l
+	add 6
+	ld l, a
+	jr nc, .no_carry
+	inc h
+.no_carry
+	ld a, [hl]
+	ld [hl], c
+	pop hl
+	ld [hl], a
+	inc hl
+	dec b
+	jr nz, .swap_loop
+	ret
+
+BattleCommand_FoulPlay:
+; Foul Play: until foulplaydone, the user attacks with the foe's Attack.
+	ld hl, wBattleMonAttack
+	ld de, wEnemyMonAttack
+	ld bc, wPlayerStats
+	ldh a, [hBattleTurn]
+	and a
+	jr z, .go
+	ld hl, wEnemyMonAttack
+	ld de, wBattleMonAttack
+	ld bc, wEnemyStats
+.go
+	; save the user's Attack (battle and unmodified copies)
+	ld a, [hli]
+	ld [wHackBattleTemp], a
+	ld a, [hld]
+	ld [wHackBattleTemp + 1], a
+	ld a, [bc]
+	ld [wHackBattleTemp + 2], a
+	inc bc
+	ld a, [bc]
+	ld [wHackBattleTemp + 3], a
+	dec bc
+	; and use the foe's (its battle Attack, which includes its stat changes, for both)
+	ld a, [de]
+	ld [hli], a
+	ld [bc], a
+	inc de
+	inc bc
+	ld a, [de]
+	ld [hl], a
+	ld [bc], a
+	ret
+
+BattleCommand_FoulPlayDone:
+	ld hl, wBattleMonAttack
+	ld bc, wPlayerStats
+	ldh a, [hBattleTurn]
+	and a
+	jr z, .go
+	ld hl, wEnemyMonAttack
+	ld bc, wEnemyStats
+.go
+	ld a, [wHackBattleTemp]
+	ld [hli], a
+	ld a, [wHackBattleTemp + 1]
+	ld [hl], a
+	ld a, [wHackBattleTemp + 2]
+	ld [bc], a
+	inc bc
+	ld a, [wHackBattleTemp + 3]
+	ld [bc], a
+	ret
+
+BattleCommand_FreezeDry:
+; Freeze-Dry is super effective against WATER (after stab applied the type chart, which
+; made it not very effective): x4 against WATER types.
+	call GetFoeTypes
+	ld a, [hli]
+	cp WATER
+	jr z, .water
+	ld a, [hl]
+	cp WATER
+	ret nz
+.water
+	ld hl, wCurDamage + 1
+	ld b, 2             ; double twice
+.double
+	sla [hl]
+	dec hl
+	rl [hl]
+	inc hl
+	jr nc, .ok
+	ld a, $ff
+	ld [hld], a
+	ld [hli], a
+.ok
+	dec b
+	jr nz, .double
+	ld a, [wTypeModifier]
+	ld b, a
+	and $80             ; STAB bit
+	ld c, a
+	ld a, b
+	and EFFECTIVENESS_MASK
+	add a
+	add a
+	cp EFFECTIVENESS_MASK
+	jr c, .mod_ok
+	ld a, EFFECTIVENESS_MASK
+.mod_ok
+	or c
+	ld [wTypeModifier], a
+	ret
+
 BattleCommand_ButItFailed:
 ; For moves that only work in double battles or with Abilities.
 	farcall AnimateFailedMove

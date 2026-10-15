@@ -42,6 +42,10 @@ HackBattleCommandPointers:
 	dw BattleCommand_FinalGambit
 	dw BattleCommand_MetalBurst
 	dw BattleCommand_Trick
+	dw BattleCommand_SwapAttackStats
+	dw BattleCommand_FoulPlay
+	dw BattleCommand_FoulPlayDone
+	dw BattleCommand_FreezeDry
 	assert_table_length NUM_HACK_COMMANDS
 
 BattleCommand_StatChanges:

@@ -474,6 +474,68 @@ EFFECT_TESTS = {
 }
 
 
+
+def order_setup(enemy_move, user_speed, foe_speed):
+    def setup(lab, p):
+        enemy_moves(lab, p, [enemy_move])
+        speeds(user_speed, foe_speed)(p)
+        return {}
+    return setup
+
+
+def t_goes_first(who):
+    def check(lab, p, ctx):
+        first = 'foe' if p.ram('wEnemyGoesFirst') else 'user'
+        return first == who, '%s moved first' % first
+    return check
+
+
+def defenses(defense, spdef):
+    def setup(lab, p):
+        for name, v in (('wEnemyMonDefense', defense), ('wEnemyDefense', defense),
+                        ('wEnemyMonSpclDef', spdef), ('wEnemySpDef', spdef)):
+            put16(p, name, v)
+        return {}
+    return setup
+
+
+def t_damage(low, high):
+    def check(lab, p, ctx):
+        dealt = ctx['foe_before'] - hp16(p, 'wEnemyMonHP')
+        return low <= dealt <= high, 'dealt %d' % dealt
+    return check
+
+
+def foul_play_setup(lab, p):
+    for name, v in (('wEnemyMonAttack', 999), ('wEnemyAttack', 999), ('wBattleMonAttack', 1), ('wPlayerStats', 1)):
+        put16(p, name, v)
+    return {}
+
+
+def water_foe(lab, p):
+    speeds(5, 500)(p)       # the foe moves first, so the effectiveness checked is Freeze-Dry's
+    put8(p, 'wEnemyMonType1', WATER_T)
+    put8(p, 'wEnemyMonType1', WATER_T, 1)
+    return {}
+
+
+def t_freeze_dry(lab, p, ctx):
+    mod = p.ram('wTypeModifier') & 0x7f
+    return mod == 20, 'effectiveness against WATER x%s' % (mod / 10)
+
+
+EFFECT_TESTS.update({
+    'FOCUS_PUNCH':      (order_setup('TACKLE', 500, 5), [2], t_goes_first('foe')),
+    'DRAGON_TAIL':      (order_setup('SPLASH', 500, 5), [2], t_goes_first('foe')),
+    'FEINT':            (order_setup('QUICK_ATTACK', 5, 500), [2], t_goes_first('user')),
+    'FAKE_OUT':         (order_setup('EXTREMESPEED', 5, 500), [2], t_goes_first('user')),
+    'AQUA_JET':         (order_setup('TACKLE', 5, 500), [2], t_goes_first('user')),
+    'PSYSHOCK':         (defenses(999, 1), [2, 2], t_damage(1, 3)),
+    'FOUL_PLAY':        (foul_play_setup, [2, 2], t_damage(60, 999)),
+    'FREEZE_DRY':       (water_foe, [2], t_freeze_dry),
+})
+
+
 def run_effect_test(lab, name):
     setup, slots, check = EFFECT_TESTS[name]
     p = lab.start()

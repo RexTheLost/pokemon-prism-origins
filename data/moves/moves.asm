@@ -427,7 +427,7 @@ Moves1:
 	move EFFECT_GUARD_SWAP,             0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;GUARD_SPLIT
 	move EFFECT_POWER_SWAP,             0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;POWER_SPLIT
 	move EFFECT_FAIL,                   0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;WONDER_ROOM
-	move EFFECT_NORMAL_HIT,            80, PSYCHIC_TYPE, 100, 10,   0, SPECIAL  ;PSYSHOCK
+	move EFFECT_PSYSHOCK,              80, PSYCHIC_TYPE, 100, 10,   0, SPECIAL  ;PSYSHOCK
 	move EFFECT_VENOSHOCK,             65, POISON,       100, 10,   0, SPECIAL  ;VENOSHOCK
 	move EFFECT_SPEED_UP_2,             0, STEEL,        100, 15,   0, STATUS   ;AUTOTOMIZE
 	move EFFECT_FAIL,                   0, PSYCHIC_TYPE, 100, 10,   0, STATUS   ;MAGIC_ROOM
@@ -439,7 +439,7 @@ Moves1:
 	move EFFECT_FLAME_CHARGE,          50, FIRE,         100, 20, 100, PHYSICAL ;FLAME_CHARGE
 	move EFFECT_COIL,                   0, POISON,       100, 20,   0, STATUS   ;COIL
 	move EFFECT_ACID_SPRAY,            40, POISON,       100, 20, 100, SPECIAL  ;ACID_SPRAY
-	move EFFECT_NORMAL_HIT,            95, DARK,         100, 15,   0, PHYSICAL ;FOUL_PLAY
+	move EFFECT_FOUL_PLAY,             95, DARK,         100, 15,   0, PHYSICAL ;FOUL_PLAY
 	move EFFECT_FAIL,                   0, NORMAL,       100, 15,   0, STATUS   ;SIMPLE_BEAM
 	move EFFECT_FAIL,                   0, NORMAL,       100, 15,   0, STATUS   ;ENTRAINMENT
 	move EFFECT_FAIL,                   0, NORMAL,       100, 15,   0, STATUS   ;AFTER_YOU
@@ -475,7 +475,7 @@ Moves1:
 	move EFFECT_FLY,                   90, GHOST,        100, 10,   0, PHYSICAL ;PHANTOM_FORCE
 	move EFFECT_NOBLE_ROAR,             0, NORMAL,       100, 30, 100, STATUS   ;NOBLE_ROAR
 	move EFFECT_NORMAL_HIT,            90, GRASS,        100, 15,   0, PHYSICAL ;PETAL_BLIZZARD
-	move EFFECT_FREEZE_HIT,            70, ICE,          100, 20,  10, SPECIAL  ;FREEZE_DRY
+	move EFFECT_FREEZE_DRY,            70, ICE,          100, 20,  10, SPECIAL  ;FREEZE_DRY
 	move EFFECT_SAFEGUARD,              0, FAIRY,        100, 10,   0, STATUS   ;MISTY_TERRAIN
 	move EFFECT_NORMAL_HIT,           140, NORMAL,       100, 10,   0, SPECIAL  ;BOOMBURST
 	move EFFECT_ATTACK_DOWN,            0, NORMAL,       100, 20, 100, STATUS   ;PLAY_NICE

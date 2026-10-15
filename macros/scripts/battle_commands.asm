@@ -207,6 +207,10 @@ DEF FIRST_HACK_COMMAND EQU const_value
 	command finalgambit             ; c4
 	command metalburst              ; c5
 	command trick                   ; c6
+	command swapattackstats         ; c7
+	command foulplay                ; c8
+	command foulplaydone            ; c9
+	command freezedry               ; ca
 DEF NUM_HACK_COMMANDS EQU const_value - FIRST_HACK_COMMAND
 
 	const_def -1, -1

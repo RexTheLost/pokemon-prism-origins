@@ -218,4 +218,7 @@ MoveEffectsPointers:
 	dw MetalBurst
 	dw Trick
 	dw Flatter
+	dw Psyshock
+	dw FoulPlay
+	dw FreezeDry
 	assert_table_length NUM_MOVE_EFFECTS

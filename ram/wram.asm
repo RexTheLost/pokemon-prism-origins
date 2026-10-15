@@ -875,7 +875,9 @@ SECTION "Unused Map Buffer", WRAM0
 
 ; This was a buffer for map-related pointers in the 1997 G/S prototype.
 ; See wMapBuffer in pokegold-spaceworld's wram.asm.
-wUnusedMapBuffer:: ds 24
+wUnusedMapBuffer:: ds 16
+; hack: scratch space for battle commands (cleared with the map buffer)
+wHackBattleTemp:: ds 8
 wUnusedMapBufferEnd::
 
 

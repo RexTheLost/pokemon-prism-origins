@@ -2938,3 +2938,70 @@ Flatter:
 	switchturn
 	confusetarget
 	endmove
+
+Psyshock:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	swapattackstats
+	damagestats
+	damagecalc
+	swapattackstats
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	kingsrock
+	endmove
+
+FoulPlay:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	foulplay
+	damagestats
+	damagecalc
+	foulplaydone
+	stab
+	damagevariation
+	checkhit
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	kingsrock
+	endmove
+
+FreezeDry:
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	damagestats
+	damagecalc
+	stab
+	freezedry
+	damagevariation
+	checkhit
+	effectchance
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	freezetarget
+	kingsrock
+	endmove

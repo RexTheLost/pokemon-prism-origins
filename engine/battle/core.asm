@@ -842,24 +842,17 @@ CompareMovePriority:
 	ret
 
 GetMovePriority:
-; Return the priority (0-3) of move a.
+; Return the priority of move a (hack: modern priority + BASE_PRIORITY).
 
 	ld b, a
 
-	; Vital Throw goes last.
-	call GetMoveIndexFromID
-	ld a, h
-	if HIGH(VITAL_THROW)
-		cp HIGH(VITAL_THROW)
-	else
-		and a
-	endc
-	jr nz, .not_vital_throw
-	ld a, l
-	sub LOW(VITAL_THROW)
-	ret z
+	; hack: per-move priorities (Vital Throw is there too)
+	push bc
+	farcall GetHackMovePriority
+	ld a, c
+	pop bc
+	ret c
 
-.not_vital_throw
 	call GetMoveEffect
 	ld hl, MoveEffectPriorities
 .loop
