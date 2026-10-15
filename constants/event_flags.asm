@@ -1468,7 +1468,8 @@
 	const EVENT_RUINS_OF_ALPH_REGICE
 	const EVENT_WHIRL_ISLAND_KYOGRE
 	const EVENT_CINNABAR_VOLCANO_GROUDON
-; Unused: next 41 events
+	const EVENT_LAKE_OF_RAGE_JIRACHI
+; Unused: next 40 events
 
 	const_next 2048
 DEF NUM_EVENTS EQU const_value ; 800

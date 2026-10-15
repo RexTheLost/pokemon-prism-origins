@@ -61,6 +61,23 @@ def set_hram(p, addr, value):
     p.emu.load_state(bytes(state))
 
 
+def get_hram(p, addr):
+    state = bytes(p.emu.save_state())
+    m = DMA_ROUTINE.search(state)
+    assert m, 'HRAM not found in the save state'
+    return state[m.start() + addr - 0xff80]
+
+
+H_HOURS = 0xff94
+
+
+def set_hour(p, hour):
+    """Shift the game's clock (wStartHour, added to the real-time clock) to about HOUR."""
+    now = get_hram(p, H_HOURS)
+    mem = p.emu.memory(2)
+    mem[p.L['wStartHour']] = (p.ram('wStartHour') + hour - now) % 24
+
+
 def teleport(rom, sym, out, map_name, x, y, setup=None):
     """An Autopilot standing at (x, y) on map MAP_NAME, from the Route 29 snapshot; setup(p)
     can change RAM (event flags...) first. The map is entered the way a warp enters it (its

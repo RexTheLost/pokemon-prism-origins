@@ -11,6 +11,7 @@
 	const LAKEOFRAGE_WESLEY
 	const LAKEOFRAGE_POKE_BALL1
 	const LAKEOFRAGE_POKE_BALL2
+	const LAKEOFRAGE_JIRACHI
 
 LakeOfRage_MapScripts:
 	def_scene_scripts
@@ -491,6 +492,25 @@ FishingGurusHouseSignText:
 	line "HOUSE"
 	done
 
+LakeOfRageJirachi:
+; hack: Jirachi, only at night, after the Elite Four
+	faceplayer
+	opentext
+	writetext LakeOfRageJirachiText
+	cry JIRACHI
+	pause 15
+	closetext
+	loadvar VAR_BATTLETYPE, BATTLETYPE_FORCEITEM
+	loadwildmon JIRACHI, 30
+	startbattle
+	disappear LAKEOFRAGE_JIRACHI
+	reloadmapafterbattle
+	end
+
+LakeOfRageJirachiText:
+	text "Kyuuuu!"
+	done
+
 LakeOfRage_MapEvents:
 	db 0, 0 ; filler
 
@@ -520,3 +540,4 @@ LakeOfRage_MapEvents:
 	object_event  4,  4, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, WesleyScript, EVENT_LAKE_OF_RAGE_WESLEY_OF_WEDNESDAY
 	object_event  7, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LakeOfRageElixer, EVENT_LAKE_OF_RAGE_ELIXER
 	object_event 35,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LakeOfRageTMDetect, EVENT_LAKE_OF_RAGE_TM_DETECT
+	object_event 28, 27, SPRITE_FAIRY, SPRITEMOVEDATA_POKEMON, 0, 0, -1, NITE, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LakeOfRageJirachi, EVENT_LAKE_OF_RAGE_JIRACHI ; hack

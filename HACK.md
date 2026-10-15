@@ -172,3 +172,34 @@ ones like Return, Pursuit, Faint Attack; no longer learnable ones) and empty slo
 level-up move of its line at its level: the strongest attack for an attack, the newest status
 move for a status move; moves useless in single battles aren't picked. Smeargle and Ditto
 keep theirs. The other trainers' Pokémon get their moves from the (modern) learnsets.
+
+## Generation 3 legendaries
+
+All appear once the Elite Four is beaten: `special Gen3Legendaries` runs each time the player
+enters the Hall of Fame (`engine/events/gen3_legendaries.asm`). Any not caught yet (Pokédex)
+appear again then, as in the modern games: the static ones get their object event flag
+cleared, Latias/Latios restart roaming. New games hide them (`special HideGen3Legendaries`).
+To add another static legendary: an object with its own event flag, the usual encounter
+script (as in Lugia's chamber), and a line in `Gen3StaticLegendaries`.
+
+* Latias and Latios (level 40) roam Johto and Kanto: roaming slots 3 and 4 (`wRoamMon4` is
+  new; 7 bytes of unused WRAM padding went to it), `RoamMapsLati` (Route 27 links the
+  regions). Raikou and Entei keep their Johto table. None of the roaming Pokémon learn Roar
+  (`NEVER_LEARNS` in `new_pokemon.py`).
+* Deoxys (30): Mt. Moon Square. Rayquaza (70): by the Dragon Shrine, Dragon's Den.
+* Regirock, Registeel, Regice (40): three chambers in a new southern part of the Ruins of
+  Alph (the outside map grew from 18 to 25 block rows).
+* Kyogre (70): Whirl Islands, a cave mouth next to Lugia's; its chamber is a copy of Lugia's
+  (surf to it). Groudon (70): a cave in Cinnabar Island's rock plateau.
+* Jirachi (30): Lake of Rage, south shore, only at night.
+
+The new areas' doors are blocked by a trainer until the Elite Four is beaten (object event
+flag `EVENT_BEAT_ELITE_FOUR`, like Cerulean Cave's guard). Overworld sprites are stand-ins
+from existing ones (Monster, Dragon, Lapras, Rhydon, Jynx, Fairy) with matching palettes.
+New maps sit at the end of the DUNGEONS group; their attributes, blocks and scripts are in
+the "Map Attributes/Blocks/Scripts Hack" sections (the original banks are full).
+
+Tools: `tools/hack/map_ascii.py MapLabel` prints a map's collision and events as text;
+`tools/hacktest/teleport.py` puts the player on any map (entered as after a warp; HRAM and the
+clock are changed through emulator save states); `tools/hacktest/legendary_test.py` and
+`roamer_test.py` check all of the above in the game.

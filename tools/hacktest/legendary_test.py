@@ -26,8 +26,10 @@ STATICS = {
     'REGICE': ('RUINS_OF_ALPH_REGICE_CHAMBER', 3, 3, (3, 4), 'up', 40, 'EVENT_RUINS_OF_ALPH_REGICE'),
     'KYOGRE': ('WHIRL_ISLAND_KYOGRE_CHAMBER', 9, 5, (9, 6), 'up', 70, 'EVENT_WHIRL_ISLAND_KYOGRE'),
     'GROUDON': ('CINNABAR_VOLCANO', 5, 3, (5, 4), 'up', 70, 'EVENT_CINNABAR_VOLCANO_GROUDON'),
+    'JIRACHI': ('LAKE_OF_RAGE', 28, 27, (28, 28), 'up', 30, 'EVENT_LAKE_OF_RAGE_JIRACHI'),
 }
 SURF = {'KYOGRE'}       # reached by surfing
+NIGHT = {'JIRACHI'}     # only there at night
 PLAYER_SURF = 4
 
 # doors blocked by a trainer until the Elite Four is beaten: name: (map, door x, y, inside map)
@@ -58,7 +60,7 @@ def enter_door(rom, sym, out, name, beaten):
         p.close()
 
 
-def encounter(rom, sym, out, name, beaten):
+def encounter(rom, sym, out, name, beaten, hour=21):
     mp, lx, ly, (px, py), face, level, flag = STATICS[name]
 
     def setup(p):
@@ -66,6 +68,7 @@ def encounter(rom, sym, out, name, beaten):
         tp.set_event(p, flag, not beaten)    # as Gen3Legendaries leaves it
         if name in SURF:
             p.emu.memory(2)[p.L['wPlayerState']] = PLAYER_SURF
+        tp.set_hour(p, hour)
     p = tp.teleport(rom, sym, out, mp, px, py, setup)
     try:
         p.shot('%s_%s' % (name.lower(), 'after' if beaten else 'before'))
@@ -141,6 +144,9 @@ def main():
         check(species == name and level == want, '%s: battle after the Elite Four (%s, level %s)' % (name, species, level))
         species, _ = encounter(rom, sym, out, name, False)
         check(species is None, '%s: not there before the Elite Four (%s)' % (name, species))
+        if name in NIGHT:
+            species, _ = encounter(rom, sym, out, name, True, hour=12)
+            check(species is None, '%s: not there in the daytime (%s)' % (name, species))
     return 0 if all(results) else 1
 
 

@@ -411,6 +411,15 @@ def cry_for(sid):
     return base, pitch, length
 
 
+def write_weights(data, last):
+    """data/pokemon/weights.asm: every species' weight (0.1 kg), for Heavy Slam."""
+    rows = ''.join('\tdw %4d ; %d\n' % (int(data.pokemon[i]['weight']), i) for i in range(1, last + 1))
+    write(os.path.join(ROOT, 'data', 'pokemon', 'weights.asm'),
+          '; hack: Pokémon weights in 0.1 kg (from PokéAPI), for Heavy Slam.\n'
+          '; Entries correspond to 16-bit species indexes (generated: tools/hack/new_pokemon.py).\n\n'
+          'PokemonWeights:\n\ttable_width 2\n' + rows + '\tassert_table_length NUM_POKEMON\n')
+
+
 def main():
     d, first, last = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
     data = Data(d)
@@ -563,6 +572,7 @@ def main():
           + blocks['eggs'] + 'NoEggMoves3:\n\tdw -1 ; end\n')
 
     regen_alpha_order()
+    write_weights(data, last)
     print('%d species written.' % len(ids))
     if skipped:
         print('Evolutions not added yet (need new engine support or items):')
