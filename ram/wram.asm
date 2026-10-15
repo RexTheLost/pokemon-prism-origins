@@ -2825,7 +2825,7 @@ wMonTriedToEvolve:: db
 
 wTimeOfDay:: db
 
-	ds 1
+; hack: an unused byte here went to the bigger Pokédex flags
 
 
 SECTION "Enemy Party", WRAMX
@@ -3443,7 +3443,7 @@ wPartyMon{d:n}Nickname:: ds MON_NAME_LENGTH
 endr
 wPartyMonNicknamesEnd::
 
-	ds 22
+; hack: the 22 unused bytes here went to the bigger Pokédex flags
 
 wPokedexCaught:: flag_array NUM_POKEMON
 wEndPokedexCaught::

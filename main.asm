@@ -243,7 +243,7 @@ INCLUDE "engine/pokemon/switchpartymons.asm"
 INCLUDE "engine/gfx/load_pics.asm"
 INCLUDE "engine/pokemon/move_mon_wo_mail.asm"
 INCLUDE "data/pokemon/base_stats.asm"
-INCLUDE "data/pokemon/names.asm"
+; hack: data/pokemon/names.asm has its own section (end of file)
 
 
 SECTION "Crystal Phone Text", ROMX
@@ -425,10 +425,7 @@ INCLUDE "gfx/pokemon/unown_anim_pointers.asm"
 INCLUDE "gfx/pokemon/unown_anims.asm"
 INCLUDE "gfx/pokemon/unown_idle_pointers.asm"
 INCLUDE "gfx/pokemon/unown_idles.asm"
-INCLUDE "gfx/pokemon/bitmask_pointers.asm"
-INCLUDE "gfx/pokemon/bitmasks.asm"
-INCLUDE "gfx/pokemon/unown_bitmask_pointers.asm"
-INCLUDE "gfx/pokemon/unown_bitmasks.asm"
+; hack: the bitmasks have their own section (end of file)
 
 
 SECTION "Pic Animations 2", ROMX
@@ -704,3 +701,25 @@ INCLUDE "engine/16/table_functions.asm"
 
 ; own section
 INCLUDE "data/trainers/parties.asm"
+
+
+; hack: species added after Celebi (tools/hack/new_pokemon.py)
+INCLUDE "data/pokemon/base_stats_hoenn.asm"
+INCLUDE "gfx/pokemon/hoenn_frames.asm"
+
+SECTION "Pokemon Names", ROMX ; hack: grew with the new species
+
+INCLUDE "data/pokemon/names.asm"
+
+
+SECTION "Pic Animation Bitmasks", ROMX ; hack: read through BANK(BitmasksPointers)
+
+INCLUDE "gfx/pokemon/bitmask_pointers.asm"
+INCLUDE "gfx/pokemon/bitmasks.asm"
+INCLUDE "gfx/pokemon/unown_bitmask_pointers.asm"
+INCLUDE "gfx/pokemon/unown_bitmasks.asm"
+
+
+SECTION "Footprints", ROMX ; hack: read through BANK(Footprints)
+
+INCLUDE "gfx/footprints.asm"
