@@ -341,3 +341,14 @@ user's image: 160x144, tiles in both VRAM banks (0-255 bank 0, the rest bank 1),
 fitted to the picture (k-means, weighted to small vivid details), and up to 40 8x8 sprites with
 their own 8 palettes over the tiles the background fits worst (eyes, the cap's cross).
 Test: `tools/hacktest/poster_test.py`.
+
+## World map export
+
+`tools/hack/export_maps.py OUT_DIR` exports every map (393) for rebuilding the world in another
+engine (pokeemerald / pokefirered): `world.json` (all maps: header, blocks, per-step collision,
+warps, signs, triggers, objects, connections, wild Pokémon; all tilesets' blocks and collision;
+stitched world positions), one JSON + rendered PNG per map, stitched `world_johto.png` /
+`world_kanto.png`, tileset sheets, each map's scripts and game-wide reference data, and a
+README.txt explaining the format and how it maps onto the GBA games (1 Crystal block = 2x2
+GBA metatiles; event coordinates are already in steps). Made to `D:\AI\prism_map_export`
+(+ `.zip`), outside the repository.
