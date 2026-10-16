@@ -88,6 +88,10 @@ def main():
     check(cur == want and (after - before) % 24 == 3, 'nap on the bench on Route 29: HP %d, %d:xx -> %d:xx' % (cur, before, after))
     cur, top, status, before, after = nap(rom, sym, out, where=('UNION_CAVE_1F', 16, 9, 'up'))
     check(cur == want and (after - before) % 24 == 3, 'nap on the bench in Union Cave: HP %d, %d:xx -> %d:xx' % (cur, before, after))
+    cur, top, status, before, after = nap(rom, sym, out, where=('ROUTE_37', 14, 5, 'up'))
+    check(cur == want and (after - before) % 24 == 3, 'nap on the bench on Route 37 (fruit trees): HP %d, %d:xx -> %d:xx' % (cur, before, after))
+    cur, top, status, before, after = nap(rom, sym, out, where=('ROUTE_21', 4, 15, 'up'))
+    check(cur == want and (after - before) % 24 == 3, 'nap on the bench on Route 21 (the dock): HP %d, %d:xx -> %d:xx' % (cur, before, after))
     cur, top, status, before, after = nap(rom, sym, out, take=False)
     check(cur == 1 and (after - before) % 24 == 0, 'saying NO: nothing happens (HP %d, %d:xx -> %d:xx)' % (cur, before, after))
     return 0 if all(results) else 1

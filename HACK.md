@@ -226,10 +226,13 @@ furniture; `map_ascii.py` shows nap tiles as Z. Test: `tools/hacktest/nap_test.p
 `tools/hack/route_benches.py gfx` added the National Park bench to the Johto and Kanto
 tilesets (8 seat tiles, and legs + a block for each kind of ground: Johto blocks $80-$82 on
 ground $01/$02/$71, Kanto $80-$84 on $31/$01/$0a/$2c/$55; Kanto got its second VRAM bank of
-tiles for them). `route_benches.py place` put one bench on 43 of the 45 routes (Routes 21 and
-37 have no safe spot): next to a cave entrance when there is one, else near the middle; only
-on plain ground, away from events and objects, and only where every place that could be
-reached still can. The seat is nap furniture (`COLL_NAP`).
+tiles for them). `route_benches.py place` put one bench on 43 of the 45 routes: next to a cave entrance
+when there is one, else near the middle; only on plain ground, away from events and objects,
+and only where every place that could be reached still can. The seat is nap furniture
+(`COLL_NAP`). The last two were placed by hand (`route_benches.py at MAP X Y`): Route 37 in
+the fruit-tree grove (14, 4), Route 21 on the wooden dock in the sea (4, 14) - for that, Kanto
+got a bench on dock planks (ground $05: tiles $9c-$9f, block $85; `gfx kanto` run again adds
+only grounds new to `TILESETS`). Every route now has a bench.
 Route 32's bench was moved into Union Cave 1F, by the Route 32 entrance (the cave tileset
 got the bench too: blocks $40-$41; `route_benches.py put UnionCave1F ROUTE_32`, `remove Route32`).
 Fixed Crystal's bug "LoadMetatiles wraps around past 128 blocks" (`home/map.asm`).

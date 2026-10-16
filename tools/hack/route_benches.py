@@ -5,10 +5,13 @@ Benches (hack): the National Park bench, for napping (COLL_NAP), on the routes a
   gfx NAME...   adds the bench to tilesets (see TILESETS): the park bench's seat (8 tiles) and,
                 for each kind of ground, its legs over that ground (4 tiles, in the ground's
                 palette) and a block (from the tileset's first free block on), with its
-                collision (seat: COLL_NAP). Done for johto and kanto (routes) and cave.
+                collision (seat: COLL_NAP). Done for johto and kanto (routes) and cave; run
+                again after adding a ground to TILESETS, it adds only the new grounds.
   place [--dry] puts one bench on each route that has room (see choose_spot).
   put MAP NEAR  puts a bench on map MAP (label, e.g. UnionCave1F) as near as it can to its
                 warp to map NEAR (constant, e.g. ROUTE_32).
+  at MAP X Y    puts a bench on map MAP with its top left corner at (X, Y) (even numbers),
+                if that's ground and walking stays the same.
   remove MAP    takes the bench off map MAP (back to the ground it stood on).
 
 A spot is only chosen on plain ground, away from events and objects, and only where walking
@@ -25,7 +28,7 @@ BENCH_TILES = [0x07, 0x08, 0x09, 0x0a, 0x17, 0x18, 0x19, 0x1a, 0x27, 0x28, 0x29,
 # tileset: (first new tile id, [ground blocks a bench can stand on], first bench block)
 TILESETS = {
     'johto': (0xc0, [0x01, 0x02, 0x71], 0x80),               # gray ground, green ground, brown path
-    'kanto': (0x80, [0x31, 0x01, 0x0a, 0x2c, 0x55], 0x80),   # gray, gray, green, brown, brown
+    'kanto': (0x80, [0x31, 0x01, 0x0a, 0x2c, 0x55, 0x05], 0x80),   # gray, gray, green, brown, brown, dock
     'cave': (0x80, [0x02, 0x09], 0x40),                      # cave floors
 }
 
@@ -75,12 +78,16 @@ def gfx(names):
         pal = palettes(name)
         meta_path = path('data', 'tilesets', name + '_metatiles.bin')
         meta = open(meta_path, 'rb').read()
-        assert len(meta) == first_block * 16, (name, len(meta))
+        have = len(meta) // 16 - first_block  # grounds that already have a bench block
+        assert len(meta) % 16 == 0 and 0 <= have < len(grounds), (name, len(meta))
         new_tiles = {}                        # tile id -> (image, palette)
-        for k in range(8):
-            new_tiles[first + k] = (park[BENCH_TILES[k]], 'GRAY')
+        if not have:
+            for k in range(8):
+                new_tiles[first + k] = (park[BENCH_TILES[k]], 'GRAY')
         blocks, colls = b'', ''
         for g, ground in enumerate(grounds):
+            if g < have:
+                continue
             gt = meta[ground * 16:ground * 16 + 16]
             legs = []
             for k in range(4):
@@ -117,7 +124,7 @@ def gfx(names):
         s = open(coll_path, encoding='utf-8', newline='').read().rstrip('\n') + '\n' + colls
         open(coll_path, 'w', encoding='utf-8', newline='').write(s)
         print('%s: bench tiles $%02x-$%02x, blocks $%02x-$%02x' % (
-            name, first, max(new_tiles), first_block, first_block + len(grounds) - 1))
+            name, min(new_tiles), max(new_tiles), first_block + have, first_block + len(grounds) - 1))
 
 
 def collision(tileset):
@@ -265,6 +272,19 @@ def put(label, near):
     print('%s: bench at (%d, %d), near the way to %s' % (label, spot[0] * 2, spot[1] * 2, near))
 
 
+def at(label, x, y):
+    m = MapData(label)
+    _, grounds, _ = TILESETS[m.ts]
+    assert x % 2 == 0 and y % 2 == 0, 'X and Y must be even'
+    bx, by = x // 2, y // 2
+    assert m.blk[by * m.w + bx] in grounds, 'block $%02x there is not ground a bench can stand on' % m.blk[by * m.w + bx]
+    before = components(m.squares(m.blk))
+    m.put(bx, by)
+    assert components(m.squares(m.blk)) == before, 'a bench there would cut off part of the map'
+    m.save()
+    print('%s: bench at (%d, %d)' % (label, x, y))
+
+
 def remove(label):
     m = MapData(label)
     _, grounds, first_block = TILESETS[m.ts]
@@ -285,5 +305,7 @@ if __name__ == '__main__':
         place('--dry' in sys.argv)
     elif cmd == 'put':
         put(sys.argv[2], sys.argv[3])
+    elif cmd == 'at':
+        at(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]))
     elif cmd == 'remove':
         remove(sys.argv[2])
