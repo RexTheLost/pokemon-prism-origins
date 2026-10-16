@@ -1,0 +1,292 @@
+#!/usr/bin/env python3
+"""
+Writes NEW_POKEMON_AND_ITEMS.md: where to find the Pokémon added by the hack (Gen 3, #252-386)
+and the new items, by location and time of day - read from the game's own data (wild tables,
+fishing groups, legendary scripts, evolutions, marts), so it stays right when they change.
+
+  guide.py            (from the repository root)
+"""
+import os
+import re
+from collections import defaultdict
+
+ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
+OUT = os.path.join(ROOT, 'NEW_POKEMON_AND_ITEMS.md')
+FIRST_NEW, LAST_NEW = 'TREECKO', 'DEOXYS'
+GRASS_SLOTS = [30, 30, 20, 10, 5, 4, 1]
+WATER_SLOTS = [60, 30, 10]
+TIMES = ['Morning', 'Day', 'Night']
+
+
+def read(*p):
+    return open(os.path.join(ROOT, *p), encoding='utf-8').read()
+
+
+def species_list():
+    names = re.findall(r'^\s*const (\w+)', read('constants', 'pokemon_constants.asm'), re.M)
+    return names[names.index(FIRST_NEW):names.index(LAST_NEW) + 1]
+
+
+def pretty(const):
+    special = {'NIDORAN_F': 'Nidoran♀', 'NIDORAN_M': 'Nidoran♂', 'MR__MIME': 'Mr. Mime', 'HO_OH': 'Ho-Oh',
+               'FARFETCH_D': "Farfetch'd", 'PORYGON2': 'Porygon2'}
+    return special.get(const, const.replace('_', ' ').title())
+
+
+def place(const):
+    s = const.replace('_', ' ').title()
+    s = re.sub(r'\b(\d+)F\b', r'\1F', s)
+    s = re.sub(r'\bB(\d+)F\b', r'B\1F', s)
+    for a, b in ((' Of ', ' of '), ('Mt ', 'Mt. '), ('Pokecenter', 'Pokémon Center'), ('Ss ', 'S.S. '),
+                 ('Dragons Den', "Dragon's Den"), ('Whirl Island ', 'Whirl Islands '), ('Mount Moon', 'Mt. Moon')):
+        s = s.replace(a, b)
+    s = re.sub(r'\b(Nw|Ne|Sw|Se)\b', lambda m: m.group(1).upper(), s)
+    return re.sub(r'\b(\d+)f\b', r'\1F', s)
+
+
+def map_labels():
+    """map constant -> (label, fish group, tileset)"""
+    consts = dict(re.findall(r'map_attributes (\w+), (\w+),', read('data', 'maps', 'attributes.asm')))
+    out = {}
+    for label, ts, fish in re.findall(r'map (\w+), TILESET_(\w+), \w+, \w+, \w+, \w+, \w+, FISHGROUP_(\w+)',
+                                      read('data', 'maps', 'maps.asm')):
+        out[consts[label]] = (label, fish, ts)
+    return out
+
+
+def has_water(label, ts):
+    """does the map have water tiles (so it can be fished / surfed)?"""
+    try:
+        coll = re.findall(r'tilecoll (\w+), (\w+), (\w+), (\w+)', read('data', 'tilesets', ts.lower() + '_collision.asm'))
+        blocks = read('data', 'maps', 'blocks.asm')
+        m = re.search(r'%s_Blocks:\n(?:\w+_Blocks:\n)*\tINCBIN "([^"]+)"' % label, blocks)
+        blk = open(os.path.join(ROOT, m.group(1)), 'rb').read()
+    except (OSError, AttributeError):
+        return False
+    return any('WATER' in c for b in set(blk) if b < len(coll) for c in coll[b])
+
+
+# --- wild Pokémon ------------------------------------------------------------------------
+
+def wild(new):
+    """map constant -> [(method, times, species, chance %, (min, max level))]"""
+    found = defaultdict(list)
+    for region in ('johto', 'kanto'):
+        s = read('data', 'wild', region + '_grass.asm')
+        for m in re.finditer(r'def_grass_wildmons (\w+)\n(.*?)(?=def_grass_wildmons|\Z)', s, re.S):
+            mons = re.findall(r'dbw (\d+), (\w+)', m.group(2))[:21]
+            table = defaultdict(lambda: [0, 99, 0, set()])
+            for k, (lv, sp) in enumerate(mons):
+                if sp in new:
+                    e = table[(sp, k // 7)]
+                    e[0] += GRASS_SLOTS[k % 7]
+                    e[1], e[2] = min(e[1], int(lv)), max(e[2], int(lv))
+            by_species = defaultdict(dict)
+            for (sp, t), e in table.items():
+                by_species[sp][t] = e
+            for sp, ts in by_species.items():
+                # group times with the same chance
+                groups = defaultdict(list)
+                for t, e in sorted(ts.items()):
+                    groups[e[0]].append(t)
+                for chance, tl in groups.items():
+                    lo = min(ts[t][1] for t in tl)
+                    hi = max(ts[t][2] for t in tl)
+                    found[m.group(1)].append(('Walking in grass / cave', tl, sp, chance, (lo, hi)))
+        s = read('data', 'wild', region + '_water.asm')
+        for m in re.finditer(r'def_water_wildmons (\w+)\n(.*?)(?=def_water_wildmons|\Z)', s, re.S):
+            mons = re.findall(r'dbw (\d+), (\w+)', m.group(2))[:3]
+            agg = defaultdict(lambda: [0, 99, 0])
+            for k, (lv, sp) in enumerate(mons):
+                if sp in new:
+                    e = agg[sp]
+                    e[0] += WATER_SLOTS[k]
+                    e[1], e[2] = min(e[1], int(lv)), max(e[2], int(lv))
+            for sp, e in agg.items():
+                found[m.group(1)].append(('Surfing', [0, 1, 2], sp, e[0], (e[1], e[2])))
+    return found
+
+
+def fishing(new):
+    """fish group -> [(rod, species, chance %, level)]"""
+    s = read('data', 'wild', 'fish.asm')
+    order = re.findall(r'fishgroup [^,]+, \.(\w+)_Old,', s)
+    consts = re.findall(r'^\s*const FISHGROUP_(\w+)', read('constants', 'map_data_constants.asm'), re.M)
+    consts = [c for c in consts if c != 'NONE']
+    out = defaultdict(list)
+    for name, const in zip(order, consts):
+        for rod in ('Old', 'Good', 'Super'):
+            m = re.search(r'\.%s_%s:\n((?:\s*dbbw [^\n]*\n)+)' % (name, rod), s)
+            if not m:
+                continue
+            prev = 0
+            for pct, plus, lv, sp in re.findall(r'dbbw\s+(\d+) percent( \+ 1)?,\s*(\d+), (\w+)', m.group(1)):
+                cum = int(pct)
+                if sp in new:
+                    out[const].append(('%s Rod' % rod, sp, cum - prev, int(lv)))
+                prev = cum
+    return out
+
+
+def legendaries():
+    out = []
+    for f in sorted(os.listdir(os.path.join(ROOT, 'maps'))):
+        if not f.endswith('.asm'):
+            continue
+        s = read('maps', f)
+        for sp, lv in re.findall(r'loadwildmon (\w+), (\d+)', s):
+            out.append((f[:-4], sp, int(lv), s))
+    return out
+
+
+def evolutions(new):
+    """species -> [(method text, into)] for the new Pokémon's evolutions"""
+    s = read('data', 'pokemon', 'evos_attacks_hoenn.asm')
+    out = defaultdict(list)
+    for name, body in re.findall(r'^(\w+)EvosAttacks:\n(.*?)\tdb 0 ; no more evolutions', s, re.S | re.M):
+        for line in body.strip().split('\n'):
+            line = line.split(';')[0].strip()
+            if not line or not line.startswith('db'):
+                continue
+            parts = [x.strip() for x in line.split(None, 1)[1].split(',')]
+            kind, args, into = parts[0], parts[1:-1], parts[-1]
+            if kind == 'EVOLVE_LEVEL':
+                text = 'level %s' % args[0]
+            elif kind == 'EVOLVE_ITEM':
+                text = 'use a %s' % pretty(args[0])
+            elif kind == 'EVOLVE_TRADE':
+                text = 'level 40 or trade' + (' (holding %s, used up)' % pretty(args[0]) if args[0] != '-1' else '')
+            elif kind == 'EVOLVE_HAPPINESS':
+                text = 'high friendship' + {'TR_ANYTIME': '', 'TR_MORNDAY': ' (day)', 'TR_NITE': ' (night)'}.get(args[0], '')
+            elif kind == 'EVOLVE_PERSONALITY':
+                text = 'level %s (depends on the Pokémon)' % args[0]
+            elif kind == 'EVOLVE_STAT':
+                text = 'level %s (depends on Attack/Defense)' % args[0]
+            else:
+                text = '%s %s' % (kind.replace('EVOLVE_', '').lower(), ' '.join(args))
+            out[into].append((text, name))
+    return out
+
+
+# --- items ----------------------------------------------------------------------------------
+
+ITEM_USES = {
+    'DEEP_SEA_TOOTH': 'Clamperl evolves into Huntail holding it (level 40 or trade).',
+    'DEEP_SEA_SCALE': 'Clamperl evolves into Gorebyss holding it (level 40 or trade).',
+    'PRISM_SCALE': 'Feebas evolves into Milotic holding it (level 40 or trade).',
+    'SEA_INCENSE': 'Breed Marill/Azumarill holding it to get an Azurill egg.',
+    'LAX_INCENSE': 'Breed Wobbuffet holding it to get a Wynaut egg.',
+    'FAIRY_FEATHER': 'Held: powers up Fairy-type moves by 10% (like Charcoal for Fire).',
+    'WOODEN_SWORD': 'Key item: cuts the tall grass in front of you (no badge or Pokémon needed). Register it to SELECT.',
+}
+MART_PLACES = {
+    'MartGoldenrod2F2': 'Goldenrod Dept. Store 2F (right-hand clerk)',
+    'MartOlivine': 'Olivine Poké Mart',
+    'MartMahogany2': 'Mahogany Poké Mart (after Team Rocket is driven out)',
+}
+
+
+def items():
+    consts = re.findall(r'^\s*const (\w+)\s*; \w+ \(hack\)', read('constants', 'item_constants.asm'), re.M)
+    prices = {}
+    attrs = read('data', 'items', 'attributes.asm')
+    for name, price in re.findall(r'; (\w+)[^\n]*\n\titem_attribute (\$?\w+),', attrs):
+        prices[name] = int(price[1:], 16) if price.startswith('$') else int(price)
+    sold = defaultdict(list)
+    for mart, body in re.findall(r'^(Mart\w+):\n(.*?)\tdb -1', read('data', 'items', 'marts.asm'), re.S | re.M):
+        for it in re.findall(r'db (\w+)', body):
+            if it in consts:
+                sold[it].append(MART_PLACES.get(mart, mart))
+    return consts, prices, sold
+
+
+# --- output ---------------------------------------------------------------------------------
+
+def times_text(tl):
+    return 'any time' if len(tl) == 3 else ' & '.join(TIMES[t] for t in tl)
+
+
+def main():
+    new = species_list()
+    maps = map_labels()
+    found = wild(new)
+    fish = fishing(new)
+    evos = evolutions(new)
+    lines = ['# Pokémon Prism: where to find the new Pokémon and items', '',
+             'Generated from the game data by `tools/hack/guide.py`.', '',
+             '**Times of day** (the game clock): Morning 4:00-9:59, Day 10:00-17:59, Night 18:00-3:59. '
+             'You can change the time by taking a nap on a bench, bed or sofa.', '',
+             'Chances are per encounter (for grass: at that time of day).', '']
+    obtainable = set()
+    # wild, by location (in the order of the wild tables: Johto, then Kanto)
+    lines += ['## Wild Pokémon by location', '']
+    fish_by_map = defaultdict(list)
+    for const, (label, fg, ts) in maps.items():
+        if fish.get(fg) and has_water(label, ts) and not label.endswith('Beta'):  # (unused maps)
+            fish_by_map[const] = fish[fg]
+    seen = []
+    for const in list(found) + [c for c in fish_by_map if c not in found]:
+        if const not in seen:
+            seen.append(const)
+    for const in seen:
+        rows = []
+        for method, tl, sp, chance, (lo, hi) in found.get(const, []):
+            lv = 'Lv %d' % lo if lo == hi else 'Lv %d-%d' % (lo, hi)
+            rows.append((method, times_text(tl), pretty(sp), '%d%%' % chance, lv))
+            obtainable.add(sp)
+        for rod, sp, chance, lv in fish_by_map.get(const, []):
+            rows.append(('Fishing (%s)' % rod, 'any time', pretty(sp), '%d%%' % chance, 'Lv %d' % lv))
+            obtainable.add(sp)
+        if not rows:
+            continue
+        lines += ['### %s' % place(const), '', '| How | When | Pokémon | Chance | Level |', '|---|---|---|---|---|']
+        lines += ['| %s |' % ' | '.join(r) for r in sorted(rows, key=lambda r: (r[0], r[1], r[2]))]
+        lines.append('')
+    # legendaries
+    lines += ['## Legendary Pokémon', '',
+              'All of them appear only **after you beat the Elite Four** (the doors to the new areas are '
+              'guarded until then). If you faint one or run away, it comes back after your next Elite Four win.', '',
+              '| Pokémon | Where | When | Level |', '|---|---|---|---|']
+    const_of = {lab: c for c, (lab, _, _) in maps.items()}
+    for label, sp, lv, script in legendaries():
+        if sp not in new:
+            continue
+        when = 'Night only' if 'LAKE_OF_RAGE_JIRACHI' in script or label == 'LakeOfRage' else 'any time'
+        lines.append('| %s | %s | %s | %d |' % (pretty(sp), place(const_of[label]), when, lv))
+        obtainable.add(sp)
+    for sp in ('LATIAS', 'LATIOS'):
+        lines.append('| %s | Roams Johto and Kanto (appears in the grass at random, flees; use the Pokédex area map to track it) | any time | 40 |' % pretty(sp))
+        obtainable.add(sp)
+    lines.append('')
+    # breeding
+    lines += ['## Breeding', '',
+              '| Pokémon | How |', '|---|---|',
+              '| Azurill | Leave Marill or Azumarill holding a **Sea Incense** at the Day-Care (Route 34) |',
+              '| Wynaut | Leave Wobbuffet holding a **Lax Incense** at the Day-Care (Route 34) |', '']
+    obtainable |= {'AZURILL', 'WYNAUT'}
+    # evolution only
+    lines += ['## Only by evolving', '', '| Pokémon | Evolves from | How |', '|---|---|---|']
+    for sp in new:
+        if sp in obtainable:
+            continue
+        for text, frm in evos.get(sp, []):
+            lines.append('| %s | %s | %s |' % (pretty(sp), pretty(re.sub(r'(?<!^)(?=[A-Z])', '_', frm).upper()), text))
+    missing = [sp for sp in new if sp not in obtainable and not evos.get(sp) and sp != 'SHEDINJA']
+    if missing:
+        print('WARNING: not in the guide: %s' % ', '.join(missing))
+    lines += ['', 'Shedinja: when Nincada evolves into Ninjask (level 20), a Shedinja also appears if you have '
+              'a free party slot and a Poké Ball.', '']
+    # items
+    consts, prices, sold = items()
+    lines += ['## New items', '', '| Item | Where | Price | What it does |', '|---|---|---|---|']
+    for it in consts:
+        where = '; '.join(sold.get(it, [])) or ("From Mom in New Bark Town, once she starts saving your money" if it == 'WOODEN_SWORD' else '-')
+        price = '¥%d' % prices[it] if it in sold and prices.get(it) else '-'
+        lines.append('| %s | %s | %s | %s |' % (pretty(it), where, price, ITEM_USES.get(it, '')))
+    lines += ['', 'Shops are open at all times of day.', '']
+    open(OUT, 'w', encoding='utf-8').write('\n'.join(lines))
+    print('%s: %d wild locations, %d new Pokémon obtainable directly' % (OUT, sum(1 for l in lines if l.startswith('### ')), len(obtainable)))
+
+
+if __name__ == '__main__':
+    main()
