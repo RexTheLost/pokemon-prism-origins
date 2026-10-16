@@ -317,9 +317,9 @@ Gen 1 held item $87 into a Berry. Test: `tools/hacktest/sword_test.py`.
 
 ## Name and title screen: Pokémon Prism
 
-The hack is called Pokémon Prism. `make crystal` also writes `pokemon_prism.gbc` (a copy of
-`pokecrystal.gbc`, which the tests keep using); the header title stays `PM_CRYSTAL` so saves
-and emulator settings keep working.
+The hack is called Pokémon Prism. `make crystal` builds `pokemon_prism.gbc` (+ .sym/.map);
+its header title is `POKEMON_PRISM` (no maker code, so 15 characters fit), so emulators keep
+its saves apart from Crystal's. Tests take the ROM and .sym paths as arguments.
 Title screen (user's choice from mockups): the label under the logo reads PRISM VERSION
 (`tools/hack/title_label.py "PRISM VERSION"` redraws it in `gfx/title/logo.png`, letters in
 the original label's style; violet outline: BG palette 1 colour 3); Suicune is lavender (BG

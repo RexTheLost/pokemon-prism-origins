@@ -2,7 +2,7 @@
 """
 Autopilot for testing the hack: plays the game from power-on by following a route of
 steps (walk to map coordinates, press A through dialogue, wait for a map/battle), reading
-the game's state from RAM (labels from pokecrystal.sym). Saves screenshots along the way.
+the game's state from RAM (labels from pokemon_prism.sym). Saves screenshots along the way.
 
 Used by routes like tools/hacktest/route_starter.py.
 """

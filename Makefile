@@ -1,5 +1,5 @@
 roms := \
-	pokecrystal.gbc
+	pokemon_prism.gbc
 patches := pokecrystal.patch
 
 rom_obj := \
@@ -22,6 +22,7 @@ rom_obj := \
 	lib/mobile/mail.o
 
 pokecrystal_obj    := $(rom_obj:.o=.o)
+pokemon_prism_obj  := $(pokecrystal_obj) # hack: the ROM is Pokemon Prism
 pokecrystal_vc_obj := $(rom_obj:.o=_vc.o)
 
 
@@ -59,7 +60,7 @@ RGBGFXFLAGS  ?= -Weverything
 	tools
 
 all: crystal
-crystal:    pokecrystal.gbc pokemon_prism.gbc
+crystal:    pokemon_prism.gbc
 crystal_vc: pokecrystal.patch
 
 clean: tidy
@@ -78,7 +79,7 @@ clean: tidy
 	     -delete
 
 tidy:
-	$(RM) $(roms) pokemon_prism.gbc \
+	$(RM) $(roms) \
 	      $(roms:.gbc=.sym) \
 	      $(roms:.gbc=.map) \
 	      $(patches) \
@@ -133,13 +134,10 @@ $(foreach obj, $(pokecrystal_vc_obj), $(eval $(call DEP,$(obj),$(obj:_vc.o=.asm)
 endif
 
 
-RGBFIXFLAGS += -Cjv -t PM_CRYSTAL -k 01 -l 0x33 -m MBC3+TIMER+RAM+BATTERY -r 3 -p 0
-pokecrystal.gbc:      RGBFIXFLAGS += -i BYTE -n 0
-pokecrystal11_vc.gbc: RGBFIXFLAGS += -i BYTE -n 1
-
-# hack: the ROM to play, under the hack's name (a copy of pokecrystal.gbc)
-pokemon_prism.gbc: pokecrystal.gbc
-	cp $< $@
+RGBFIXFLAGS += -Cjv -k 01 -l 0x33 -m MBC3+TIMER+RAM+BATTERY -r 3 -p 0
+# hack: Pokemon Prism has its own header title (no maker code, so up to 15 characters fit)
+pokemon_prism.gbc:    RGBFIXFLAGS += -t POKEMON_PRISM -n 0
+pokecrystal11_vc.gbc: RGBFIXFLAGS += -t PM_CRYSTAL -i BYTE -n 1
 
 %.gbc: $$(%_obj) layout.link
 	$(RGBLINK) $(RGBLINKFLAGS) -l layout.link -n $*.sym -m $*.map -o $@ $(filter %.o,$^)

@@ -71,9 +71,9 @@ def main():
     try:
         open(WILD, 'w', encoding='utf-8', newline='').write(original[:a] + block + original[b:])
         build()
-        rom = os.path.join(ROOT, 'pokecrystal.gbc')
+        rom = os.path.join(ROOT, 'pokemon_prism.gbc')
         shutil.copy(rom, os.path.join(out, 'viewer.gbc')) if os.path.isdir(out) else None
-        p = Autopilot(rom, os.path.join(ROOT, 'pokecrystal.sym'), out)
+        p = Autopilot(rom, os.path.join(ROOT, 'pokemon_prism.sym'), out)
         try:
             rs.play_to_first_battle(p, lambda *x: None)
             for n in range(count):
