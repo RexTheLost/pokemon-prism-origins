@@ -2,7 +2,7 @@ POKÉMON PRISM: CHANGELOG
 ========================
 
 Pokémon Prism is a hack of Pokémon Crystal. This is a plain list of what's different from
-Crystal. Where to find the new Pokémon and items is in NEW_POKEMON_AND_ITEMS.md; the
+Crystal. Where to find the new Pokémon and items is in NEW_POKEMON_AND_ITEMS.txt; the
 technical notes are in HACK.md.
 
 NAME AND PRESENTATION

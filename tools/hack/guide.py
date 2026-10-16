@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Writes NEW_POKEMON_AND_ITEMS.md: where to find the Pokémon added by the hack (Gen 3, #252-386)
+Writes NEW_POKEMON_AND_ITEMS.txt: where to find the Pokémon added by the hack (Gen 3, #252-386)
 and the new items, by location and time of day - read from the game's own data (wild tables,
 fishing groups, legendary scripts, evolutions, marts), so it stays right when they change.
 
@@ -8,10 +8,11 @@ fishing groups, legendary scripts, evolutions, marts), so it stays right when th
 """
 import os
 import re
+import textwrap
 from collections import defaultdict
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
-OUT = os.path.join(ROOT, 'NEW_POKEMON_AND_ITEMS.md')
+OUT = os.path.join(ROOT, 'NEW_POKEMON_AND_ITEMS.txt')
 FIRST_NEW, LAST_NEW = 'TREECKO', 'DEOXYS'
 GRASS_SLOTS = [30, 30, 20, 10, 5, 4, 1]
 WATER_SLOTS = [60, 30, 10]
@@ -206,6 +207,41 @@ def times_text(tl):
     return 'any time' if len(tl) == 3 else ' & '.join(TIMES[t] for t in tl)
 
 
+def to_text(lines):
+    """the Markdown-style lines as plain text: underlined capital headings, tables as aligned
+    columns, no ** or ` marks"""
+    out, table = [], []
+
+    def flush():
+        if not table:
+            return
+        rows = [r for k, r in enumerate(table) if k != 1]          # (no |---| line)
+        widths = [max(len(r[c]) for r in rows) for c in range(len(rows[0]))]
+        for k, r in enumerate(rows):
+            out.append('  '.join(cell.ljust(w) for cell, w in zip(r, widths)).rstrip())
+            if k == 0:
+                out.append('  '.join('-' * w for w in widths))
+        table.clear()
+
+    for ln in lines:
+        ln = ln.replace('**', '').replace('`', '')
+        if ln.startswith('|'):
+            table.append([c.strip() for c in ln.strip('|').split('|')])
+            continue
+        flush()
+        if ln.startswith('### '):
+            out += [ln[4:], '~' * len(ln[4:])]
+        elif ln.startswith('## '):
+            out += [ln[3:].upper(), '-' * len(ln[3:])]
+        elif ln.startswith('# '):
+            out += [ln[2:].upper(), '=' * len(ln[2:])]
+        else:
+            indent = ' ' * (len(ln) - len(ln.lstrip()) + (4 if ln.startswith('    ') else 0))
+            out += textwrap.wrap(ln, 90, subsequent_indent=indent) or ['']
+    flush()
+    return out
+
+
 def main():
     new = species_list()
     maps = map_labels()
@@ -255,9 +291,10 @@ def main():
         lines.append('| %s | %s | %s | %d |' % (pretty(sp), place(const_of[label]), when, lv))
         obtainable.add(sp)
     for sp in ('LATIAS', 'LATIOS'):
-        lines.append('| %s | Roams Johto and Kanto (appears in the grass at random, flees; use the Pokédex area map to track it) | any time | 40 |' % pretty(sp))
+        lines.append('| %s | Roams Johto and Kanto | any time | 40 |' % pretty(sp))
         obtainable.add(sp)
-    lines.append('')
+    lines += ['', 'Latias and Latios turn up in the grass at random and run away; track them with the '
+              "Pokédex's area map.", '']
     # breeding
     lines += ['## Breeding', '',
               '| Pokémon | How |', '|---|---|',
@@ -278,13 +315,12 @@ def main():
               'a free party slot and a Poké Ball.', '']
     # items
     consts, prices, sold = items()
-    lines += ['## New items', '', '| Item | Where | Price | What it does |', '|---|---|---|---|']
+    lines += ['## New items', '', 'Shops are open at all times of day.', '']
     for it in consts:
         where = '; '.join(sold.get(it, [])) or ("From Mom in New Bark Town, once she starts saving your money" if it == 'WOODEN_SWORD' else '-')
-        price = '¥%d' % prices[it] if it in sold and prices.get(it) else '-'
-        lines.append('| %s | %s | %s | %s |' % (pretty(it), where, price, ITEM_USES.get(it, '')))
-    lines += ['', 'Shops are open at all times of day.', '']
-    open(OUT, 'w', encoding='utf-8').write('\n'.join(lines))
+        price = ' (¥%d)' % prices[it] if it in sold and prices.get(it) else ''
+        lines += ['%s%s' % (pretty(it), price), '    Where: %s' % where, '    Use: %s' % ITEM_USES.get(it, ''), '']
+    open(OUT, 'w', encoding='utf-8', newline='\r\n').write('\n'.join(to_text(lines)))
     print('%s: %d wild locations, %d new Pokémon obtainable directly' % (OUT, sum(1 for l in lines if l.startswith('### ')), len(obtainable)))
 
 
