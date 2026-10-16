@@ -2165,6 +2165,14 @@ wSuicuneFrame::
 
 SECTION UNION "Miscellaneous WRAM 1", WRAMX
 
+; title screen (hack: the shimmering crystal)
+	ds 1 ; wSuicuneFrame
+wTitleShimmerTimer:: db
+wTitleShimmerPhase:: db
+
+
+SECTION UNION "Miscellaneous WRAM 1", WRAMX
+
 ; debug color picker
 wDebugColorIsTrainer:: db
 wDebugColorIsShiny:: db

@@ -1,13 +1,13 @@
 ; BG
 	RGB 00, 00, 00
 	RGB 19, 00, 00
-	RGB 15, 08, 31
-	RGB 15, 08, 31
+	RGB 22, 14, 31 ; hack: lavender Suicune
+	RGB 22, 14, 31
 
 	RGB 00, 00, 00
 	RGB 31, 31, 31
 	RGB 15, 16, 31
-	RGB 31, 01, 13
+	RGB 16, 06, 28 ; hack: violet outline of the PRISM VERSION label
 
 	RGB 00, 00, 00
 	RGB 07, 07, 07
@@ -40,35 +40,35 @@
 	RGB 00, 00, 00
 
 ; OBJ
-	RGB 00, 00, 00
-	RGB 10, 00, 15
-	RGB 17, 05, 22
-	RGB 19, 09, 31
+	RGB 00, 00, 00 ; hack: opal crystal (rose), 20% translucent; cycled by TitleCrystalShimmer
+	RGB 25, 19, 22
+	RGB 19, 15, 17
+	RGB 12, 10, 11
 
-	RGB 31, 31, 31
-	RGB 00, 00, 00
-	RGB 00, 00, 00
-	RGB 00, 00, 00
+	RGB 00, 00, 00 ; hack: opal crystal (cream), 20% translucent; cycled by TitleCrystalShimmer
+	RGB 25, 23, 19
+	RGB 19, 17, 15
+	RGB 12, 12, 10
 
-	RGB 31, 31, 31
-	RGB 00, 00, 00
-	RGB 00, 00, 00
-	RGB 00, 00, 00
+	RGB 00, 00, 00 ; hack: opal crystal (lime), 20% translucent; cycled by TitleCrystalShimmer
+	RGB 22, 25, 20
+	RGB 17, 19, 15
+	RGB 11, 12, 10
 
-	RGB 31, 31, 31
-	RGB 00, 00, 00
-	RGB 00, 00, 00
-	RGB 00, 00, 00
+	RGB 00, 00, 00 ; hack: opal crystal (aqua), 20% translucent; cycled by TitleCrystalShimmer
+	RGB 19, 25, 24
+	RGB 15, 19, 18
+	RGB 10, 12, 12
 
-	RGB 31, 31, 31
-	RGB 00, 00, 00
-	RGB 00, 00, 00
-	RGB 00, 00, 00
+	RGB 00, 00, 00 ; hack: opal crystal (ice), 20% translucent; cycled by TitleCrystalShimmer
+	RGB 19, 22, 25
+	RGB 15, 17, 19
+	RGB 10, 11, 12
 
-	RGB 31, 31, 31
-	RGB 00, 00, 00
-	RGB 00, 00, 00
-	RGB 00, 00, 00
+	RGB 00, 00, 00 ; hack: opal crystal (lavender), 20% translucent; cycled by TitleCrystalShimmer
+	RGB 23, 20, 25
+	RGB 17, 15, 19
+	RGB 12, 10, 12
 
 	RGB 31, 31, 31
 	RGB 00, 00, 00

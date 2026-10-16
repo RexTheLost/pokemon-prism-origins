@@ -314,3 +314,16 @@ first said no. Used from the Pack or registered to SELECT, it cuts the tall gras
 front of the player like Cut (`CheckMapForSomethingToCut`, only entries with the grass
 animation), but not trees, with no badge or Pokémon needed. The Time Capsule still turns a
 Gen 1 held item $87 into a Berry. Test: `tools/hacktest/sword_test.py`.
+
+## Name and title screen: Pokémon Prism
+
+The hack is called Pokémon Prism. `make crystal` also writes `pokemon_prism.gbc` (a copy of
+`pokecrystal.gbc`, which the tests keep using); the header title stays `PM_CRYSTAL` so saves
+and emulator settings keep working.
+Title screen (user's choice from mockups): the label under the logo reads PRISM VERSION
+(`tools/hack/title_label.py "PRISM VERSION"` redraws it in `gfx/title/logo.png`, letters in
+the original label's style; violet outline: BG palette 1 colour 3); Suicune is lavender (BG
+palette 0); the crystal behind the logo shimmers in six opal pastels, 20% translucent (OBJ
+palettes 0-5 in `gfx/title/title.pal`): its 30 sprites get palette (column + row + phase)
+mod 6, and `TitleCrystalShimmer` (called from `SuicuneFrameIterator`) moves the phase on
+every 16 frames (`wTitleShimmerTimer`/`Phase`, in a Miscellaneous WRAM 1 union).

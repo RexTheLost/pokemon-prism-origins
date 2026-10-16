@@ -124,6 +124,10 @@ _TitleScreen:
 
 ; Initialize background crystal
 	call InitializeBackground
+	xor a ; hack: its shimmer starts with palette 0 at the top left
+	ld [wTitleShimmerTimer], a
+	ld [wTitleShimmerPhase], a
+	call SetTitleCrystalPalettes
 
 ; Update palette colors
 	ldh a, [rWBK]
@@ -215,6 +219,7 @@ _TitleScreen:
 	ret
 
 SuicuneFrameIterator:
+	call TitleCrystalShimmer ; hack
 	ld hl, wSuicuneFrame
 	ld a, [hl]
 	ld c, a
@@ -335,6 +340,58 @@ InitializeBackground:
 	ld [hli], a ; attributes
 	dec c
 	jr nz, .loop2
+	ret
+
+DEF TITLE_SHIMMER_FRAMES EQU 16 ; hack: frames between colour steps
+
+TitleCrystalShimmer:
+; hack: every TITLE_SHIMMER_FRAMES frames, move the crystal's diagonal colour stripes on by one
+	ld hl, wTitleShimmerTimer
+	inc [hl]
+	ld a, [hl]
+	cp TITLE_SHIMMER_FRAMES
+	ret c
+	xor a
+	ld [hl], a
+	ld hl, wTitleShimmerPhase
+	ld a, [hl]
+	inc a
+	cp 6
+	jr c, .ok
+	xor a
+.ok
+	ld [hl], a
+	; fallthrough
+
+SetTitleCrystalPalettes:
+; hack: the crystal's 30 sprites (5 rows of 6) get the opal OBJ palettes 0-5 in diagonal
+; stripes: (column + row + wTitleShimmerPhase) mod 6; they stay behind the logo (OAM_PRIO)
+	ld hl, wShadowOAMSprite00Attributes
+	ld de, OBJ_SIZE
+	ld b, 0 ; row
+.row
+	ld c, 0 ; column
+.column
+	ld a, [wTitleShimmerPhase]
+	add b
+	add c
+.mod6
+	cp 6
+	jr c, .got
+	sub 6
+	jr .mod6
+.got
+	or OAM_PRIO
+	ld [hl], a
+	add hl, de
+	inc c
+	ld a, c
+	cp 6
+	jr nz, .column
+	inc b
+	ld a, b
+	cp 5
+	jr nz, .row
 	ret
 
 AnimateTitleCrystal:

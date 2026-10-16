@@ -59,7 +59,7 @@ RGBGFXFLAGS  ?= -Weverything
 	tools
 
 all: crystal
-crystal:    pokecrystal.gbc
+crystal:    pokecrystal.gbc pokemon_prism.gbc
 crystal_vc: pokecrystal.patch
 
 clean: tidy
@@ -78,7 +78,7 @@ clean: tidy
 	     -delete
 
 tidy:
-	$(RM) $(roms) \
+	$(RM) $(roms) pokemon_prism.gbc \
 	      $(roms:.gbc=.sym) \
 	      $(roms:.gbc=.map) \
 	      $(patches) \
@@ -136,6 +136,10 @@ endif
 RGBFIXFLAGS += -Cjv -t PM_CRYSTAL -k 01 -l 0x33 -m MBC3+TIMER+RAM+BATTERY -r 3 -p 0
 pokecrystal.gbc:      RGBFIXFLAGS += -i BYTE -n 0
 pokecrystal11_vc.gbc: RGBFIXFLAGS += -i BYTE -n 1
+
+# hack: the ROM to play, under the hack's name (a copy of pokecrystal.gbc)
+pokemon_prism.gbc: pokecrystal.gbc
+	cp $< $@
 
 %.gbc: $$(%_obj) layout.link
 	$(RGBLINK) $(RGBLINKFLAGS) -l layout.link -n $*.sym -m $*.map -o $@ $(filter %.o,$^)
