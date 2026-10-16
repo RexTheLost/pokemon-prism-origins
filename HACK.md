@@ -289,3 +289,18 @@ traits through Bill's PC and a save/continue, its box struct unchanged), `traine
 (Day-Care: Ditto + Marill eggs inherit Defense/Special DV bits and 3 Special Defense DV bits
 from Ditto, both genders, Azurill with Sea Incense, the egg received unchanged), `mart_test.py`
 (buying a Fairy Feather in the Goldenrod Dept. Store 2F).
+
+## Cries for the new Pokémon
+
+`tools/hack/new_cries.py 252 386` made one new cry per Gen 3 Pokémon (`CRY_TREECKO` ...,
+`audio/cries_hack.asm`, sections "Cries Hack 1-3", ~31 KB) from recordings of the real cries
+(PokéAPI's cries collection, `legacy` folder, downloaded with the user's OK to
+`D:\AI\ref\cries\legacy`; not in the ROM). Per 1/60 s frame it measures loudness, pitch (YIN),
+the two strongest spectral peaks and noisiness: square channel 1 plays the pitch (or the
+strongest peak), square channel 2 the second peak, the noise channel the noisy part; alike
+frames are joined into notes (at most 24 per channel; fades for falling/rising volume). They
+play at pitch 0, length 256 (one step = one frame). `--preview DIR` writes the original and a
+rough Game Boy rendition as WAVs. For later generations: download their cries the same way
+and run it with their numbers (it rewrites only its own marked blocks).
+The cry pointer table lives in the sound engine's bank, so "Songs 1" no longer shares it (it
+floats). Test: `tools/hacktest/cry_test.py` (the stats screen plays the right cry, it ends).

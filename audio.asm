@@ -168,3 +168,6 @@ INCLUDE "data/pokemon/cries.asm"
 SECTION "Cries", ROMX
 
 INCLUDE "audio/cries.asm"
+
+
+INCLUDE "audio/cries_hack.asm" ; hack: its own sections
