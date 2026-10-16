@@ -147,8 +147,38 @@ MomScript:
 	setevent EVENT_TALKED_TO_MOM_AFTER_MYSTERY_EGG_QUEST
 	special BankOfMom
 	waitbutton
+	checkevent EVENT_GOT_WOODEN_SWORD ; hack: once she's saving money, the Wooden Sword
+	iftrue .NoSword
+	checkflag ENGINE_MOM_SAVING_MONEY
+	iffalse .NoSword
+	writetext MomGivesWoodenSwordText
+	promptbutton
+	verbosegiveitem WOODEN_SWORD
+	setevent EVENT_GOT_WOODEN_SWORD
+	writetext MomWoodenSwordAfterText
+	waitbutton
+.NoSword:
 	closetext
 	end
+
+MomGivesWoodenSwordText: ; hack
+	text "Oh, and <PLAYER>,"
+	line "take this with"
+	cont "you!"
+
+	para "It's an old sword"
+	line "from a faraway"
+	cont "land."
+	done
+
+MomWoodenSwordAfterText: ; hack
+	text "Swing it at tall"
+	line "grass to clear a"
+	cont "path. That way"
+
+	para "wild #MON won't"
+	line "jump out at you!"
+	done
 
 NeighborScript:
 	faceplayer

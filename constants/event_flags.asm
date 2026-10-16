@@ -1469,7 +1469,8 @@
 	const EVENT_WHIRL_ISLAND_KYOGRE
 	const EVENT_CINNABAR_VOLCANO_GROUDON
 	const EVENT_LAKE_OF_RAGE_JIRACHI
-; Unused: next 40 events
+	const EVENT_GOT_WOODEN_SWORD ; hack: from Mom
+; Unused: next 39 events
 
 	const_next 2048
 DEF NUM_EVENTS EQU const_value ; 800

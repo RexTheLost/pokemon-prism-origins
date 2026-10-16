@@ -135,7 +135,7 @@ ItemDescriptions:
 	dw StarPieceDesc
 	dw BasementKeyDesc
 	dw PassDesc
-	dw QuestionMarkDesc
+	dw WoodenSwordDesc ; hack
 	dw QuestionMarkDesc
 	dw QuestionMarkDesc
 	dw CharcoalDesc
@@ -936,6 +936,10 @@ SeaIncenseDesc:
 LaxIncenseDesc:
 	db   "Lowers the foe's"
 	next "accuracy.@"
+
+WoodenSwordDesc:
+	db   "Cuts down tall"
+	next "grass in front.@"
 
 FairyFeatherDesc:
 	db   "Powers up FAIRY-"

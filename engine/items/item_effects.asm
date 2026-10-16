@@ -148,7 +148,7 @@ ItemEffects:
 	dw NoEffect            ; STAR_PIECE
 	dw BasementKeyEffect   ; BASEMENT_KEY
 	dw NoEffect            ; PASS
-	dw NoEffect            ; ITEM_87
+	dw WoodenSwordEffect   ; WOODEN_SWORD (hack)
 	dw NoEffect            ; ITEM_88
 	dw NoEffect            ; ITEM_89
 	dw NoEffect            ; CHARCOAL
@@ -2527,6 +2527,10 @@ PPRestoredText:
 
 SquirtbottleEffect:
 	farcall _Squirtbottle
+	ret
+
+WoodenSwordEffect: ; hack
+	farcall _WoodenSword
 	ret
 
 CardKeyEffect:

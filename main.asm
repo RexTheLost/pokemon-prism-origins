@@ -705,6 +705,11 @@ SECTION "Nap", ROMX ; hack
 INCLUDE "engine/events/nap.asm"
 
 
+SECTION "Wooden Sword", ROMX ; hack
+
+INCLUDE "engine/events/wooden_sword.asm"
+
+
 SECTION "Gen 3 Legendaries", ROMX ; hack
 
 INCLUDE "engine/events/gen3_legendaries.asm"

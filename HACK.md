@@ -304,3 +304,13 @@ rough Game Boy rendition as WAVs. For later generations: download their cries th
 and run it with their numbers (it rewrites only its own marked blocks).
 The cry pointer table lives in the sound engine's bank, so "Songs 1" no longer shares it (it
 floats). Test: `tools/hacktest/cry_test.py` (the stats screen plays the right cry, it ends).
+
+## Wooden Sword
+
+Key item `WOODEN_SWORD` (item $87, was the unused ITEM_87; `engine/events/wooden_sword.asm`).
+Mom gives it the first time she is saving money (`ENGINE_MOM_SAVING_MONEY`) after a talk about
+her bank (`maps/PlayersHouse1F.asm`, `EVENT_GOT_WOODEN_SWORD`) - so also later if the player
+first said no. Used from the Pack or registered to SELECT, it cuts the tall grass block in
+front of the player like Cut (`CheckMapForSomethingToCut`, only entries with the grass
+animation), but not trees, with no badge or Pokémon needed. The Time Capsule still turns a
+Gen 1 held item $87 into a Berry. Test: `tools/hacktest/sword_test.py`.
