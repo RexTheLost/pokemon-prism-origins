@@ -426,8 +426,7 @@ PokeBallEffect:
 	ld hl, wEnemyMonStatus
 	ld a, [hli]
 	push af
-	inc hl
-	ld a, [hli]
+	ld a, [hli] ; (hack: no unused byte before the HP any more)
 	push af
 	ld a, [hl]
 	push af
@@ -468,8 +467,7 @@ PokeBallEffect:
 	ld [hld], a
 	pop af
 	ld [hld], a
-	dec hl
-	pop af
+	pop af ; (hack: no unused byte before the HP any more)
 	ld [hl], a
 
 	ld hl, wEnemySubStatus5

@@ -264,6 +264,18 @@ DoNPCTrade:
 	ld hl, wOTTrademonDVs
 	call Trade_CopyTwoBytes
 
+	ld hl, wPartyMon1Traits ; hack: its traits, from those DVs
+	ld bc, PARTYMON_STRUCT_LENGTH
+	call Trade_GetAttributeOfLastPartymon
+	push de
+	ld de, wOTTrademonDVs
+	ld a, [wOTTrademonSpecies]
+	ld c, a
+	farcall TraitsFromDVs
+	pop de
+	ld a, b
+	ld [de], a
+
 	ld e, NPCTRADE_OT_ID
 	call GetTradeAttr
 	ld de, wOTTrademonID + 1

@@ -695,6 +695,11 @@ SECTION "Move Descriptions", ROMX ; hack: grew with the new moves
 INCLUDE "data/moves/descriptions.asm"
 
 
+SECTION "Traits", ROMX ; hack
+
+INCLUDE "engine/pokemon/traits.asm"
+
+
 SECTION "Nap", ROMX ; hack
 
 INCLUDE "engine/events/nap.asm"

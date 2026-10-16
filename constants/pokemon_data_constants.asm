@@ -95,9 +95,9 @@ rsset MON_CAUGHTDATA
 DEF MON_CAUGHTLEVEL        rb
 DEF MON_CAUGHTLOCATION     rb
 DEF MON_LEVEL              rb
+DEF MON_TRAITS             rb ; hack: shiny, female, Special Defense DV (TRAIT_*)
 DEF BOXMON_STRUCT_LENGTH EQU _RS
-DEF MON_STATUS             rb
-                           rb_skip
+DEF MON_STATUS             rb ; (hack: the party struct's unused byte after it went to MON_TRAITS)
 DEF MON_HP                 rw
 DEF MON_MAXHP              rw
 DEF MON_STATS              rw NUM_BATTLE_STATS
@@ -110,6 +110,11 @@ DEF MON_SDF                rw
 DEF PARTYMON_STRUCT_LENGTH EQU _RS
 
 DEF NICKNAMED_MON_STRUCT_LENGTH EQU PARTYMON_STRUCT_LENGTH + MON_NAME_LENGTH
+
+; hack: MON_TRAITS bits (engine/pokemon/traits.asm); not tied to the other DVs any more
+DEF TRAIT_SHINY_F       EQU 7
+DEF TRAIT_FEMALE_F      EQU 6
+DEF TRAIT_SPDEF_DV_MASK EQU %00001111 ; the Special Defense DV (Special Attack keeps the Special DV)
 DEF REDMON_STRUCT_LENGTH EQU 44
 
 ; caught data

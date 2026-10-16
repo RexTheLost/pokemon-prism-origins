@@ -31,8 +31,7 @@ HealPartyMon:
 	ld hl, MON_STATUS
 	add hl, de
 	xor a
-	ld [hli], a
-	ld [hl], a
+	ld [hl], a ; (hack: no unused byte after the status any more)
 
 	ld hl, MON_MAXHP
 	add hl, de

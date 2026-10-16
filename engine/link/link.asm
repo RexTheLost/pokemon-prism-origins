@@ -1369,6 +1369,29 @@ Link_ConvertPartyStruct1to2:
 	pop bc
 	dec c
 	jr nz, .loop
+; hack: the converted Pokémon's traits, from their DVs (as Generation 1/2 games derive them)
+	ld hl, wOTPartyMon1Species
+	ld c, PARTY_LENGTH
+.traits_loop
+	push bc
+	push hl
+	ld c, [hl]
+	ld de, MON_DVS
+	add hl, de
+	ld d, h
+	ld e, l
+	farcall TraitsFromDVs
+	pop hl
+	push hl
+	ld de, MON_TRAITS
+	add hl, de
+	ld [hl], b
+	pop hl
+	ld de, PARTYMON_STRUCT_LENGTH
+	add hl, de
+	pop bc
+	dec c
+	jr nz, .traits_loop
 	pop hl
 	ld bc, PARTY_LENGTH * REDMON_STRUCT_LENGTH
 	add hl, bc

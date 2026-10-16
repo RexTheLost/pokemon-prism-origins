@@ -22,7 +22,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 41 ; HP
 	bigdw 41 ; Max HP
 	bigdw 25 ; Atk
@@ -49,7 +49,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 39 ; HP
 	bigdw 39 ; Max HP
 	bigdw 26 ; Atk
@@ -76,7 +76,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 46 ; HP
 	bigdw 46 ; Max HP
 	bigdw 25 ; Atk
@@ -103,7 +103,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $47, 0 ; Traits (hack: from the DVs), Status
 	bigdw 66 ; HP
 	bigdw 66 ; Max HP
 	bigdw 18 ; Atk
@@ -130,7 +130,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $4f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 47 ; HP
 	bigdw 47 ; Max HP
 	bigdw 31 ; Atk
@@ -157,7 +157,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 38 ; HP
 	bigdw 38 ; Max HP
 	bigdw 23 ; Atk
@@ -184,7 +184,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $4f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 46 ; HP
 	bigdw 46 ; Max HP
 	bigdw 27 ; Atk
@@ -211,7 +211,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 43 ; HP
 	bigdw 43 ; Max HP
 	bigdw 32 ; Atk
@@ -238,7 +238,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 52 ; HP
 	bigdw 52 ; Max HP
 	bigdw 29 ; Atk
@@ -265,7 +265,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 38 ; HP
 	bigdw 38 ; Max HP
 	bigdw 31 ; Atk
@@ -292,7 +292,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 44 ; HP
 	bigdw 44 ; Max HP
 	bigdw 28 ; Atk
@@ -319,7 +319,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 37 ; HP
 	bigdw 37 ; Max HP
 	bigdw 24 ; Atk
@@ -346,7 +346,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 36 ; HP
 	bigdw 36 ; Max HP
 	bigdw 24 ; Atk
@@ -373,7 +373,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 39 ; HP
 	bigdw 39 ; Max HP
 	bigdw 28 ; Atk
@@ -400,7 +400,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $4e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 77 ; HP
 	bigdw 77 ; Max HP
 	bigdw 14 ; Atk
@@ -427,7 +427,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 57 ; HP
 	bigdw 57 ; Max HP
 	bigdw 34 ; Atk
@@ -454,7 +454,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 45 ; HP
 	bigdw 45 ; Max HP
 	bigdw 31 ; Atk
@@ -481,7 +481,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 43 ; HP
 	bigdw 43 ; Max HP
 	bigdw 37 ; Atk
@@ -508,7 +508,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 36 ; HP
 	bigdw 36 ; Max HP
 	bigdw 26 ; Atk
@@ -535,7 +535,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 40 ; HP
 	bigdw 40 ; Max HP
 	bigdw 30 ; Atk
@@ -562,7 +562,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 10 ; Level
-	db 0, 0 ; Status
+	db $47, 0 ; Traits (hack: from the DVs), Status
 	bigdw 34 ; HP
 	bigdw 34 ; Max HP
 	bigdw 19 ; Atk
@@ -592,7 +592,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0c, 0 ; Traits (hack: from the DVs), Status
 	bigdw 81 ; HP
 	bigdw 81 ; Max HP
 	bigdw 46 ; Atk
@@ -619,7 +619,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 71 ; HP
 	bigdw 71 ; Max HP
 	bigdw 51 ; Atk
@@ -646,7 +646,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 83 ; HP
 	bigdw 83 ; Max HP
 	bigdw 72 ; Atk
@@ -673,7 +673,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 77 ; HP
 	bigdw 77 ; Max HP
 	bigdw 55 ; Atk
@@ -700,7 +700,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 68 ; HP
 	bigdw 68 ; Max HP
 	bigdw 42 ; Atk
@@ -727,7 +727,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 81 ; HP
 	bigdw 81 ; Max HP
 	bigdw 64 ; Atk
@@ -754,7 +754,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 78 ; HP
 	bigdw 78 ; Max HP
 	bigdw 68 ; Atk
@@ -781,7 +781,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 83 ; HP
 	bigdw 83 ; Max HP
 	bigdw 60 ; Atk
@@ -808,7 +808,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 78 ; HP
 	bigdw 78 ; Max HP
 	bigdw 64 ; Atk
@@ -835,7 +835,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $4e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 148 ; HP
 	bigdw 148 ; Max HP
 	bigdw 24 ; Atk
@@ -862,7 +862,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 98 ; HP
 	bigdw 98 ; Max HP
 	bigdw 53 ; Atk
@@ -889,7 +889,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 58 ; HP
 	bigdw 58 ; Max HP
 	bigdw 44 ; Atk
@@ -916,7 +916,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 73 ; HP
 	bigdw 73 ; Max HP
 	bigdw 73 ; Atk
@@ -943,7 +943,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 67 ; HP
 	bigdw 67 ; Max HP
 	bigdw 63 ; Atk
@@ -970,7 +970,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 76 ; HP
 	bigdw 76 ; Max HP
 	bigdw 61 ; Atk
@@ -997,7 +997,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 82 ; HP
 	bigdw 82 ; Max HP
 	bigdw 40 ; Atk
@@ -1024,7 +1024,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $4e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 83 ; HP
 	bigdw 83 ; Max HP
 	bigdw 52 ; Atk
@@ -1051,7 +1051,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 98 ; HP
 	bigdw 98 ; Max HP
 	bigdw 47 ; Atk
@@ -1078,7 +1078,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 97 ; HP
 	bigdw 97 ; Max HP
 	bigdw 46 ; Atk
@@ -1105,7 +1105,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $06, 0 ; Traits (hack: from the DVs), Status
 	bigdw 74 ; HP
 	bigdw 74 ; Max HP
 	bigdw 52 ; Atk
@@ -1132,7 +1132,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 20 ; Level
-	db 0, 0 ; Status
+	db $47, 0 ; Traits (hack: from the DVs), Status
 	bigdw 81 ; HP
 	bigdw 81 ; Max HP
 	bigdw 49 ; Atk
@@ -1162,7 +1162,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 103 ; HP
 	bigdw 103 ; Max HP
 	bigdw 68 ; Atk
@@ -1189,7 +1189,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 119 ; HP
 	bigdw 119 ; Max HP
 	bigdw 81 ; Atk
@@ -1216,7 +1216,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 101 ; HP
 	bigdw 101 ; Max HP
 	bigdw 75 ; Atk
@@ -1243,7 +1243,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $4e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 102 ; HP
 	bigdw 102 ; Max HP
 	bigdw 60 ; Atk
@@ -1270,7 +1270,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 81 ; HP
 	bigdw 81 ; Max HP
 	bigdw 77 ; Atk
@@ -1297,7 +1297,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 109 ; HP
 	bigdw 109 ; Max HP
 	bigdw 76 ; Atk
@@ -1324,7 +1324,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $4d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 217 ; HP
 	bigdw 217 ; Max HP
 	bigdw 32 ; Atk
@@ -1351,7 +1351,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 108 ; HP
 	bigdw 108 ; Max HP
 	bigdw 84 ; Atk
@@ -1378,7 +1378,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 118 ; HP
 	bigdw 118 ; Max HP
 	bigdw 108 ; Atk
@@ -1405,7 +1405,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0c, 0 ; Traits (hack: from the DVs), Status
 	bigdw 111 ; HP
 	bigdw 111 ; Max HP
 	bigdw 83 ; Atk
@@ -1432,7 +1432,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 117 ; HP
 	bigdw 117 ; Max HP
 	bigdw 73 ; Atk
@@ -1459,7 +1459,7 @@ BattleTowerMons:
 	db 255 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 99 ; HP
 	bigdw 99 ; Max HP
 	bigdw 77 ; Atk
@@ -1486,7 +1486,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 98 ; HP
 	bigdw 98 ; Max HP
 	bigdw 57 ; Atk
@@ -1513,7 +1513,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 142 ; HP
 	bigdw 142 ; Max HP
 	bigdw 80 ; Atk
@@ -1540,7 +1540,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 139 ; HP
 	bigdw 139 ; Max HP
 	bigdw 62 ; Atk
@@ -1567,7 +1567,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 99 ; HP
 	bigdw 99 ; Max HP
 	bigdw 68 ; Atk
@@ -1594,7 +1594,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 110 ; HP
 	bigdw 110 ; Max HP
 	bigdw 71 ; Atk
@@ -1621,7 +1621,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 101 ; HP
 	bigdw 101 ; Max HP
 	bigdw 68 ; Atk
@@ -1648,7 +1648,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $45, 0 ; Traits (hack: from the DVs), Status
 	bigdw 114 ; HP
 	bigdw 114 ; Max HP
 	bigdw 100 ; Atk
@@ -1675,7 +1675,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $47, 0 ; Traits (hack: from the DVs), Status
 	bigdw 96 ; HP
 	bigdw 96 ; Max HP
 	bigdw 75 ; Atk
@@ -1702,7 +1702,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 30 ; Level
-	db 0, 0 ; Status
+	db $47, 0 ; Traits (hack: from the DVs), Status
 	bigdw 99 ; HP
 	bigdw 99 ; Max HP
 	bigdw 85 ; Atk
@@ -1732,7 +1732,7 @@ BattleTowerMons:
 	db 255 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 143 ; HP
 	bigdw 143 ; Max HP
 	bigdw 119 ; Atk
@@ -1759,7 +1759,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 142 ; HP
 	bigdw 142 ; Max HP
 	bigdw 115 ; Atk
@@ -1786,7 +1786,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 205 ; HP
 	bigdw 205 ; Max HP
 	bigdw 126 ; Atk
@@ -1813,7 +1813,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 186 ; HP
 	bigdw 186 ; Max HP
 	bigdw 107 ; Atk
@@ -1840,7 +1840,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 137 ; HP
 	bigdw 137 ; Max HP
 	bigdw 106 ; Atk
@@ -1867,7 +1867,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 126 ; HP
 	bigdw 126 ; Max HP
 	bigdw 76 ; Atk
@@ -1894,7 +1894,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 131 ; HP
 	bigdw 131 ; Max HP
 	bigdw 99 ; Atk
@@ -1921,7 +1921,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 233 ; HP
 	bigdw 233 ; Max HP
 	bigdw 62 ; Atk
@@ -1948,7 +1948,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 145 ; HP
 	bigdw 145 ; Max HP
 	bigdw 125 ; Atk
@@ -1975,7 +1975,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 139 ; HP
 	bigdw 139 ; Max HP
 	bigdw 139 ; Atk
@@ -2002,7 +2002,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 108 ; HP
 	bigdw 108 ; Max HP
 	bigdw 103 ; Atk
@@ -2029,7 +2029,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 157 ; HP
 	bigdw 157 ; Max HP
 	bigdw 95 ; Atk
@@ -2056,7 +2056,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 147 ; HP
 	bigdw 147 ; Max HP
 	bigdw 99 ; Atk
@@ -2083,7 +2083,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 152 ; HP
 	bigdw 152 ; Max HP
 	bigdw 127 ; Atk
@@ -2110,7 +2110,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 140 ; HP
 	bigdw 140 ; Max HP
 	bigdw 111 ; Atk
@@ -2137,7 +2137,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 133 ; HP
 	bigdw 133 ; Max HP
 	bigdw 86 ; Atk
@@ -2164,7 +2164,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 142 ; HP
 	bigdw 142 ; Max HP
 	bigdw 106 ; Atk
@@ -2191,7 +2191,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 158 ; HP
 	bigdw 158 ; Max HP
 	bigdw 115 ; Atk
@@ -2218,7 +2218,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $4a, 0 ; Traits (hack: from the DVs), Status
 	bigdw 146 ; HP
 	bigdw 146 ; Max HP
 	bigdw 86 ; Atk
@@ -2245,7 +2245,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $4b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 161 ; HP
 	bigdw 161 ; Max HP
 	bigdw 111 ; Atk
@@ -2272,7 +2272,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 40 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 124 ; HP
 	bigdw 124 ; Max HP
 	bigdw 93 ; Atk
@@ -2302,7 +2302,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 179 ; HP
 	bigdw 179 ; Max HP
 	bigdw 142 ; Atk
@@ -2329,7 +2329,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0c, 0 ; Traits (hack: from the DVs), Status
 	bigdw 178 ; HP
 	bigdw 178 ; Max HP
 	bigdw 135 ; Atk
@@ -2356,7 +2356,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 123 ; HP
 	bigdw 123 ; Max HP
 	bigdw 60 ; Atk
@@ -2383,7 +2383,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 263 ; HP
 	bigdw 263 ; Max HP
 	bigdw 159 ; Atk
@@ -2410,7 +2410,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 234 ; HP
 	bigdw 234 ; Max HP
 	bigdw 133 ; Atk
@@ -2437,7 +2437,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 161 ; HP
 	bigdw 161 ; Max HP
 	bigdw 114 ; Atk
@@ -2464,7 +2464,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 169 ; HP
 	bigdw 169 ; Max HP
 	bigdw 175 ; Atk
@@ -2491,7 +2491,7 @@ BattleTowerMons:
 	db 15 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 196 ; HP
 	bigdw 196 ; Max HP
 	bigdw 118 ; Atk
@@ -2518,7 +2518,7 @@ BattleTowerMons:
 	db 13 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0c, 0 ; Traits (hack: from the DVs), Status
 	bigdw 187 ; HP
 	bigdw 187 ; Max HP
 	bigdw 176 ; Atk
@@ -2545,7 +2545,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 161 ; HP
 	bigdw 161 ; Max HP
 	bigdw 121 ; Atk
@@ -2572,7 +2572,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 135 ; HP
 	bigdw 135 ; Max HP
 	bigdw 125 ; Atk
@@ -2599,7 +2599,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 161 ; HP
 	bigdw 161 ; Max HP
 	bigdw 88 ; Atk
@@ -2626,7 +2626,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 181 ; HP
 	bigdw 181 ; Max HP
 	bigdw 152 ; Atk
@@ -2653,7 +2653,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 178 ; HP
 	bigdw 178 ; Max HP
 	bigdw 134 ; Atk
@@ -2680,7 +2680,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 190 ; HP
 	bigdw 190 ; Max HP
 	bigdw 137 ; Atk
@@ -2707,7 +2707,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 164 ; HP
 	bigdw 164 ; Max HP
 	bigdw 125 ; Atk
@@ -2734,7 +2734,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 169 ; HP
 	bigdw 169 ; Max HP
 	bigdw 134 ; Atk
@@ -2761,7 +2761,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 176 ; HP
 	bigdw 176 ; Max HP
 	bigdw 130 ; Atk
@@ -2788,7 +2788,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $46, 0 ; Traits (hack: from the DVs), Status
 	bigdw 161 ; HP
 	bigdw 161 ; Max HP
 	bigdw 114 ; Atk
@@ -2815,7 +2815,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $45, 0 ; Traits (hack: from the DVs), Status
 	bigdw 193 ; HP
 	bigdw 193 ; Max HP
 	bigdw 162 ; Atk
@@ -2842,7 +2842,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 50 ; Level
-	db 0, 0 ; Status
+	db $06, 0 ; Traits (hack: from the DVs), Status
 	bigdw 181 ; HP
 	bigdw 181 ; Max HP
 	bigdw 119 ; Atk
@@ -2872,7 +2872,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 211 ; HP
 	bigdw 211 ; Max HP
 	bigdw 169 ; Atk
@@ -2899,7 +2899,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 240 ; HP
 	bigdw 240 ; Max HP
 	bigdw 220 ; Atk
@@ -2926,7 +2926,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 212 ; HP
 	bigdw 212 ; Max HP
 	bigdw 165 ; Atk
@@ -2953,7 +2953,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 223 ; HP
 	bigdw 223 ; Max HP
 	bigdw 149 ; Atk
@@ -2980,7 +2980,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 226 ; HP
 	bigdw 226 ; Max HP
 	bigdw 212 ; Atk
@@ -3007,7 +3007,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 229 ; HP
 	bigdw 229 ; Max HP
 	bigdw 160 ; Atk
@@ -3034,7 +3034,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 346 ; HP
 	bigdw 346 ; Max HP
 	bigdw 95 ; Atk
@@ -3061,7 +3061,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 215 ; HP
 	bigdw 215 ; Max HP
 	bigdw 182 ; Atk
@@ -3088,7 +3088,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 229 ; HP
 	bigdw 229 ; Max HP
 	bigdw 214 ; Atk
@@ -3115,7 +3115,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 232 ; HP
 	bigdw 232 ; Max HP
 	bigdw 134 ; Atk
@@ -3142,7 +3142,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 228 ; HP
 	bigdw 228 ; Max HP
 	bigdw 188 ; Atk
@@ -3169,7 +3169,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 196 ; HP
 	bigdw 196 ; Max HP
 	bigdw 152 ; Atk
@@ -3196,7 +3196,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $4d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 424 ; HP
 	bigdw 424 ; Max HP
 	bigdw 66 ; Atk
@@ -3223,7 +3223,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0c, 0 ; Traits (hack: from the DVs), Status
 	bigdw 307 ; HP
 	bigdw 307 ; Max HP
 	bigdw 186 ; Atk
@@ -3250,7 +3250,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 214 ; HP
 	bigdw 214 ; Max HP
 	bigdw 200 ; Atk
@@ -3277,7 +3277,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $4b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 196 ; HP
 	bigdw 196 ; Max HP
 	bigdw 116 ; Atk
@@ -3304,7 +3304,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 209 ; HP
 	bigdw 209 ; Max HP
 	bigdw 155 ; Atk
@@ -3331,7 +3331,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $0a, 0 ; Traits (hack: from the DVs), Status
 	bigdw 245 ; HP
 	bigdw 245 ; Max HP
 	bigdw 212 ; Atk
@@ -3358,7 +3358,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 201 ; HP
 	bigdw 201 ; Max HP
 	bigdw 164 ; Atk
@@ -3385,7 +3385,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $4f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 171 ; HP
 	bigdw 171 ; Max HP
 	bigdw 152 ; Atk
@@ -3412,7 +3412,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 60 ; Level
-	db 0, 0 ; Status
+	db $47, 0 ; Traits (hack: from the DVs), Status
 	bigdw 205 ; HP
 	bigdw 205 ; Max HP
 	bigdw 171 ; Atk
@@ -3442,7 +3442,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 231 ; HP
 	bigdw 231 ; Max HP
 	bigdw 158 ; Atk
@@ -3469,7 +3469,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 318 ; HP
 	bigdw 318 ; Max HP
 	bigdw 149 ; Atk
@@ -3496,7 +3496,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 274 ; HP
 	bigdw 274 ; Max HP
 	bigdw 156 ; Atk
@@ -3523,7 +3523,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $4d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 495 ; HP
 	bigdw 495 ; Max HP
 	bigdw 77 ; Atk
@@ -3550,7 +3550,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 365 ; HP
 	bigdw 365 ; Max HP
 	bigdw 217 ; Atk
@@ -3577,7 +3577,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 245 ; HP
 	bigdw 245 ; Max HP
 	bigdw 187 ; Atk
@@ -3604,7 +3604,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 279 ; HP
 	bigdw 279 ; Max HP
 	bigdw 247 ; Atk
@@ -3631,7 +3631,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 264 ; HP
 	bigdw 264 ; Max HP
 	bigdw 187 ; Atk
@@ -3658,7 +3658,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 268 ; HP
 	bigdw 268 ; Max HP
 	bigdw 194 ; Atk
@@ -3685,7 +3685,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 269 ; HP
 	bigdw 269 ; Max HP
 	bigdw 155 ; Atk
@@ -3712,7 +3712,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 271 ; HP
 	bigdw 271 ; Max HP
 	bigdw 235 ; Atk
@@ -3739,7 +3739,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 266 ; HP
 	bigdw 266 ; Max HP
 	bigdw 180 ; Atk
@@ -3766,7 +3766,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 262 ; HP
 	bigdw 262 ; Max HP
 	bigdw 245 ; Atk
@@ -3793,7 +3793,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 195 ; HP
 	bigdw 195 ; Max HP
 	bigdw 120 ; Atk
@@ -3820,7 +3820,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 227 ; HP
 	bigdw 227 ; Max HP
 	bigdw 202 ; Atk
@@ -3847,7 +3847,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 231 ; HP
 	bigdw 231 ; Max HP
 	bigdw 176 ; Atk
@@ -3874,7 +3874,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 202 ; HP
 	bigdw 202 ; Max HP
 	bigdw 232 ; Atk
@@ -3901,7 +3901,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 251 ; HP
 	bigdw 251 ; Max HP
 	bigdw 239 ; Atk
@@ -3928,7 +3928,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $04, 0 ; Traits (hack: from the DVs), Status
 	bigdw 233 ; HP
 	bigdw 233 ; Max HP
 	bigdw 159 ; Atk
@@ -3955,7 +3955,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $04, 0 ; Traits (hack: from the DVs), Status
 	bigdw 230 ; HP
 	bigdw 230 ; Max HP
 	bigdw 159 ; Atk
@@ -3982,7 +3982,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 70 ; Level
-	db 0, 0 ; Status
+	db $04, 0 ; Traits (hack: from the DVs), Status
 	bigdw 231 ; HP
 	bigdw 231 ; Max HP
 	bigdw 161 ; Atk
@@ -4012,7 +4012,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 263 ; HP
 	bigdw 263 ; Max HP
 	bigdw 179 ; Atk
@@ -4039,7 +4039,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 415 ; HP
 	bigdw 415 ; Max HP
 	bigdw 248 ; Atk
@@ -4066,7 +4066,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 280 ; HP
 	bigdw 280 ; Max HP
 	bigdw 217 ; Atk
@@ -4093,7 +4093,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 276 ; HP
 	bigdw 276 ; Max HP
 	bigdw 233 ; Atk
@@ -4120,7 +4120,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 366 ; HP
 	bigdw 366 ; Max HP
 	bigdw 205 ; Atk
@@ -4147,7 +4147,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0b, 0 ; Traits (hack: from the DVs), Status
 	bigdw 318 ; HP
 	bigdw 318 ; Max HP
 	bigdw 286 ; Atk
@@ -4174,7 +4174,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 247 ; HP
 	bigdw 247 ; Max HP
 	bigdw 173 ; Atk
@@ -4201,7 +4201,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 273 ; HP
 	bigdw 273 ; Max HP
 	bigdw 217 ; Atk
@@ -4228,7 +4228,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 273 ; HP
 	bigdw 273 ; Max HP
 	bigdw 225 ; Atk
@@ -4255,7 +4255,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 303 ; HP
 	bigdw 303 ; Max HP
 	bigdw 284 ; Atk
@@ -4282,7 +4282,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 293 ; HP
 	bigdw 293 ; Max HP
 	bigdw 197 ; Atk
@@ -4309,7 +4309,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $4f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 264 ; HP
 	bigdw 264 ; Max HP
 	bigdw 149 ; Atk
@@ -4336,7 +4336,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0c, 0 ; Traits (hack: from the DVs), Status
 	bigdw 256 ; HP
 	bigdw 256 ; Max HP
 	bigdw 132 ; Atk
@@ -4363,7 +4363,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 258 ; HP
 	bigdw 258 ; Max HP
 	bigdw 196 ; Atk
@@ -4390,7 +4390,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 300 ; HP
 	bigdw 300 ; Max HP
 	bigdw 225 ; Atk
@@ -4417,7 +4417,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 282 ; HP
 	bigdw 282 ; Max HP
 	bigdw 237 ; Atk
@@ -4444,7 +4444,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 250 ; HP
 	bigdw 250 ; Max HP
 	bigdw 153 ; Atk
@@ -4471,7 +4471,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 214 ; HP
 	bigdw 214 ; Max HP
 	bigdw 201 ; Atk
@@ -4498,7 +4498,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $45, 0 ; Traits (hack: from the DVs), Status
 	bigdw 260 ; HP
 	bigdw 260 ; Max HP
 	bigdw 217 ; Atk
@@ -4525,7 +4525,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $44, 0 ; Traits (hack: from the DVs), Status
 	bigdw 241 ; HP
 	bigdw 241 ; Max HP
 	bigdw 250 ; Atk
@@ -4552,7 +4552,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 80 ; Level
-	db 0, 0 ; Status
+	db $47, 0 ; Traits (hack: from the DVs), Status
 	bigdw 286 ; HP
 	bigdw 286 ; Max HP
 	bigdw 242 ; Atk
@@ -4582,7 +4582,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 349 ; HP
 	bigdw 349 ; Max HP
 	bigdw 203 ; Atk
@@ -4609,7 +4609,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 343 ; HP
 	bigdw 343 ; Max HP
 	bigdw 322 ; Atk
@@ -4636,7 +4636,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 289 ; HP
 	bigdw 289 ; Max HP
 	bigdw 218 ; Atk
@@ -4663,7 +4663,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 266 ; HP
 	bigdw 266 ; Max HP
 	bigdw 248 ; Atk
@@ -4690,7 +4690,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 325 ; HP
 	bigdw 325 ; Max HP
 	bigdw 243 ; Atk
@@ -4717,7 +4717,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 325 ; HP
 	bigdw 325 ; Max HP
 	bigdw 223 ; Atk
@@ -4744,7 +4744,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 309 ; HP
 	bigdw 309 ; Max HP
 	bigdw 248 ; Atk
@@ -4771,7 +4771,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 354 ; HP
 	bigdw 354 ; Max HP
 	bigdw 321 ; Atk
@@ -4798,7 +4798,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 405 ; HP
 	bigdw 405 ; Max HP
 	bigdw 227 ; Atk
@@ -4825,7 +4825,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 294 ; HP
 	bigdw 294 ; Max HP
 	bigdw 194 ; Atk
@@ -4852,7 +4852,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 337 ; HP
 	bigdw 337 ; Max HP
 	bigdw 314 ; Atk
@@ -4879,7 +4879,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 455 ; HP
 	bigdw 455 ; Max HP
 	bigdw 279 ; Atk
@@ -4906,7 +4906,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 336 ; HP
 	bigdw 336 ; Max HP
 	bigdw 274 ; Atk
@@ -4933,7 +4933,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $4e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 633 ; HP
 	bigdw 633 ; Max HP
 	bigdw 90 ; Atk
@@ -4960,7 +4960,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 309 ; HP
 	bigdw 309 ; Max HP
 	bigdw 235 ; Atk
@@ -4987,7 +4987,7 @@ BattleTowerMons:
 	db 255 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 279 ; HP
 	bigdw 279 ; Max HP
 	bigdw 223 ; Atk
@@ -5014,7 +5014,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 203 ; HP
 	bigdw 203 ; Max HP
 	bigdw 99 ; Atk
@@ -5041,7 +5041,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 293 ; HP
 	bigdw 293 ; Max HP
 	bigdw 315 ; Atk
@@ -5068,7 +5068,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $47, 0 ; Traits (hack: from the DVs), Status
 	bigdw 322 ; HP
 	bigdw 322 ; Max HP
 	bigdw 194 ; Atk
@@ -5095,7 +5095,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $06, 0 ; Traits (hack: from the DVs), Status
 	bigdw 284 ; HP
 	bigdw 284 ; Max HP
 	bigdw 234 ; Atk
@@ -5122,7 +5122,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 90 ; Level
-	db 0, 0 ; Status
+	db $44, 0 ; Traits (hack: from the DVs), Status
 	bigdw 342 ; HP
 	bigdw 342 ; Max HP
 	bigdw 241 ; Atk
@@ -5152,7 +5152,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0d, 0 ; Traits (hack: from the DVs), Status
 	bigdw 347 ; HP
 	bigdw 347 ; Max HP
 	bigdw 276 ; Atk
@@ -5179,7 +5179,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 377 ; HP
 	bigdw 377 ; Max HP
 	bigdw 356 ; Atk
@@ -5206,7 +5206,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 349 ; HP
 	bigdw 349 ; Max HP
 	bigdw 282 ; Atk
@@ -5233,7 +5233,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 323 ; HP
 	bigdw 323 ; Max HP
 	bigdw 220 ; Atk
@@ -5260,7 +5260,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 341 ; HP
 	bigdw 341 ; Max HP
 	bigdw 290 ; Atk
@@ -5287,7 +5287,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 374 ; HP
 	bigdw 374 ; Max HP
 	bigdw 306 ; Atk
@@ -5314,7 +5314,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 343 ; HP
 	bigdw 343 ; Max HP
 	bigdw 258 ; Atk
@@ -5341,7 +5341,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 309 ; HP
 	bigdw 309 ; Max HP
 	bigdw 190 ; Atk
@@ -5368,7 +5368,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 404 ; HP
 	bigdw 404 ; Max HP
 	bigdw 350 ; Atk
@@ -5395,7 +5395,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 343 ; HP
 	bigdw 343 ; Max HP
 	bigdw 260 ; Atk
@@ -5422,7 +5422,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 324 ; HP
 	bigdw 324 ; Max HP
 	bigdw 270 ; Atk
@@ -5449,7 +5449,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 309 ; HP
 	bigdw 309 ; Max HP
 	bigdw 202 ; Atk
@@ -5476,7 +5476,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0f, 0 ; Traits (hack: from the DVs), Status
 	bigdw 301 ; HP
 	bigdw 301 ; Max HP
 	bigdw 280 ; Atk
@@ -5503,7 +5503,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 333 ; HP
 	bigdw 333 ; Max HP
 	bigdw 350 ; Atk
@@ -5530,7 +5530,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $4e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 703 ; HP
 	bigdw 703 ; Max HP
 	bigdw 101 ; Atk
@@ -5557,7 +5557,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 387 ; HP
 	bigdw 387 ; Max HP
 	bigdw 290 ; Atk
@@ -5584,7 +5584,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $0e, 0 ; Traits (hack: from the DVs), Status
 	bigdw 375 ; HP
 	bigdw 375 ; Max HP
 	bigdw 280 ; Atk
@@ -5611,7 +5611,7 @@ BattleTowerMons:
 	db 100 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $07, 0 ; Traits (hack: from the DVs), Status
 	bigdw 331 ; HP
 	bigdw 331 ; Max HP
 	bigdw 210 ; Atk
@@ -5638,7 +5638,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $46, 0 ; Traits (hack: from the DVs), Status
 	bigdw 329 ; HP
 	bigdw 329 ; Max HP
 	bigdw 282 ; Atk
@@ -5665,7 +5665,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $06, 0 ; Traits (hack: from the DVs), Status
 	bigdw 265 ; HP
 	bigdw 265 ; Max HP
 	bigdw 270 ; Atk
@@ -5692,7 +5692,7 @@ BattleTowerMons:
 	db 0 ; Happiness
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 100 ; Level
-	db 0, 0 ; Status
+	db $47, 0 ; Traits (hack: from the DVs), Status
 	bigdw 425 ; HP
 	bigdw 425 ; Max HP
 	bigdw 178 ; Atk

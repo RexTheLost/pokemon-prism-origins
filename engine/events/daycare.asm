@@ -560,6 +560,8 @@ DayCare_InitBreeding:
 	ld [wTempMonDVs], a
 	ld a, [wBreedMon1DVs + 1]
 	ld [wTempMonDVs + 1], a
+	ld a, [wBreedMon1Traits] ; hack: gender is in the traits
+	ld [wTempMonTraits], a
 	ld a, [wBreedMon1Species]
 	ld [wCurPartySpecies], a
 	ld a, TEMPMON
@@ -635,6 +637,11 @@ DayCare_InitBreeding:
 	ld [hli], a
 	dec b
 	jr nz, .loop2
+	ld a, [wCurPartySpecies] ; hack: the egg's gender (its traits), before the DVs need it
+	ld c, a
+	farcall RandomTraits
+	ld a, b
+	ld [wTempMonTraits], a
 	ld hl, DITTO
 	call GetPokemonIDFromIndex
 	ld b, a
@@ -692,8 +699,16 @@ DayCare_InitBreeding:
 	and $f8
 	add b
 	ld [hl], a
+	ld hl, MON_TRAITS - MON_DVS - 1 ; hack: that parent's traits (de = its DVs + 1)
+	add hl, de
+	ld d, h
+	ld e, l
+	jr .EggTraits
 
 .SkipDVs:
+	ld de, 0 ; (no DVs inherited)
+.EggTraits:
+	farcall EggTraits ; hack
 	ld hl, wStringBuffer1
 	ld de, wMonOrItemNameBuffer
 	ld bc, NAME_LENGTH

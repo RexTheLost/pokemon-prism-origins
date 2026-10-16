@@ -3329,7 +3329,7 @@ wDailyFlags1:: db
 wDailyFlags2:: db
 wSwarmFlags:: db
 wUnusedDailyFlag:: db
-	ds 1
+; hack: the unused byte here went to the traits of the box structs
 wTimerEventStartDay:: db
 ; hack: 3 unused bytes here went to wRoamMon4
 
@@ -3340,7 +3340,8 @@ wFruitTreeFlags:: flag_array NUM_FRUIT_TREES
 wLuckyNumberDayTimer:: dw
 	ds 2
 wSpecialPhoneCallID:: db
-	ds 3
+	ds 1 ; (wSpecialPhoneCallID + 1 is used)
+; hack: 2 unused bytes here went to the traits of the box structs (wBreedMon1/2, wEggMon)
 wBugContestStartTime:: ds 4 ; day, hour, min, sec
 wUnusedTwoDayTimerOn:: db
 wUnusedTwoDayTimer:: db

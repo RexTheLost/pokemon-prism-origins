@@ -245,11 +245,31 @@ endr
 	ld [de], a
 	inc de
 
-	xor a
-	; Status
+	; hack: traits: a trainer's from its DVs, a gift's rolled
+	push hl
+	push de
+	ld bc, MON_DVS
+	add hl, bc
+	ld d, h
+	ld e, l
+	ld a, [wCurPartySpecies]
+	ld c, a
+	ld a, [wMonType]
+	and $f
+	jr z, .gift_traits
+	farcall TraitsFromDVs
+	jr .got_traits
+.gift_traits
+	farcall RandomTraits
+.got_traits
+	pop de
+	pop hl
+	ld a, b
 	ld [de], a
 	inc de
-	; Unused
+
+	xor a
+	; Status
 	ld [de], a
 	inc de
 
@@ -308,12 +328,12 @@ endr
 	ld [de], a
 	inc de
 
-	ld hl, wEnemyMonStatus
-	; Copy wEnemyMonStatus
+	ld hl, wEnemyMonTraits
+	; Copy wEnemyMonTraits (hack)
 	ld a, [hli]
 	ld [de], a
 	inc de
-	; Copy EnemyMonUnused
+	; Copy wEnemyMonStatus
 	ld a, [hli]
 	ld [de], a
 	inc de
@@ -1056,6 +1076,9 @@ SendMonIntoBox:
 	inc de
 	ld a, [wCurPartyLevel]
 	ld [de], a
+	inc de
+	ld a, [wEnemyMonTraits] ; hack
+	ld [de], a
 	ld a, [wCurPartySpecies]
 	call SetSeenAndCaughtMon
 	ld a, [wCurPartySpecies]
@@ -1504,7 +1527,7 @@ CalcMonStatC:
 	cp STAT_SATK
 	jr z, .Special
 	cp STAT_SDEF
-	jr z, .Special
+	jr z, .SpecialDefense
 ; DV_HP = (DV_ATK & 1) << 3 | (DV_DEF & 1) << 2 | (DV_SPD & 1) << 1 | (DV_SPC & 1)
 	push bc
 	ld a, [hl]
@@ -1554,6 +1577,26 @@ CalcMonStatC:
 	inc hl
 	ld a, [hl]
 	and $f
+	jr .GotDV
+
+.SpecialDefense:
+; hack: its own DV, in the traits byte (hl = the DVs; a wild Pokémon in battle: its battle struct)
+	push bc
+	ld a, l
+	cp LOW(wEnemyMonDVs)
+	jr nz, .spdef_struct
+	ld a, h
+	cp HIGH(wEnemyMonDVs)
+	jr nz, .spdef_struct
+	ld a, [wEnemyMonTraits]
+	jr .spdef_got
+.spdef_struct
+	ld bc, MON_TRAITS - MON_DVS
+	add hl, bc
+	ld a, [hl]
+.spdef_got
+	and TRAIT_SPDEF_DV_MASK
+	pop bc
 
 .GotDV:
 	ld d, 0

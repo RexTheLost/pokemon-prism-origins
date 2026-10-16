@@ -130,37 +130,38 @@ GetGender:
 ; a = 0: f = nc|z;  female
 ;        f = c:  genderless
 
-; This is determined by comparing the Attack and Speed DVs
-; with the species' gender ratio.
+; hack: determined by the female bit of the monster's traits byte (MON_TRAITS), and the
+; species' gender ratio for all-male, all-female and genderless species. (The original game
+; compared the Attack and Speed DVs with the ratio.)
 
 ; Figure out what type of monster struct we're looking at.
 
 ; 0: PartyMon
-	ld hl, wPartyMon1DVs
+	ld hl, wPartyMon1Traits
 	ld bc, PARTYMON_STRUCT_LENGTH
 	ld a, [wMonType]
 	and a
 	jr z, .PartyMon
 
 ; 1: OTPartyMon
-	ld hl, wOTPartyMon1DVs
+	ld hl, wOTPartyMon1Traits
 	dec a
 	jr z, .PartyMon
 
 ; 2: sBoxMon
-	ld hl, sBoxMon1DVs
+	ld hl, sBoxMon1Traits
 	ld bc, BOXMON_STRUCT_LENGTH
 	dec a
 	jr z, .sBoxMon
 
 ; 3: Unknown
-	ld hl, wTempMonDVs
+	ld hl, wTempMonTraits
 	dec a
-	jr z, .DVs
+	jr z, .Traits
 
 ; else: WildMon
-	ld hl, wEnemyMonDVs
-	jr .DVs
+	ld hl, wEnemyMonTraits
+	jr .Traits
 
 ; Get our place in the party/box.
 
@@ -169,24 +170,14 @@ GetGender:
 	ld a, [wCurPartyMon]
 	call AddNTimes
 
-.DVs:
+.Traits:
 ; sBoxMon data is read directly from SRAM.
 	ld a, [wMonType]
 	cp BOXMON
 	ld a, BANK(sBox)
 	call z, OpenSRAM
 
-; Attack DV
-	ld a, [hli]
-	and $f0
-	ld b, a
-; Speed DV
 	ld a, [hl]
-	and $f0
-	swap a
-
-; Put our DVs together.
-	or b
 	ld b, a
 
 ; Close SRAM if we were dealing with a sBoxMon.
@@ -210,8 +201,6 @@ GetGender:
 
 	call GetFarByte
 
-; The higher the ratio, the more likely the monster is to be female.
-
 	cp GENDER_UNKNOWN
 	jr z, .Genderless
 
@@ -221,9 +210,8 @@ GetGender:
 	cp GENDER_F100
 	jr z, .Female
 
-; Values below the ratio are male, and vice versa.
-	cp b
-	jr c, .Male
+	bit TRAIT_FEMALE_F, b
+	jr z, .Male
 
 .Female:
 	xor a

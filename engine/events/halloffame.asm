@@ -247,6 +247,12 @@ AnimateHOFMonEntrance:
 	ld [wTempMonDVs], a
 	ld a, [hli]
 	ld [wTempMonDVs + 1], a
+	ld de, wTempMonDVs ; hack: the Hall of Fame keeps no traits: from the DVs
+	ld a, [wTempMonSpecies]
+	ld c, a
+	farcall TraitsFromDVs
+	ld a, b
+	ld [wTempMonTraits], a
 	ld hl, wTempMonDVs
 	predef GetUnownLetter
 	hlcoord 0, 0
@@ -464,6 +470,14 @@ DisplayHOFMon:
 	ld [wTempMonDVs], a
 	ld a, [hli]
 	ld [wTempMonDVs + 1], a
+	push hl ; hack: the Hall of Fame keeps no traits: from the DVs
+	ld de, wTempMonDVs
+	ld a, [wTempMonSpecies]
+	ld c, a
+	farcall TraitsFromDVs
+	ld a, b
+	ld [wTempMonTraits], a
+	pop hl
 	ld a, [hli]
 	ld [wTempMonLevel], a
 	ld de, wStringBuffer2

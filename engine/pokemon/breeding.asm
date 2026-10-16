@@ -8,6 +8,8 @@ CheckBreedmonCompatibility:
 	ld [wTempMonDVs], a
 	ld a, [wBreedMon1DVs + 1]
 	ld [wTempMonDVs + 1], a
+	ld a, [wBreedMon1Traits] ; hack: gender is in the traits
+	ld [wTempMonTraits], a
 	ld a, TEMPMON
 	ld [wMonType], a
 	predef GetGender
@@ -24,6 +26,8 @@ CheckBreedmonCompatibility:
 	ld [wTempMonDVs], a
 	ld a, [wBreedMon2DVs + 1]
 	ld [wTempMonDVs + 1], a
+	ld a, [wBreedMon2Traits] ; hack: gender is in the traits
+	ld [wTempMonTraits], a
 	ld a, TEMPMON
 	ld [wMonType], a
 	predef GetGender
@@ -294,8 +298,7 @@ HatchEggs:
 	ld bc, MON_STATUS
 	add hl, bc
 	xor a
-	ld [hli], a
-	ld [hl], a
+	ld [hl], a ; (hack: no unused byte after the status any more)
 	pop hl
 	push hl
 	ld bc, MON_STAT_EXP - 1
@@ -607,6 +610,8 @@ GetHeritableMoves:
 	ld [wTempMonDVs], a
 	ld a, [wBreedMon2DVs + 1]
 	ld [wTempMonDVs + 1], a
+	ld a, [wBreedMon2Traits] ; hack: gender is in the traits
+	ld [wTempMonTraits], a
 	ld a, TEMPMON
 	ld [wMonType], a
 	predef GetGender
@@ -623,6 +628,8 @@ GetHeritableMoves:
 	ld [wTempMonDVs], a
 	ld a, [wBreedMon1DVs + 1]
 	ld [wTempMonDVs + 1], a
+	ld a, [wBreedMon1Traits] ; hack: gender is in the traits
+	ld [wTempMonTraits], a
 	ld a, TEMPMON
 	ld [wMonType], a
 	predef GetGender

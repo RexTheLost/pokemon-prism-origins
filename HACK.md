@@ -234,6 +234,23 @@ Route 32's bench was moved into Union Cave 1F, by the Route 32 entrance (the cav
 got the bench too: blocks $40-$41; `route_benches.py put UnionCave1F ROUTE_32`, `remove Route32`).
 Fixed Crystal's bug "LoadMetatiles wraps around past 128 blocks" (`home/map.asm`).
 
+## Traits: shininess, gender and Special Defense apart from the DVs
+
+Every Pokémon has a traits byte (`MON_TRAITS`, after the level in the box struct; the party
+struct's unused byte after the status made room, so party structs keep their size; in battle
+structs it is the former second status byte): bit 7 shiny, bit 6 female, bits 0-3 the Special
+Defense DV (Special Attack keeps the Special DV). `engine/pokemon/traits.asm`:
+* wild Pokémon and gifts roll them: shiny 1 in 8192, gender by the species' ratio, Special
+  Defense DV 0-15; eggs: shiny 1 in 64 if a parent is shiny, gender rolled, Special Defense DV
+  inherited like Special (3 bits)
+* trainers, in-game trades, roamers, the forced shiny Gyarados, the Odd Egg and Battle Tower
+  data (`tools/hack/traits_data.py`), Time Capsule Pokémon: from their DVs as the original game
+  did (`TraitsFromDVs`), so they are unchanged
+* `CheckShininess` takes the traits byte; `GetGender` reads the female bit (all-male,
+  all-female and genderless species by their ratio); the Hall of Fame keeps only DVs, so its
+  display derives them from the DVs
+Transform doesn't copy traits. Test: `tools/hacktest/traits_test.py`.
+
 ## DVs (how they work, for reference)
 
 Each Pokémon has four DVs (0-15) in two bytes: Attack/Defense, Speed/Special; the HP DV is

@@ -843,6 +843,10 @@ Printer_GetMonGender:
 	inc de
 	ld a, [hli]
 	ld [de], a
+	ld bc, MON_TRAITS - MON_DVS - 2 ; hack: and its traits (gender)
+	add hl, bc
+	ld a, [hl]
+	ld [wTempMonTraits], a
 	ld a, [wWhichBoxMonToPrint]
 	ld [wCurPartyMon], a
 	ld a, TEMPMON

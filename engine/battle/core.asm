@@ -3958,16 +3958,25 @@ InitBattleMon:
 	ret
 
 BattleCheckPlayerShininess:
-	call GetPartyMonDVs
+	call GetPartyMonTraits
 	jr BattleCheckShininess
 
 BattleCheckEnemyShininess:
-	call GetEnemyMonDVs
+	call GetEnemyMonTraits
 
 BattleCheckShininess:
 	ld b, h
 	ld c, l
 	callfar CheckShininess
+	ret
+
+GetPartyMonTraits:
+; hack: hl = the player's battle mon's traits (Transform doesn't copy them)
+	ld hl, wBattleMonTraits
+	ret
+
+GetEnemyMonTraits:
+	ld hl, wEnemyMonTraits
 	ret
 
 GetPartyMonDVs:
@@ -4815,6 +4824,8 @@ DrawEnemyHUD:
 	inc de
 	ld a, [hl]
 	ld [de], a
+	ld a, [wEnemyMonTraits] ; hack: gender is in the traits
+	ld [wTempMonTraits], a
 
 	ld a, TEMPMON
 	ld [wMonType], a
@@ -6136,7 +6147,7 @@ LoadEnemyMon:
 	inc de
 	ld a, [hl]
 	ld [de], a
-	jp .Happiness
+	jp .KeepTraits ; hack: and its traits
 
 .InitDVs:
 ; Trainer DVs
@@ -6324,6 +6335,37 @@ LoadEnemyMon:
 ; Finally done with DVs
 
 .Happiness:
+; hack: traits (shiny, gender, Special Defense DV): a trainer's from its party struct;
+; roamers' and the forced shiny one's from their DVs; other wild ones rolled
+	ld a, [wBattleMode]
+	cp TRAINER_BATTLE
+	jr nz, .WildTraits
+	ld hl, wOTPartyMon1Traits
+	ld a, [wCurPartyMon]
+	call GetPartyLocation
+	ld a, [hl]
+	jr .GotTraits
+
+.WildTraits:
+	ld a, [wTempEnemyMonSpecies]
+	ld c, a
+	ld a, [wBattleType]
+	cp BATTLETYPE_ROAMING
+	jr z, .TraitsFromDVs
+	cp BATTLETYPE_FORCESHINY
+	jr z, .TraitsFromDVs
+	farcall RandomTraits
+	jr .GotTraitsInB
+
+.TraitsFromDVs:
+	ld de, wEnemyMonDVs
+	farcall TraitsFromDVs
+.GotTraitsInB:
+	ld a, b
+.GotTraits:
+	ld [wEnemyMonTraits], a
+
+.KeepTraits:
 ; Set happiness
 	ld a, BASE_HAPPINESS
 	ld [wEnemyMonHappiness], a
@@ -6362,11 +6404,7 @@ LoadEnemyMon:
 	ld hl, wEnemyMonStatus
 	ld [hli], a
 
-; Unused byte
-	xor a
-	ld [hli], a
-
-; Full HP..
+; Full HP.. (hack: the unused byte that was here is now the traits, before the status)
 	ld a, [wEnemyMonMaxHP]
 	ld [hli], a
 	ld a, [wEnemyMonMaxHP + 1]
@@ -6409,8 +6447,7 @@ LoadEnemyMon:
 	ld a, [wCurPartyMon]
 	ld [wCurOTMon], a
 
-; Get status from the party struct
-	dec hl
+; Get status from the party struct (hack: right before the HP now)
 	ld a, [hl] ; OTPartyMonStatus
 	ld [wEnemyMonStatus], a
 

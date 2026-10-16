@@ -87,7 +87,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $40, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 17 ; Max HP
 	bigdw 9 ; Atk
@@ -113,7 +113,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $ca, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 17 ; Max HP
 	bigdw 9 ; Atk
@@ -139,7 +139,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $40, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 20 ; Max HP
 	bigdw 7 ; Atk
@@ -165,7 +165,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $ca, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 20 ; Max HP
 	bigdw 7 ; Atk
@@ -191,7 +191,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $40, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 24 ; Max HP
 	bigdw 8 ; Atk
@@ -217,7 +217,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $ca, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 24 ; Max HP
 	bigdw 8 ; Atk
@@ -243,7 +243,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $40, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 19 ; Max HP
 	bigdw 8 ; Atk
@@ -269,7 +269,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $ca, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 19 ; Max HP
 	bigdw 8 ; Atk
@@ -295,7 +295,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $40, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 19 ; Max HP
 	bigdw 12 ; Atk
@@ -321,7 +321,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $ca, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 19 ; Max HP
 	bigdw 12 ; Atk
@@ -347,7 +347,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $40, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 19 ; Max HP
 	bigdw 11 ; Atk
@@ -373,7 +373,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $ca, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 19 ; Max HP
 	bigdw 11 ; Atk
@@ -399,7 +399,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $00, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 18 ; Max HP
 	bigdw 8 ; Atk
@@ -425,7 +425,7 @@ OddEggs:
 	db 20 ; Step cycles to hatch
 	db 0, 0, 0 ; Pokerus, Caught data
 	db 5 ; Level
-	db 0, 0 ; Status
+	db $8a, 0 ; Traits (hack: from the DVs), Status
 	bigdw 0 ; HP
 	bigdw 18 ; Max HP
 	bigdw 8 ; Atk

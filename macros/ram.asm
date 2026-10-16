@@ -26,13 +26,13 @@ MACRO box_struct
 \1CaughtGender::
 \1CaughtLocation:: db
 \1Level::          db
+\1Traits::         db ; hack: MON_TRAITS
 \1BoxEnd::
 ENDM
 
 MACRO party_struct
 	box_struct \1
-\1Status::         db
-\1Unused::         db
+\1Status::         db ; (hack: the unused byte that followed is now \1Traits, in the box part)
 \1HP::             dw
 \1MaxHP::          dw
 \1Stats:: ; big endian
@@ -84,7 +84,8 @@ MACRO battle_struct
 \1PP::        ds NUM_MOVES
 \1Happiness:: db
 \1Level::     db
-\1Status::    ds 2
+\1Traits::    db ; hack: as in the party struct (the second Status byte was unused)
+\1Status::    db
 \1HP::        dw
 \1MaxHP::     dw
 \1Stats:: ; big endian
