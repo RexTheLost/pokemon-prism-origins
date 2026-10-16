@@ -802,6 +802,9 @@ GoldenrodPokecenter1FPlayerGaveAwayTheEonMailText:
 	line "the EON MAIL."
 	done
 
+GoldenrodPokecenter1FPosterScript: ; hack: the Nurse Joy poster
+	jumpstd NursePosterScript
+
 GoldenrodPokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -816,6 +819,7 @@ GoldenrodPokecenter1F_MapEvents:
 	coord_event  4,  7, SCENE_GOLDENRODPOKECENTER1F_GS_BALL, GoldenrodPokecenter1F_GSBallSceneRight
 
 	def_bg_events
+	bg_event  8,  0, BGEVENT_UP, GoldenrodPokecenter1FPosterScript ; hack
 
 	def_object_events
 	object_event  3,  1, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, GoldenrodPokecenter1FNurseScript, -1

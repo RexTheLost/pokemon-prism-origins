@@ -66,6 +66,9 @@ CherrygrovePokecenter1FTeacherText_CommCenterOpen:
 	line "there already!"
 	done
 
+CherrygrovePokecenter1FPosterScript: ; hack: the Nurse Joy poster
+	jumpstd NursePosterScript
+
 CherrygrovePokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -77,6 +80,7 @@ CherrygrovePokecenter1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  8,  0, BGEVENT_UP, CherrygrovePokecenter1FPosterScript ; hack
 
 	def_object_events
 	object_event  3,  1, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CherrygrovePokecenter1FNurseScript, -1

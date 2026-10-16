@@ -300,6 +300,9 @@ AbraText:
 	text "ABRA: Aabra…"
 	done
 
+IndigoPlateauPokecenter1FPosterScript: ; hack: the Nurse Joy poster
+	jumpstd NursePosterScript
+
 IndigoPlateauPokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -314,6 +317,7 @@ IndigoPlateauPokecenter1F_MapEvents:
 	coord_event 17,  4, SCENE_INDIGOPLATEAUPOKECENTER1F_RIVAL_BATTLE, PlateauRivalBattle2
 
 	def_bg_events
+	bg_event  6,  6, BGEVENT_UP, IndigoPlateauPokecenter1FPosterScript ; hack
 
 	def_object_events
 	object_event  3,  7, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, IndigoPlateauPokecenter1FNurseScript, -1

@@ -86,6 +86,9 @@ FuchsiaPokecenter1FJanineImpersonatorText2:
 	line "like her now!"
 	done
 
+FuchsiaPokecenter1FPosterScript: ; hack: the Nurse Joy poster
+	jumpstd NursePosterScript
+
 FuchsiaPokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -97,6 +100,7 @@ FuchsiaPokecenter1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  8,  0, BGEVENT_UP, FuchsiaPokecenter1FPosterScript ; hack
 
 	def_object_events
 	object_event  3,  1, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, FuchsiaPokecenter1FNurseScript, -1

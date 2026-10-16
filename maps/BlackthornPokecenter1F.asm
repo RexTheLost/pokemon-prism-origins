@@ -47,6 +47,9 @@ BlackthornPokecenter1FTwinText:
 	cont "forget an HM move."
 	done
 
+BlackthornPokecenter1FPosterScript: ; hack: the Nurse Joy poster
+	jumpstd NursePosterScript
+
 BlackthornPokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +61,7 @@ BlackthornPokecenter1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  8,  0, BGEVENT_UP, BlackthornPokecenter1FPosterScript ; hack
 
 	def_object_events
 	object_event  3,  1, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, BlackthornPokecenter1FNurseScript, -1

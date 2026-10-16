@@ -705,6 +705,11 @@ SECTION "Nap", ROMX ; hack
 INCLUDE "engine/events/nap.asm"
 
 
+SECTION "Nurse Poster", ROMX ; hack
+
+INCLUDE "engine/events/nurse_poster.asm"
+
+
 SECTION "Wooden Sword", ROMX ; hack
 
 INCLUDE "engine/events/wooden_sword.asm"

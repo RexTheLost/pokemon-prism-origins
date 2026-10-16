@@ -65,6 +65,9 @@ PewterPokecenter1FBugCatcherText:
 	line "#MON is asleep."
 	done
 
+PewterPokecenter1FPosterScript: ; hack: the Nurse Joy poster
+	jumpstd NursePosterScript
+
 PewterPokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -76,6 +79,7 @@ PewterPokecenter1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  8,  0, BGEVENT_UP, PewterPokecenter1FPosterScript ; hack
 
 	def_object_events
 	object_event  3,  1, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PewterPokecenter1FNurseScript, -1

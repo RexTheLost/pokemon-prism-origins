@@ -109,6 +109,9 @@ SaffronPokecenter1FYoungsterText:
 	line "SAFFRON."
 	done
 
+SaffronPokecenter1FPosterScript: ; hack: the Nurse Joy poster
+	jumpstd NursePosterScript
+
 SaffronPokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -120,6 +123,7 @@ SaffronPokecenter1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  8,  0, BGEVENT_UP, SaffronPokecenter1FPosterScript ; hack
 
 	def_object_events
 	object_event  3,  1, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronPokecenter1FNurseScript, -1

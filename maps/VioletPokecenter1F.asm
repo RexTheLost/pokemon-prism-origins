@@ -213,6 +213,9 @@ VioletPokecenter1FYoungsterText:
 	line "they please."
 	done
 
+VioletPokecenter1FPosterScript: ; hack: the Nurse Joy poster
+	jumpstd NursePosterScript
+
 VioletPokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -224,6 +227,7 @@ VioletPokecenter1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  8,  0, BGEVENT_UP, VioletPokecenter1FPosterScript ; hack
 
 	def_object_events
 	object_event  3,  1, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VioletPokecenterNurse, -1

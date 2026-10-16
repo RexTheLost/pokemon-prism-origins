@@ -327,3 +327,17 @@ palette 0); the crystal behind the logo shimmers in six opal pastels, 20% transl
 palettes 0-5 in `gfx/title/title.pal`): its 30 sprites get palette (column + row + phase)
 mod 6, and `TitleCrystalShimmer` (called from `SuicuneFrameIterator`) moves the phase on
 every 16 frames (`wTitleShimmerTimer`/`Phase`, in a Miscellaneous WRAM 1 union).
+
+## Pokémon Center poster
+
+A poster on the wall left of the PC in every Pokémon Center (block $08, only used there:
+`tools/hack/nurse_poster.py tiles` draws it as Pokémon Center tiles $80-$83, RED palette;
+`nurse_poster.py maps` adds a bg_event facing up to the 22 maps with that block, running std
+script `NursePosterScript`). Reading it shows a full-screen picture until A/B
+(`engine/events/nurse_poster.asm`, special `NursePoster`, like the Diploma: FadeToMenu ...
+ExitAllMenus, which reloads the tileset, fonts and sprites).
+`tools/hack/fullscreen_pic.py IMAGE joy_poster --crop 0,0,480,432` made the picture from the
+user's image: 160x144, tiles in both VRAM banks (0-255 bank 0, the rest bank 1), 8 BG palettes
+fitted to the picture (k-means, weighted to small vivid details), and up to 40 8x8 sprites with
+their own 8 palettes over the tiles the background fits worst (eyes, the cap's cross).
+Test: `tools/hacktest/poster_test.py`.
