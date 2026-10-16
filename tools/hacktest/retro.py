@@ -18,6 +18,7 @@ ENV_GET_VARIABLE = 15
 ENV_GET_VARIABLE_UPDATE = 17
 ENV_GET_SAVE_DIRECTORY = 31
 ENV_GET_INPUT_BITMASKS = 51
+ENV_SET_MEMORY_MAPS = 36
 
 PIXEL_0RGB1555, PIXEL_XRGB8888, PIXEL_RGB565 = 0, 1, 2
 
@@ -31,6 +32,15 @@ DEVICE_JOYPAD = 1
 
 class GameInfo(C.Structure):
     _fields_ = [('path', C.c_char_p), ('data', C.c_void_p), ('size', C.c_size_t), ('meta', C.c_char_p)]
+
+
+class MemoryDescriptor(C.Structure):
+    _fields_ = [('flags', C.c_uint64), ('ptr', C.c_void_p), ('offset', C.c_size_t), ('start', C.c_size_t),
+                ('select', C.c_size_t), ('disconnect', C.c_size_t), ('len', C.c_size_t), ('addrspace', C.c_char_p)]
+
+
+class MemoryMap(C.Structure):
+    _fields_ = [('descriptors', C.POINTER(MemoryDescriptor)), ('num_descriptors', C.c_uint)]
 
 
 class Variable(C.Structure):
@@ -57,6 +67,7 @@ class Retro:
         self.pixel_format = PIXEL_0RGB1555
         self.frame = None
         self.buttons = set()
+        self.memory_map = []        # (start, length, pointer) from the core's memory map, if it gives one
         self.workdir = os.path.abspath(workdir or os.path.dirname(os.path.abspath(rom)))
         self._dirbuf = C.c_char_p(self.workdir.encode())
 
@@ -113,6 +124,13 @@ class Retro:
             buf = self._optbufs.setdefault(val, C.c_char_p(val))
             var.value = buf.value
             return True
+        if cmd == ENV_SET_MEMORY_MAPS:
+            mm = C.cast(data, C.POINTER(MemoryMap)).contents
+            for i in range(mm.num_descriptors):
+                d = mm.descriptors[i]
+                if d.ptr and d.len:
+                    self.memory_map.append((d.start, d.len, d.ptr + d.offset))
+            return True
         if cmd == ENV_GET_VARIABLE_UPDATE:
             C.cast(data, C.POINTER(C.c_bool))[0] = False
             return True
@@ -153,6 +171,13 @@ class Retro:
         if not ptr or not size:
             return None
         return np.ctypeslib.as_array(C.cast(ptr, C.POINTER(C.c_uint8)), (size,))
+
+    def bus(self, address, size=1):
+        """bytes at a system bus address (e.g. GBA 0x02000000 EWRAM), from the core's memory map"""
+        for start, length, ptr in self.memory_map:
+            if start <= address and address + size <= start + length:
+                return np.ctypeslib.as_array(C.cast(ptr + address - start, C.POINTER(C.c_uint8)), (size,))
+        raise KeyError('address %x not in the memory map' % address)
 
     def save_state(self):
         size = self.lib.retro_serialize_size()
