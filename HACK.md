@@ -269,3 +269,12 @@ Gyarados is forced shiny ($EA, $AA); roamers keep theirs. Eggs: Attack and Speed
 Defense copied and Special copied (top bit random) from a parent (the one of the egg's species,
 or the mother / the non-Ditto) - so a shiny parent gives 1 in 64. There are no abilities in
 this game (they came with Generation 3's personality values).
+
+## Whole-game checks (polish pass)
+
+More tests in `tools/hacktest`, each `test.py ROM SYM OUT_DIR`: `pc_test.py` (a Pokémon with
+traits through Bill's PC and a save/continue, its box struct unchanged), `trainer_test.py`
+(Pryce: trainer traits from class DVs, Piloswine's Ice Fang = move #385), `egg_test.py`
+(Day-Care: Ditto + Marill eggs inherit Defense/Special DV bits and 3 Special Defense DV bits
+from Ditto, both genders, Azurill with Sea Incense, the egg received unchanged), `mart_test.py`
+(buying a Fairy Feather in the Goldenrod Dept. Store 2F).
