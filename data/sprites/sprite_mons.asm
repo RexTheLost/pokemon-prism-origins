@@ -36,4 +36,12 @@ SpriteMons:
 	dw GYARADOS
 	dw LUGIA
 	dw HO_OH
+	dw REGIROCK ; hack
+	dw REGICE ; hack
+	dw REGISTEEL ; hack
+	dw GROUDON ; hack
+	dw KYOGRE ; hack
+	dw RAYQUAZA ; hack
+	dw JIRACHI ; hack
+	dw DEOXYS ; hack
 	assert_table_length NUM_POKEMON_SPRITES

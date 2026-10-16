@@ -194,8 +194,15 @@ script (as in Lugia's chamber), and a line in `Gen3StaticLegendaries`.
 * Jirachi (30): Lake of Rage, south shore, only at night.
 
 The new areas' doors are blocked by a trainer until the Elite Four is beaten (object event
-flag `EVENT_BEAT_ELITE_FOUR`, like Cerulean Cave's guard). Overworld sprites are stand-ins
-from existing ones (Monster, Dragon, Lapras, Rhydon, Jynx, Fairy) with matching palettes.
+flag `EVENT_BEAT_ELITE_FOUR`, like Cerulean Cave's guard). On the map the legendaries are
+shown by their party icons, like Lugia and Ho-Oh in the original game (`SPRITE_REGIROCK` ...
+`SPRITE_DEOXYS`, $a3-$aa, in `data/sprites/sprite_mons.asm`; no new graphics).
+Outdoor maps (TOWN/ROUTE) load only their map group's list in `data/maps/outdoor_sprites.asm`,
+not their objects' sprites: Jirachi (Lake of Rage group), Deoxys (Fast Ship group: Mt. Moon
+Square) and the Ruins of Alph guards (Dungeons group: Cooltrainer M) took the slot of
+`SPRITE_KAREN`, which is never outdoors. `tools/hack/outdoor_sprite_check.py` lists outdoor
+maps whose object sprites are missing from their group list (none now); with group names as
+arguments it also lists the entries no outdoor map of the group uses.
 New maps sit at the end of the DUNGEONS group; their attributes, blocks and scripts are in
 the "Map Attributes/Blocks/Scripts Hack" sections (the original banks are full).
 

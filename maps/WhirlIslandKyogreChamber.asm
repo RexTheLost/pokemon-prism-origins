@@ -37,4 +37,4 @@ WhirlIslandKyogreChamber_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event  9,  5, SPRITE_LAPRAS, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, WhirlIslandKyogreChamberKyogre, EVENT_WHIRL_ISLAND_KYOGRE
+	object_event  9,  5, SPRITE_KYOGRE, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, WhirlIslandKyogreChamberKyogre, EVENT_WHIRL_ISLAND_KYOGRE

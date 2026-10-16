@@ -144,6 +144,14 @@ DEF SPRITE_POKEMON EQU const_value
 	const SPRITE_GYARADOS ; a0
 	const SPRITE_LUGIA ; a1
 	const SPRITE_HO_OH ; a2
+	const SPRITE_REGIROCK ; a3 (hack)
+	const SPRITE_REGICE ; a4 (hack)
+	const SPRITE_REGISTEEL ; a5 (hack)
+	const SPRITE_GROUDON ; a6 (hack)
+	const SPRITE_KYOGRE ; a7 (hack)
+	const SPRITE_RAYQUAZA ; a8 (hack)
+	const SPRITE_JIRACHI ; a9 (hack)
+	const SPRITE_DEOXYS ; aa (hack)
 DEF NUM_POKEMON_SPRITES EQU const_value - SPRITE_POKEMON
 
 ; special GetMonSprite values (see engine/overworld/overworld.asm)

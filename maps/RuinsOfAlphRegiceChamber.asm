@@ -38,4 +38,4 @@ RuinsOfAlphRegiceChamber_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event  3,  3, SPRITE_MONSTER, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphRegiceChamberRegice, EVENT_RUINS_OF_ALPH_REGICE
+	object_event  3,  3, SPRITE_REGICE, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphRegiceChamberRegice, EVENT_RUINS_OF_ALPH_REGICE
