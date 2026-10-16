@@ -266,8 +266,9 @@ made from their lowest bits (Atk, Def, Spd, Spc). From them come:
 * (hack) Wurmple's evolution: the parity of the Attack DV
 Wild DVs are random; trainers' are fixed per trainer class (data/trainers/dvs.asm); Red
 Gyarados is forced shiny ($EA, $AA); roamers keep theirs. Eggs: Attack and Speed random,
-Defense copied and Special copied (top bit random) from a parent (the one of the egg's species,
-or the mother / the non-Ditto) - so a shiny parent gives 1 in 64. There are no abilities in
+Defense copied and Special copied (top bit random) from a parent: Ditto if there is one, else
+the parent of the other gender (a female egg copies the father, a male egg the mother);
+genderless eggs copy nothing - so a shiny parent gave 1 in 64. There are no abilities in
 this game (they came with Generation 3's personality values).
 
 ## Whole-game checks (polish pass)
