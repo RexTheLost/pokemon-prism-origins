@@ -335,6 +335,13 @@ Route40SignText:
 	line "OLIVINE CITY"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route40TMHex:
+	tmball HEX
+
+Route40TMFlipTurn:
+	tmball FLIP_TURN
+
 Route40_MapEvents:
 	db 0, 0 ; filler
 
@@ -360,3 +367,5 @@ Route40_MapEvents:
 	object_event  7,  6, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route40PokefanMScript, -1
 	object_event 13,  4, SPRITE_LASS, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, Route40Lass2Script, -1
 	object_event 16,  9, SPRITE_STANDING_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route40StandingYoungsterScript, EVENT_BATTLE_TOWER_OPEN_CIVILIANS
+	object_event 15,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route40TMHex, EVENT_ROUTE_40_TM_HEX ; sv_tm_balls
+	object_event 13, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route40TMFlipTurn, EVENT_ROUTE_40_TM_FLIP_TURN ; sv_tm_balls

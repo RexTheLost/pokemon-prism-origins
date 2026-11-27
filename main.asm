@@ -117,7 +117,7 @@ INCLUDE "engine/pokemon/level_up_happiness.asm"
 INCLUDE "engine/battle/read_trainer_dvs.asm"
 INCLUDE "engine/battle/returntobattle_useball.asm"
 INCLUDE "engine/battle/consume_held_item.asm"
-INCLUDE "data/moves/effects.asm"
+; hack: data/moves/effects.asm has its own section (it grew with the new moves)
 INCLUDE "engine/events/kurt_selectquantity_interpretjoypad.asm"
 
 
@@ -242,7 +242,7 @@ INCLUDE "engine/pokemon/experience.asm"
 INCLUDE "engine/pokemon/switchpartymons.asm"
 INCLUDE "engine/gfx/load_pics.asm"
 INCLUDE "engine/pokemon/move_mon_wo_mail.asm"
-INCLUDE "data/pokemon/base_stats.asm"
+; hack: data/pokemon/base_stats.asm has its own section (it grew with the TM flags)
 ; hack: data/pokemon/names.asm has its own section (end of file)
 
 
@@ -688,6 +688,7 @@ SECTION "Hack Battle Commands", ROMX
 
 INCLUDE "engine/battle/hack_commands.asm"
 INCLUDE "engine/battle/hack_commands_2.asm"
+INCLUDE "engine/battle/hack_commands_3.asm"
 
 
 SECTION "Move Descriptions", ROMX ; hack: grew with the new moves
@@ -713,6 +714,27 @@ INCLUDE "engine/events/nurse_poster.asm"
 SECTION "Wooden Sword", ROMX ; hack
 
 INCLUDE "engine/events/wooden_sword.asm"
+
+
+SECTION "Move Effects", ROMX ; hack: was in bank9
+
+INCLUDE "data/moves/effects.asm"
+
+
+SECTION "AI Switch", ROMX ; hack: was in the "Effect Commands" bank
+
+INCLUDE "engine/battle/ai/switch.asm"
+
+
+SECTION "Base Data", ROMX ; hack: grew with the TM flags (was in bank14)
+
+INCLUDE "data/pokemon/base_stats.asm"
+
+
+SECTION "SV TMs", ROMX ; hack: Scarlet/Violet TMs (TM51 on)
+
+INCLUDE "engine/items/sv_tms.asm"
+INCLUDE "data/items/sv_tms.asm"
 
 
 SECTION "Gen 3 Legendaries", ROMX ; hack

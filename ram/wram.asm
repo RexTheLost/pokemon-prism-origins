@@ -614,6 +614,34 @@ wSomeoneIsRampaging:: db
 
 wPlayerJustGotFrozen:: db
 wEnemyJustGotFrozen:: db
+
+; hack: the Scarlet/Violet TM moves (engine/battle/hack_commands_3.asm). Player/enemy pairs:
+; the enemy's byte follows the player's.
+wTerrain:: db ; TERRAIN_*
+wTerrainCount:: db
+wTrickRoomCount:: db
+wGravityCount:: db
+wPlayerHackStatus:: db ; HACKSTAT_* (until it switches out)
+wEnemyHackStatus:: db
+wPlayerTurnFlags:: db ; TURNFLAG_* (this turn)
+wEnemyTurnFlags:: db
+wPlayerTauntCount:: db
+wEnemyTauntCount:: db
+wPlayerThroatChopCount:: db
+wEnemyThroatChopCount:: db
+wPlayerHealBlockCount:: db
+wEnemyHealBlockCount:: db
+wPlayerUproarCount:: db
+wEnemyUproarCount:: db
+wPlayerTailwindCount:: db
+wEnemyTailwindCount:: db
+wPlayerHazards:: db ; HAZARD_*: on this side of the field
+wEnemyHazards:: db
+wPlayerItemsUsedUp:: db ; party slots whose items don't work this battle (Fling, Bug Bite)
+wEnemyItemsUsedUp:: db
+wPlayerLastMoveFlags:: db ; LASTMOVE_*
+wEnemyLastMoveFlags:: db
+wHackSwitchMode:: db ; SWITCHMODE_*: how BattleCommand_BatonPass switches
 wBattleEnd::
 
 
@@ -1967,7 +1995,9 @@ wBugContestWinnerName:: ds NAME_LENGTH
 SECTION UNION "Miscellaneous WRAM 1", WRAMX
 
 ; mart items
-wMartItem1BCD:: ds 3
+wMartItem1BCD::
+wTMShopPrice:: ; hack: the TM shop's price being printed
+	ds 3
 wMartItem2BCD:: ds 3
 wMartItem3BCD:: ds 3
 wMartItem4BCD:: ds 3
@@ -2792,9 +2822,12 @@ wBaseUnusedFrontpic:: dw
 wBaseUnusedBackpic:: dw
 wBaseGrowthRate:: db
 wBaseEggGroups:: db
-wBaseTMHM:: flag_array NUM_TM_HM_TUTOR
+; hack: the TM/HM flags (BASE_TMHM) aren't copied; GetBaseTMHMFlag reads them from ROM
 wCurBaseDataEnd::
-	assert wCurBaseDataEnd - wCurBaseData == BASE_DATA_SIZE
+	assert wCurBaseDataEnd - wCurBaseData == BASE_TMHM
+wCurTMNum:: db ; hack: TM number (TM51 on) of the item TM_EXT
+wNapHoursLeft:: db ; hack: hours of the nap still to look for TMs in (NapFindTM)
+	ds 6 ; hack: free (was wBaseTMHM)
 
 wCurDamage:: dw
 
@@ -3124,7 +3157,7 @@ wBadges::
 wJohtoBadges:: flag_array NUM_JOHTO_BADGES
 wKantoBadges:: flag_array NUM_KANTO_BADGES
 
-wTMsHMs:: ds NUM_TMS + NUM_HMS
+wTMsHMs:: ds NUM_TM_ITEMS + NUM_HMS ; hack: TM01-TM50, HM01-HM07 (TM51 on: wSVTMCounts)
 
 wNumItems:: db
 wItems:: ds MAX_ITEMS * 2 + 1
@@ -3564,6 +3597,13 @@ SECTION "16-bit WRAM tables", WRAMX
 ; align this section to $100
 	wram_conversion_table wPokemonIndexTable, MON_TABLE
 	wram_conversion_table wMoveIndexTable, MOVE_TABLE
+
+
+SECTION "SV TM Counts", WRAMX
+; hack: how many of each TM from TM51 on the player has (GetTMCount/SetTMCount);
+; saved to sSVTMCounts
+wSVTMCounts:: ds NUM_TMS - NUM_TM_ITEMS
+wSVTMCountsEnd::
 
 
 SECTION "Battle Tower RAM", WRAMX

@@ -23,7 +23,7 @@ ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
 # Animations are existing BattleAnim_* names.
 MOVES = {
     'fake-out':        ('FAKE_OUT', 'Doubleslap', 'Hits first; makes', 'the foe flinch.'),
-    'uproar':          ('NORMAL_HIT', 'Screech', 'An uproar that', 'damages the foe.'),
+    'uproar':          ('UPROAR', 'Screech', 'An uproar that', 'damages the foe.'),
     'stockpile':       ('STOCKPILE', 'DefenseCurl', 'Stores power: ups', 'DEF and SPCL.DEF.'),
     'spit-up':         ('NORMAL_HIT', 'HyperBeam', 'Releases stored', 'power at the foe.'),
     'swallow':         ('HEAL', 'Recover', 'Swallows stored', 'power to heal.'),
@@ -35,9 +35,9 @@ MOVES = {
     'memento':         ('MEMENTO', 'Selfdestruct', 'The user faints to', 'sharply cut stats.'),
     'facade':          ('FACADE', 'BodySlam', 'Doubles in power', 'if user has status'),
     'focus-punch':     ('NORMAL_HIT', 'MegaPunch', 'A powerful punch', 'that comes last.'),
-    'charge':          ('SP_DEF_UP', 'ThunderWave', 'Charges power and', 'raises SPCL.DEF.', 'CHARGE'),
-    'taunt':           ('DISABLE', 'Leer', 'Taunts the foe to', 'stop its moves.'),
-    'helping-hand':    ('FAIL', 'Growth', 'Helps an ally.', 'Fails alone.'),
+    'charge':          ('CHARGE', 'ThunderWave', 'Charges power and', 'raises SPCL.DEF.', 'CHARGE'),
+    'taunt':           ('TAUNT', 'Leer', 'Taunts the foe to', 'stop its moves.'),
+    'helping-hand':    ('HELPING_HAND', 'Growth', 'Helps an ally.', 'Fails alone.'),
     'trick':           ('TRICK', 'Kinesis', 'Swaps held items', 'with the foe.'),
     'role-play':       ('PSYCH_UP', 'PsychUp', 'Mimics the foe\'s', 'stat changes.'),
     'wish':            ('HEAL', 'Moonlight', 'A wish that', 'restores HP.'),
@@ -50,8 +50,8 @@ MOVES = {
     'knock-off':       ('KNOCK_OFF', 'Slam', 'Knocks away the', 'foe\'s held item.'),
     'endeavor':        ('ENDEAVOR', 'TakeDown', 'Cuts the foe\'s HP', 'to equal user\'s.'),
     'eruption':        ('ERUPTION', 'FireBlast', 'Stronger the more', 'HP the user has.'),
-    'skill-swap':      ('HEART_SWAP', 'PsychUp', 'Swaps stat changes', 'with the foe.'),
-    'imprison':        ('FAIL', 'Leer', 'Seals moves.', 'Fails here.'),
+    'skill-swap':      ('SKILL_SWAP', 'PsychUp', 'Swaps stat changes', 'with the foe.'),
+    'imprison':        ('IMPRISON', 'Leer', 'Seals moves.', 'Fails here.'),
     'grudge':          ('FAIL', 'Spite', 'A grudge on the', 'foe. Fails here.'),
     'dive':            ('FLY', 'Surf', 'Dives on the 1st,', 'hits on the 2nd.'),
     'arm-thrust':      ('MULTI_HIT', 'CometPunch', 'Thrusts 2 to 5', 'times in a row.'),
@@ -102,19 +102,19 @@ MOVES = {
     'doom-desire':     ('FUTURE_SIGHT', 'FutureSight', 'Strikes the foe', '2 turns later.'),
     'psycho-boost':    ('PSYCHO_BOOST', 'PsychicM', 'Strong, but cuts', 'the user\'s SP.ATK.', 'PSYCHO BOOST'),
     'roost':           ('HEAL', 'Fly', 'Lands to rest and', 'restore HP.'),
-    'gravity':         ('FAIL', 'PsychicM', 'Strong gravity.', 'Fails here.'),
+    'gravity':         ('GRAVITY', 'PsychicM', 'Strong gravity.', 'Fails here.'),
     'hammer-arm':      ('HAMMER_ARM', 'MegaPunch', 'A heavy fist that', "cuts user's SPEED."),
     'healing-wish':    ('FAIL', 'Moonlight', 'A wish to heal an', 'ally. Fails here.', 'HEALING WISH'),
     'brine':           ('BRINE', 'WaterGun', 'Doubles in power', 'on a weak foe.'),
     'feint':           ('PRIORITY_HIT', 'QuickAttack', 'A quick feint', 'attack.'),
     'pluck':           ('NORMAL_HIT', 'Peck', 'Pecks at the foe.', ''),
-    'tailwind':        ('SPEED_UP_2', 'Gust', 'A tailwind that', 'sharply ups SPEED.'),
+    'tailwind':        ('TAILWIND', 'Gust', 'A tailwind that', 'sharply ups SPEED.'),
     'acupressure':     ('ACUPRESSURE', 'Swift', 'Sharply raises a', 'random stat.', 'ACUPRESSURE'),
     'metal-burst':     ('METAL_BURST', 'MirrorCoat', 'Returns damage', 'with more power.', 'METAL BURST'),
     'close-combat':    ('CLOSE_COMBAT', 'CrossChop', 'Strong, but cuts', 'user\'s DEF/SP.DEF.', 'CLOSE COMBAT'),
     'payback':         ('PAYBACK', 'Bite', 'Stronger if the', 'user moves last.'),
     'assurance':       ('NORMAL_HIT', 'Slam', 'An attack that', 'ensures damage.'),
-    'fling':           ('NORMAL_HIT', 'RockThrow', 'Flings an object', 'at the foe.'),
+    'fling':           ('FLING', 'RockThrow', 'Flings an object', 'at the foe.'),
     'psycho-shift':    ('PSYCHO_SHIFT', 'PsychicM', 'Passes the user\'s', 'status to the foe.', 'PSYCHO SHIFT'),
     'power-trick':     ('POWER_TRICK', 'Agility', 'Swaps ATTACK and', 'DEFENSE.', 'POWER TRICK'),
     'gastro-acid':     ('FAIL', 'Acid', 'Stops abilities.', 'Fails here.', 'GASTRO ACID'),
@@ -124,7 +124,7 @@ MOVES = {
     'last-resort':     ('NORMAL_HIT', 'HyperBeam', 'A strong last-', 'resort attack.', 'LAST RESORT'),
     'worry-seed':      ('FAIL', 'LeechSeed', 'Plants a seed that', 'worries. Fails.'),
     'sucker-punch':    ('PRIORITY_HIT', 'CometPunch', 'Strikes first with', 'a sneaky punch.', 'SUCKER PUNCH'),
-    'toxic-spikes':    ('SPIKES', 'Spikes', 'Scatters spikes', 'around the foe.', 'TOXIC SPIKES'),
+    'toxic-spikes':    ('TOXIC_SPIKES', 'Spikes', 'Scatters spikes', 'around the foe.', 'TOXIC SPIKES'),
     'aqua-ring':       ('AQUA_RING', 'Bubble', 'A veil of water', 'heals each turn.'),
     'magnet-rise':     ('FAIL', 'Thundershock', 'Levitates with', 'magnetism. Fails.', 'MAGNET RISE'),
     'flare-blitz':     ('RECOIL_33', 'FlameWheel', 'A fiery charge.', 'Hurts the user.'),
@@ -162,7 +162,7 @@ MOVES = {
     'gunk-shot':       ('POISON_HIT', 'Sludge', 'Filthy junk that', 'may poison.'),
     'iron-head':       ('FLINCH_HIT', 'Headbutt', 'A hard headbutt;', 'may cause flinch.'),
     'stone-edge':      ('NORMAL_HIT', 'RockSlide', 'Sharp stones with', 'high crit ratio.', 'STONE EDGE'),
-    'bug-bite':        ('NORMAL_HIT', 'Bite', 'A biting attack.', ''),
+    'bug-bite':        ('BUG_BITE', 'Bite', 'A biting attack.', ''),
     'charge-beam':     ('CHARGE_BEAM', 'ZapCannon', 'An electric beam;', 'may raise SP.ATK.', 'CHARGE BEAM'),
     'aqua-jet':        ('PRIORITY_HIT', 'Waterfall', 'A water jet that', 'strikes first.'),
     'head-smash':      ('RECOIL_50', 'Headbutt', 'A huge headbutt.', 'Badly hurts user.'),
@@ -176,7 +176,7 @@ MOVES = {
     'venoshock':       ('VENOSHOCK', 'Sludge', 'Twice as strong on', 'a poisoned foe.'),
     'autotomize':      ('SPEED_UP_2', 'Agility', 'Sheds parts to', 'sharply up SPEED.', 'AUTOTOMIZE'),
     'magic-room':      ('FAIL', 'PsychicM', 'A bizarre room.', 'Fails here.'),
-    'smack-down':      ('NORMAL_HIT', 'RockThrow', 'Throws a stone at', 'the foe.', 'SMACK DOWN'),
+    'smack-down':      ('SMACK_DOWN', 'RockThrow', 'Throws a stone at', 'the foe.', 'SMACK DOWN'),
     'quiver-dance':    ('QUIVER_DANCE', 'Agility', 'Ups SPCL.ATK, SP.', 'DEF and SPEED.', 'QUIVER DANCE'),
     'heavy-slam':      ('HEAVY_SLAM', 'BodySlam', 'Stronger the more', 'the user weighs.'),
     'electro-ball':    ('ELECTRO_BALL', 'ZapCannon', 'Stronger if user', 'is faster.', 'ELECTRO BALL'),
@@ -206,7 +206,7 @@ MOVES = {
     'struggle-bug':    ('SP_ATK_DOWN_HIT', 'FurySwipes', 'Resists and cuts', 'SPCL.ATK.', 'STRUGGLE BUG'),
     'bulldoze':        ('SPEED_DOWN_HIT', 'Magnitude', 'Stomps the ground', 'and cuts SPEED.'),
     'frost-breath':    ('NORMAL_HIT', 'IcyWind', 'A cold breath that', 'often crits.', 'FROST BREATH'),
-    'dragon-tail':     ('NORMAL_HIT', 'Slam', 'A tail swing; it', 'goes last.', 'DRAGON TAIL'),
+    'dragon-tail':     ('DRAGON_TAIL', 'Slam', 'A tail swing; it', 'goes last.', 'DRAGON TAIL'),
     'work-up':         ('WORK_UP', 'Growth', 'Raises ATTACK and', 'SPCL.ATK.'),
     'wild-charge':     ('RECOIL_HIT', 'Spark', 'An electric rush.', 'Hurts the user.', 'WILD CHARGE'),
     'razor-shell':     ('DEFENSE_DOWN_HIT', 'Clamp', 'Sharp shells that', 'may cut DEFENSE.', 'RAZOR SHELL'),
@@ -225,8 +225,8 @@ MOVES = {
     'play-nice':       ('ATTACK_DOWN', 'Charm', 'Befriends the foe', 'to cut ATTACK.'),
     'mystical-fire':   ('SP_ATK_DOWN_HIT', 'Flamethrower', 'Magic fire that', 'cuts SPCL.ATK.', 'MYSTIC FIRE'),
     'spiky-shield':    ('PROTECT', 'Protect', 'Protects with', 'spikes.', 'SPIKY SHIELD'),
-    'misty-terrain':   ('SAFEGUARD', 'Mist', 'A mist that blocks', 'status problems.', 'MISTY TERRN'),
-    'electric-terrain': ('SAFEGUARD', 'Thundershock', 'Electricity that', 'blocks sleep.', 'ELEC.TERRAIN'),
+    'misty-terrain':   ('TERRAIN', 'Mist', 'A mist that blocks', 'status problems.', 'MISTY TERRN'),
+    'electric-terrain': ('TERRAIN', 'Thundershock', 'Electricity that', 'blocks sleep.', 'ELEC.TERRAIN'),
     'baby-doll-eyes':  ('ATTACK_DOWN', 'Charm', 'Cute eyes that cut', 'ATTACK first.', 'BABYDOLLEYES'),
     'nuzzle':          ('PARALYZE_HIT', 'Charm', 'Cheeks that always', 'paralyze.'),
     'infestation':     ('TRAP_TARGET', 'StringShot', 'Bugs that trap the', 'foe 2-5 turns.', 'INFESTATION'),
@@ -236,7 +236,7 @@ MOVES = {
     'dragon-ascent':   ('CLOSE_COMBAT', 'SkyAttack', 'Strong, but cuts', 'user\'s DEF/SP.DEF.', 'DRAGONASCENT'),
     'first-impression': ('PRIORITY_HIT', 'QuickAttack', 'A strong first', 'strike.', 'FIRST IMPRES'),
     'leafage':         ('NORMAL_HIT', 'RazorLeaf', 'Leaves that strike', 'the foe.'),
-    'throat-chop':     ('NORMAL_HIT', 'KarateChop', 'A chop to the', 'throat.', 'THROAT CHOP'),
+    'throat-chop':     ('THROAT_CHOP', 'KarateChop', 'A chop to the', 'throat.', 'THROAT CHOP'),
     'lunge':           ('ATTACK_DOWN_HIT', 'TakeDown', 'A lunge that cuts', 'ATTACK.'),
     'power-trip':      ('STORED_POWER', 'MegaPunch', 'Stronger the more', 'stats are up.'),
     'liquidation':     ('DEFENSE_DOWN_HIT', 'Waterfall', 'Water that may cut', 'DEFENSE.', 'LIQUIDATION'),
@@ -258,7 +258,7 @@ MOVES_2 = {
     'revenge':         ('PAYBACK', 'Counter', 'Stronger if hit', 'first this turn.'),
     'icicle-spear':    ('MULTI_HIT', 'IcyWind', 'Shoots icicles 2-5', 'times in a row.', 'ICICLE SPEAR'),
     'gyro-ball':       ('GYRO_BALL', 'RapidSpin', 'Stronger if user', 'is slower.'),
-    'u-turn':          ('NORMAL_HIT', 'Fly', 'An attack before', 'darting back.'),
+    'u-turn':          ('U_TURN', 'Fly', 'An attack before', 'darting back.'),
     'dark-pulse':      ('FLINCH_HIT', 'FaintAttack', 'Dark waves that', 'may cause flinch.'),
     'vacuum-wave':     ('PRIORITY_HIT', 'Swift', 'A vacuum that', 'always hits first.', 'VACUUM WAVE'),
     'aura-sphere':     ('ALWAYS_HIT', 'ZapCannon', 'A blast of aura', 'that never misses.', 'AURA SPHERE'),
@@ -266,7 +266,7 @@ MOVES_2 = {
     'giga-impact':     ('HYPER_BEAM', 'HyperBeam', 'Powerful, but the', 'user must rest.', 'GIGA IMPACT'),
     'power-whip':      ('NORMAL_HIT', 'VineWhip', 'Violently whirls', 'vines at the foe.'),
     'cross-poison':    ('POISON_HIT', 'Slash', 'May poison. High', 'crit ratio.', 'CROSS POISON'),
-    'stealth-rock':    ('SPIKES', 'RockThrow', 'Floats rocks', 'around the foe.', 'STEALTH ROCK'),
+    'stealth-rock':    ('STEALTH_ROCK', 'RockThrow', 'Floats rocks', 'around the foe.', 'STEALTH ROCK'),
     'wood-hammer':     ('RECOIL_33', 'Slam', 'Heavy slam. Hurts', 'the user too.'),
     'rage-powder':     ('FAIL', 'Poisonpowder', 'Draws attacks;', 'fails alone.', 'RAGE POWDER'),
     'low-sweep':       ('SPEED_DOWN_HIT', 'LowKick', 'A low kick that', 'cuts SPEED.'),
@@ -277,7 +277,7 @@ MOVES_2 = {
     'drill-run':       ('NORMAL_HIT', 'HornDrill', 'A spinning drill.', 'High crit ratio.'),
     'dual-chop':       ('DOUBLE_HIT', 'KarateChop', 'Chops the foe', 'twice in a row.'),
     'psystrike':       ('PSYSHOCK', 'PsychicM', 'Psychic waves that', 'hit DEFENSE.'),
-    'grassy-terrain':  ('AQUA_RING', 'Growth', 'A grassy field', 'restores HP.', 'GRASSY TERRN'),
+    'grassy-terrain':  ('TERRAIN', 'Growth', 'A grassy field', 'restores HP.', 'GRASSY TERRN'),
     'magnetic-flux':   ('COSMIC_POWER', 'ThunderWave', 'Raises DEFENSE and', 'SPCL.DEF.', 'MAGNETICFLUX'),
     'eerie-impulse':   ('SP_ATK_DOWN_2', 'Supersonic', 'Waves that sharply', 'cut SPCL.ATK.', 'EERIEIMPULSE'),
     'sparkling-aria':  ('NORMAL_HIT', 'Sing', 'A song that sends', 'bubbles out.', 'SPARKLE ARIA'),
@@ -286,7 +286,7 @@ MOVES_2 = {
     'toxic-thread':    ('POISON', 'StringShot', 'Poison threads', 'that poison.', 'TOXIC THREAD'),
     'laser-focus':     ('FOCUS_ENERGY', 'FocusEnergy', 'Focuses to land', 'critical hits.', 'LASER FOCUS'),
     'smart-strike':    ('ALWAYS_HIT', 'HornAttack', 'A sharp horn that', 'never misses.', 'SMART STRIKE'),
-    'stomping-tantrum': ('NORMAL_HIT', 'Stomp', 'A furious stomping', 'attack.', 'STOMPTANTRUM'),
+    'stomping-tantrum': ('HACK_POWER', 'Stomp', 'A furious stomping', 'attack.', 'STOMPTANTRUM'),
     'tearful-look':    ('NOBLE_ROAR', 'Charm', 'Cuts the foe\'s', 'ATK and SPCL.ATK.', 'TEARFUL LOOK'),
     'aurora-veil':     ('AURORA_VEIL', 'AuroraBeam', 'Cuts damage taken.', 'Needs hail.', 'AURORA VEIL'),
     'wave-crash':      ('RECOIL_33', 'Waterfall', 'Water slam. Hurts', 'the user too.'),
@@ -303,7 +303,53 @@ MOVES_2 = {
     'storm-throw':     ('NORMAL_HIT', 'SeismicToss', 'A throw. High crit', 'ratio.', 'STORM THROW'),
 }
 
-ALL_MOVES = {**MOVES, **MOVES_2}
+# Third batch: the Scarlet/Violet TM moves the game lacked (tools/hack/sv_tms.py), #532 on.
+MOVES_3 = {
+    'trailblaze':      ('FLAME_CHARGE', 'VineWhip', 'Blazes a trail;', 'raises SPEED.'),
+    'pounce':          ('SPEED_DOWN_HIT', 'Headbutt', 'Pounces on the foe', 'and cuts SPEED.'),
+    'chilling-water':  ('ATTACK_DOWN_HIT', 'WaterGun', 'Icy water that', 'cuts ATTACK.', 'CHILLINWATER'),
+    'avalanche':       ('PAYBACK', 'Blizzard', 'Stronger if hit', 'first this turn.'),
+    'volt-switch':     ('U_TURN', 'Thundershock', 'Hits, then the', 'user switches out.', 'VOLT SWITCH'),
+    'psychic-fangs':   ('BRICK_BREAK', 'Bite', 'Psychic fangs that', 'break barriers.', 'PSYCHICFANGS'),
+    'grass-knot':      ('HACK_POWER', 'VineWhip', 'Stronger the more', 'the foe weighs.'),
+    'body-press':      ('BODY_PRESS', 'BodySlam', 'Hits using the', "user's DEFENSE."),
+    'ice-spinner':     ('ICE_SPINNER', 'RapidSpin', 'An icy spin that', 'ends terrains.', 'ICE SPINNER'),
+    'pollen-puff':     ('POLLEN_PUFF', 'CottonSpore', 'A pollen bomb; the', 'user heals a bit.', 'POLLEN PUFF'),
+    'psychic-terrain': ('TERRAIN', 'PsychicM', 'Psychic field: no', 'priority moves.', 'PSYCHICTERRN'),
+    'blast-burn':      ('HYPER_BEAM', 'FireBlast', 'Powerful, but the', 'user must rest.', 'BLAST BURN'),
+    'hydro-cannon':    ('HYPER_BEAM', 'HydroPump', 'Powerful, but the', 'user must rest.', 'HYDRO CANNON'),
+    'frenzy-plant':    ('HYPER_BEAM', 'PetalDance', 'Powerful, but the', 'user must rest.', 'FRENZY PLANT'),
+    'focus-blast':     ('SP_DEF_DOWN_HIT', 'ZapCannon', 'May cut SPCL.DEF.', 'Hard to aim.', 'FOCUS BLAST'),
+    'trick-room':      ('TRICK_ROOM', 'Barrier', 'Slower #MON move', 'first for 5 turns.', 'TRICK ROOM'),
+    'draco-meteor':    ('LEAF_STORM', 'Outrage', 'Strong, but cuts', 'SPCL.ATK sharply.', 'DRACO METEOR'),
+    'steel-beam':      ('STEEL_BEAM', 'ZapCannon', 'Strong; costs the', 'user half its HP.', 'STEEL BEAM'),
+    'scald':           ('BURN_HIT', 'Surf', 'Boiling water', 'that may burn.'),
+    'heat-crash':      ('HEAVY_SLAM', 'FlameWheel', 'Stronger the more', 'the user outweighs'),
+    'solar-blade':     ('SOLARBEAM', 'Slash', 'Absorbs light,', 'slashes next turn.', 'SOLAR BLADE'),
+    'grassy-glide':    ('NORMAL_HIT', 'RazorLeaf', 'Strikes first on', 'GRASSY TERRAIN.', 'GRASSY GLIDE'),
+    'burning-jealousy': ('BURNING_JEALOUSY', 'FireSpin', 'Burns a foe whose', 'stats rose.', 'BURNJEALOUSY'),
+    'flip-turn':       ('U_TURN', 'Waterfall', 'Hits, then the', 'user switches out.', 'FLIP TURN'),
+    'poltergeist':     ('POLTERGEIST', 'NightShade', "Hurls the foe's", 'held item at it.'),
+    'lash-out':        ('HACK_POWER', 'FaintAttack', 'Stronger if its', 'stats fell.', 'LASH OUT'),
+    'scale-shot':      ('SCALE_SHOT', 'SpikeCannon', 'Hits 2-5 times; up', 'SPEED, cuts DEF.', 'SCALE SHOT'),
+    'misty-explosion': ('SELFDESTRUCT', 'Explosion', 'User faints. Best', 'on MISTY TERRAIN.', 'MISTYEXPLOSN'),
+    'temper-flare':    ('HACK_POWER', 'FlameWheel', 'Stronger if last', 'move failed.', 'TEMPER FLARE'),
+    'supercell-slam':  ('JUMP_KICK', 'Spark', 'If it misses, the', 'user is hurt.', 'SUPERCELL SL'),
+    'triple-axel':     ('TRIPLE_KICK', 'IcyWind', 'Kicks 3 times,', 'ever stronger.', 'TRIPLE AXEL'),
+    'coaching':        ('COACHING', 'BatonPass', 'Switches; the next', 'gets ATK/DEF up.'),
+    'scorching-sands': ('BURN_HIT', 'SandAttack', 'Hot sand that may', 'burn the foe.', 'SCORCHSANDS'),
+    'expanding-force': ('NORMAL_HIT', 'PsychicM', 'Stronger on', 'PSYCHIC TERRAIN.', 'EXPANDFORCE'),
+    'skitter-smack':   ('SP_ATK_DOWN_HIT', 'FuryAttack', 'Skitters behind to', 'cut SPCL.ATK.', 'SKITTERSMACK'),
+    'meteor-beam':     ('METEOR_BEAM', 'HyperBeam', 'Ups SPCL.ATK, then', 'fires next turn.', 'METEOR BEAM'),
+    'breaking-swipe':  ('ATTACK_DOWN_HIT', 'Slash', 'A tail swipe that', 'cuts ATTACK.', 'BREAKINGSWIP'),
+    'hard-press':      ('HACK_POWER', 'Vicegrip', 'Stronger the more', 'HP the foe has.', 'HARD PRESS'),
+    'dragon-cheer':    ('FOCUS_ENERGY', 'FocusEnergy', 'Cheers to raise', 'critical hit ratio', 'DRAGON CHEER'),
+    'alluring-voice':  ('ALLURING_VOICE', 'Sing', 'Confuses a foe', 'whose stats rose.', 'ALLURINGVOIC'),
+    'psychic-noise':   ('PSYCHIC_NOISE', 'Psywave', 'Noise that stops', 'healing 2 turns.', 'PSYCHICNOISE'),
+    'upper-hand':      ('UPPER_HAND', 'MachPunch', 'Beats a priority', 'move; flinches.', 'UPPER HAND'),
+}
+
+ALL_MOVES = {**MOVES, **MOVES_2, **MOVES_3}
 
 # The moves added earlier by hand (data/moves: FAIRY_WIND ... MOONBLAST); skipped here.
 EXISTING = {'fairy-wind', 'disarming-voice', 'draining-kiss', 'dazzling-gleam', 'play-rough', 'moonblast'}
@@ -331,10 +377,21 @@ FALLBACK = {
     'SHELL_SMASH': 'ATTACK_UP_2', 'HEX': 'NORMAL_HIT', 'REFLECT_TYPE': 'SPLASH',
     'FINAL_GAMBIT': 'SUPER_FANG', 'WORK_UP': 'ATTACK_UP', 'COTTON_GUARD': 'DEFENSE_UP_2',
     'NOBLE_ROAR': 'ATTACK_DOWN', 'POWER_UP_PUNCH': 'ATTACK_UP_HIT', 'HAMMER_ARM': 'NORMAL_HIT',
+    # third batch (sv_tms.py)
+    'U_TURN': 'NORMAL_HIT', 'GRASS_KNOT': 'NORMAL_HIT', 'BODY_PRESS': 'NORMAL_HIT', 'ICE_SPINNER': 'NORMAL_HIT',
+    'POLLEN_PUFF': 'NORMAL_HIT', 'TERRAIN': 'SPLASH', 'TRICK_ROOM': 'SPLASH', 'STEEL_BEAM': 'NORMAL_HIT',
+    'BURNING_JEALOUSY': 'NORMAL_HIT', 'POLTERGEIST': 'NORMAL_HIT', 'LASH_OUT': 'NORMAL_HIT',
+    'SCALE_SHOT': 'MULTI_HIT', 'MISTY_EXPLOSION': 'SELFDESTRUCT', 'TEMPER_FLARE': 'NORMAL_HIT',
+    'COACHING': 'BULK_UP', 'EXPANDING_FORCE': 'NORMAL_HIT', 'METEOR_BEAM': 'SKULL_BASH', 'HARD_PRESS': 'NORMAL_HIT',
+    'ALLURING_VOICE': 'NORMAL_HIT', 'PSYCHIC_NOISE': 'NORMAL_HIT', 'UPPER_HAND': 'FLINCH_HIT',
 }
 
 # Power for moves PokéAPI lists without one, where the hack uses a fixed power
-POWER_OVERRIDES = {'spit-up': 100, 'fling': 50, 'nature-power': 80}
+POWER_OVERRIDES = {'spit-up': 100, 'fling': 1, 'nature-power': 80}
+# Effect chances PokéAPI leaves out (its newest moves) and accuracy it lists as 0
+CHANCE_OVERRIDES = {'pounce': 100, 'trailblaze': 100, 'chilling-water': 100, 'upper-hand': 100,
+                    'alluring-voice': 100, 'psychic-noise': 100}
+ACCURACY_OVERRIDES = {'dragon-cheer': 100}
 # Category for moves the hack treats differently from PokéAPI
 CATEGORY_OVERRIDES = {'nature-power': 'SPECIAL'}
 
@@ -397,7 +454,8 @@ def main():
     cats = {'1': 'STATUS', '2': 'PHYSICAL', '3': 'SPECIAL'}
     impl = implemented_effects()
     order = (sorted((m for m in MOVES if m not in EXISTING), key=lambda m: int(moves[m]['id']))
-             + sorted(MOVES_2, key=lambda m: int(moves[m]['id'])))
+             + sorted(MOVES_2, key=lambda m: int(moves[m]['id']))
+             + sorted(MOVES_3, key=lambda m: int(moves[m]['id'])))
 
     consts, names, attrs, descptrs, descs, anims = [], [], [], [], [], []
     descptrs2, descs2 = [], []   # second batch: own table and section (data/moves/descriptions_2.asm)
@@ -408,13 +466,13 @@ def main():
         consts.append('\tconst %-16s ; %x\n' % (c, 0x102 + i))
         names.append('\tli "%s"\n' % default_name(m, nm[0] if nm else None))
         power = POWER_OVERRIDES.get(m, int(r['power'] or 0))
-        acc = int(r['accuracy'] or 100)
+        acc = ACCURACY_OVERRIDES.get(m, int(r['accuracy'] or 100))
         cat = CATEGORY_OVERRIDES.get(m, cats[r['damage_class_id']])
         if cat == 'STATUS':
             power = 0
         elif power == 0:
             power = 1                  # variable-power moves (power computed in battle)
-        chance = int(r['effect_chance'] or 0)
+        chance = CHANCE_OVERRIDES.get(m, int(r['effect_chance'] or 0))
         attrs.append('\tmove EFFECT_%-21s %3d, %-13s %3d, %2d, %3d, %-8s ;%s\n'
                      % (effect_name(eff, impl) + ',', power, types[r['type_id']] + ',', acc,
                         int(r['pp']), chance, cat, c))

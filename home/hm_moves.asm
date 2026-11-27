@@ -3,6 +3,8 @@
 IsHM::
 	cp HM01
 	jr c, .NotHM
+	cp TM_EXT ; hack: TM51 on
+	jr nc, .NotHM
 	scf
 	ret
 .NotHM:

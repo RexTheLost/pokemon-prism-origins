@@ -447,7 +447,7 @@ AzaleaGroupSprites:
 	db SPRITE_BIG_SNORLAX
 	db SPRITE_GRAMPS
 	db SPRITE_YOUNGSTER
-	db SPRITE_OFFICER
+	db SPRITE_POKE_BALL ; hack: was SPRITE_OFFICER (unused outdoors here), for the TM balls
 	db SPRITE_POKEFAN_M
 	db SPRITE_BLACK_BELT
 	db SPRITE_TEACHER
@@ -503,7 +503,7 @@ CianwoodGroupSprites:
 	db SPRITE_SAILOR
 	db SPRITE_POKEFAN_F
 	db SPRITE_SUPER_NERD
-	db SPRITE_TAUROS
+	db SPRITE_POKE_BALL ; hack: was SPRITE_TAUROS (unused outdoors here), for the TM balls
 	db SPRITE_FRUIT_TREE
 	db SPRITE_ROCK
 
@@ -530,7 +530,7 @@ OlivineGroupSprites:
 	db SPRITE_SUPER_NERD
 	db SPRITE_TAUROS
 	db SPRITE_FRUIT_TREE
-	db SPRITE_ROCK
+	db SPRITE_POKE_BALL ; hack: was SPRITE_ROCK (unused outdoors here), for the TM balls
 
 LakeOfRageGroupSprites:
 	db SPRITE_SUICUNE

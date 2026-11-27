@@ -170,6 +170,13 @@ Route8UndergroundPathSignText:
 	line "read…"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route8TMNastyPlot:
+	tmball NASTY_PLOT
+
+Route8TMSpite:
+	tmball SPITE
+
 Route8_MapEvents:
 	db 0, 0 ; filler
 
@@ -190,3 +197,5 @@ Route8_MapEvents:
 	object_event 23,  2, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerSupernerdSam, -1
 	object_event 31, 12, SPRITE_SUPER_NERD, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, TrainerSupernerdTom, -1
 	object_event 33,  5, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route8FruitTree, -1
+	object_event 12, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route8TMNastyPlot, EVENT_ROUTE_8_TM_NASTY_PLOT ; sv_tm_balls
+	object_event 21,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route8TMSpite, EVENT_ROUTE_8_TM_SPITE ; sv_tm_balls

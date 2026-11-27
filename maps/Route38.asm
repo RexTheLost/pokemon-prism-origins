@@ -470,6 +470,13 @@ Route38TrainerTipsText:
 	cont "its evolution."
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route38TMGrassKnot:
+	tmball GRASS_KNOT
+
+Route38TMEndeavor:
+	tmball ENDEAVOR
+
 Route38_MapEvents:
 	db 0, 0 ; filler
 
@@ -491,3 +498,5 @@ Route38_MapEvents:
 	object_event 24,  5, SPRITE_SAILOR, SPRITEMOVEDATA_SPINCOUNTERCLOCKWISE, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerSailorHarry, -1
 	object_event 12, 10, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route38FruitTree, -1
 	object_event  5,  8, SPRITE_BEAUTY, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 1, TrainerBeautyOlivia, -1
+	object_event 20, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route38TMGrassKnot, EVENT_ROUTE_38_TM_GRASS_KNOT ; sv_tm_balls
+	object_event  6, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route38TMEndeavor, EVENT_ROUTE_38_TM_ENDEAVOR ; sv_tm_balls

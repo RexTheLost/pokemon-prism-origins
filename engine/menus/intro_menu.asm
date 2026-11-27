@@ -109,6 +109,9 @@ _ResetWRAM:
 	ld hl, wMoveIndexTable
 	ld bc, wMoveIndexTableEnd - wMoveIndexTable
 	call ByteFill
+	ld hl, wSVTMCounts ; hack: TM51 on (same WRAM bank)
+	ld bc, wSVTMCountsEnd - wSVTMCounts
+	call ByteFill
 
 	ld a, 1
 	ldh [rSVBK], a

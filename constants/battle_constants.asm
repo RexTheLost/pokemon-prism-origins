@@ -289,3 +289,51 @@ DEF BATTLERESULT_BITMASK EQU (1 << BATTLERESULT_CAUGHT_CELEBI) | (1 << BATTLERES
 ; link_battle_record struct
 DEF LINK_BATTLE_RECORD_LENGTH EQU 2 + (NAME_LENGTH - 1) + 2 * 3
 DEF NUM_LINK_BATTLE_RECORDS EQU 5
+
+; hack: the Scarlet/Violet TM moves (engine/battle/hack_commands_3.asm)
+; wTerrain values
+	const_def
+	const TERRAIN_NONE
+	const TERRAIN_PSYCHIC
+	const TERRAIN_GRASSY
+	const TERRAIN_MISTY
+	const TERRAIN_ELECTRIC
+DEF TERRAIN_TURNS EQU 5
+DEF TRICK_ROOM_TURNS EQU 5
+DEF GRAVITY_TURNS EQU 5
+DEF TAILWIND_TURNS EQU 4
+DEF TAUNT_TURNS EQU 3
+DEF THROAT_CHOP_TURNS EQU 2
+DEF HEAL_BLOCK_TURNS EQU 2
+DEF UPROAR_TURNS EQU 3
+
+; wPlayerHackStatus bits
+	const_def
+	const HACKSTAT_CHARGED      ; Charge: the next Electric move does x2
+	const HACKSTAT_GROUNDED     ; Smack Down
+	const HACKSTAT_IMPRISON     ; Imprison: the foe can't use the user's moves
+	const HACKSTAT_HELPING_HAND ; the next attack does x1.5
+	const HACKSTAT_FOCUS        ; Focus Punch: tightening its focus
+
+; wPlayerTurnFlags bits
+	const_def
+	const TURNFLAG_STATS_ROSE
+	const TURNFLAG_STATS_FELL
+	const TURNFLAG_DAMAGED
+	const TURNFLAG_MOVED
+
+; wPlayerLastMoveFlags bits
+	const_def
+	const LASTMOVE_FAILED ; the move before this one failed or missed
+	const THISMOVE_FAILED ; this move failed or missed
+
+; wPlayerHazards
+DEF HAZARD_TOXIC_SPIKES_MASK EQU %11 ; layers
+DEF HAZARD_STEALTH_ROCK_F EQU 2
+
+; wHackSwitchMode
+	const_def
+	const SWITCHMODE_BATON_PASS
+	const SWITCHMODE_SWITCH       ; U-turn, Volt Switch, Flip Turn: nothing is passed
+	const SWITCHMODE_COACHING     ; the next one gets +1 Attack and Defense
+	const SWITCHMODE_HELPING_HAND ; the next one's next attack does x1.5

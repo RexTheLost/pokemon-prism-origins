@@ -186,7 +186,8 @@ GetTMHMName::
 	push af
 
 ; TM/HM prefix
-	cp HM01
+	call IsHM ; hack: TM_EXT is past HM07
+	ccf
 	push af
 	jr c, .TM
 
@@ -209,12 +210,28 @@ GetTMHMName::
 	callfar GetTMHMNumber
 	pop de
 
-; HM numbers start from 51, not 1
+; HM numbers start after the last TM, not from 1
 	pop af
 	ld a, c
 	jr c, .not_hm
 	sub NUM_TMS
 .not_hm
+
+; hack: TM100 on have three digits
+	cp 100
+	jr c, .two_digits
+	ld b, '0'
+.mod100
+	inc b
+	sub 100
+	cp 100
+	jr nc, .mod100
+	push af
+	ld a, b
+	ld [de], a
+	inc de
+	pop af
+.two_digits
 
 ; Divide and mod by 10 to get the top and bottom digits respectively
 	ld b, '0'

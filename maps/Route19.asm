@@ -232,6 +232,13 @@ CarefulSwimmingSignText:
 	para "FUCHSIA POLICE"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route19TMPounce:
+	tmball POUNCE
+
+Route19TMScald:
+	tmball SCALD
+
 Route19_MapEvents:
 	db 0, 0 ; filler
 
@@ -251,3 +258,5 @@ Route19_MapEvents:
 	object_event  8, 23, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 0, TrainerSwimmermTucker, -1
 	object_event  9,  5, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 1, Route19Fisher1Script, -1
 	object_event 11,  5, SPRITE_FISHER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 1, Route19Fisher2Script, -1
+	object_event  4,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route19TMPounce, EVENT_ROUTE_19_TM_POUNCE ; sv_tm_balls
+	object_event 13,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route19TMScald, EVENT_ROUTE_19_TM_SCALD ; sv_tm_balls

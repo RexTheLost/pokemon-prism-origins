@@ -110,6 +110,13 @@ CinnabarGymSignText:
 	line "LEADER: BLAINE"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route20TMBodyPress:
+	tmball BODY_PRESS
+
+Route20TMAvalanche:
+	tmball AVALANCHE
+
 Route20_MapEvents:
 	db 0, 0 ; filler
 
@@ -125,3 +132,5 @@ Route20_MapEvents:
 	object_event 52,  8, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerSwimmerfNicole, -1
 	object_event 45, 13, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerSwimmerfLori, -1
 	object_event 12, 13, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerSwimmermCameron, -1
+	object_event 28,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route20TMBodyPress, EVENT_ROUTE_20_TM_BODY_PRESS ; sv_tm_balls
+	object_event 34,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route20TMAvalanche, EVENT_ROUTE_20_TM_AVALANCHE ; sv_tm_balls

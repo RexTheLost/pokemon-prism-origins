@@ -213,6 +213,36 @@ DEF FIRST_HACK_COMMAND EQU const_value
 	command freezedry               ; ca
 	command strengthsap             ; cb
 	command auroraveil              ; cc
+; hack: Scarlet/Violet TM moves (engine/battle/hack_commands_3.asm)
+	command uturn
+	command coaching
+	command helpinghand
+	command endterrain
+	command pollenpuff
+	command terrain
+	command trickroom
+	command steelbeam
+	command statsrosegate
+	command poltergeist
+	command upperhand
+	command imprison
+	command gravity
+	command taunt
+	command toxicspikes
+	command stealthrock
+	command skillswap
+	command tailwind
+	command chargeup
+	command smackdown
+	command healblock
+	command throatchop
+	command dragontail
+	command bodypress
+	command checkuproar
+	command uproar
+	command flingcheck
+	command fling
+	command bugbite
 DEF NUM_HACK_COMMANDS EQU const_value - FIRST_HACK_COMMAND
 
 	const_def -1, -1

@@ -75,6 +75,13 @@ Route18SignText:
 	line "FUCHSIA CITY"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route18TMDrainPunch:
+	tmball DRAIN_PUNCH
+
+Route18TMOverheat:
+	tmball OVERHEAT
+
 Route18_MapEvents:
 	db 0, 0 ; filler
 
@@ -90,3 +97,5 @@ Route18_MapEvents:
 	def_object_events
 	object_event  9, 12, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerBirdKeeperBoris, -1
 	object_event 13,  6, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerBirdKeeperBob, -1
+	object_event  5,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route18TMDrainPunch, EVENT_ROUTE_18_TM_DRAIN_PUNCH ; sv_tm_balls
+	object_event 16,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route18TMOverheat, EVENT_ROUTE_18_TM_OVERHEAT ; sv_tm_balls

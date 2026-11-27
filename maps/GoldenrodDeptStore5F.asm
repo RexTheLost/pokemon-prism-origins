@@ -25,6 +25,11 @@ GoldenrodDeptStore5FCheckIfSundayCallback:
 GoldenrodDeptStore5FClerkScript:
 	faceplayer
 	opentext
+	; hack: the usual TMs or the newest ones (MARTTYPE_TM)
+	loadmenu .WhichTMsMenuHeader
+	verticalmenu
+	closewindow
+	ifequal 2, .NewestTMs
 	checkevent EVENT_GOT_TM02_HEADBUTT
 	iftrue .headbutt
 	checkevent EVENT_GOT_TM08_ROCK_SMASH
@@ -55,6 +60,23 @@ GoldenrodDeptStore5FClerkScript:
 	pokemart MARTTYPE_STANDARD, MART_GOLDENROD_5F_4
 	closetext
 	end
+
+.NewestTMs:
+	pokemart MARTTYPE_TM, 0
+	closetext
+	end
+
+.WhichTMsMenuHeader:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 4, 13, TEXTBOX_Y - 1
+	dw .WhichTMsMenuData
+	db 1 ; default option
+
+.WhichTMsMenuData:
+	db STATICMENU_CURSOR ; flags
+	db 2 ; items
+	db "USUAL TMs@"
+	db "NEWEST TMs@"
 
 GoldenrodDeptStore5FReceptionistScript:
 	faceplayer

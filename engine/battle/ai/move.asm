@@ -44,6 +44,7 @@ AIChooseMove:
 
 ; Don't pick moves with 0 PP.
 .CheckPP:
+	farcall HackAIScoreBlockedMoves ; hack: Taunt, Imprison & co.
 	ld hl, wEnemyAIMoveScores - 1
 	ld de, wEnemyMonPP
 	ld b, 0

@@ -13,6 +13,13 @@ Route28SignText:
 	text "ROUTE 28"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route28TMLowKick:
+	tmball LOW_KICK
+
+Route28TMBraveBird:
+	tmball BRAVE_BIRD
+
 Route28_MapEvents:
 	db 0, 0 ; filler
 
@@ -27,3 +34,5 @@ Route28_MapEvents:
 	bg_event 25,  2, BGEVENT_ITEM, Route28HiddenRareCandy
 
 	def_object_events
+	object_event  8, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route28TMLowKick, EVENT_ROUTE_28_TM_LOW_KICK ; sv_tm_balls
+	object_event 11,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route28TMBraveBird, EVENT_ROUTE_28_TM_BRAVE_BIRD ; sv_tm_balls

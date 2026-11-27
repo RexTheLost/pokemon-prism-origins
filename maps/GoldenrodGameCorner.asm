@@ -66,6 +66,14 @@ GoldenrodGameCornerTMVendorScript:
 	writetext GoldenrodGameCornerPrizeVendorWhichPrizeText
 GoldenrodGameCornerTMVendor_LoopScript:
 	special DisplayCoinCaseBalance
+	; hack: Crystal's TMs, or two pages of newer ones
+	loadmenu GoldenrodGameCornerTMPageMenuHeader
+	verticalmenu
+	closewindow
+	ifequal 2, GoldenrodGameCornerNewTMs1Script
+	ifequal 3, GoldenrodGameCornerNewTMs2Script
+	ifnotequal 1, GoldenrodGameCornerPrizeVendor_CancelPurchaseScript
+	special DisplayCoinCaseBalance
 	loadmenu GoldenrodGameCornerTMVendorMenuHeader
 	verticalmenu
 	closewindow
@@ -142,6 +150,147 @@ GoldenrodGameCornerPrizeVendor_NoCoinCaseScript:
 	waitbutton
 	closetext
 	end
+
+; hack: newer TMs (TM51 on) as prizes
+GoldenrodGameCornerTMPageMenuHeader:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 15, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "CLASSIC TMs@"
+	db "NEW TMs 1@"
+	db "NEW TMs 2@"
+	db "CANCEL@"
+
+GoldenrodGameCornerNewTMs1Script:
+	special DisplayCoinCaseBalance
+	loadmenu .MenuHeader
+	verticalmenu
+	closewindow
+	ifequal 1, .TM1
+	ifequal 2, .TM2
+	ifequal 3, .TM3
+	sjump GoldenrodGameCornerPrizeVendor_CancelPurchaseScript
+
+.TM1:
+	checkcoins 4000
+	ifequal HAVE_LESS, GoldenrodGameCornerPrizeVendor_NotEnoughCoinsScript
+	loadmem wCurTMNum, FLAMETHROWER_TMNUM
+	getitemname STRING_BUFFER_3, TM_EXT
+	scall GoldenrodGameCornerPrizeVendor_ConfirmPurchaseScript
+	iffalse GoldenrodGameCornerPrizeVendor_CancelPurchaseScript
+	loadmem wCurTMNum, FLAMETHROWER_TMNUM
+	giveitem TM_EXT
+	iffalse GoldenrodGameCornerPrizeMonVendor_NoRoomForPrizeScript
+	takecoins 4000
+	sjump GoldenrodGameCornerTMVendor_FinishScript
+
+.TM2:
+	checkcoins 4000
+	ifequal HAVE_LESS, GoldenrodGameCornerPrizeVendor_NotEnoughCoinsScript
+	loadmem wCurTMNum, THUNDERBOLT_TMNUM
+	getitemname STRING_BUFFER_3, TM_EXT
+	scall GoldenrodGameCornerPrizeVendor_ConfirmPurchaseScript
+	iffalse GoldenrodGameCornerPrizeVendor_CancelPurchaseScript
+	loadmem wCurTMNum, THUNDERBOLT_TMNUM
+	giveitem TM_EXT
+	iffalse GoldenrodGameCornerPrizeMonVendor_NoRoomForPrizeScript
+	takecoins 4000
+	sjump GoldenrodGameCornerTMVendor_FinishScript
+
+.TM3:
+	checkcoins 4000
+	ifequal HAVE_LESS, GoldenrodGameCornerPrizeVendor_NotEnoughCoinsScript
+	loadmem wCurTMNum, ICE_BEAM_TMNUM
+	getitemname STRING_BUFFER_3, TM_EXT
+	scall GoldenrodGameCornerPrizeVendor_ConfirmPurchaseScript
+	iffalse GoldenrodGameCornerPrizeVendor_CancelPurchaseScript
+	loadmem wCurTMNum, ICE_BEAM_TMNUM
+	giveitem TM_EXT
+	iffalse GoldenrodGameCornerPrizeMonVendor_NoRoomForPrizeScript
+	takecoins 4000
+	sjump GoldenrodGameCornerTMVendor_FinishScript
+
+.MenuHeader:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 15, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "TM{d:FLAMETHROWER_TMNUM}   4000@"
+	db "TM{d:THUNDERBOLT_TMNUM}   4000@"
+	db "TM{d:ICE_BEAM_TMNUM}   4000@"
+	db "CANCEL@"
+
+GoldenrodGameCornerNewTMs2Script:
+	special DisplayCoinCaseBalance
+	loadmenu .MenuHeader
+	verticalmenu
+	closewindow
+	ifequal 1, .TM1
+	ifequal 2, .TM2
+	ifequal 3, .TM3
+	sjump GoldenrodGameCornerPrizeVendor_CancelPurchaseScript
+
+.TM1:
+	checkcoins 3500
+	ifequal HAVE_LESS, GoldenrodGameCornerPrizeVendor_NotEnoughCoinsScript
+	loadmem wCurTMNum, ENERGY_BALL_TMNUM
+	getitemname STRING_BUFFER_3, TM_EXT
+	scall GoldenrodGameCornerPrizeVendor_ConfirmPurchaseScript
+	iffalse GoldenrodGameCornerPrizeVendor_CancelPurchaseScript
+	loadmem wCurTMNum, ENERGY_BALL_TMNUM
+	giveitem TM_EXT
+	iffalse GoldenrodGameCornerPrizeMonVendor_NoRoomForPrizeScript
+	takecoins 3500
+	sjump GoldenrodGameCornerTMVendor_FinishScript
+
+.TM2:
+	checkcoins 3500
+	ifequal HAVE_LESS, GoldenrodGameCornerPrizeVendor_NotEnoughCoinsScript
+	loadmem wCurTMNum, DARK_PULSE_TMNUM
+	getitemname STRING_BUFFER_3, TM_EXT
+	scall GoldenrodGameCornerPrizeVendor_ConfirmPurchaseScript
+	iffalse GoldenrodGameCornerPrizeVendor_CancelPurchaseScript
+	loadmem wCurTMNum, DARK_PULSE_TMNUM
+	giveitem TM_EXT
+	iffalse GoldenrodGameCornerPrizeMonVendor_NoRoomForPrizeScript
+	takecoins 3500
+	sjump GoldenrodGameCornerTMVendor_FinishScript
+
+.TM3:
+	checkcoins 3500
+	ifequal HAVE_LESS, GoldenrodGameCornerPrizeVendor_NotEnoughCoinsScript
+	loadmem wCurTMNum, DAZZLING_GLEAM_TMNUM
+	getitemname STRING_BUFFER_3, TM_EXT
+	scall GoldenrodGameCornerPrizeVendor_ConfirmPurchaseScript
+	iffalse GoldenrodGameCornerPrizeVendor_CancelPurchaseScript
+	loadmem wCurTMNum, DAZZLING_GLEAM_TMNUM
+	giveitem TM_EXT
+	iffalse GoldenrodGameCornerPrizeMonVendor_NoRoomForPrizeScript
+	takecoins 3500
+	sjump GoldenrodGameCornerTMVendor_FinishScript
+
+.MenuHeader:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 15, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "TM{d:ENERGY_BALL_TMNUM}   3500@"
+	db "TM{d:DARK_PULSE_TMNUM}   3500@"
+	db "TM{d:DAZZLING_GLEAM_TMNUM}   3500@"
+	db "CANCEL@"
 
 GoldenrodGameCornerTMVendorMenuHeader:
 	db MENU_BACKUP_TILES ; flags

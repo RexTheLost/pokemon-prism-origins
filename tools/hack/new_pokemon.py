@@ -127,9 +127,33 @@ def crystal_moves(moves_csv):
 
 
 def tm_moves():
-    """Move constants that are TMs, HMs or tutor moves (constants/item_constants.asm)."""
+    """Move constants that are TMs or HMs (constants/item_constants.asm), in TM number order.
+    (Tutor moves are TMs too and use their TM's flag.)"""
     s = open(os.path.join(ROOT, 'constants', 'item_constants.asm'), encoding='utf-8').read()
-    return re.findall(r'^\s*add_(?:tm|hm|mt)\s+(\w+)', s, re.M)
+    return re.findall(r'^\s*add_(?:tm|svtm|hm)\s+(\w+)', s, re.M)
+
+
+def sv_tm_moves():
+    """The TMs from Scarlet/Violet's list (add_svtm, tools/hack/sv_tms.py)."""
+    s = open(os.path.join(ROOT, 'constants', 'item_constants.asm'), encoding='utf-8').read()
+    return set(re.findall(r'^\s*add_svtm\s+(\w+)', s, re.M))
+
+
+# Who learns a Scarlet/Violet TM: the newest of these games' TM lists that has the Pokémon
+SV_TM_PREF = (25, 20, 18)   # Scarlet/Violet, Sword/Shield, Ultra Sun/Ultra Moon
+
+
+def tmhm_for(data, pid, mv, tms, svtms):
+    """The TM/HM flags of a Pokémon: Crystal's TMs and the HMs if it can learn the move in
+    Generation 3 or later; the Scarlet/Violet TMs (svtms) if its newest TM list has the move."""
+    learnable = data.can_learn_ever(pid)
+    vg = next((g for g in SV_TM_PREF
+               if any(x['pokemon_move_method_id'] == '4' for x in data.learn[pid][g])), None)
+    machine = set()
+    if vg is not None:
+        machine = ({int(x['move_id']) for x in data.learn[pid][vg] if x['pokemon_move_method_id'] == '4'}
+                   - data.never_learns(pid))
+    return [c for c in tms if any(mv.get(m) == c for m in (machine if c in svtms else learnable))]
 
 
 class Data:
@@ -458,8 +482,7 @@ def main():
         st = [data.stats[i][s] for s in STAT_ORDER]
         t = data.types[i] + data.types[i][:1] if len(data.types[i]) == 1 else data.types[i]
         eggs = data.eggs[i] + data.eggs[i][:1] if len(data.eggs[i]) == 1 else data.eggs[i]
-        learnable = data.can_learn_ever(i)
-        tmhm = [c for c in tms if any(mv.get(m) == c for m in learnable)]
+        tmhm = tmhm_for(data, i, mv, tms, sv_tm_moves())
         write(os.path.join(ROOT, 'data', 'pokemon', 'base_stats', name + '.asm'), (
             '\tdb 0 ; species ID placeholder\n\n'
             '\tdb %3d, %3d, %3d, %3d, %3d, %3d\n'

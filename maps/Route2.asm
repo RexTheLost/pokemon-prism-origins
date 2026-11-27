@@ -144,6 +144,13 @@ Route2DiglettsCaveSignText:
 	text "DIGLETT'S CAVE"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route2TMGigaImpact:
+	tmball GIGA_IMPACT
+
+Route2TMElectroweb:
+	tmball ELECTROWEB
+
 Route2_MapEvents:
 	db 0, 0 ; filler
 
@@ -173,3 +180,5 @@ Route2_MapEvents:
 	object_event 19,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route2Carbos, EVENT_ROUTE_2_CARBOS
 	object_event 14, 50, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route2Elixer, EVENT_ROUTE_2_ELIXER
 	object_event 10, 14, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route2FruitTree, -1
+	object_event  2, 46, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route2TMGigaImpact, EVENT_ROUTE_2_TM_GIGA_IMPACT ; sv_tm_balls
+	object_event  5, 29, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route2TMElectroweb, EVENT_ROUTE_2_TM_ELECTROWEB ; sv_tm_balls

@@ -118,6 +118,13 @@ MtMoonSquareSignText:
 	line "stairs."
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route4TMFocusPunch:
+	tmball FOCUS_PUNCH
+
+Route4TMLeechLife:
+	tmball LEECH_LIFE
+
 Route4_MapEvents:
 	db 0, 0 ; filler
 
@@ -135,3 +142,5 @@ Route4_MapEvents:
 	object_event  9,  8, SPRITE_LASS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 4, TrainerPicnickerHope, -1
 	object_event 21,  6, SPRITE_LASS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 4, TrainerPicnickerSharon, -1
 	object_event 26,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route4HPUp, EVENT_ROUTE_4_HP_UP
+	object_event 14,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route4TMFocusPunch, EVENT_ROUTE_4_TM_FOCUS_PUNCH ; sv_tm_balls
+	object_event 35,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route4TMLeechLife, EVENT_ROUTE_4_TM_LEECH_LIFE ; sv_tm_balls

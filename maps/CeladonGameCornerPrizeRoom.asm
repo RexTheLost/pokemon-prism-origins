@@ -30,6 +30,14 @@ CeladonGameCornerPrizeRoomTMVendor:
 	writetext CeladonPrizeRoom_AskWhichPrizeText
 CeladonPrizeRoom_tmcounterloop:
 	special DisplayCoinCaseBalance
+	; hack: Crystal's TMs, or two pages of newer ones
+	loadmenu CeladonGameCornerPrizeRoomTMPageMenuHeader
+	verticalmenu
+	closewindow
+	ifequal 2, CeladonGameCornerPrizeRoomNewTMs1Script
+	ifequal 3, CeladonGameCornerPrizeRoomNewTMs2Script
+	ifnotequal 1, CeladonPrizeRoom_CancelPurchaseScript
+	special DisplayCoinCaseBalance
 	loadmenu CeladonPrizeRoom_TMMenuHeader
 	verticalmenu
 	closewindow
@@ -106,6 +114,147 @@ CeladonPrizeRoom_NoCoinCase:
 	waitbutton
 	closetext
 	end
+
+; hack: newer TMs (TM51 on) as prizes
+CeladonGameCornerPrizeRoomTMPageMenuHeader:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 15, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "CLASSIC TMs@"
+	db "NEW TMs 1@"
+	db "NEW TMs 2@"
+	db "CANCEL@"
+
+CeladonGameCornerPrizeRoomNewTMs1Script:
+	special DisplayCoinCaseBalance
+	loadmenu .MenuHeader
+	verticalmenu
+	closewindow
+	ifequal 1, .TM1
+	ifequal 2, .TM2
+	ifequal 3, .TM3
+	sjump CeladonPrizeRoom_CancelPurchaseScript
+
+.TM1:
+	checkcoins 5000
+	ifequal HAVE_LESS, CeladonPrizeRoom_notenoughcoins
+	loadmem wCurTMNum, HYDRO_PUMP_TMNUM
+	getitemname STRING_BUFFER_3, TM_EXT
+	scall CeladonPrizeRoom_askbuy
+	iffalse CeladonPrizeRoom_CancelPurchaseScript
+	loadmem wCurTMNum, HYDRO_PUMP_TMNUM
+	giveitem TM_EXT
+	iffalse CeladonPrizeRoom_notenoughroom
+	takecoins 5000
+	sjump CeladonPrizeRoom_purchased
+
+.TM2:
+	checkcoins 5000
+	ifequal HAVE_LESS, CeladonPrizeRoom_notenoughcoins
+	loadmem wCurTMNum, STONE_EDGE_TMNUM
+	getitemname STRING_BUFFER_3, TM_EXT
+	scall CeladonPrizeRoom_askbuy
+	iffalse CeladonPrizeRoom_CancelPurchaseScript
+	loadmem wCurTMNum, STONE_EDGE_TMNUM
+	giveitem TM_EXT
+	iffalse CeladonPrizeRoom_notenoughroom
+	takecoins 5000
+	sjump CeladonPrizeRoom_purchased
+
+.TM3:
+	checkcoins 5000
+	ifequal HAVE_LESS, CeladonPrizeRoom_notenoughcoins
+	loadmem wCurTMNum, FOCUS_BLAST_TMNUM
+	getitemname STRING_BUFFER_3, TM_EXT
+	scall CeladonPrizeRoom_askbuy
+	iffalse CeladonPrizeRoom_CancelPurchaseScript
+	loadmem wCurTMNum, FOCUS_BLAST_TMNUM
+	giveitem TM_EXT
+	iffalse CeladonPrizeRoom_notenoughroom
+	takecoins 5000
+	sjump CeladonPrizeRoom_purchased
+
+.MenuHeader:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 15, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "TM{d:HYDRO_PUMP_TMNUM}   5000@"
+	db "TM{d:STONE_EDGE_TMNUM}   5000@"
+	db "TM{d:FOCUS_BLAST_TMNUM}   5000@"
+	db "CANCEL@"
+
+CeladonGameCornerPrizeRoomNewTMs2Script:
+	special DisplayCoinCaseBalance
+	loadmenu .MenuHeader
+	verticalmenu
+	closewindow
+	ifequal 1, .TM1
+	ifequal 2, .TM2
+	ifequal 3, .TM3
+	sjump CeladonPrizeRoom_CancelPurchaseScript
+
+.TM1:
+	checkcoins 4500
+	ifequal HAVE_LESS, CeladonPrizeRoom_notenoughcoins
+	loadmem wCurTMNum, PLAY_ROUGH_TMNUM
+	getitemname STRING_BUFFER_3, TM_EXT
+	scall CeladonPrizeRoom_askbuy
+	iffalse CeladonPrizeRoom_CancelPurchaseScript
+	loadmem wCurTMNum, PLAY_ROUGH_TMNUM
+	giveitem TM_EXT
+	iffalse CeladonPrizeRoom_notenoughroom
+	takecoins 4500
+	sjump CeladonPrizeRoom_purchased
+
+.TM2:
+	checkcoins 4500
+	ifequal HAVE_LESS, CeladonPrizeRoom_notenoughcoins
+	loadmem wCurTMNum, SLUDGE_WAVE_TMNUM
+	getitemname STRING_BUFFER_3, TM_EXT
+	scall CeladonPrizeRoom_askbuy
+	iffalse CeladonPrizeRoom_CancelPurchaseScript
+	loadmem wCurTMNum, SLUDGE_WAVE_TMNUM
+	giveitem TM_EXT
+	iffalse CeladonPrizeRoom_notenoughroom
+	takecoins 4500
+	sjump CeladonPrizeRoom_purchased
+
+.TM3:
+	checkcoins 4500
+	ifequal HAVE_LESS, CeladonPrizeRoom_notenoughcoins
+	loadmem wCurTMNum, DRAGON_PULSE_TMNUM
+	getitemname STRING_BUFFER_3, TM_EXT
+	scall CeladonPrizeRoom_askbuy
+	iffalse CeladonPrizeRoom_CancelPurchaseScript
+	loadmem wCurTMNum, DRAGON_PULSE_TMNUM
+	giveitem TM_EXT
+	iffalse CeladonPrizeRoom_notenoughroom
+	takecoins 4500
+	sjump CeladonPrizeRoom_purchased
+
+.MenuHeader:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 15, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "TM{d:PLAY_ROUGH_TMNUM}   4500@"
+	db "TM{d:SLUDGE_WAVE_TMNUM}   4500@"
+	db "TM{d:DRAGON_PULSE_TMNUM}   4500@"
+	db "CANCEL@"
 
 CeladonPrizeRoom_TMMenuHeader:
 	db MENU_BACKUP_TILES ; flags

@@ -305,7 +305,8 @@ def t_recoil(div):
 def t_hail(lab, p, ctx):
     w = p.ram('wBattleWeather')
     lost = ctx['hp'] - hp16(p, 'wBattleMonHP')
-    return w == WEATHER_HAIL and lost >= 1, 'weather %d, user lost %d HP to hail' % (w, lost)
+    # hack: Scarlet/Violet snow replaced hail: no damage (svmove_test.py checks the rest)
+    return w == WEATHER_HAIL and lost == 0, 'weather %d (snow), user lost %d HP' % (w, lost)
 
 
 def weather_rain(lab, p):
@@ -489,7 +490,7 @@ EFFECT_TESTS = {
     'YAWN':          (lambda lab, p: {}, [2, 1], t_yawn),
     'AQUA_RING':     (low_hp, [2], t_aqua(False)),
     'INGRAIN':       (low_hp, [2], t_aqua(True)),
-    'SKILL_SWAP':    (boosts({'atk': 2}, {'def': -1}), [2], t_swap({'def': -1}, {'atk': 2})),
+    # (SKILL_SWAP now scrambles types: svmove_test.py)
     'POWER_SWAP':    (boosts({'atk': 2, 'spa': 1, 'def': 1}, {}), [2], t_swap({'def': 1}, {'atk': 2, 'spa': 1})),
     'GUARD_SWAP':    (boosts({'def': 1, 'atk': 1}, {'spd': -1}), [2], t_swap({'atk': 1, 'spd': -1}, {'def': 1})),
     'POWER_TRICK':   (power_trick_setup, [2], t_power_trick),

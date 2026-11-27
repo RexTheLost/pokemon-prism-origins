@@ -244,7 +244,7 @@ ItemNames::
 	li "TM48"
 	li "TM49"
 	li "TM50"
-	assert_list_length NUM_ITEMS + NUM_TMS
+	assert_list_length NUM_ITEMS + NUM_TM_ITEMS
 	li "HM01"
 	li "HM02"
 	li "HM03"
@@ -252,8 +252,8 @@ ItemNames::
 	li "HM05"
 	li "HM06"
 	li "HM07"
-	assert_list_length NUM_ITEMS + NUM_TMS + NUM_HMS
-	li "TERU-SAMA"
+	assert_list_length NUM_ITEMS + NUM_TM_ITEMS + NUM_HMS
+	li "TM" ; TM_EXT (hack: TM51 on; GetTMHMName adds the number)
 	li "TERU-SAMA"
 	li "TERU-SAMA"
 	li "TERU-SAMA"

@@ -235,6 +235,13 @@ Route37SignText:
 	text "ROUTE 37"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route37TMUTurn:
+	tmball U_TURN
+
+Route37TMSkitterSmack:
+	tmball SKITTER_SMACK
+
 Route37_MapEvents:
 	db 0, 0 ; filler
 
@@ -254,3 +261,5 @@ Route37_MapEvents:
 	object_event 16,  8, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SunnyScript, EVENT_ROUTE_37_SUNNY_OF_SUNDAY
 	object_event 16,  5, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route37FruitTree2, -1
 	object_event 15,  7, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route37FruitTree3, -1
+	object_event  4,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route37TMUTurn, EVENT_ROUTE_37_TM_U_TURN ; sv_tm_balls
+	object_event  9, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route37TMSkitterSmack, EVENT_ROUTE_37_TM_SKITTER_SMACK ; sv_tm_balls

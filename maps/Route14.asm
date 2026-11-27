@@ -113,6 +113,13 @@ PokefanmTrevorAfterBattleText:
 	line "got my #MON…"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route14TMEarthPower:
+	tmball EARTH_POWER
+
+Route14TMBatonPass:
+	tmball BATON_PASS
+
 Route14_MapEvents:
 	db 0, 0 ; filler
 
@@ -127,3 +134,5 @@ Route14_MapEvents:
 	object_event 11, 27, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerBirdKeeperRoy, -1
 	object_event  6, 11, SPRITE_POKEFAN_M, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerPokefanmTrevor, -1
 	object_event  7,  5, SPRITE_TEACHER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 4, Kim, -1
+	object_event  3, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route14TMEarthPower, EVENT_ROUTE_14_TM_EARTH_POWER ; sv_tm_balls
+	object_event  4, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route14TMBatonPass, EVENT_ROUTE_14_TM_BATON_PASS ; sv_tm_balls

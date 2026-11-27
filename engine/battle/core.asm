@@ -202,6 +202,7 @@ BattleTurn:
 	call EnemyTriesToFlee
 	jr c, .quit
 
+	farcall HackTurnStart ; hack: this turn's flags, Focus Punch
 	call DetermineMoveOrder
 	jr c, .false
 	call Battle_EnemyFirst
@@ -532,12 +533,9 @@ DetermineMoveOrder:
 	jr .speed_check
 
 .speed_check
-	ld de, wBattleMonSpeed
-	ld hl, wEnemyMonSpeed
-	ld c, 2
-	call CompareBytes
+	farcall HackSpeedOrder ; hack: Tailwind, Trick Room
 	jr z, .speed_tie
-	jp nc, .player_first
+	jp c, .player_first
 	jp .enemy_first
 
 .speed_tie
@@ -1979,6 +1977,8 @@ CheckUserHasEnoughHP:
 	ret
 
 RestoreHP:
+	farcall HackHealBlocked ; hack: Heal Block
+	ret c
 	ld hl, wEnemyMonMaxHP
 	ldh a, [hBattleTurn]
 	and a
@@ -2069,6 +2069,7 @@ HandleEnemyMonFaint:
 	dec a
 	jr nz, .trainer
 
+	farcall WildTMDrop ; hack: sometimes a TM is left behind
 	ld a, 1
 	ld [wBattleEnded], a
 	ret
@@ -4175,6 +4176,7 @@ BreakAttraction:
 	ret
 
 SpikesDamage:
+	farcall HackSwitchIn ; hack: Stealth Rock, Toxic Spikes; clears the last one's effects
 	ld hl, wPlayerScreens
 	ld de, wBattleMonType
 	ld bc, UpdatePlayerHUD
@@ -5570,6 +5572,8 @@ MoveSelectionScreen:
 	dec a
 	cp c
 	jr z, .move_disabled
+	farcall HackCheckSelectable ; hack: Taunt, Imprison, Throat Chop, Heal Block, Gravity
+	jr c, .start_over
 	ld a, [wUnusedPlayerLockedMove]
 	and a
 	jr nz, .skip2
@@ -5594,6 +5598,7 @@ MoveSelectionScreen:
 
 .place_textbox_start_over
 	call StdBattleTextbox
+.start_over
 	call SafeLoadTempTilemapToTilemap
 	jp MoveSelectionScreen
 
@@ -5829,41 +5834,12 @@ CheckPlayerHasUsableMoves:
 	ld hl, STRUGGLE
 	call GetMoveIDFromIndex
 	ld [wCurPlayerMove], a
-	ld a, [wPlayerDisableCount]
+	; hack: PP, Disable, and the moves Taunt, Imprison & co. block (fixes the PP Up bug too)
+	farcall HackPlayerHasUsableMoves
+	jr nc, .force_struggle
+	ld a, 1
 	and a
-	ld hl, wBattleMonPP
-	jr nz, .disabled
-
-	ld a, [hli]
-	or [hl]
-	inc hl
-	or [hl]
-	inc hl
-	or [hl]
-	and PP_MASK
-	ret nz
-	jr .force_struggle
-
-.disabled
-	swap a
-	and $f
-	ld b, a
-	ld d, NUM_MOVES + 1
-	xor a
-.loop
-	dec d
-	jr z, .done
-	ld c, [hl]
-	inc hl
-	dec b
-	jr z, .loop
-	or c
-	jr .loop
-
-.done
-; BUG: A Disabled but PP Up–enhanced move may not trigger Struggle (see docs/bugs_and_glitches.md)
-	and a
-	ret nz
+	ret
 
 .force_struggle
 	ld hl, BattleText_MonHasNoMovesLeft

@@ -341,6 +341,13 @@ Route39TrainerTipsText:
 	line "any tree you see!"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route39TMZenHeadbutt:
+	tmball ZEN_HEADBUTT
+
+Route39TMHeavySlam:
+	tmball HEAVY_SLAM
+
 Route39_MapEvents:
 	db 0, 0 ; filler
 
@@ -367,3 +374,5 @@ Route39_MapEvents:
 	object_event 13,  7, SPRITE_STANDING_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 1, TrainerPsychicNorman, -1
 	object_event  9,  3, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route39FruitTree, -1
 	object_event  4, 22, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TrainerPokefanfJaime, -1
+	object_event  7, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route39TMZenHeadbutt, EVENT_ROUTE_39_TM_ZEN_HEADBUTT ; sv_tm_balls
+	object_event  2, 31, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route39TMHeavySlam, EVENT_ROUTE_39_TM_HEAVY_SLAM ; sv_tm_balls

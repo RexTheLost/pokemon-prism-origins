@@ -402,15 +402,14 @@ CheckKeyItems:
 	ret
 
 ReceiveTMHM:
-	dec c
-	ld b, 0
-	ld hl, wTMsHMs
-	add hl, bc
+; hack: c = TM number (see GetTMCount)
+	call GetTMCount
+	ld b, a
 	ld a, [wItemQuantityChange]
-	add [hl]
+	add b
 	cp MAX_ITEM_STACK + 1
 	jr nc, .toomany
-	ld [hl], a
+	call SetTMCount
 	scf
 	ret
 
@@ -419,16 +418,13 @@ ReceiveTMHM:
 	ret
 
 TossTMHM:
-	dec c
-	ld b, 0
-	ld hl, wTMsHMs
-	add hl, bc
+; hack: c = TM number (see GetTMCount)
 	ld a, [wItemQuantityChange]
 	ld b, a
-	ld a, [hl]
+	call GetTMCount
 	sub b
 	jr c, .nope
-	ld [hl], a
+	call SetTMCount
 	ld [wItemQuantity], a
 	jr nz, .yup
 	ld a, [wTMHMPocketScrollPosition]
@@ -446,11 +442,8 @@ TossTMHM:
 	ret
 
 CheckTMHM:
-	dec c
-	ld b, $0
-	ld hl, wTMsHMs
-	add hl, bc
-	ld a, [hl]
+; hack: c = TM number (see GetTMCount)
+	call GetTMCount
 	and a
 	ret z
 	scf
@@ -458,16 +451,46 @@ CheckTMHM:
 
 GetTMHMNumber::
 ; Return the number of a TM/HM by item id c.
+; hack: TM_EXT is the TM numbered wCurTMNum; HMs come after the last TM.
 	ld a, c
+	cp TM_EXT
+	jr z, .ext
+	cp HM01
+	jr nc, .hm
 	sub TM01 - 1
+	ld c, a
+	ret
+
+.hm
+	sub HM01 - FIRST_HM_TMNUM
+	ld c, a
+	ret
+
+.ext
+	ld a, [wCurTMNum]
 	ld c, a
 	ret
 
 GetNumberedTMHM:
 ; Return the item id of a TM/HM by number c.
+; hack: TMs from TM51 on are TM_EXT, with their number in wCurTMNum.
 	ld a, c
-	add a, TM01 - 1
+	ld [wCurTMNum], a
+	cp FIRST_SV_TM
+	jr c, .tm
+	cp FIRST_HM_TMNUM
+	jr c, .ext
+	add HM01 - FIRST_HM_TMNUM
 	ld c, a
+	ret
+
+.tm
+	add TM01 - 1
+	ld c, a
+	ret
+
+.ext
+	ld c, TM_EXT
 	ret
 
 _CheckTossableItem::
@@ -549,6 +572,26 @@ GetItemPrice:
 ; Return the price of wCurItem in de.
 	push hl
 	push bc
+	; hack: TMs from TM51 on (TM_EXT) cost what SVTMPrices says
+	ld a, [wCurItem]
+	cp TM_EXT
+	jr nz, .not_sv_tm
+	ld a, [wCurTMNum]
+	sub FIRST_SV_TM
+	ld l, a
+	ld h, 0
+	add hl, hl
+	ld de, SVTMPrices
+	add hl, de
+	ld a, BANK(SVTMPrices)
+	call GetFarWord
+	ld d, h
+	ld e, l
+	pop bc
+	pop hl
+	ret
+
+.not_sv_tm
 	ld a, ITEMATTR_PRICE_LO
 	call GetItemAttr
 	ld e, a

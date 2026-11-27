@@ -8,7 +8,7 @@ BattleCommand_BatonPass:
 	jp z, FailedBatonPass
 
 	call UpdateBattleMonInParty
-	call AnimateCurrentMove
+	call BatonPassAnim
 
 	ld c, 50
 	call DelayFrames
@@ -36,10 +36,12 @@ BattleCommand_BatonPass:
 	farcall CheckMobileBattleError
 	jp c, EndMoveEffect
 
+	farcall HackSwitchPrep ; hack: U-turn & co. pass nothing
 	ld hl, PassedBattleMonEntrance
 	call CallBattleCore
 
 	call ResetBatonPassStatus
+	farcall HackSwitchDone
 	ret
 
 .Enemy:
@@ -52,7 +54,7 @@ BattleCommand_BatonPass:
 	jp z, FailedBatonPass
 
 	call UpdateEnemyMonInParty
-	call AnimateCurrentMove
+	call BatonPassAnim
 	call BatonPass_LinkEnemySwitch
 
 ; Mobile link battles handle entrances differently
@@ -60,6 +62,7 @@ BattleCommand_BatonPass:
 	jp c, EndMoveEffect
 
 ; Passed enemy PartyMon entrance
+	farcall HackSwitchPrep ; hack
 	xor a
 	ld [wEnemySwitchMonIndex], a
 	ld hl, EnemySwitch_SetMode
@@ -74,7 +77,9 @@ BattleCommand_BatonPass:
 	ld hl, SpikesDamage
 	call CallBattleCore
 
-	jr ResetBatonPassStatus
+	call ResetBatonPassStatus
+	farcall HackSwitchDone ; hack
+	ret
 
 BatonPass_LinkPlayerSwitch:
 	ld a, [wLinkMode]
@@ -213,3 +218,10 @@ CheckAnyOtherAliveMons:
 	ld a, b
 	and a
 	ret
+
+BatonPassAnim:
+; hack: U-turn & co. already showed their animation
+	ld a, [wHackSwitchMode]
+	and a
+	ret nz
+	jp AnimateCurrentMove

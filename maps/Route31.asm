@@ -415,6 +415,13 @@ DarkCaveSignText:
 	text "DARK CAVE"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route31TMAcrobatics:
+	tmball ACROBATICS
+
+Route31TMHaze:
+	tmball HAZE
+
 Route31_MapEvents:
 	db 0, 0 ; filler
 
@@ -437,3 +444,5 @@ Route31_MapEvents:
 	object_event 16,  7, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route31FruitTree, -1
 	object_event 29,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route31Potion, EVENT_ROUTE_31_POTION
 	object_event 19, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route31PokeBall, EVENT_ROUTE_31_POKE_BALL
+	object_event 12,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route31TMAcrobatics, EVENT_ROUTE_31_TM_ACROBATICS ; sv_tm_balls
+	object_event 16, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route31TMHaze, EVENT_ROUTE_31_TM_HAZE ; sv_tm_balls

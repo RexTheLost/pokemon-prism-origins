@@ -1,51 +1,90 @@
 CanLearnTMHMMove:
+; Return c nonzero if wCurPartySpecies can learn wPutativeTMHMMove by TM, HM or tutor.
+; hack: the flags are read from the base data in ROM (GetBaseTMHMFlag); more than 128 TMs.
 	ld a, [wCurPartySpecies]
 	ld [wCurSpecies], a
-	call GetBaseData
-	ld hl, wBaseTMHM
-	push hl
-
+	push de
 	ld a, [wPutativeTMHMMove]
 	call GetMoveIndexFromID
 	ld b, h
 	ld c, l
 	ld hl, TMHMMoves
+	ld e, 0 ; flag number
 .loop
 	ld a, [hli]
-	or [hl]
+	ld d, a
+	ld a, [hli]
+	push af
+	or d
 	jr z, .end
-	dec hl
-	ld a, [hli]
-	cp c
-	ld a, [hli]
-	jr nz, .loop
+	pop af
 	cp b
-	jr nz, .loop
+	jr nz, .next
+	ld a, d
+	cp c
+	jr z, .found
+.next
+	inc e
+	jr .loop
 
-	ld a, l
-	sub LOW(TMHMMoves + 2)
-	rrca
-	ld c, a
-	pop hl
-	ld b, CHECK_FLAG
-	push de
-	ld d, 0
-	predef SmallFarFlagAction
+.end
+	pop af
+	pop de
+	ld c, 0
+	ret
+
+.found
+	ld c, e
+	call GetBaseTMHMFlag
 	pop de
 	ret
 
-.end
-	pop hl
-	ld c, 0
+GetBaseTMHMFlag::
+; hack: c = nonzero if flag c (TM number - 1) is set in the base data of wCurSpecies.
+	push de
+	ld e, c
+	ld a, [wCurSpecies]
+	call GetPokemonIndexFromID
+	ld b, h
+	ld c, l
+	ld a, BANK(BaseData)
+	ld hl, BaseData
+	call LoadIndirectPointer
+	ld d, a ; bank
+	ld a, e
+	srl a
+	srl a
+	srl a
+	add LOW(BASE_TMHM)
+	ld c, a
+	ld b, 0
+	add hl, bc
+	ld a, d
+	call GetFarByte
+	ld d, a
+	ld a, e
+	and 7
+	inc a
+	ld c, a
+	ld a, d
+.shift
+	dec c
+	jr z, .got
+	rrca
+	jr .shift
+.got
+	and 1
+	ld c, a
+	pop de
 	ret
 
 GetTMHMMove:
 	ld a, [wTempTMHM]
 	dec a
-	add a, a
-	ld hl, TMHMMoves
+	ld c, a ; hack: more than 128 TMs (16-bit offset)
 	ld b, 0
-	ld c, a
+	ld hl, TMHMMoves
+	add hl, bc
 	add hl, bc
 	ld a, [hli]
 	ld h, [hl]

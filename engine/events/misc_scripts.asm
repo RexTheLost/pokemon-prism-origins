@@ -38,6 +38,15 @@ FindItemInBallScript::
 .TryReceiveItem:
 	xor a
 	ld [wScriptVar], a
+	; hack: a TM from TM51 on (tmball: TM_EXT and its TM number)
+	ld a, [wItemBallItemID]
+	cp TM_EXT
+	jr nz, .not_sv_tm
+	ld a, [wItemBallQuantity]
+	ld [wCurTMNum], a
+	ld a, 1
+	ld [wItemBallQuantity], a
+.not_sv_tm
 	ld a, [wItemBallItemID]
 	ld [wNamedObjectIndex], a
 	call GetItemName

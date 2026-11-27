@@ -199,6 +199,13 @@ Route15SignText:
 	line "LAVENDER TOWN"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route15TMAmnesia:
+	tmball AMNESIA
+
+Route15TMUproar:
+	tmball UPROAR
+
 Route15_MapEvents:
 	db 0, 0 ; filler
 
@@ -219,3 +226,5 @@ Route15_MapEvents:
 	object_event 30, 12, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerTeacherColette, -1
 	object_event 20, 10, SPRITE_TEACHER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerTeacherHillary, -1
 	object_event 12,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route15PPUp, EVENT_ROUTE_15_PP_UP
+	object_event  7, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route15TMAmnesia, EVENT_ROUTE_15_TM_AMNESIA ; sv_tm_balls
+	object_event  9,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route15TMUproar, EVENT_ROUTE_15_TM_UPROAR ; sv_tm_balls

@@ -412,6 +412,13 @@ Route29Sign2Text:
 	line "NEW BARK TOWN"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route29TMCharm:
+	tmball CHARM
+
+Route29TMTrailblaze:
+	tmball TRAILBLAZE
+
 Route29_MapEvents:
 	db 0, 0 ; filler
 
@@ -435,3 +442,5 @@ Route29_MapEvents:
 	object_event 13,  4, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route29CooltrainerMScript, -1
 	object_event 29, 12, SPRITE_TEACHER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, TuscanyScript, EVENT_ROUTE_29_TUSCANY_OF_TUESDAY
 	object_event 48,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route29Potion, EVENT_ROUTE_29_POTION
+	object_event 20, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route29TMCharm, EVENT_ROUTE_29_TM_CHARM ; sv_tm_balls
+	object_event  5,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route29TMTrailblaze, EVENT_ROUTE_29_TM_TRAILBLAZE ; sv_tm_balls

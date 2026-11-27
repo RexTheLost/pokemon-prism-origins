@@ -130,6 +130,13 @@ BikerCharlesAfterBattleText:
 	cont "Take it easy!"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route17TMPoisonJab:
+	tmball POISON_JAB
+
+Route17TMImprison:
+	tmball IMPRISON
+
 Route17_MapEvents:
 	db 0, 0 ; filler
 
@@ -148,3 +155,5 @@ Route17_MapEvents:
 	object_event  9, 68, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 1, TrainerBikerJoel, -1
 	object_event  3, 53, SPRITE_BIKER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerBikerGlenn, -1
 	object_event  6, 80, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, TrainerBikerCharles, -1
+	object_event  6, 82, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route17TMPoisonJab, EVENT_ROUTE_17_TM_POISON_JAB ; sv_tm_balls
+	object_event 14, 35, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route17TMImprison, EVENT_ROUTE_17_TM_IMPRISON ; sv_tm_balls

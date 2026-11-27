@@ -248,6 +248,13 @@ Route46SignText:
 	line "MOUNTAIN RD. AHEAD"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route46TMBulldoze:
+	tmball BULLDOZE
+
+Route46TMRockTomb:
+	tmball ROCK_TOMB
+
 Route46_MapEvents:
 	db 0, 0 ; filler
 
@@ -268,3 +275,5 @@ Route46_MapEvents:
 	object_event  7,  5, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route46FruitTree1, -1
 	object_event  8,  6, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route46FruitTree2, -1
 	object_event  1, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route46XSpeed, EVENT_ROUTE_46_X_SPEED
+	object_event  5, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route46TMBulldoze, EVENT_ROUTE_46_TM_BULLDOZE ; sv_tm_balls
+	object_event  9,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route46TMRockTomb, EVENT_ROUTE_46_TM_ROCK_TOMB ; sv_tm_balls

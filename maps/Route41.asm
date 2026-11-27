@@ -338,6 +338,13 @@ SwimmerfWendyAfterBattleText:
 	line "it's scary."
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route41TMBulletSeed:
+	tmball BULLET_SEED
+
+Route41TMHurricane:
+	tmball HURRICANE
+
 Route41_MapEvents:
 	db 0, 0 ; filler
 
@@ -363,3 +370,5 @@ Route41_MapEvents:
 	object_event 27, 34, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerSwimmerfDenise, -1
 	object_event 44, 28, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 4, TrainerSwimmerfKara, -1
 	object_event  9, 50, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 2, TrainerSwimmerfWendy, -1
+	object_event 28, 42, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route41TMBulletSeed, EVENT_ROUTE_41_TM_BULLET_SEED ; sv_tm_balls
+	object_event 37, 38, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route41TMHurricane, EVENT_ROUTE_41_TM_HURRICANE ; sv_tm_balls

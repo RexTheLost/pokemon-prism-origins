@@ -192,6 +192,13 @@ Route33SignText:
 	text "ROUTE 33"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route33TMAerialAce:
+	tmball AERIAL_ACE
+
+Route33TMChargeBeam:
+	tmball CHARGE_BEAM
+
 Route33_MapEvents:
 	db 0, 0 ; filler
 
@@ -207,3 +214,5 @@ Route33_MapEvents:
 	object_event  6, 13, SPRITE_POKEFAN_M, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerHikerAnthony, -1
 	object_event 13, 16, SPRITE_LASS, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route33LassScript, -1
 	object_event 14, 16, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route33FruitTree, -1
+	object_event  4, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route33TMAerialAce, EVENT_ROUTE_33_TM_AERIAL_ACE ; sv_tm_balls
+	object_event 14,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route33TMChargeBeam, EVENT_ROUTE_33_TM_CHARGE_BEAM ; sv_tm_balls

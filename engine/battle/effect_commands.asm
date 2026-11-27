@@ -36,6 +36,10 @@ DoTurn:
 	ret nz
 
 	call UpdateMoveData
+	farcall HackBeforeMove ; hack: Taunt, Focus Punch, Psychic Terrain...
+	ld a, [wTurnEnded]
+	and a
+	ret nz
 
 DoMove:
 ; Get the user's move effect.
@@ -1303,6 +1307,7 @@ BattleCommand_Stab:
 	ld e, [hl]
 
 .go
+	farcall HackGroundedFoeTypes ; hack: Gravity, Smack Down
 	ld a, BATTLE_VARS_MOVE_TYPE
 	call GetBattleVarAddr
 	ld [wCurType], a
@@ -1311,6 +1316,7 @@ BattleCommand_Stab:
 	push de
 	push bc
 	farcall DoWeatherModifiers
+	farcall HackDamageModifiers ; hack: terrains, Charge, Helping Hand, snow
 	pop bc
 	pop de
 	pop hl
@@ -1551,7 +1557,7 @@ BattleCommand_ResetTypeMatchup:
 	ld [wTypeMatchup], a
 	ret
 
-INCLUDE "engine/battle/ai/switch.asm"
+; hack: engine/battle/ai/switch.asm has its own section (room for the new moves)
 
 INCLUDE "data/types/type_matchups.asm"
 
@@ -1624,6 +1630,9 @@ BattleCommand_CheckHit:
 	call .ThunderRain
 	ret z
 
+	farcall HackSureHit ; hack: Blizzard in snow
+	ret c
+
 	call .XAccuracy
 	ret nz
 
@@ -1634,6 +1643,7 @@ BattleCommand_CheckHit:
 	ret z
 
 	call .StatModifiers
+	farcall HackGravityAccuracy ; hack
 
 	ld a, [wPlayerMoveStruct + MOVE_ACC]
 	ld b, a
@@ -2122,6 +2132,7 @@ BattleCommand_FailureText:
 	and a
 	ret z
 
+	farcall HackMoveFailed ; hack: Temper Flare, Stomping Tantrum
 	call GetFailureResultText
 	ld a, BATTLE_VARS_MOVE_ANIM
 	call GetBattleVarAddr
@@ -2143,6 +2154,8 @@ BattleCommand_FailureText:
 	jr z, .multihit
 	cp EFFECT_POISON_MULTI_HIT
 	jr z, .multihit
+	cp EFFECT_SCALE_SHOT ; hack
+	jr z, .multihit
 	jp EndMoveEffect
 
 .multihit
@@ -2163,6 +2176,7 @@ BattleCommand_FailureText:
 	dw -1
 
 BattleCommand_ApplyDamage:
+	farcall HackTargetDamaged ; hack: Focus Punch
 	ld a, BATTLE_VARS_SUBSTATUS1_OPP
 	call GetBattleVar
 	bit SUBSTATUS_ENDURE, a
@@ -3665,6 +3679,8 @@ BattleCommand_SleepTarget:
 	jr .fail
 
 .not_protected_by_item
+	farcall HackSleepBlocked ; hack: an uproar, Electric Terrain
+	ret c
 	ld a, BATTLE_VARS_STATUS_OPP
 	call GetBattleVarAddr
 	ld d, h
@@ -4553,6 +4569,7 @@ BattleCommand_StatUpMessage:
 	ld a, [wFailedMessage]
 	and a
 	ret nz
+	farcall HackStatsRose ; hack
 	ld a, [wLoweredStat]
 	and $f
 	ld b, a
@@ -4583,6 +4600,7 @@ BattleCommand_StatDownMessage:
 	ld a, [wFailedMessage]
 	and a
 	ret nz
+	farcall HackStatsFell ; hack
 	ld a, [wLoweredStat]
 	and $f
 	ld b, a
@@ -5318,15 +5336,9 @@ BattleCommand_EndLoop:
 	jr z, .beat_up
 	cp EFFECT_TRIPLE_KICK
 	jr nz, .not_triple_kick
-.reject_triple_kick_sample
-	call BattleRandom
-	and $3
-	jr z, .reject_triple_kick_sample
-	dec a
-	jr nz, .double_hit
-	ld a, 1
-	ld [bc], a
-	jr .done_loop
+	; hack: always 3 kicks (each one can miss, which ends the move: failuretext)
+	ld a, 2
+	jr .double_hit
 
 .beat_up
 	ldh a, [hBattleTurn]
@@ -5639,6 +5651,8 @@ BattleCommand_Charge:
 	cp EFFECT_SKULL_BASH
 	ld b, endturn_command
 	jp z, SkipToBattleCommand
+	cp EFFECT_METEOR_BEAM ; hack: Sp. Atk up on the charging turn
+	jp z, SkipToBattleCommand
 	jp EndMoveEffect
 
 .UsedText:
@@ -5669,6 +5683,8 @@ BattleCommand_Charge:
 	dw SOLARBEAM,  .BattleTookSunlightText
 	dw SKULL_BASH, .BattleLoweredHeadText
 	dw SKY_ATTACK, .BattleGlowingText
+	dw METEOR_BEAM, .BattleGlowingText ; hack
+	dw SOLAR_BLADE, .BattleTookSunlightText ; hack
 	dw FLY,        .BattleFlewText
 	dw DIG,        .BattleDugText
 	dw -1
@@ -6479,6 +6495,10 @@ SafeCheckSafeguard:
 .got_turn
 	bit SCREENS_SAFEGUARD, [hl]
 	pop hl
+	ret nz
+	push hl
+	farcall HackMistyTerrainProtects ; hack
+	pop hl
 	ret
 
 BattleCommand_CheckSafeguard:
@@ -6489,7 +6509,10 @@ BattleCommand_CheckSafeguard:
 	ld hl, wPlayerScreens
 .got_turn
 	bit SCREENS_SAFEGUARD, [hl]
+	jr nz, .protected
+	farcall HackMistyTerrainProtects ; hack
 	ret z
+.protected
 	ld a, 1
 	ld [wAttackMissed], a
 	call BattleCommand_MoveDelay
@@ -6659,7 +6682,7 @@ GetUserItem:
 	ld hl, wEnemyMonItem
 .go
 	ld b, [hl]
-	jp GetItemHeldEffect
+	jr GetItemHeldEffectHack
 
 GetOpponentItem:
 ; Return the effect of the opponent's item in bc, and its id at hl.
@@ -6670,6 +6693,13 @@ GetOpponentItem:
 	ld hl, wBattleMonItem
 .go
 	ld b, [hl]
+GetItemHeldEffectHack:
+; hack: items that don't work any more this battle (Fling, Bug Bite) have no effect
+	push hl
+	push de
+	farcall HackItemUsedUp
+	pop de
+	pop hl
 	jp GetItemHeldEffect
 
 GetItemHeldEffect:
@@ -6805,6 +6835,7 @@ CallBattleCore:
 	ret
 
 AnimateFailedMove:
+	farcall HackMoveFailed ; hack: Temper Flare, Stomping Tantrum
 	call BattleCommand_LowerSub
 	call BattleCommand_MoveDelay
 	jp BattleCommand_RaiseSub

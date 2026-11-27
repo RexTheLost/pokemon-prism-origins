@@ -203,6 +203,13 @@ Route9SignText:
 	line "ROCK TUNNEL"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route9TMMuddyWater:
+	tmball MUDDY_WATER
+
+Route9TMFalseSwipe:
+	tmball FALSE_SWIPE
+
 Route9_MapEvents:
 	db 0, 0 ; filler
 
@@ -222,3 +229,5 @@ Route9_MapEvents:
 	object_event 12, 15, SPRITE_LASS, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 1, TrainerPicnickerEdna, -1
 	object_event 28,  3, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerHikerTim, -1
 	object_event 36, 15, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, TrainerHikerSidney, -1
+	object_event  8, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route9TMMuddyWater, EVENT_ROUTE_9_TM_MUDDY_WATER ; sv_tm_balls
+	object_event 29, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route9TMFalseSwipe, EVENT_ROUTE_9_TM_FALSE_SWIPE ; sv_tm_balls

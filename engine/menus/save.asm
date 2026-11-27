@@ -480,6 +480,15 @@ SaveIndexTables:
 	ld de, sMoveIndexTable
 	ld bc, wMoveIndexTableEnd - wMoveIndexTable
 	call CopyBytes
+	; hack: the TMs from TM51 on
+	ld a, BANK(sSVTMCounts)
+	call OpenSRAM
+	ld hl, wSVTMCounts
+	ld de, sSVTMCounts
+	ld bc, wSVTMCountsEnd - wSVTMCounts
+	call CopyBytes
+	ld a, SV_TM_COUNTS_MAGIC
+	ld [sSVTMCountsMagic], a
 	pop af
 	ldh [rSVBK], a
 	jp CloseSRAM
@@ -589,6 +598,15 @@ SaveBackupIndexTables:
 	ld de, sBackupMoveIndexTable
 	ld bc, wMoveIndexTableEnd - wMoveIndexTable
 	call CopyBytes
+	; hack: the TMs from TM51 on
+	ld a, BANK(sBackupSVTMCounts)
+	call OpenSRAM
+	ld hl, wSVTMCounts
+	ld de, sBackupSVTMCounts
+	ld bc, wSVTMCountsEnd - wSVTMCounts
+	call CopyBytes
+	ld a, SV_TM_COUNTS_MAGIC
+	ld [sBackupSVTMCountsMagic], a
 	pop af
 	ldh [rSVBK], a
 	jp CloseSRAM
@@ -806,6 +824,23 @@ LoadIndexTables:
 	ld de, wMoveIndexTable
 	ld bc, wMoveIndexTableEnd - wMoveIndexTable
 	call CopyBytes
+	; hack: the TMs from TM51 on (none in saves from before they existed)
+	ld a, BANK(sSVTMCounts)
+	call OpenSRAM
+	ld a, [sSVTMCountsMagic]
+	cp SV_TM_COUNTS_MAGIC
+	jr nz, .sv_tms_none
+	ld hl, sSVTMCounts
+	ld de, wSVTMCounts
+	ld bc, wSVTMCountsEnd - wSVTMCounts
+	call CopyBytes
+	jr .sv_tms_done
+.sv_tms_none
+	ld hl, wSVTMCounts
+	ld bc, wSVTMCountsEnd - wSVTMCounts
+	xor a
+	call ByteFill
+.sv_tms_done
 	pop af
 	ldh [rSVBK], a
 	jp CloseSRAM
@@ -904,6 +939,23 @@ LoadBackupIndexTables:
 	ld de, wMoveIndexTable
 	ld bc, wMoveIndexTableEnd - wMoveIndexTable
 	call CopyBytes
+	; hack: the TMs from TM51 on (none in saves from before they existed)
+	ld a, BANK(sBackupSVTMCounts)
+	call OpenSRAM
+	ld a, [sBackupSVTMCountsMagic]
+	cp SV_TM_COUNTS_MAGIC
+	jr nz, .sv_tms_none
+	ld hl, sBackupSVTMCounts
+	ld de, wSVTMCounts
+	ld bc, wSVTMCountsEnd - wSVTMCounts
+	call CopyBytes
+	jr .sv_tms_done
+.sv_tms_none
+	ld hl, wSVTMCounts
+	ld bc, wSVTMCountsEnd - wSVTMCounts
+	xor a
+	call ByteFill
+.sv_tms_done
 	pop af
 	ldh [rSVBK], a
 	jp CloseSRAM

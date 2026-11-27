@@ -498,6 +498,13 @@ Route43TrainerTipsText:
 	line "#MON's type."
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route43TMAgility:
+	tmball AGILITY
+
+Route43TMSeedBomb:
+	tmball SEED_BOMB
+
 Route43_MapEvents:
 	db 0, 0 ; filler
 
@@ -524,3 +531,5 @@ Route43_MapEvents:
 	object_event 13, 40, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerCamperSpencer, -1
 	object_event  1, 26, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route43FruitTree, -1
 	object_event 12, 32, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route43MaxEther, EVENT_ROUTE_43_MAX_ETHER
+	object_event  2, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route43TMAgility, EVENT_ROUTE_43_TM_AGILITY ; sv_tm_balls
+	object_event  6, 40, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route43TMSeedBomb, EVENT_ROUTE_43_TM_SEED_BOMB ; sv_tm_balls

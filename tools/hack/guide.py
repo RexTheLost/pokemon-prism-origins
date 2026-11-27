@@ -242,6 +242,43 @@ def to_text(lines):
     return out
 
 
+def sv_tm_section():
+    """Scarlet/Violet TMs (tools/hack/sv_tms.py, sv_tm_balls.py, the Game Corner maps), as plain text."""
+    def rd(*p):
+        return open(os.path.join(ROOT, *p), encoding='utf-8').read()
+    nums = rd('tools', 'hack', 'data', 'sv_tm_numbers.txt').splitlines()[1:]
+    found = {}
+    for l in rd('tools', 'hack', 'data', 'sv_tm_balls.txt').splitlines()[1:]:
+        m = re.match(r'Route(\d+)\s+TM(\d+)', l)
+        if m:
+            found[int(m.group(2))] = 'Route %s' % m.group(1)
+    consts = re.findall(r'^\s*add_(?:tm|svtm|hm)\s+(\w+)', rd('constants', 'item_constants.asm'), re.M)
+    tmnum = {c: i + 1 for i, c in enumerate(consts)}
+    for f, where in (('GoldenrodGameCorner', 'Goldenrod Game Corner'), ('CeladonGameCornerPrizeRoom', 'Celadon Game Corner')):
+        for m in re.finditer(r'checkcoins (\d+)\n.*?\n\tloadmem wCurTMNum, (\w+)_TMNUM', rd('maps', f + '.asm'), re.S):
+            found[tmnum[m.group(2)]] = '%s (%s coins)' % (where, m.group(1))
+    out = ['', '', 'SCARLET/VIOLET TMs', '------------------',
+           "Crystal's TM01-TM50 and HM01-HM07 are unchanged. The Scarlet/Violet TMs Crystal didn't have are",
+           "TM51-TM242, in Scarlet/Violet's order (Tera Blast and the three Pledges are left out). They are",
+           "used up when taught and stack up to 99, like Crystal's TMs. Who can learn them follows Scarlet/",
+           "Violet's TM lists (Sword/Shield's, then Ultra Sun/Moon's, for Pokémon not in Scarlet/Violet).", '',
+           'Where to get them:',
+           '- TM shops: Goldenrod Dept. Store 5F and Celadon Dept. Store 3F (the TM clerk: "NEWEST TMs").',
+           '  Every badge adds a set of 12; "Set" below is the number of badges needed.',
+           '- Lying on the routes: two TM balls on almost every route (listed below).',
+           '- Game Corner prizes: 6 at Goldenrod, 6 at Celadon (TM vendor: "NEW TMs 1" and "NEW TMs 2").',
+           '- A beaten wild Pokémon sometimes (1 in 20) leaves a TM it can learn.',
+           '- Napping: each hour of a nap has a 1 in 50 chance to turn up a TM.', '',
+           'TM     SV TM  Move                Set  Price   Also found',
+           '-----  -----  ------------------  ---  ------  ---------------------------']
+    for l in nums:
+        m = re.match(r'TM(\d+) (.+) \(SV TM(\d+)\) set (\d+) (\d+)', l)
+        t = int(m.group(1))
+        out.append(('TM%-3d  %-5s  %-18s  %3s  ¥%-5s  %s' % (t, m.group(3), m.group(2), m.group(4), m.group(5),
+                                                         found.get(t, ''))).rstrip())
+    return out + ['']
+
+
 def main():
     new = species_list()
     maps = map_labels()
@@ -320,7 +357,7 @@ def main():
         where = '; '.join(sold.get(it, [])) or ("From Mom in New Bark Town, once she starts saving your money" if it == 'WOODEN_SWORD' else '-')
         price = ' (¥%d)' % prices[it] if it in sold and prices.get(it) else ''
         lines += ['%s%s' % (pretty(it), price), '    Where: %s' % where, '    Use: %s' % ITEM_USES.get(it, ''), '']
-    open(OUT, 'w', encoding='utf-8', newline='\r\n').write('\n'.join(to_text(lines)))
+    open(OUT, 'w', encoding='utf-8', newline='\r\n').write('\n'.join(to_text(lines) + sv_tm_section()))
     print('%s: %d wild locations, %d new Pokémon obtainable directly' % (OUT, sum(1 for l in lines if l.startswith('### ')), len(obtainable)))
 
 

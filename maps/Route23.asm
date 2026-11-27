@@ -20,6 +20,10 @@ IndigoPlateauSignText:
 	para "#MON LEAGUE HQ"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route23TMBlastBurn:
+	tmball BLAST_BURN
+
 Route23_MapEvents:
 	db 0, 0 ; filler
 
@@ -35,3 +39,4 @@ Route23_MapEvents:
 	bg_event 11,  7, BGEVENT_READ, IndigoPlateauSign
 
 	def_object_events
+	object_event  3,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route23TMBlastBurn, EVENT_ROUTE_23_TM_BLAST_BURN ; sv_tm_balls

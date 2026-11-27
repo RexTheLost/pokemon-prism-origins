@@ -116,6 +116,13 @@ Route24RocketDisappearsText:
 	cont "from, me?"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route24TMMagicalLeaf:
+	tmball MAGICAL_LEAF
+
+Route24TMAcidSpray:
+	tmball ACID_SPRAY
+
 Route24_MapEvents:
 	db 0, 0 ; filler
 
@@ -127,3 +134,5 @@ Route24_MapEvents:
 
 	def_object_events
 	object_event  8,  7, SPRITE_ROCKET, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route24RocketScript, EVENT_ROUTE_24_ROCKET
+	object_event 13,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route24TMMagicalLeaf, EVENT_ROUTE_24_TM_MAGICAL_LEAF ; sv_tm_balls
+	object_event 11, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route24TMAcidSpray, EVENT_ROUTE_24_TM_ACID_SPRAY ; sv_tm_balls

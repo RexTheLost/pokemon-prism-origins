@@ -48,6 +48,35 @@ HackBattleCommandPointers:
 	dw BattleCommand_FreezeDry
 	dw BattleCommand_StrengthSap
 	dw BattleCommand_AuroraVeil
+	dw BattleCommand_UTurn
+	dw BattleCommand_Coaching
+	dw BattleCommand_HelpingHand
+	dw BattleCommand_EndTerrain
+	dw BattleCommand_PollenPuff
+	dw BattleCommand_Terrain
+	dw BattleCommand_TrickRoom
+	dw BattleCommand_SteelBeam
+	dw BattleCommand_StatsRoseGate
+	dw BattleCommand_Poltergeist
+	dw BattleCommand_UpperHand
+	dw BattleCommand_Imprison
+	dw BattleCommand_Gravity
+	dw BattleCommand_Taunt
+	dw BattleCommand_ToxicSpikes
+	dw BattleCommand_StealthRock
+	dw BattleCommand_SkillSwap
+	dw BattleCommand_Tailwind
+	dw BattleCommand_ChargeUp
+	dw BattleCommand_SmackDown
+	dw BattleCommand_HealBlock
+	dw BattleCommand_ThroatChop
+	dw BattleCommand_DragonTail
+	dw BattleCommand_BodyPress
+	dw BattleCommand_CheckUproar
+	dw BattleCommand_Uproar
+	dw BattleCommand_FlingCheck
+	dw BattleCommand_Fling
+	dw BattleCommand_BugBite
 	assert_table_length NUM_HACK_COMMANDS
 
 BattleCommand_StatChanges:
@@ -220,6 +249,11 @@ BattleCommand_VariablePower:
 ; Set the power of moves whose power depends on the battle (before damagestats).
 	ld a, BATTLE_VARS_MOVE_EFFECT
 	call GetBattleVar
+	push af
+	call HackVariablePower ; hack: Scarlet/Violet TM moves (hack_commands_3.asm)
+	pop bc
+	ret c
+	ld a, b
 	ld hl, .Effects
 	ld e, 3
 	call IsInArray

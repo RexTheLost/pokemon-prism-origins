@@ -257,7 +257,7 @@ GetBaseData::
 	; jr z, <some error handler>
 	rst Bankswitch
 	ld de, wCurBaseData
-	ld bc, BASE_DATA_SIZE
+	ld bc, BASE_TMHM ; hack: not the TM/HM flags (see GetBaseTMHMFlag)
 	call CopyBytes
 	jr .end
 

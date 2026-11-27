@@ -23,4 +23,8 @@ HackMovePriorities:
 	move_priority FOCUS_PUNCH,      -3
 	move_priority CIRCLE_THROW,     -6
 	move_priority DRAGON_TAIL,      -6
+	; Scarlet/Violet TM moves (tools/hack/sv_tms.py)
+	move_priority UPPER_HAND,       +3
+	move_priority AVALANCHE,        -4
+	move_priority TRICK_ROOM,       -7
 	dw -1

@@ -410,6 +410,13 @@ Route26SignText:
 	line "RECEPTION GATE"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route26TMBodySlam:
+	tmball BODY_SLAM
+
+Route26TMSwordsDance:
+	tmball SWORDS_DANCE
+
 Route26_MapEvents:
 	db 0, 0 ; filler
 
@@ -432,3 +439,5 @@ Route26_MapEvents:
 	object_event 10, 92, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerFisherScott, -1
 	object_event 14, 54, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route26FruitTree, -1
 	object_event  9, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route26MaxElixer, EVENT_ROUTE_26_MAX_ELIXER
+	object_event  7, 80, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route26TMBodySlam, EVENT_ROUTE_26_TM_BODY_SLAM ; sv_tm_balls
+	object_event  4, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route26TMSwordsDance, EVENT_ROUTE_26_TM_SWORDS_DANCE ; sv_tm_balls

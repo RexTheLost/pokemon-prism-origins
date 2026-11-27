@@ -143,6 +143,13 @@ Route11SignText:
 	text "ROUTE 11"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route11TMLightScreen:
+	tmball LIGHT_SCREEN
+
+Route11TMEncore:
+	tmball ENCORE
+
 Route11_MapEvents:
 	db 0, 0 ; filler
 
@@ -160,3 +167,5 @@ Route11_MapEvents:
 	object_event 28,  7, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 1, TrainerPsychicHerman, -1
 	object_event  8,  6, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerPsychicFidel, -1
 	object_event 32,  2, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route11FruitTree, -1
+	object_event  3,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route11TMLightScreen, EVENT_ROUTE_11_TM_LIGHT_SCREEN ; sv_tm_balls
+	object_event 32, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route11TMEncore, EVENT_ROUTE_11_TM_ENCORE ; sv_tm_balls

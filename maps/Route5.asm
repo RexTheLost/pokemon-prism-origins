@@ -37,6 +37,13 @@ HouseForSaleSignText:
 	line "Nobody lives here."
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route5TMSubstitute:
+	tmball SUBSTITUTE
+
+Route5TMCalmMind:
+	tmball CALM_MIND
+
 Route5_MapEvents:
 	db 0, 0 ; filler
 
@@ -54,3 +61,5 @@ Route5_MapEvents:
 
 	def_object_events
 	object_event 17, 16, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route5PokefanMScript, EVENT_ROUTE_5_6_POKEFAN_M_BLOCKS_UNDERGROUND_PATH
+	object_event  4,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route5TMSubstitute, EVENT_ROUTE_5_TM_SUBSTITUTE ; sv_tm_balls
+	object_event  4, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route5TMCalmMind, EVENT_ROUTE_5_TM_CALM_MIND ; sv_tm_balls

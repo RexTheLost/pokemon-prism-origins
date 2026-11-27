@@ -529,6 +529,13 @@ Route45SignText:
 	line "MOUNTAIN RD. AHEAD"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route45TMRockSlide:
+	tmball ROCK_SLIDE
+
+Route45TMIronHead:
+	tmball IRON_HEAD
+
 Route45_MapEvents:
 	db 0, 0 ; filler
 
@@ -555,3 +562,5 @@ Route45_MapEvents:
 	object_event  6, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route45Elixer, EVENT_ROUTE_45_ELIXER
 	object_event  7, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route45MaxPotion, EVENT_ROUTE_45_MAX_POTION
 	object_event  4, 70, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TrainerCamperQuentin, -1
+	object_event  2, 83, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route45TMRockSlide, EVENT_ROUTE_45_TM_ROCK_SLIDE ; sv_tm_balls
+	object_event 13, 35, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route45TMIronHead, EVENT_ROUTE_45_TM_IRON_HEAD ; sv_tm_balls

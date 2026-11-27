@@ -1,4 +1,5 @@
 BattleCommand_ClearHazards:
+	farcall HackClearHazards ; hack: Stealth Rock, Toxic Spikes
 	ld a, BATTLE_VARS_SUBSTATUS4
 	call GetBattleVarAddr
 	bit SUBSTATUS_LEECH_SEED, [hl]

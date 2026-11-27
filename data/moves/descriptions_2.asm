@@ -50,6 +50,48 @@ MoveDescriptions2:
 	dw TwinBeamDescription
 	dw RageFistDescription
 	dw ComeuppanceDescription
+	dw BlastBurnDescription
+	dw HydroCannonDescription
+	dw FrenzyPlantDescription
+	dw FocusBlastDescription
+	dw AvalancheDescription
+	dw TrickRoomDescription
+	dw DracoMeteorDescription
+	dw GrassKnotDescription
+	dw ScaldDescription
+	dw VoltSwitchDescription
+	dw HeatCrashDescription
+	dw SolarBladeDescription
+	dw PollenPuffDescription
+	dw PsychicTerrainDescription
+	dw PsychicFangsDescription
+	dw BodyPressDescription
+	dw BreakingSwipeDescription
+	dw SteelBeamDescription
+	dw ExpandingForceDescription
+	dw ScaleShotDescription
+	dw MeteorBeamDescription
+	dw MistyExplosionDescription
+	dw GrassyGlideDescription
+	dw SkitterSmackDescription
+	dw BurningJealousyDescription
+	dw LashOutDescription
+	dw PoltergeistDescription
+	dw CoachingDescription
+	dw FlipTurnDescription
+	dw TripleAxelDescription
+	dw ScorchingSandsDescription
+	dw IceSpinnerDescription
+	dw PounceDescription
+	dw TrailblazeDescription
+	dw ChillingWaterDescription
+	dw HardPressDescription
+	dw DragonCheerDescription
+	dw AlluringVoiceDescription
+	dw TemperFlareDescription
+	dw SupercellSlamDescription
+	dw PsychicNoiseDescription
+	dw UpperHandDescription
 .IndirectEnd::
 
 FollowMeDescription:
@@ -247,4 +289,172 @@ RageFistDescription:
 ComeuppanceDescription:
 	db   "Returns damage"
 	next "with more power.@"
+
+BlastBurnDescription:
+	db   "Powerful, but the"
+	next "user must rest.@"
+
+HydroCannonDescription:
+	db   "Powerful, but the"
+	next "user must rest.@"
+
+FrenzyPlantDescription:
+	db   "Powerful, but the"
+	next "user must rest.@"
+
+FocusBlastDescription:
+	db   "May cut SPCL.DEF."
+	next "Hard to aim.@"
+
+AvalancheDescription:
+	db   "Stronger if hit"
+	next "first this turn.@"
+
+TrickRoomDescription:
+	db   "Slower #MON move"
+	next "first for 5 turns.@"
+
+DracoMeteorDescription:
+	db   "Strong, but cuts"
+	next "SPCL.ATK sharply.@"
+
+GrassKnotDescription:
+	db   "Stronger the more"
+	next "the foe weighs.@"
+
+ScaldDescription:
+	db   "Boiling water"
+	next "that may burn.@"
+
+VoltSwitchDescription:
+	db   "Hits, then the"
+	next "user switches out.@"
+
+HeatCrashDescription:
+	db   "Stronger the more"
+	next "the user outweighs@"
+
+SolarBladeDescription:
+	db   "Absorbs light,"
+	next "slashes next turn.@"
+
+PollenPuffDescription:
+	db   "A pollen bomb; the"
+	next "user heals a bit.@"
+
+PsychicTerrainDescription:
+	db   "Psychic field: no"
+	next "priority moves.@"
+
+PsychicFangsDescription:
+	db   "Psychic fangs that"
+	next "break barriers.@"
+
+BodyPressDescription:
+	db   "Hits using the"
+	next "user's DEFENSE.@"
+
+BreakingSwipeDescription:
+	db   "A tail swipe that"
+	next "cuts ATTACK.@"
+
+SteelBeamDescription:
+	db   "Strong; costs the"
+	next "user half its HP.@"
+
+ExpandingForceDescription:
+	db   "Stronger on"
+	next "PSYCHIC TERRAIN.@"
+
+ScaleShotDescription:
+	db   "Hits 2-5 times; up"
+	next "SPEED, cuts DEF.@"
+
+MeteorBeamDescription:
+	db   "Ups SPCL.ATK, then"
+	next "fires next turn.@"
+
+MistyExplosionDescription:
+	db   "User faints. Best"
+	next "on MISTY TERRAIN.@"
+
+GrassyGlideDescription:
+	db   "Strikes first on"
+	next "GRASSY TERRAIN.@"
+
+SkitterSmackDescription:
+	db   "Skitters behind to"
+	next "cut SPCL.ATK.@"
+
+BurningJealousyDescription:
+	db   "Burns a foe whose"
+	next "stats rose.@"
+
+LashOutDescription:
+	db   "Stronger if its"
+	next "stats fell.@"
+
+PoltergeistDescription:
+	db   "Hurls the foe's"
+	next "held item at it.@"
+
+CoachingDescription:
+	db   "Switches; the next"
+	next "gets ATK/DEF up.@"
+
+FlipTurnDescription:
+	db   "Hits, then the"
+	next "user switches out.@"
+
+TripleAxelDescription:
+	db   "Kicks 3 times,"
+	next "ever stronger.@"
+
+ScorchingSandsDescription:
+	db   "Hot sand that may"
+	next "burn the foe.@"
+
+IceSpinnerDescription:
+	db   "An icy spin that"
+	next "ends terrains.@"
+
+PounceDescription:
+	db   "Pounces on the foe"
+	next "and cuts SPEED.@"
+
+TrailblazeDescription:
+	db   "Blazes a trail;"
+	next "raises SPEED.@"
+
+ChillingWaterDescription:
+	db   "Icy water that"
+	next "cuts ATTACK.@"
+
+HardPressDescription:
+	db   "Stronger the more"
+	next "HP the foe has.@"
+
+DragonCheerDescription:
+	db   "Cheers to raise"
+	next "critical hit ratio@"
+
+AlluringVoiceDescription:
+	db   "Confuses a foe"
+	next "whose stats rose.@"
+
+TemperFlareDescription:
+	db   "Stronger if last"
+	next "move failed.@"
+
+SupercellSlamDescription:
+	db   "If it misses, the"
+	next "user is hurt.@"
+
+PsychicNoiseDescription:
+	db   "Noise that stops"
+	next "healing 2 turns.@"
+
+UpperHandDescription:
+	db   "Beats a priority"
+	next "move; flinches.@"
 

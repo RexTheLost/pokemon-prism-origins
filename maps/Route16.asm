@@ -26,6 +26,13 @@ CyclingRoadSignText:
 	line "ALL THE WAY!"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route16TMPainSplit:
+	tmball PAIN_SPLIT
+
+Route16TMGunkShot:
+	tmball GUNK_SHOT
+
 Route16_MapEvents:
 	db 0, 0 ; filler
 
@@ -42,3 +49,5 @@ Route16_MapEvents:
 	bg_event  5,  5, BGEVENT_READ, CyclingRoadSign
 
 	def_object_events
+	object_event  2,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route16TMPainSplit, EVENT_ROUTE_16_TM_PAIN_SPLIT ; sv_tm_balls
+	object_event  4, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route16TMGunkShot, EVENT_ROUTE_16_TM_GUNK_SHOT ; sv_tm_balls

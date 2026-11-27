@@ -460,6 +460,13 @@ Route35SignText:
 	text "ROUTE 35"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route35TMFacade:
+	tmball FACADE
+
+Route35TMPsybeam:
+	tmball PSYBEAM
+
 Route35_MapEvents:
 	db 0, 0 ; filler
 
@@ -486,3 +493,5 @@ Route35_MapEvents:
 	object_event  5,  6, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TrainerOfficerDirk, -1
 	object_event  2, 25, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route35FruitTree, -1
 	object_event 13, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route35TMRollout, EVENT_ROUTE_35_TM_ROLLOUT
+	object_event  7, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route35TMFacade, EVENT_ROUTE_35_TM_FACADE ; sv_tm_balls
+	object_event 13, 31, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route35TMPsybeam, EVENT_ROUTE_35_TM_PSYBEAM ; sv_tm_balls

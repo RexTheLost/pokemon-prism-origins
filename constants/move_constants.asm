@@ -539,6 +539,48 @@
 	const TWIN_BEAM        ; 211
 	const RAGE_FIST        ; 212
 	const COMEUPPANCE      ; 213
+	const BLAST_BURN       ; 214
+	const HYDRO_CANNON     ; 215
+	const FRENZY_PLANT     ; 216
+	const FOCUS_BLAST      ; 217
+	const AVALANCHE        ; 218
+	const TRICK_ROOM       ; 219
+	const DRACO_METEOR     ; 21a
+	const GRASS_KNOT       ; 21b
+	const SCALD            ; 21c
+	const VOLT_SWITCH      ; 21d
+	const HEAT_CRASH       ; 21e
+	const SOLAR_BLADE      ; 21f
+	const POLLEN_PUFF      ; 220
+	const PSYCHIC_TERRAIN  ; 221
+	const PSYCHIC_FANGS    ; 222
+	const BODY_PRESS       ; 223
+	const BREAKING_SWIPE   ; 224
+	const STEEL_BEAM       ; 225
+	const EXPANDING_FORCE  ; 226
+	const SCALE_SHOT       ; 227
+	const METEOR_BEAM      ; 228
+	const MISTY_EXPLOSION  ; 229
+	const GRASSY_GLIDE     ; 22a
+	const SKITTER_SMACK    ; 22b
+	const BURNING_JEALOUSY ; 22c
+	const LASH_OUT         ; 22d
+	const POLTERGEIST      ; 22e
+	const COACHING         ; 22f
+	const FLIP_TURN        ; 230
+	const TRIPLE_AXEL      ; 231
+	const SCORCHING_SANDS  ; 232
+	const ICE_SPINNER      ; 233
+	const POUNCE           ; 234
+	const TRAILBLAZE       ; 235
+	const CHILLING_WATER   ; 236
+	const HARD_PRESS       ; 237
+	const DRAGON_CHEER     ; 238
+	const ALLURING_VOICE   ; 239
+	const TEMPER_FLARE     ; 23a
+	const SUPERCELL_SLAM   ; 23b
+	const PSYCHIC_NOISE    ; 23c
+	const UPPER_HAND       ; 23d
 ; hack: end of generated moves
 DEF NUM_ATTACKS EQU const_value - 1
 

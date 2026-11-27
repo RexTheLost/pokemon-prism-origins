@@ -427,6 +427,13 @@ UnusedBillsHouseSignText: ; unreferenced
 	text "BILL'S HOUSE"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route25TMSkillSwap:
+	tmball SKILL_SWAP
+
+Route25TMReflect:
+	tmball REFLECT
+
 Route25_MapEvents:
 	db 0, 0 ; filler
 
@@ -453,3 +460,5 @@ Route25_MapEvents:
 	object_event 31,  7, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 1, TrainerSupernerdPat, -1
 	object_event 37,  8, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TrainerCooltrainermKevin, -1
 	object_event 32,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route25Protein, EVENT_ROUTE_25_PROTEIN
+	object_event 13,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route25TMSkillSwap, EVENT_ROUTE_25_TM_SKILL_SWAP ; sv_tm_balls
+	object_event 24,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route25TMReflect, EVENT_ROUTE_25_TM_REFLECT ; sv_tm_balls

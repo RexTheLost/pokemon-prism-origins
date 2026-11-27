@@ -60,6 +60,11 @@ sRTCStatusFlags:: db
 sLuckyNumberDay:: db
 sLuckyIDNumber::  dw
 
+SECTION "Saved SV TM counts", SRAM
+; hack: wSVTMCounts, and SV_TM_COUNTS_MAGIC once saved (older saves have no TMs past TM50)
+sSVTMCounts:: ds NUM_TMS - NUM_TM_ITEMS
+sSVTMCountsMagic:: db
+
 SECTION "Saved 16-bit conversion tables", SRAM
 ; the Pokémon index table isn't stored here to improve save data packing
 sMoveIndexTable:: ds wMoveIndexTableEnd - wMoveIndexTable
@@ -441,3 +446,8 @@ s7_a001:: db
 sMobileAdapterStatus2:: db
 
 ENDSECTION
+
+
+SECTION "Saved SV TM counts backup", SRAM
+sBackupSVTMCounts:: ds NUM_TMS - NUM_TM_ITEMS
+sBackupSVTMCountsMagic:: db

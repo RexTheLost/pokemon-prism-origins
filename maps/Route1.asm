@@ -78,6 +78,13 @@ Route1SignText:
 	line "VIRIDIAN CITY"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route1TMWildCharge:
+	tmball WILD_CHARGE
+
+Route1TMTrick:
+	tmball TRICK
+
 Route1_MapEvents:
 	db 0, 0 ; filler
 
@@ -92,3 +99,5 @@ Route1_MapEvents:
 	object_event  4, 12, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerSchoolboyDanny, -1
 	object_event  9, 25, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerCooltrainerfQuinn, -1
 	object_event  3,  7, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route1FruitTree, -1
+	object_event  2,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route1TMWildCharge, EVENT_ROUTE_1_TM_WILD_CHARGE ; sv_tm_balls
+	object_event  2, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route1TMTrick, EVENT_ROUTE_1_TM_TRICK ; sv_tm_balls

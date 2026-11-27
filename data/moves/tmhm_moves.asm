@@ -17,11 +17,6 @@ for n, 1, NUM_HMS + 1
 endr
 	assert_table_length NUM_TMS + NUM_HMS
 
-; Move tutors
-DEF n = 1
-for n, 1, NUM_TUTORS + 1
-	dw MT{02d:n}_MOVE
-endr
-	assert_table_length NUM_TM_HM_TUTOR
+; hack: no move tutor entries (tutor moves are TMs, and use their TM's entry)
 
 	dw 0 ; end

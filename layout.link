@@ -351,6 +351,7 @@ WRAMX 2
 	"Pic Animations"
 	align 8
 	"16-bit WRAM tables"
+	"SV TM Counts"
 WRAMX 3
 	"Battle Tower RAM"
 WRAMX 4
@@ -374,9 +375,11 @@ SRAM $00
 	"Scratch"
 	org $a600
 	"SRAM Bank 0"
+	"Saved SV TM counts"
 	org $ae00
 	"Saved 16-bit conversion tables"
 	"Backup Save"
+	"Saved SV TM counts backup"
 SRAM $01
 	"Save"
 	"Active Box"

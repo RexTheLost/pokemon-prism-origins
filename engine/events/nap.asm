@@ -19,6 +19,15 @@ NapScript::
 	writetext NapWokeUpText
 	waitbutton
 	special NapSetClock
+.find_tms ; hack: TMs found during the nap (1 in 50 for each hour slept)
+	special NapFindTM
+	iffalse .done
+	writetext NapFoundTMText
+	promptbutton
+	verbosegiveitem TM_EXT
+	sjump .find_tms
+
+.done
 	closetext
 	reloadmap ; the day/night palettes of the new time
 	end
@@ -41,6 +50,12 @@ NapWokeUpText:
 
 	para "What time is it"
 	line "now?"
+	done
+
+NapFoundTMText:
+	text "Huh? Something"
+	line "was tucked under"
+	cont "the cushions!"
 	done
 
 NapHealParty:
@@ -106,7 +121,11 @@ NapSetClock:
 	call ClearTilemap
 	ld hl, .SetClockText
 	call PrintText
+	ld b, 0
+	farcall NapHoursSlept ; hack: for NapFindTM
 	farcall RestartClock.SetClock
+	ld b, 1
+	farcall NapHoursSlept
 	call ExitMenu
 	pop af
 	ld [wOptions], a

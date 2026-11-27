@@ -24,6 +24,7 @@ MartTypeDialogs:
 	dw BargainShop
 	dw Pharmacist
 	dw RooftopSale
+	dw TMShop ; hack
 	assert_table_length NUM_MART_TYPES
 
 MartDialog:
@@ -96,6 +97,152 @@ RooftopSale:
 	ret
 
 INCLUDE "data/items/rooftop_sale.asm"
+
+TMShop:
+; hack: the TMs from TM51 on (Scarlet/Violet's). With n badges the shop sells the TMs of
+; sets 1 to n (SVTMShopLists, tools/hack/sv_tms.py): 12 more with each badge.
+	call LoadStandardMenuHeader
+	call .CountBadges
+	and a
+	jr nz, .has_badges
+	ld hl, TMShopNoBadgesText
+	call MartTextbox
+	ret
+
+.has_badges
+	ld hl, TMShopIntroText
+	call MartTextbox
+	call FadeToMenu
+	farcall BlankScreen
+	xor a
+	ld [wMenuScrollPositionBackup], a
+	ld a, 1
+	ld [wMenuCursorPositionBackup], a
+.loop
+	call TMShopBuyMenuLoop
+	jr nc, .loop
+	call CloseSubmenu
+	ld hl, MartComeAgainText
+	call MartTextbox
+	ret
+
+.CountBadges:
+	ld hl, wBadges
+	ld b, 2
+	jp CountSetBits
+
+TMShopBuyMenuLoop:
+; Like BuyMenuLoop, with the list for the number of badges; the menu holds TM numbers.
+	farcall PlaceMoneyTopRight
+	call UpdateSprites
+	ld hl, MenuHeader_Buy
+	call CopyMenuHeader
+	call TMShop.CountBadges
+	dec a
+	add a
+	ld e, a
+	ld d, 0
+	ld hl, TMShopMenuData
+	add hl, de
+	ld a, [hli]
+	ld [wMenuDataPointer], a
+	ld a, [hl]
+	ld [wMenuDataPointer + 1], a
+	ld a, [wMenuCursorPositionBackup]
+	ld [wMenuCursorPosition], a
+	ld a, [wMenuScrollPositionBackup]
+	ld [wMenuScrollPosition], a
+	call ScrollingMenu
+	ld a, [wMenuScrollPosition]
+	ld [wMenuScrollPositionBackup], a
+	ld a, [wMenuCursorY]
+	ld [wMenuCursorPositionBackup], a
+	call SpeechTextbox
+	ld a, [wMenuJoypad]
+	cp PAD_B
+	jr z, .set_carry
+	ld a, [wCurItem]
+	ld [wCurTMNum], a
+	ld a, TM_EXT
+	ld [wCurItem], a
+	call StandardMartAskPurchaseQuantity
+	jr c, .cancel
+	call MartConfirmPurchase
+	jr c, .cancel
+	ld de, wMoney
+	ld bc, hMoneyTemp
+	ld a, 3 ; useless load
+	call CompareMoney
+	jr c, .insufficient_funds
+	ld hl, wNumItems
+	call ReceiveItem
+	jr nc, .insufficient_bag_space
+	call PlayTransactionSound
+	ld de, wMoney
+	ld bc, hMoneyTemp
+	call TakeMoney
+	ld a, MARTTEXT_HERE_YOU_GO
+	call LoadBuyMenuText
+	call JoyWaitAorB
+.cancel
+	call SpeechTextbox
+	and a
+	ret
+
+.set_carry
+	scf
+	ret
+
+.insufficient_bag_space
+	ld a, MARTTEXT_BAG_FULL
+	call LoadBuyMenuText
+	call JoyWaitAorB
+	and a
+	ret
+
+.insufficient_funds
+	ld a, MARTTEXT_NOT_ENOUGH_MONEY
+	call LoadBuyMenuText
+	call JoyWaitAorB
+	and a
+	ret
+
+TMShopMenuData:
+; by number of badges (1-NUM_BADGES)
+	table_width 2
+for n, 1, NUM_BADGES + 1
+	dw TMShopMenuData{d:n}
+endr
+	assert_table_length NUM_BADGES
+
+for n, 1, NUM_BADGES + 1
+TMShopMenuData{d:n}:
+	db SCROLLINGMENU_DISPLAY_ARROWS | SCROLLINGMENU_ENABLE_FUNCTION3 ; flags
+	db 4, 8 ; rows, columns
+	db SCROLLINGMENU_ITEMS_NORMAL ; item format
+	dbw BANK(SVTMShopList{d:n}), SVTMShopList{d:n}
+	dba TMShop_PlaceMenuTM
+	dba TMShop_PlaceMenuPrice
+	dba TMShop_UpdateDescription
+endr
+
+TMShopIntroText:
+	text "Welcome! We have"
+	line "the newest TMs."
+
+	para "Every BADGE you"
+	line "earn lets us show"
+	cont "you more of them!"
+	prompt
+
+TMShopNoBadgesText:
+	text "Sorry, the newest"
+	line "TMs are only for"
+
+	para "trainers with a"
+	line "BADGE. Please come"
+	cont "back!"
+	prompt
 
 LoadMartPointer:
 	ld a, b
@@ -397,6 +544,7 @@ GetMartDialogGroup:
 	dwb .BargainShopPointers, 1
 	dwb .PharmacyPointers, 0
 	dwb .StandardMartPointers, 2
+	dwb .StandardMartPointers, 0 ; hack: MARTTYPE_TM
 
 .StandardMartPointers:
 	dw MartHowManyText

@@ -225,4 +225,35 @@ MoveEffectsPointers:
 	dw Acrobatics
 	dw StrengthSap
 	dw AuroraVeil
+	dw UTurn
+	dw HackPower
+	dw BodyPress
+	dw IceSpinner
+	dw PollenPuff
+	dw Terrain
+	dw TrickRoom
+	dw SteelBeam
+	dw BurningJealousy
+	dw Poltergeist
+	dw ScaleShot
+	dw Coaching
+	dw MeteorBeam
+	dw AlluringVoice
+	dw PsychicNoise
+	dw UpperHand
+	dw Imprison
+	dw HelpingHand
+	dw Gravity
+	dw FlingEffect
+	dw DragonTail
+	dw TauntEffect
+	dw ToxicSpikes
+	dw StealthRock
+	dw SkillSwap
+	dw Tailwind
+	dw ChargeEffect
+	dw SmackDown
+	dw BugBite
+	dw UproarEffect
+	dw ThroatChop
 	assert_table_length NUM_MOVE_EFFECTS

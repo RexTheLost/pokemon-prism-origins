@@ -49,6 +49,37 @@ SHINY, GENDER AND STATS
   traits. Shiny odds stay 1 in 8192 (1 in 64 for eggs with a shiny parent).
 - Pokémon have a separate Special Defense DV.
 
+SCARLET/VIOLET TMs
+------------------
+- 192 new TMs: every Scarlet/Violet TM Crystal didn't have, as TM51-TM242 in Scarlet/Violet's
+  order (Crystal's TM01-TM50 and HMs stay; Tera Blast and the Pledges are left out). Flamethrower,
+  Thunderbolt and Ice Beam are TMs now too (the Goldenrod tutor still teaches them).
+- They are used up when taught and stack up to 99. The TM pocket holds them all.
+- Who learns them follows Scarlet/Violet's TM lists.
+- Where: the TM clerks at Goldenrod Dept. Store 5F and Celadon Dept. Store 3F ("NEWEST TMs":
+  12 more with each badge), two TM balls on almost every route, 6 Game Corner prizes each at
+  Goldenrod and Celadon, sometimes left behind by beaten wild Pokémon (1 in 20), and found while
+  napping (1 in 50 per hour).
+- 42 new moves for them, with their effects: Trailblaze, Pounce, Chilling Water, Avalanche, Volt
+  Switch, Psychic Fangs, Grass Knot, Body Press, Ice Spinner, Pollen Puff, Psychic Terrain, Blast
+  Burn, Hydro Cannon, Frenzy Plant, Focus Blast, Trick Room, Draco Meteor, Steel Beam, Scald, Heat
+  Crash, Solar Blade, Grassy Glide, Burning Jealousy, Flip Turn, Poltergeist, Lash Out, Scale Shot,
+  Misty Explosion, Temper Flare, Supercell Slam, Triple Axel, Coaching, Scorching Sands, Expanding
+  Force, Skitter Smack, Meteor Beam, Breaking Swipe, Hard Press, Dragon Cheer, Alluring Voice,
+  Psychic Noise, Upper Hand.
+- Terrains are real 5-turn fields now (Psychic, Grassy, Misty, Electric). Trick Room, Gravity,
+  Tailwind, Taunt, Throat Chop, Heal Block (Psychic Noise), Uproar, Imprison, Focus Punch, Charge,
+  Smack Down, Stealth Rock and Toxic Spikes work as in Scarlet/Violet.
+- U-turn, Volt Switch and Flip Turn switch the user out. Coaching switches out and the next
+  Pokémon gets +1 Attack and Defense; Helping Hand switches out and the next one's next attack is
+  1.5x stronger. Dragon Cheer raises the user's critical-hit ratio; Pollen Puff heals the user a
+  little; Skill Swap gives both Pokémon new random types.
+- Fling throws the held item (power and effect by item); the item stays held but stops working
+  for the rest of the battle. Bug Bite eats the foe's berry the same way.
+- Low Kick and Grass Knot hit harder the heavier the foe is; Dragon Tail drags the foe out;
+  Stomping Tantrum doubles after a failed move; Triple Kick checks accuracy for each kick.
+- Hail is now Scarlet/Violet's snow: no damage, Ice types get 1.5x Defense, Blizzard can't miss.
+
 NEW FEATURES
 ------------
 - Naps: beds, sofas, armchairs, seats and benches let you take a nap. It heals your Pokémon to
@@ -70,7 +101,8 @@ UNDER THE HOOD
 - Fixed bugs: a map graphics glitch with more than 128 map blocks, outdoor maps showing the wrong
   sprite for some characters, and others.
 - Automatic tests that play the game to check the changes work (battles, evolutions, eggs, PC,
-  naps, legendaries, cries, shops...).
+  naps, legendaries, cries, shops, the new TMs and moves...).
+- Saves from before the Scarlet/Violet TMs still load (they start with none of the new TMs).
 
 NOT DONE (YET)
 --------------

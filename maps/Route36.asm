@@ -657,6 +657,13 @@ Route36TrainerTips2Text:
 	line "landmarks."
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route36TMNightShade:
+	tmball NIGHT_SHADE
+
+Route36TMVenoshock:
+	tmball VENOSHOCK
+
 Route36_MapEvents:
 	db 0, 0 ; filler
 
@@ -686,3 +693,5 @@ Route36_MapEvents:
 	object_event 46,  6, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ArthurScript, EVENT_ROUTE_36_ARTHUR_OF_THURSDAY
 	object_event 33, 12, SPRITE_LASS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route36FloriaScript, EVENT_FLORIA_AT_SUDOWOODO
 	object_event 21,  6, SPRITE_SUICUNE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_SAW_SUICUNE_ON_ROUTE_36
+	object_event 17, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route36TMNightShade, EVENT_ROUTE_36_TM_NIGHT_SHADE ; sv_tm_balls
+	object_event 25,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route36TMVenoshock, EVENT_ROUTE_36_TM_VENOSHOCK ; sv_tm_balls

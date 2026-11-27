@@ -17,5 +17,5 @@
 	dn EGG_MINERAL, EGG_MINERAL ; egg groups
 
 	; tm/hm learnset
-	tmhm HEADBUTT
+	tmhm HEADBUTT, TAKE_DOWN, ZEN_HEADBUTT, IRON_HEAD, IRON_DEFENSE, STEEL_BEAM
 	; end

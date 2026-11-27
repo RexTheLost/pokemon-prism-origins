@@ -152,6 +152,12 @@ MACRO trainer
 	dw \4, \5, \6, \7
 ENDM
 
+MACRO tmball
+; hack: a TM from TM51 on (Scarlet/Violet's)
+;\1: its move (\1_TMNUM from constants/item_constants.asm)
+	db TM_EXT, \1_TMNUM
+ENDM
+
 MACRO itemball
 ;\1: item: from constants/item_constants.asm
 ;\2: quantity: default 1

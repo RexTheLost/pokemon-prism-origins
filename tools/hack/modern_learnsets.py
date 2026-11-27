@@ -6,7 +6,8 @@ Pearl). Uses the same rules as new_pokemon.py, which does this for the newer spe
 
   - level-up moves, and the moves learned on evolution (level EVOLUTION_MOVE)
   - egg moves, for the species eggs hatch into
-  - TM/HM/move tutor compatibility: the moves it can learn in Generation 3 or later
+  - TM/HM/move tutor compatibility: the moves it can learn in Generation 3 or later; for the
+    Scarlet/Violet TMs (TM51 on) its newest TM list (npk.tmhm_for)
 
 Evolutions are left as they are. Moves the game doesn't have are listed and left out (add
 them to new_moves.py first). Pokémon that already match are left unchanged.
@@ -86,8 +87,7 @@ def rewrite_tmhm(data, mv, tms, changed):
     for sid in range(1, 252):
         p = os.path.join(ROOT, files[sid - 1])
         s = open(p, encoding='utf-8', newline='').read()
-        learnable = data.can_learn_ever(sid)
-        tmhm = [c for c in tms if any(mv.get(m) == c for m in learnable)]
+        tmhm = npk.tmhm_for(data, sid, mv, tms, npk.sv_tm_moves())
         new = re.sub(r'\ttmhm [^\n]*', lambda _: '\ttmhm ' + ', '.join(tmhm), s, count=1)
         if new != s:
             changed.add(sid)

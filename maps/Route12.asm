@@ -164,6 +164,13 @@ FishingSpotSignText:
 	text "FISHING SPOT"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route12TMLiquidation:
+	tmball LIQUIDATION
+
+Route12TMToxicSpikes:
+	tmball TOXIC_SPIKES
+
 Route12_MapEvents:
 	db 0, 0 ; filler
 
@@ -184,3 +191,5 @@ Route12_MapEvents:
 	object_event  6,  7, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerFisherKyle, -1
 	object_event  5, 43, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route12Calcium, EVENT_ROUTE_12_CALCIUM
 	object_event  5, 51, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route12Nugget, EVENT_ROUTE_12_NUGGET
+	object_event  7, 45, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route12TMLiquidation, EVENT_ROUTE_12_TM_LIQUIDATION ; sv_tm_balls
+	object_event  4,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route12TMToxicSpikes, EVENT_ROUTE_12_TM_TOXIC_SPIKES ; sv_tm_balls

@@ -32,6 +32,21 @@ GetHackMovePriority:
 	pop af
 	jr .loop
 .not_found
+	; hack: Grassy Glide strikes first on Grassy Terrain
+	ld a, [wTerrain]
+	cp TERRAIN_GRASSY
+	jr nz, .no
+	ld hl, GRASSY_GLIDE
+	ld a, d
+	cp h
+	jr nz, .no
+	ld a, e
+	cp l
+	jr nz, .no
+	ld c, BASE_PRIORITY + 1
+	scf
+	ret
+.no
 	and a
 	ret
 
@@ -310,7 +325,7 @@ BattleCommand_StartHail:
 
 .StartedToHailText:
 	text "It started to"
-	line "hail!"
+	line "snow!"
 	prompt
 
 HandleHail:
@@ -320,7 +335,7 @@ HandleHail:
 	dec [hl]
 	jr z, .ended
 	ld hl, .HailContinuesText
-	call BattleTextbox
+	jp BattleTextbox ; hack: snow (Scarlet/Violet) does no damage; ICE types get x1.5 DEF
 	ldh a, [hSerialConnectionStatus]
 	cp USING_EXTERNAL_CLOCK
 	jr z, .enemy_first
@@ -358,12 +373,12 @@ HandleHail:
 	jp BattleTextbox
 
 .HailContinuesText:
-	text "Hail continues to"
+	text "Snow continues to"
 	line "fall."
 	prompt
 
 .HailStoppedText:
-	text "The hail stopped."
+	text "The snow stopped."
 	prompt
 
 .BuffetedText:
@@ -438,7 +453,9 @@ BattleCommand_AquaRing:
 	prompt
 
 HandleHackResidualEffects:
-; Between turns: Aqua Ring/Ingrain healing, then Yawn.
+; Between turns: terrains and the other Scarlet/Violet TM moves' effects counting down
+; (hack_commands_3.asm), Aqua Ring/Ingrain healing, then Yawn.
+	call HackFieldResidual
 	ldh a, [hSerialConnectionStatus]
 	cp USING_EXTERNAL_CLOCK
 	jr z, .enemy_first

@@ -920,6 +920,10 @@ Route32UnionCaveSignText:
 	line "AHEAD"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route32TMWaterPulse:
+	tmball WATER_PULSE
+
 Route32_MapEvents:
 	db 0, 0 ; filler
 
@@ -956,3 +960,4 @@ Route32_MapEvents:
 	object_event 15, 13, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route32RoarTMGuyScript, -1
 	object_event 12, 67, SPRITE_LASS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FriedaScript, EVENT_ROUTE_32_FRIEDA_OF_FRIDAY
 	object_event  3, 30, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route32Repel, EVENT_ROUTE_32_REPEL
+	object_event  2, 71, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route32TMWaterPulse, EVENT_ROUTE_32_TM_WATER_PULSE ; sv_tm_balls

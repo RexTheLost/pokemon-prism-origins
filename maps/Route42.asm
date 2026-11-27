@@ -316,6 +316,13 @@ Route42Sign2Text:
 	line "MAHOGANY TOWN"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route42TMTakeDown:
+	tmball TAKE_DOWN
+
+Route42TMMudShot:
+	tmball MUD_SHOT
+
 Route42_MapEvents:
 	db 0, 0 ; filler
 
@@ -346,3 +353,5 @@ Route42_MapEvents:
 	object_event  6,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route42UltraBall, EVENT_ROUTE_42_ULTRA_BALL
 	object_event 33,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route42SuperPotion, EVENT_ROUTE_42_SUPER_POTION
 	object_event 26, 16, SPRITE_SUICUNE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_SAW_SUICUNE_ON_ROUTE_42
+	object_event  4,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route42TMTakeDown, EVENT_ROUTE_42_TM_TAKE_DOWN ; sv_tm_balls
+	object_event  7, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route42TMMudShot, EVENT_ROUTE_42_TM_MUD_SHOT ; sv_tm_balls

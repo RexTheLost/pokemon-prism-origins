@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""
+Scarlet/Violet's TMs for Pokémon Prism (hack). The user's choices (2026-11-27): Crystal's TM01-TM50
+and HM01-HM07 stay; every SV TM whose move isn't on one of them becomes TM51 on, in SV's order
+(tools/hack/data/sv_tms.txt: SV's TM001-TM229). Tera Blast and the three Pledges are left out.
+Flamethrower, Thunderbolt and Ice Beam (Crystal's tutor moves) become TMs too.
+
+Usage: sv_tms.py POKEAPI_DIR   (D:AIefpokeapi: its csv folder)
+
+Writes (generated blocks, so it can run again):
+  constants/item_constants.asm   add_svtm lines (TM51 on: TM numbers 51-242; HMs 243-249)
+  data/items/sv_tms.asm          prices (by power) and the TM shops' lists (12 more TMs per badge,
+                                 weaker first)
+  data/pokemon/base_stats/*.asm  tmhm lines of all 386 Pokémon (new_pokemon.tmhm_for: SV's TM
+                                 lists, else Sword/Shield's, else Ultra Sun/Moon's)
+  tools/hack/data/sv_tm_numbers.txt   our TM number <- SV's (for the docs)
+"""
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(__file__))
+import new_pokemon as npk  # noqa: E402
+
+ROOT = npk.ROOT
+LEFT_OUT = {'Tera Blast', 'Fire Pledge', 'Water Pledge', 'Grass Pledge'}
+NAME_TO_CONST = {'PSYCHIC': 'PSYCHIC_M', 'SOLAR_BEAM': 'SOLARBEAM', 'THUNDER_PUNCH': 'THUNDERPUNCH',
+                 'DRAGON_BREATH': 'DRAGONBREATH', 'HIGH_JUMP_KICK': 'HI_JUMP_KICK', 'PSYCHIC_TYPE_M': 'PSYCHIC_M'}
+TIERS, PER_TIER = 16, 12
+# Status moves that are worth more (they come later in the shops and cost more)
+STRONG_STATUS = {'SWORDS_DANCE', 'NASTY_PLOT', 'CALM_MIND', 'DRAGON_DANCE', 'BULK_UP', 'IRON_DEFENSE',
+                 'TRICK_ROOM', 'SUBSTITUTE', 'TAUNT', 'STEALTH_ROCK', 'SPIKES', 'TOXIC_SPIKES', 'ENCORE',
+                 'BATON_PASS', 'TAILWIND', 'AMNESIA', 'AGILITY', 'WILL_O_WISP', 'THUNDER_WAVE', 'TRICK',
+                 'PSYCHIC_TERRAIN', 'GRASSY_TERRAIN', 'MISTY_TERRAIN', 'ELECTRIC_TERRAIN', 'GRAVITY',
+                 'IMPRISON', 'COACHING', 'HELPING_HAND', 'SKILL_SWAP', 'PAIN_SPLIT', 'REFLECT', 'LIGHT_SCREEN'}
+B_CONST = '; hack: Scarlet/Violet TMs (tools/hack/sv_tms.py)\n'
+E_CONST = '; hack: end of Scarlet/Violet TMs\n'
+
+
+def P(*a):
+    return os.path.join(ROOT, *a)
+
+
+def read(p):
+    return open(p, encoding='utf-8', newline='').read()
+
+
+def write(p, s):
+    open(p, 'w', encoding='utf-8', newline='').write(s)
+
+
+def move_const(name):
+    c = re.sub(r'[^A-Z0-9]+', '_', name.upper().replace("'", '')).strip('_')
+    return NAME_TO_CONST.get(c, c)
+
+
+def move_table():
+    """constant -> (effect, power, type, accuracy, category)"""
+    out = {}
+    for m in re.finditer(r'move EFFECT_(\w+),\s*(\d+),\s*(\w+),\s*(\d+),\s*\d+,\s*\d+,\s*(\w+)\s*;(\w+)',
+                         read(P('data', 'moves', 'moves.asm'))):
+        out[NAME_TO_CONST.get(m.group(6), m.group(6))] = (m.group(1), int(m.group(2)), m.group(3), int(m.group(4)), m.group(5))
+    return out
+
+
+def strength(c, mt):
+    eff, power, _, acc, cat = mt[c]
+    if cat == 'STATUS':
+        return 85 if c in STRONG_STATUS else 40
+    if power == 1:
+        power = 70              # variable power
+    if eff == 'MULTI_HIT' or eff == 'SCALE_SHOT':
+        power *= 3
+    if eff == 'TRIPLE_KICK':
+        power *= 5
+    if eff == 'DOUBLE_HIT':
+        power *= 2
+    return power * min(acc, 100) / 100
+
+
+def price(c, mt):
+    eff, power, _, acc, cat = mt[c]
+    s = strength(c, mt)
+    if cat == 'STATUS':
+        return 3000 if c in STRONG_STATUS else 2000
+    if s <= 60:
+        p = 1000 + s / 60 * 2000
+    elif s < 100:
+        p = 4000 + (s - 60) / 40 * 2000
+    else:
+        p = 8000 + min(s - 100, 50) / 50 * 2000
+    return int(round(p / 500) * 500)
+
+
+def main():
+    pokeapi = sys.argv[1]
+    ic = read(P('constants', 'item_constants.asm'))
+    outside = ic.split(B_CONST)[0] + ic.split(E_CONST)[1]
+    old = set(re.findall(r'^\s*add_(?:tm|hm)\s+(\w+)', outside, re.M))
+    mt = move_table()
+    sv = []
+    for line in open(os.path.join(os.path.dirname(__file__), 'data', 'sv_tms.txt'), encoding='utf-8'):
+        num, name = line.strip().split(' ', 1)
+        if name not in LEFT_OUT:
+            sv.append((int(num[2:]), name, move_const(name)))
+    missing = [c for _, _, c in sv if c not in mt]
+    assert not missing, 'moves not in the game (add them to new_moves.py): %s' % missing
+    new = [(n, name, c) for n, name, c in sv if c not in old]
+    first = 51
+
+    # constants
+    lines = ''.join('\tadd_svtm %-16s ; TM%d (SV TM%03d)\n' % (c, first + i, n) for i, (n, _, c) in enumerate(new))
+    a = ic.index(B_CONST) + len(B_CONST)
+    b = ic.index(E_CONST)
+    write(P('constants', 'item_constants.asm'), ic[:a] + lines + ic[b:])
+
+    # prices and shop sets
+    order = sorted(range(len(new)), key=lambda i: (strength(new[i][2], mt), new[i][0]))
+    assert len(new) <= TIERS * PER_TIER
+    tiers = [sorted(order[t * PER_TIER:(t + 1) * PER_TIER]) for t in range(TIERS)]
+    out = ['; hack: generated by tools/hack/sv_tms.py\n\n',
+           'SVTMPrices:\n; the price of each TM from TM51 on (TM number order)\n\ttable_width 2\n']
+    for i, (n, name, c) in enumerate(new):
+        out.append('\tdw %5d ; TM%d %s\n' % (price(c, mt), first + i, c))
+    out.append('\tassert_table_length NUM_TMS - NUM_TM_ITEMS\n\n')
+    # the TM shops' lists: with n badges, every TM of sets 1..n, in TM number order
+    out.append("SVTMShopLists:\n; the TM shops' list for each number of badges (1-%d)\n\ttable_width 2\n" % TIERS)
+    for t in range(TIERS):
+        out.append('\tdw SVTMShopList%d\n' % (t + 1))
+    out.append('\tassert_table_length %d\n\n' % TIERS)
+    for t in range(TIERS):
+        tms = sorted(i for tr in tiers[:t + 1] for i in tr)
+        out.append('SVTMShopList%d: ; %d badge%s: the TMs of sets 1-%d\n\tdb %d\n'
+                   % (t + 1, t + 1, '' if t == 0 else 's', t + 1, len(tms)))
+        for k in range(0, len(tms), 8):
+            out.append('\tdb ' + ', '.join('%s_TMNUM' % new[i][2] for i in tms[k:k + 8]) + '\n')
+        out.append('\tdb -1\n\n')
+    write(P('data', 'items', 'sv_tms.asm'), ''.join(out))
+    write(os.path.join(os.path.dirname(__file__), 'data', 'sv_tm_numbers.txt'),
+          'Our TM <- Scarlet/Violet TM (tools/hack/sv_tms.py); shop set = badges needed; price\n' +
+          ''.join('TM%d %s (SV TM%03d) set %d %d\n' % (first + i, name, n,
+                                                         next(t for t, tr in enumerate(tiers) if i in tr) + 1,
+                                                         price(c, mt))
+                  for i, (n, name, c) in enumerate(new)))
+
+    # TM compatibility of every Pokémon
+    data = npk.Data(pokeapi)
+    mv = npk.crystal_moves(data.moves)
+    tms = npk.tm_moves()
+    svtms = npk.sv_tm_moves()
+    files = re.findall(r'INCLUDE "(data/pokemon/base_stats/\w+\.asm)"', read(P('data', 'pokemon', 'base_stats.asm'))
+                       + read(P('data', 'pokemon', 'base_stats_hoenn.asm')))
+    changed, counts = 0, []
+    for sid, f in enumerate(files, 1):
+        s = read(P(f))
+        tmhm = npk.tmhm_for(data, sid, mv, tms, svtms)
+        counts.append(sum(c in svtms for c in tmhm))
+        s2 = re.sub(r'\ttmhm [^\n]*', lambda _: '\ttmhm ' + ', '.join(tmhm), s, count=1)
+        if s2 != s:
+            changed += 1
+            write(P(f), s2)
+    print('%d new TMs (TM51-TM%d); tmhm lines changed for %d of %d Pokémon; SV TMs per Pokémon: '
+          'min %d, max %d, average %.1f' % (len(new), first + len(new) - 1, changed, len(files),
+                                            min(counts), max(counts), sum(counts) / len(counts)))
+
+
+if __name__ == '__main__':
+    main()

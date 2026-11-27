@@ -1,0 +1,193 @@
+Our TM <- Scarlet/Violet TM (tools/hack/sv_tms.py); shop set = badges needed; price
+TM51 Take Down (SV TM001) set 8 5000
+TM52 Charm (SV TM002) set 1 2000
+TM53 Fake Tears (SV TM003) set 1 2000
+TM54 Agility (SV TM004) set 10 3000
+TM55 Scary Face (SV TM006) set 1 2000
+TM56 Fire Fang (SV TM008) set 5 4000
+TM57 Thunder Fang (SV TM009) set 5 4000
+TM58 Ice Fang (SV TM010) set 5 4000
+TM59 Water Pulse (SV TM011) set 4 3000
+TM60 Low Kick (SV TM012) set 2 2500
+TM61 Acid Spray (SV TM013) set 1 2500
+TM62 Acrobatics (SV TM014) set 4 3000
+TM63 Struggle Bug (SV TM015) set 3 2500
+TM64 Psybeam (SV TM016) set 5 4000
+TM65 Confuse Ray (SV TM017) set 1 2000
+TM66 Disarming Voice (SV TM019) set 1 2500
+TM67 Trailblaze (SV TM020) set 3 2500
+TM68 Pounce (SV TM021) set 3 2500
+TM69 Chilling Water (SV TM022) set 3 2500
+TM70 Charge Beam (SV TM023) set 2 2500
+TM71 Fire Spin (SV TM024) set 1 1500
+TM72 Facade (SV TM025) set 6 4500
+TM73 Poison Tail (SV TM026) set 3 2500
+TM74 Aerial Ace (SV TM027) set 4 3000
+TM75 Bulldoze (SV TM028) set 4 3000
+TM76 Hex (SV TM029) set 5 4000
+TM77 Snarl (SV TM030) set 3 2500
+TM78 Metal Claw (SV TM031) set 2 2500
+TM79 Magical Leaf (SV TM033) set 4 3000
+TM80 Mud Shot (SV TM035) set 3 2500
+TM81 Rock Tomb (SV TM036) set 4 3000
+TM82 Draining Kiss (SV TM037) set 3 2500
+TM83 Flame Charge (SV TM038) set 3 2500
+TM84 Low Sweep (SV TM039) set 5 4000
+TM85 Air Cutter (SV TM040) set 4 3000
+TM86 Stored Power (SV TM041) set 1 1500
+TM87 Night Shade (SV TM042) set 6 4500
+TM88 Fling (SV TM043) set 3 2500
+TM89 Dragon Tail (SV TM044) set 4 3000
+TM90 Venoshock (SV TM045) set 5 4000
+TM91 Avalanche (SV TM046) set 4 3000
+TM92 Volt Switch (SV TM048) set 6 4500
+TM93 Snowscape (SV TM052) set 1 2000
+TM94 Smart Strike (SV TM053) set 6 4500
+TM95 Psyshock (SV TM054) set 9 5000
+TM96 Bullet Seed (SV TM056) set 8 5000
+TM97 False Swipe (SV TM057) set 1 2500
+TM98 Brick Break (SV TM058) set 8 5000
+TM99 Zen Headbutt (SV TM059) set 7 4500
+TM100 U-turn (SV TM060) set 6 4500
+TM101 Shadow Claw (SV TM061) set 6 4500
+TM102 Foul Play (SV TM062) set 14 6000
+TM103 Psychic Fangs (SV TM063) set 10 5000
+TM104 Bulk Up (SV TM064) set 11 3000
+TM105 Air Slash (SV TM065) set 7 4500
+TM106 Body Slam (SV TM066) set 11 5000
+TM107 Seed Bomb (SV TM071) set 9 5000
+TM108 Electro Ball (SV TM072) set 6 4500
+TM109 Drain Punch (SV TM073) set 8 5000
+TM110 Reflect (SV TM074) set 11 3000
+TM111 Light Screen (SV TM075) set 11 3000
+TM112 Rock Blast (SV TM076) set 6 4500
+TM113 Dragon Claw (SV TM078) set 9 5000
+TM114 Dazzling Gleam (SV TM079) set 9 5000
+TM115 Metronome (SV TM080) set 2 2000
+TM116 Grass Knot (SV TM081) set 6 4500
+TM117 Thunder Wave (SV TM082) set 11 3000
+TM118 Poison Jab (SV TM083) set 9 5000
+TM119 Stomping Tantrum (SV TM084) set 8 5000
+TM120 Rock Slide (SV TM086) set 6 4500
+TM121 Taunt (SV TM087) set 11 3000
+TM122 Swords Dance (SV TM088) set 11 3000
+TM123 Body Press (SV TM089) set 9 5000
+TM124 Spikes (SV TM090) set 11 3000
+TM125 Toxic Spikes (SV TM091) set 11 3000
+TM126 Imprison (SV TM092) set 11 3000
+TM127 Flash Cannon (SV TM093) set 9 5000
+TM128 Dark Pulse (SV TM094) set 9 5000
+TM129 Leech Life (SV TM095) set 1 1500
+TM130 Eerie Impulse (SV TM096) set 2 2000
+TM131 Skill Swap (SV TM098) set 11 3000
+TM132 Iron Head (SV TM099) set 9 5000
+TM133 Dragon Dance (SV TM100) set 11 3000
+TM134 Power Gem (SV TM101) set 9 5000
+TM135 Gunk Shot (SV TM102) set 15 6000
+TM136 Substitute (SV TM103) set 12 3000
+TM137 Iron Defense (SV TM104) set 12 3000
+TM138 X-Scissor (SV TM105) set 9 5000
+TM139 Drill Run (SV TM106) set 8 5000
+TM140 Will-O-Wisp (SV TM107) set 12 3000
+TM141 Crunch (SV TM108) set 9 5000
+TM142 Trick (SV TM109) set 12 3000
+TM143 Liquidation (SV TM110) set 12 5000
+TM144 Aura Sphere (SV TM112) set 10 5000
+TM145 Tailwind (SV TM113) set 12 3000
+TM146 Dragon Pulse (SV TM115) set 12 5000
+TM147 Stealth Rock (SV TM116) set 12 3000
+TM148 Hyper Voice (SV TM117) set 13 5500
+TM149 Heat Wave (SV TM118) set 13 5500
+TM150 Energy Ball (SV TM119) set 14 5500
+TM151 Heavy Slam (SV TM121) set 7 4500
+TM152 Encore (SV TM122) set 12 3000
+TM153 Ice Spinner (SV TM124) set 10 5000
+TM154 Flamethrower (SV TM125) set 15 6000
+TM155 Thunderbolt (SV TM126) set 15 6000
+TM156 Play Rough (SV TM127) set 10 5000
+TM157 Amnesia (SV TM128) set 12 3000
+TM158 Calm Mind (SV TM129) set 12 3000
+TM159 Helping Hand (SV TM130) set 12 3000
+TM160 Pollen Puff (SV TM131) set 14 5500
+TM161 Baton Pass (SV TM132) set 13 3000
+TM162 Earth Power (SV TM133) set 14 5500
+TM163 Reversal (SV TM134) set 7 4500
+TM164 Ice Beam (SV TM135) set 15 6000
+TM165 Electric Terrain (SV TM136) set 13 3000
+TM166 Grassy Terrain (SV TM137) set 13 3000
+TM167 Psychic Terrain (SV TM138) set 13 3000
+TM168 Misty Terrain (SV TM139) set 13 3000
+TM169 Nasty Plot (SV TM140) set 13 3000
+TM170 Hydro Pump (SV TM142) set 15 6000
+TM171 Wild Charge (SV TM147) set 14 5500
+TM172 Stone Edge (SV TM150) set 10 5000
+TM173 Phantom Force (SV TM151) set 14 5500
+TM174 Giga Impact (SV TM152) set 16 9500
+TM175 Blast Burn (SV TM153) set 16 9500
+TM176 Hydro Cannon (SV TM154) set 16 9500
+TM177 Frenzy Plant (SV TM155) set 16 9500
+TM178 Outrage (SV TM156) set 14 5500
+TM179 Overheat (SV TM157) set 15 8500
+TM180 Focus Blast (SV TM158) set 10 5000
+TM181 Leaf Storm (SV TM159) set 15 8500
+TM182 Hurricane (SV TM160) set 8 5000
+TM183 Trick Room (SV TM161) set 13 3000
+TM184 Bug Buzz (SV TM162) set 14 5500
+TM185 Brave Bird (SV TM164) set 16 9000
+TM186 Flare Blitz (SV TM165) set 16 9000
+TM187 Close Combat (SV TM167) set 16 9000
+TM188 Draco Meteor (SV TM169) set 16 8500
+TM189 Steel Beam (SV TM170) set 16 9500
+TM190 Charge (SV TM173) set 2 2000
+TM191 Haze (SV TM174) set 2 2000
+TM192 Sand Tomb (SV TM176) set 1 2000
+TM193 Spite (SV TM177) set 2 2000
+TM194 Gravity (SV TM178) set 13 3000
+TM195 Smack Down (SV TM179) set 3 2500
+TM196 Gyro Ball (SV TM180) set 7 4500
+TM197 Knock Off (SV TM181) set 5 4000
+TM198 Bug Bite (SV TM182) set 4 3000
+TM199 Super Fang (SV TM183) set 5 4000
+TM200 Vacuum Wave (SV TM184) set 2 2500
+TM201 Lunge (SV TM185) set 10 5000
+TM202 High Horsepower (SV TM186) set 14 5500
+TM203 Icicle Spear (SV TM187) set 8 5000
+TM204 Scald (SV TM188) set 10 5000
+TM205 Heat Crash (SV TM189) set 7 4500
+TM206 Solar Blade (SV TM190) set 16 9000
+TM207 Uproar (SV TM191) set 14 5500
+TM208 Focus Punch (SV TM192) set 16 10000
+TM209 Weather Ball (SV TM193) set 3 2500
+TM210 Grassy Glide (SV TM194) set 4 3000
+TM211 Burning Jealousy (SV TM195) set 7 4500
+TM212 Flip Turn (SV TM196) set 5 3000
+TM213 Dual Wingbeat (SV TM197) set 7 4500
+TM214 Poltergeist (SV TM198) set 15 6000
+TM215 Lash Out (SV TM199) set 8 5000
+TM216 Scale Shot (SV TM200) set 6 4500
+TM217 Misty Explosion (SV TM201) set 15 8000
+TM218 Pain Split (SV TM202) set 13 3000
+TM219 Double-Edge (SV TM204) set 16 9000
+TM220 Endeavor (SV TM205) set 7 4500
+TM221 Petal Blizzard (SV TM206) set 14 5500
+TM222 Temper Flare (SV TM207) set 8 5000
+TM223 Muddy Water (SV TM209) set 8 5000
+TM224 Supercell Slam (SV TM210) set 15 6000
+TM225 Electroweb (SV TM211) set 4 2500
+TM226 Triple Axel (SV TM212) set 14 5500
+TM227 Coaching (SV TM213) set 13 3000
+TM228 Sludge Wave (SV TM214) set 15 6000
+TM229 Scorching Sands (SV TM215) set 7 4500
+TM230 Feather Dance (SV TM216) set 2 2000
+TM231 Future Sight (SV TM217) set 7 4500
+TM232 Expanding Force (SV TM218) set 10 5000
+TM233 Skitter Smack (SV TM219) set 5 4000
+TM234 Meteor Beam (SV TM220) set 15 8500
+TM235 Throat Chop (SV TM221) set 10 5000
+TM236 Breaking Swipe (SV TM222) set 5 3000
+TM237 Metal Sound (SV TM223) set 2 2000
+TM238 Hard Press (SV TM225) set 7 4500
+TM239 Dragon Cheer (SV TM226) set 2 2000
+TM240 Alluring Voice (SV TM227) set 10 5000
+TM241 Psychic Noise (SV TM228) set 8 5000
+TM242 Upper Hand (SV TM229) set 6 4000

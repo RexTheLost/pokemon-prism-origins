@@ -1078,3 +1078,11 @@ MACRO checkmaplockedmons
 ENDM
 
 DEF NUM_EVENT_COMMANDS EQU const_value
+
+
+; hack: give a TM from TM51 on (Scarlet/Violet's), with the usual message
+MACRO verbosegivetm
+;\1: its move (\1_TMNUM from constants/item_constants.asm)
+	loadmem wCurTMNum, \1_TMNUM
+	verbosegiveitem TM_EXT
+ENDM

@@ -758,6 +758,13 @@ DayCareSignText:
 	line "#MON FOR YOU!"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route34TMKnockOff:
+	tmball KNOCK_OFF
+
+Route34TMMetronome:
+	tmball METRONOME
+
 Route34_MapEvents:
 	db 0, 0 ; filler
 
@@ -791,3 +798,5 @@ Route34_MapEvents:
 	object_event  3, 48, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerCooltrainerfJenn, -1
 	object_event  6, 51, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerCooltrainerfKate, -1
 	object_event  7, 30, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route34Nugget, EVENT_ROUTE_34_NUGGET
+	object_event  6,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route34TMKnockOff, EVENT_ROUTE_34_TM_KNOCK_OFF ; sv_tm_balls
+	object_event  8, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route34TMMetronome, EVENT_ROUTE_34_TM_METRONOME ; sv_tm_balls

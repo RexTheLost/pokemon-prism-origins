@@ -89,6 +89,13 @@ PokefanmAllanAfterBattleText:
 	cont "your heart melt?"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route6TMHelpingHand:
+	tmball HELPING_HAND
+
+Route6TMThunderWave:
+	tmball THUNDER_WAVE
+
 Route6_MapEvents:
 	db 0, 0 ; filler
 
@@ -105,3 +112,5 @@ Route6_MapEvents:
 	object_event 17,  4, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 2, Route6PokefanMScript, EVENT_ROUTE_5_6_POKEFAN_M_BLOCKS_UNDERGROUND_PATH
 	object_event  9, 12, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 0, TrainerPokefanmRex, -1
 	object_event 10, 12, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 0, TrainerPokefanmAllan, -1
+	object_event  9,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route6TMHelpingHand, EVENT_ROUTE_6_TM_HELPING_HAND ; sv_tm_balls
+	object_event  4,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route6TMThunderWave, EVENT_ROUTE_6_TM_THUNDER_WAVE ; sv_tm_balls

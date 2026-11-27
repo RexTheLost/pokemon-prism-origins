@@ -21,6 +21,11 @@ MACRO foe_down2 ; stat
 ENDM
 
 StatChangeEffects:
+	db EFFECT_SCALE_SHOT ; hack: after its hits
+	user_down DEFENSE
+	user_up SPEED
+	db -1
+
 	db EFFECT_BULK_UP
 	user_up ATTACK
 	user_up DEFENSE

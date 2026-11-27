@@ -1074,3 +1074,215 @@ Wooden Sword
     Where: From Mom in New Bark Town, once she starts saving your money
     Use: Key item: cuts the tall grass in front of you (no badge or Pokémon needed).
         Register it to SELECT.
+
+
+
+SCARLET/VIOLET TMs
+------------------
+Crystal's TM01-TM50 and HM01-HM07 are unchanged. The Scarlet/Violet TMs Crystal didn't have are
+TM51-TM242, in Scarlet/Violet's order (Tera Blast and the three Pledges are left out). They are
+used up when taught and stack up to 99, like Crystal's TMs. Who can learn them follows Scarlet/
+Violet's TM lists (Sword/Shield's, then Ultra Sun/Moon's, for Pokémon not in Scarlet/Violet).
+
+Where to get them:
+- TM shops: Goldenrod Dept. Store 5F and Celadon Dept. Store 3F (the TM clerk: "NEWEST TMs").
+  Every badge adds a set of 12; "Set" below is the number of badges needed.
+- Lying on the routes: two TM balls on almost every route (listed below).
+- Game Corner prizes: 6 at Goldenrod, 6 at Celadon (TM vendor: "NEW TMs 1" and "NEW TMs 2").
+- A beaten wild Pokémon sometimes (1 in 20) leaves a TM it can learn.
+- Napping: each hour of a nap has a 1 in 50 chance to turn up a TM.
+
+TM     SV TM  Move                Set  Price   Also found
+-----  -----  ------------------  ---  ------  ---------------------------
+TM51   001    Take Down             8  ¥5000   Route 42
+TM52   002    Charm                 1  ¥2000   Route 29
+TM53   003    Fake Tears            1  ¥2000
+TM54   004    Agility              10  ¥3000   Route 43
+TM55   006    Scary Face            1  ¥2000   Route 27
+TM56   008    Fire Fang             5  ¥4000
+TM57   009    Thunder Fang          5  ¥4000
+TM58   010    Ice Fang              5  ¥4000
+TM59   011    Water Pulse           4  ¥3000   Route 32
+TM60   012    Low Kick              2  ¥2500   Route 28
+TM61   013    Acid Spray            1  ¥2500   Route 24
+TM62   014    Acrobatics            4  ¥3000   Route 31
+TM63   015    Struggle Bug          3  ¥2500
+TM64   016    Psybeam               5  ¥4000   Route 35
+TM65   017    Confuse Ray           1  ¥2000   Route 13
+TM66   019    Disarming Voice       1  ¥2500
+TM67   020    Trailblaze            3  ¥2500   Route 29
+TM68   021    Pounce                3  ¥2500   Route 19
+TM69   022    Chilling Water        3  ¥2500   Route 30
+TM70   023    Charge Beam           2  ¥2500   Route 33
+TM71   024    Fire Spin             1  ¥1500
+TM72   025    Facade                6  ¥4500   Route 35
+TM73   026    Poison Tail           3  ¥2500
+TM74   027    Aerial Ace            4  ¥3000   Route 33
+TM75   028    Bulldoze              4  ¥3000   Route 46
+TM76   029    Hex                   5  ¥4000   Route 40
+TM77   030    Snarl                 3  ¥2500
+TM78   031    Metal Claw            2  ¥2500
+TM79   033    Magical Leaf          4  ¥3000   Route 24
+TM80   035    Mud Shot              3  ¥2500   Route 42
+TM81   036    Rock Tomb             4  ¥3000   Route 46
+TM82   037    Draining Kiss         3  ¥2500
+TM83   038    Flame Charge          3  ¥2500
+TM84   039    Low Sweep             5  ¥4000
+TM85   040    Air Cutter            4  ¥3000
+TM86   041    Stored Power          1  ¥1500
+TM87   042    Night Shade           6  ¥4500   Route 36
+TM88   043    Fling                 3  ¥2500   Route 30
+TM89   044    Dragon Tail           4  ¥3000
+TM90   045    Venoshock             5  ¥4000   Route 36
+TM91   046    Avalanche             4  ¥3000   Route 20
+TM92   048    Volt Switch           6  ¥4500
+TM93   052    Snowscape             1  ¥2000
+TM94   053    Smart Strike          6  ¥4500
+TM95   054    Psyshock              9  ¥5000
+TM96   056    Bullet Seed           8  ¥5000   Route 41
+TM97   057    False Swipe           1  ¥2500   Route 9
+TM98   058    Brick Break           8  ¥5000   Route 44
+TM99   059    Zen Headbutt          7  ¥4500   Route 39
+TM100  060    U-turn                6  ¥4500   Route 37
+TM101  061    Shadow Claw           6  ¥4500
+TM102  062    Foul Play            14  ¥6000
+TM103  063    Psychic Fangs        10  ¥5000
+TM104  064    Bulk Up              11  ¥3000
+TM105  065    Air Slash             7  ¥4500
+TM106  066    Body Slam            11  ¥5000   Route 26
+TM107  071    Seed Bomb             9  ¥5000   Route 43
+TM108  072    Electro Ball          6  ¥4500
+TM109  073    Drain Punch           8  ¥5000   Route 18
+TM110  074    Reflect              11  ¥3000   Route 25
+TM111  075    Light Screen         11  ¥3000   Route 11
+TM112  076    Rock Blast            6  ¥4500
+TM113  078    Dragon Claw           9  ¥5000
+TM114  079    Dazzling Gleam        9  ¥5000   Goldenrod Game Corner (3500 coins)
+TM115  080    Metronome             2  ¥2000   Route 34
+TM116  081    Grass Knot            6  ¥4500   Route 38
+TM117  082    Thunder Wave         11  ¥3000   Route 6
+TM118  083    Poison Jab            9  ¥5000   Route 17
+TM119  084    Stomping Tantrum      8  ¥5000   Route 13
+TM120  086    Rock Slide            6  ¥4500   Route 45
+TM121  087    Taunt                11  ¥3000   Route 7
+TM122  088    Swords Dance         11  ¥3000   Route 26
+TM123  089    Body Press            9  ¥5000   Route 20
+TM124  090    Spikes               11  ¥3000
+TM125  091    Toxic Spikes         11  ¥3000   Route 12
+TM126  092    Imprison             11  ¥3000   Route 17
+TM127  093    Flash Cannon          9  ¥5000
+TM128  094    Dark Pulse            9  ¥5000   Goldenrod Game Corner (3500 coins)
+TM129  095    Leech Life            1  ¥1500   Route 4
+TM130  096    Eerie Impulse         2  ¥2000
+TM131  098    Skill Swap           11  ¥3000   Route 25
+TM132  099    Iron Head             9  ¥5000   Route 45
+TM133  100    Dragon Dance         11  ¥3000
+TM134  101    Power Gem             9  ¥5000
+TM135  102    Gunk Shot            15  ¥6000   Route 16
+TM136  103    Substitute           12  ¥3000   Route 5
+TM137  104    Iron Defense         12  ¥3000
+TM138  105    X-Scissor             9  ¥5000
+TM139  106    Drill Run             8  ¥5000
+TM140  107    Will-O-Wisp          12  ¥3000
+TM141  108    Crunch                9  ¥5000
+TM142  109    Trick                12  ¥3000   Route 1
+TM143  110    Liquidation          12  ¥5000   Route 12
+TM144  112    Aura Sphere          10  ¥5000
+TM145  113    Tailwind             12  ¥3000
+TM146  115    Dragon Pulse         12  ¥5000   Celadon Game Corner (4500 coins)
+TM147  116    Stealth Rock         12  ¥3000   Route 3
+TM148  117    Hyper Voice          13  ¥5500   Route 7
+TM149  118    Heat Wave            13  ¥5500
+TM150  119    Energy Ball          14  ¥5500   Goldenrod Game Corner (3500 coins)
+TM151  121    Heavy Slam            7  ¥4500   Route 39
+TM152  122    Encore               12  ¥3000   Route 11
+TM153  124    Ice Spinner          10  ¥5000
+TM154  125    Flamethrower         15  ¥6000   Goldenrod Game Corner (4000 coins)
+TM155  126    Thunderbolt          15  ¥6000   Goldenrod Game Corner (4000 coins)
+TM156  127    Play Rough           10  ¥5000   Celadon Game Corner (4500 coins)
+TM157  128    Amnesia              12  ¥3000   Route 15
+TM158  129    Calm Mind            12  ¥3000   Route 5
+TM159  130    Helping Hand         12  ¥3000   Route 6
+TM160  131    Pollen Puff          14  ¥5500
+TM161  132    Baton Pass           13  ¥3000   Route 14
+TM162  133    Earth Power          14  ¥5500   Route 14
+TM163  134    Reversal              7  ¥4500
+TM164  135    Ice Beam             15  ¥6000   Goldenrod Game Corner (4000 coins)
+TM165  136    Electric Terrain     13  ¥3000
+TM166  137    Grassy Terrain       13  ¥3000
+TM167  138    Psychic Terrain      13  ¥3000
+TM168  139    Misty Terrain        13  ¥3000
+TM169  140    Nasty Plot           13  ¥3000   Route 8
+TM170  142    Hydro Pump           15  ¥6000   Celadon Game Corner (5000 coins)
+TM171  147    Wild Charge          14  ¥5500   Route 1
+TM172  150    Stone Edge           10  ¥5000   Celadon Game Corner (5000 coins)
+TM173  151    Phantom Force        14  ¥5500
+TM174  152    Giga Impact          16  ¥9500   Route 2
+TM175  153    Blast Burn           16  ¥9500   Route 23
+TM176  154    Hydro Cannon         16  ¥9500
+TM177  155    Frenzy Plant         16  ¥9500
+TM178  156    Outrage              14  ¥5500
+TM179  157    Overheat             15  ¥8500   Route 18
+TM180  158    Focus Blast          10  ¥5000   Celadon Game Corner (5000 coins)
+TM181  159    Leaf Storm           15  ¥8500
+TM182  160    Hurricane             8  ¥5000   Route 41
+TM183  161    Trick Room           13  ¥3000
+TM184  162    Bug Buzz             14  ¥5500
+TM185  164    Brave Bird           16  ¥9000   Route 28
+TM186  165    Flare Blitz          16  ¥9000   Route 22
+TM187  167    Close Combat         16  ¥9000
+TM188  169    Draco Meteor         16  ¥8500
+TM189  170    Steel Beam           16  ¥9500
+TM190  173    Charge                2  ¥2000
+TM191  174    Haze                  2  ¥2000   Route 31
+TM192  176    Sand Tomb             1  ¥2000
+TM193  177    Spite                 2  ¥2000   Route 8
+TM194  178    Gravity              13  ¥3000
+TM195  179    Smack Down            3  ¥2500
+TM196  180    Gyro Ball             7  ¥4500
+TM197  181    Knock Off             5  ¥4000   Route 34
+TM198  182    Bug Bite              4  ¥3000
+TM199  183    Super Fang            5  ¥4000
+TM200  184    Vacuum Wave           2  ¥2500
+TM201  185    Lunge                10  ¥5000
+TM202  186    High Horsepower      14  ¥5500
+TM203  187    Icicle Spear          8  ¥5000
+TM204  188    Scald                10  ¥5000   Route 19
+TM205  189    Heat Crash            7  ¥4500
+TM206  190    Solar Blade          16  ¥9000   Route 22
+TM207  191    Uproar               14  ¥5500   Route 15
+TM208  192    Focus Punch          16  ¥10000  Route 4
+TM209  193    Weather Ball          3  ¥2500   Route 44
+TM210  194    Grassy Glide          4  ¥3000
+TM211  195    Burning Jealousy      7  ¥4500
+TM212  196    Flip Turn             5  ¥3000   Route 40
+TM213  197    Dual Wingbeat         7  ¥4500
+TM214  198    Poltergeist          15  ¥6000
+TM215  199    Lash Out              8  ¥5000
+TM216  200    Scale Shot            6  ¥4500
+TM217  201    Misty Explosion      15  ¥8000
+TM218  202    Pain Split           13  ¥3000   Route 16
+TM219  204    Double-Edge          16  ¥9000   Route 3
+TM220  205    Endeavor              7  ¥4500   Route 38
+TM221  206    Petal Blizzard       14  ¥5500
+TM222  207    Temper Flare          8  ¥5000
+TM223  209    Muddy Water           8  ¥5000   Route 9
+TM224  210    Supercell Slam       15  ¥6000
+TM225  211    Electroweb            4  ¥2500   Route 2
+TM226  212    Triple Axel          14  ¥5500
+TM227  213    Coaching             13  ¥3000
+TM228  214    Sludge Wave          15  ¥6000   Celadon Game Corner (4500 coins)
+TM229  215    Scorching Sands       7  ¥4500
+TM230  216    Feather Dance         2  ¥2000
+TM231  217    Future Sight          7  ¥4500
+TM232  218    Expanding Force      10  ¥5000
+TM233  219    Skitter Smack         5  ¥4000   Route 37
+TM234  220    Meteor Beam          15  ¥8500
+TM235  221    Throat Chop          10  ¥5000   Route 27
+TM236  222    Breaking Swipe        5  ¥3000
+TM237  223    Metal Sound           2  ¥2000
+TM238  225    Hard Press            7  ¥4500
+TM239  226    Dragon Cheer          2  ¥2000
+TM240  227    Alluring Voice       10  ¥5000
+TM241  228    Psychic Noise         8  ¥5000
+TM242  229    Upper Hand            6  ¥4000

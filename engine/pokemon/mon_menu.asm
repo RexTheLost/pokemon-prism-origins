@@ -8,13 +8,12 @@ HasNoItems:
 	ld a, [wNumBalls]
 	and a
 	ret nz
-	ld hl, wTMsHMs
-	ld b, NUM_TMS + NUM_HMS
+	ld c, NUM_TMS + NUM_HMS ; hack: TM counts through GetTMCount
 .loop
-	ld a, [hli]
+	call GetTMCount
 	and a
 	jr nz, .done
-	dec b
+	dec c
 	jr nz, .loop
 	scf
 	ret

@@ -189,6 +189,13 @@ Route13DirectionsSignText:
 	line "CITY"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route13TMStompingTantrum:
+	tmball STOMPING_TANTRUM
+
+Route13TMConfuseRay:
+	tmball CONFUSE_RAY
+
 Route13_MapEvents:
 	db 0, 0 ; filler
 
@@ -208,3 +215,5 @@ Route13_MapEvents:
 	object_event 32,  8, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerPokefanmJoshua, -1
 	object_event 14, 10, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerHikerKenny, -1
 	object_event 25,  6, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerPokefanmAlex, -1
+	object_event  4,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route13TMStompingTantrum, EVENT_ROUTE_13_TM_STOMPING_TANTRUM ; sv_tm_balls
+	object_event 13,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route13TMConfuseRay, EVENT_ROUTE_13_TM_CONFUSE_RAY ; sv_tm_balls

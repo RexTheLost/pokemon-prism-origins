@@ -32,6 +32,13 @@ Route7LockedDoorText:
 	text "It's locked…"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route7TMTaunt:
+	tmball TAUNT
+
+Route7TMHyperVoice:
+	tmball HYPER_VOICE
+
 Route7_MapEvents:
 	db 0, 0 ; filler
 
@@ -46,3 +53,5 @@ Route7_MapEvents:
 	bg_event  6,  9, BGEVENT_READ, Route7LockedDoor
 
 	def_object_events
+	object_event  4,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route7TMTaunt, EVENT_ROUTE_7_TM_TAUNT ; sv_tm_balls
+	object_event 15, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route7TMHyperVoice, EVENT_ROUTE_7_TM_HYPER_VOICE ; sv_tm_balls

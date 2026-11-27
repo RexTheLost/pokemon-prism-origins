@@ -123,6 +123,54 @@ Carvanha/Sharpedo may hold a Deep Sea Tooth and Relicanth a Deep Sea Scale.
 Tests: `species_viewer.py` (meet given species in battle), `evolution_test.py` (Wurmple,
 Nincada/Shedinja), `wild_check.py` (meets Route 29's wild Pokémon).
 
+## Scarlet/Violet TMs
+
+The user's choices (2026-11-27; asked move by move, see the session notes): Crystal's TM01-TM50 and
+HM01-HM07 stay; every Scarlet/Violet TM whose move wasn't a TM/HM became TM51-TM242, in SV's order
+(`tools/hack/data/sv_tms.txt`); Tera Blast and the three Pledges left out. Used up when taught,
+stacking to 99. `tools/hack/sv_tms.py POKEAPI_DIR` writes the `add_svtm` lines
+(`constants/item_constants.asm`), `data/items/sv_tms.asm` (prices by power, the shops' lists) and
+every species' `tmhm` line (`new_pokemon.tmhm_for`: SV TMs from the newest of SV/SwSh/USUM TM
+lists; Crystal's TMs keep the "learnable in Gen 3+" rule; `modern_learnsets.py` uses it too).
+
+* TM numbers: 1-50 TM01-TM50 (item ids $c2-$f3), 51-242 the new TMs, 243-249 HM01-HM07
+  (`FIRST_SV_TM`, `FIRST_HM_TMNUM`). The new TMs have no item id of their own: in the Pack, shops
+  and scripts they are the item `TM_EXT` ($fb) with the number in `wCurTMNum`
+  (`GetTMHMNumber`/`GetNumberedTMHM`). Scripts: `verbosegivetm MOVE`, `tmball MOVE` (item ball).
+* Counts: `GetTMCount`/`SetTMCount` (home/tm_counts.asm). TM01-50 and HMs stay in `wTMsHMs`
+  (save layout unchanged); TM51 on are `wSVTMCounts` (WRAM bank 2), saved to `sSVTMCounts` (and a
+  backup) in SRAM bank 0 with `SV_TM_COUNTS_MAGIC`: older saves load with none.
+* The TM/HM flags (32 bytes) stay in the ROM base data but aren't copied to WRAM any more
+  (`GetBaseTMHMFlag`, engine/items/tmhm2.asm); tutor moves use their TM's flag. Base data and the
+  move effect scripts got their own sections; `engine/battle/ai/switch.asm` left the full
+  "Effect Commands" bank.
+* The pocket shows three-digit numbers (from column 4). Names: `GetTMHMName` ("TM100").
+* Getting them: `MARTTYPE_TM` (engine/items/mart.asm, TMShop: the menu data per badge count
+  points at `SVTMShopListN`; the clerks at Goldenrod 5F / Celadon 3F ask "USUAL TMs / NEWEST TMs");
+  Game Corner pages "NEW TMs 1/2" (6 each); `tools/hack/sv_tm_balls.py` placed 86 TM balls (two per
+  route, where blocking the square cuts nothing off; TMs the route's Pokémon learn, set <= badges
+  + 3; list in `tools/hack/data/sv_tm_balls.txt`; Olivine/Azalea/Cianwood sprite groups got
+  `SPRITE_POKE_BALL` in an unused slot); `WildTMDrop` (1 in 20, a TM the species learns);
+  `NapFindTM` (1 in 50 per hour slept, `NapHoursSlept`).
+
+Moves (`new_moves.py`, `MOVES_3`, #532-573; effects in `engine/battle/hack_commands_3.asm`, new
+battle commands after `auroraveil`). Move effects are one byte: at most 256 (an assert checks);
+Grass Knot, Low Kick, Lash Out, Temper Flare, Stomping Tantrum and Hard Press share
+`EFFECT_HACK_POWER` (power by move), Expanding Force/Focus Punch use NORMAL_HIT and Misty Explosion
+SELFDESTRUCT (checked by move number). Battle state: `wTerrain` ... `wHackSwitchMode` at the end of
+the battle RAM (player/enemy pairs). Engine hooks: `HackBeforeMove` (DoTurn: Taunt, Throat Chop,
+Heal Block, Gravity, Imprison, Focus Punch, Psychic Terrain), `HackTurnStart`, `HackSpeedOrder`
+(Tailwind, Trick Room), `HackDamageModifiers`/`HackGroundedFoeTypes` (Stab), `HackSureHit`/
+`HackGravityAccuracy` (CheckHit), `HackSwitchIn` (SpikesDamage: hazards, clears volatile state),
+`HackSwitchPrep`/`HackSwitchDone` (Baton Pass's switch reused by U-turn, Coaching, Helping Hand),
+`HackItemUsedUp` (GetUserItem/GetOpponentItem: Fling, Bug Bite), `HackHealBlocked` (RestoreHP),
+`HackMistyTerrainProtects` (Safeguard checks), `HackSleepBlocked`, `HackFieldResidual`. Snow
+replaced hail (no damage; Ice x1.5 Defense against physical moves; Blizzard can't miss).
+
+Tests: `tools/hacktest/svtm_test.py ROM SYM OUT_DIR [rom shop pocket teach drop nap corner save]`
+and `svmove_test.py ROM SYM OUT_DIR [stats power field block items hits switch]` (70 checks of the
+new and changed moves in real battles; switching tests give the player a second Pokémon).
+
 ## Fairy Feather; trade evolutions by level
 
 `FAIRY_FEATHER` (item $78, `HELD_FAIRY_BOOST`): +10% to Fairy moves, like Crystal's other

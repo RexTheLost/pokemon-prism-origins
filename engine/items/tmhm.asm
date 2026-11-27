@@ -10,11 +10,9 @@ TMHMPocket:
 	ld a, [wCurItem]
 	dec a
 	ld [wCurItemQuantity], a
-	ld hl, wTMsHMs
+	inc a
 	ld c, a
-	ld b, 0
-	add hl, bc
-	ld a, [hl]
+	call GetTMCount ; hack
 	ld [wItemQuantity], a
 	call .ConvertItemToTMHMNumber
 	scf
@@ -56,8 +54,8 @@ AskTeachTMHM:
 	call CopyName1
 	ld hl, BootedTMText ; Booted up a TM
 	ld a, [wCurItem]
-	cp HM01
-	jr c, .TM
+	call IsHM ; hack: TM_EXT is past HM07
+	jr nc, .TM
 	ld hl, BootedHMText ; Booted up an HM
 .TM:
 	call PrintText
@@ -276,7 +274,7 @@ TMHM_CheckHoveringOverCancel:
 	ld a, c
 	cp NUM_TMS + NUM_HMS + 1
 	jr nc, .okay
-	ld a, [hli]
+	call GetTMCount ; hack
 	and a
 	jr z, .loop
 	dec b
@@ -319,7 +317,7 @@ TMHM_ScrollPocket:
 	ld a, c
 	cp NUM_TMS + NUM_HMS + 1
 	jp nc, TMHM_JoypadLoop
-	ld a, [hli]
+	call GetTMCount ; hack
 	and a
 	jr z, .loop
 	dec b
@@ -334,8 +332,8 @@ TMHM_DisplayPocketItems:
 	cp BATTLETYPE_TUTORIAL
 	jp z, Tutorial_TMHMPocket
 
-	hlcoord 5, 2
-	lb bc, 10, 15
+	hlcoord 4, 2 ; hack: from column 4, for TM numbers with three digits
+	lb bc, 10, 16
 	ld a, ' '
 	call ClearBox
 	call TMHM_GetCurrentPocketPosition
@@ -344,8 +342,8 @@ TMHM_DisplayPocketItems:
 	inc c
 	ld a, c
 	cp NUM_TMS + NUM_HMS + 1
-	jr nc, .NotTMHM
-	ld a, [hli]
+	jp nc, .NotTMHM
+	call GetTMCount ; hack
 	and a
 	jr z, .loop2
 	ld b, a
@@ -357,10 +355,18 @@ TMHM_DisplayPocketItems:
 	call TMHMPocket_GetCurrentLineCoord
 	push hl
 	ld a, [wTempTMHM]
-	cp NUM_TMS + 1
+	cp FIRST_HM_TMNUM
 	jr nc, .HM
 	ld de, wTempTMHM
+	cp 100 ; hack: TM100 on start a column further left
+	jr nc, .three_digits
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
+	call PrintNum
+	jr .okay
+
+.three_digits
+	dec hl
+	lb bc, PRINTNUM_LEADINGZEROS | 1, 3
 	call PrintNum
 	jr .okay
 
@@ -389,7 +395,7 @@ TMHM_DisplayPocketItems:
 	pop bc
 	ld a, c
 	push bc
-	cp NUM_TMS + 1
+	cp FIRST_HM_TMNUM
 	jr nc, .hm2
 	ld bc, SCREEN_WIDTH + 9
 	add hl, bc
@@ -408,7 +414,7 @@ TMHM_DisplayPocketItems:
 	pop de
 	pop hl
 	dec d
-	jr nz, .loop2
+	jp nz, .loop2
 	jr .done
 
 .NotTMHM:
@@ -454,19 +460,22 @@ TMHM_CancelString:
 	db "CANCEL@"
 
 TMHM_GetCurrentPocketPosition:
-	ld hl, wTMsHMs
+; hack: return in c the TM number before the first one on the screen (TM counts by GetTMCount)
 	ld a, [wTMHMPocketScrollPosition]
 	ld b, a
 	inc b
 	ld c, 0
 .loop
 	inc c
-	ld a, [hli]
+	ld a, c
+	cp NUM_TMS + NUM_HMS + 1
+	jr nc, .end
+	call GetTMCount
 	and a
 	jr z, .loop
 	dec b
 	jr nz, .loop
-	dec hl
+.end
 	dec c
 	ret
 
@@ -485,50 +494,15 @@ TMHM_PlaySFX_ReadText2:
 	pop de
 	ret
 
-VerboseReceiveTMHM: ; unreferenced
-	call ConvertCurItemIntoCurTMHM
-	call .CheckHaveRoomForTMHM
-	ld hl, .NoRoomTMHMText
-	jr nc, .print
-	ld hl, .ReceivedTMHMText
-.print
-	jp PrintText
-
-.NoRoomTMHMText:
-	text_far _NoRoomTMHMText
-	text_end
-
-.ReceivedTMHMText:
-	text_far _ReceivedTMHMText
-	text_end
-
-.CheckHaveRoomForTMHM:
-	ld a, [wTempTMHM]
-	dec a
-	ld hl, wTMsHMs
-	ld b, 0
-	ld c, a
-	add hl, bc
-	ld a, [hl]
-	inc a
-	cp MAX_ITEM_STACK + 1
-	ret nc
-	ld [hl], a
-	ret
-
 ConsumeTM:
 	call ConvertCurItemIntoCurTMHM
 	ld a, [wTempTMHM]
-	dec a
-	ld hl, wTMsHMs
-	ld b, 0
 	ld c, a
-	add hl, bc
-	ld a, [hl]
+	call GetTMCount ; hack
 	and a
 	ret z
 	dec a
-	ld [hl], a
+	call SetTMCount
 	ret nz
 	ld a, [wTMHMPocketScrollPosition]
 	and a
@@ -540,9 +514,8 @@ ConsumeTM:
 CountTMsHMs:
 	ld b, 0
 	ld c, NUM_TMS + NUM_HMS
-	ld hl, wTMsHMs
 .loop
-	ld a, [hli]
+	call GetTMCount ; hack
 	and a
 	jr z, .skip
 	inc b
