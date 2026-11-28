@@ -59,7 +59,7 @@ EcruteakPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 EcruteakPokecenter1FPokefanMScript:
-	setval TALKER_153 ; quest
+	setval TALKER_155 ; quest
 	callstd QuestTalkScript ; quest
 	special CheckMobileAdapterStatusSpecial
 	iftrue .mobile
@@ -74,7 +74,7 @@ EcruteakPokecenter1FCooltrainerFScript:
 	jumptextfaceplayer EcruteakPokecenter1FCooltrainerFText
 
 EcruteakPokecenter1FGymGuideScript:
-	setval TALKER_154 ; quest
+	setval TALKER_156 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer EcruteakPokecenter1FGymGuideText
 

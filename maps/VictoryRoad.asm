@@ -238,8 +238,9 @@ VictoryRoadRivalVictoryText:
 
 
 
-QuestFind71:
-	setval FIND_71
+
+QuestFind74:
+	setval FIND_74
 	jumpstd QuestFindScript
 
 VictoryRoad_MapEvents:
@@ -262,7 +263,7 @@ VictoryRoad_MapEvents:
 	coord_event 13,  8, SCENE_VICTORYROAD_RIVAL_BATTLE, VictoryRoadRivalRight
 
 	def_bg_events
-	bg_event 10, 69, BGEVENT_READ, QuestFind71 ; quest
+	bg_event 12, 33, BGEVENT_READ, QuestFind74 ; quest
 	bg_event  3, 29, BGEVENT_ITEM, VictoryRoadHiddenMaxPotion
 	bg_event  3, 65, BGEVENT_ITEM, VictoryRoadHiddenFullHeal
 

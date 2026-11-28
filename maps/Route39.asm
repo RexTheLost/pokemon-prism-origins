@@ -381,9 +381,9 @@ Route39PeatBlockBall:
 
 
 
-QuestFind57:
-	setval FIND_57
-	jumpstd QuestFindScript
+
+
+
 
 QuestFind58:
 	setval FIND_58
@@ -397,6 +397,10 @@ QuestFind60:
 	setval FIND_60
 	jumpstd QuestFindScript
 
+QuestFind61:
+	setval FIND_61
+	jumpstd QuestFindScript
+
 Route39_MapEvents:
 	db 0, 0 ; filler
 
@@ -407,10 +411,10 @@ Route39_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 15, 16, BGEVENT_READ, QuestFind60 ; quest
-	bg_event  9, 23, BGEVENT_READ, QuestFind59 ; quest
-	bg_event  8, 23, BGEVENT_READ, QuestFind58 ; quest
-	bg_event  8,  3, BGEVENT_READ, QuestFind57 ; quest
+	bg_event  4, 23, BGEVENT_READ, QuestFind61 ; quest
+	bg_event  4, 13, BGEVENT_READ, QuestFind60 ; quest
+	bg_event  5, 14, BGEVENT_READ, QuestFind59 ; quest
+	bg_event  8,  4, BGEVENT_READ, QuestFind58 ; quest
 	bg_event  5, 31, BGEVENT_READ, Route39TrainerTips
 	bg_event  9,  5, BGEVENT_READ, MoomooFarmSign
 	bg_event 15,  7, BGEVENT_READ, Route39Sign

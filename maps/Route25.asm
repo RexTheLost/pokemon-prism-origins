@@ -442,20 +442,28 @@ Route25TMReflect:
 
 
 
+
+
+
+
 QuestFind27:
 	setval FIND_27
 	jumpstd QuestFindScript
 
-QuestFind85:
-	setval FIND_85
+QuestFind89:
+	setval FIND_89
 	jumpstd QuestFindScript
 
-QuestFind86:
-	setval FIND_86
+QuestFind90:
+	setval FIND_90
 	jumpstd QuestFindScript
 
-QuestFind88:
-	setval FIND_88
+QuestFind91:
+	setval FIND_91
+	jumpstd QuestFindScript
+
+QuestFind92:
+	setval FIND_92
 	jumpstd QuestFindScript
 
 Route25_MapEvents:
@@ -469,10 +477,11 @@ Route25_MapEvents:
 	coord_event 42,  7, SCENE_ROUTE25_MISTYS_DATE, Route25MistyDate2Script
 
 	def_bg_events
-	bg_event 12, 17, BGEVENT_READ, QuestFind88 ; quest
-	bg_event 23,  4, BGEVENT_READ, QuestFind86 ; quest
-	bg_event 16, 16, BGEVENT_READ, QuestFind85 ; quest
-	bg_event  5,  7, BGEVENT_READ, QuestFind27 ; quest
+	bg_event 51,  6, BGEVENT_READ, QuestFind92 ; quest
+	bg_event 23, 11, BGEVENT_READ, QuestFind91 ; quest
+	bg_event 14,  1, BGEVENT_READ, QuestFind90 ; quest
+	bg_event 49,  0, BGEVENT_READ, QuestFind89 ; quest
+	bg_event  5,  8, BGEVENT_READ, QuestFind27 ; quest
 	bg_event 45,  5, BGEVENT_READ, BillsHouseSign
 	bg_event  4,  5, BGEVENT_ITEM, Route25HiddenPotion
 

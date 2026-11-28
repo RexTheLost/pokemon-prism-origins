@@ -160,20 +160,24 @@ Route11TMEncore:
 
 
 
-QuestFind101:
-	setval FIND_101
+
+
+
+
+QuestFind105:
+	setval FIND_105
 	jumpstd QuestFindScript
 
-QuestFind102:
-	setval FIND_102
+QuestFind106:
+	setval FIND_106
 	jumpstd QuestFindScript
 
-QuestFind103:
-	setval FIND_103
+QuestFind107:
+	setval FIND_107
 	jumpstd QuestFindScript
 
-QuestFind104:
-	setval FIND_104
+QuestFind108:
+	setval FIND_108
 	jumpstd QuestFindScript
 
 Route11_MapEvents:
@@ -184,10 +188,10 @@ Route11_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 12,  4, BGEVENT_READ, QuestFind104 ; quest
-	bg_event 21,  9, BGEVENT_READ, QuestFind103 ; quest
-	bg_event 21,  2, BGEVENT_READ, QuestFind102 ; quest
-	bg_event 25, 17, BGEVENT_READ, QuestFind101 ; quest
+	bg_event 15, 17, BGEVENT_READ, QuestFind108 ; quest
+	bg_event  0,  9, BGEVENT_READ, QuestFind107 ; quest
+	bg_event 17,  0, BGEVENT_READ, QuestFind106 ; quest
+	bg_event 28,  6, BGEVENT_READ, QuestFind105 ; quest
 	bg_event  3,  7, BGEVENT_READ, Route11Sign
 	bg_event 32,  5, BGEVENT_ITEM, Route11HiddenRevive
 

@@ -18,7 +18,7 @@ CianwoodPokecenter1FLassScript:
 	jumptextfaceplayer CianwoodPokecenter1FLassText
 
 CianwoodGymGuideScript:
-	setval TALKER_155 ; quest
+	setval TALKER_158 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	checkevent EVENT_BEAT_CHUCK

@@ -19,12 +19,12 @@ CeladonPokecenter1FGentlemanScript:
 	jumpstd HappinessCheckScript
 
 CeladonPokecenter1FCooltrainerFScript:
-	setval TALKER_163 ; quest
+	setval TALKER_169 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CeladonPokecenter1FCooltrainerFText
 
 CeladonPokecenter1FPharmacistScript:
-	setval TALKER_161 ; quest
+	setval TALKER_170 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CeladonPokecenter1FPharmacistText
 

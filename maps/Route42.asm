@@ -337,8 +337,13 @@ Route42GalaricaWreathBall:
 
 
 
-QuestFind63:
-	setval FIND_63
+
+QuestFind66:
+	setval FIND_66
+	jumpstd QuestFindScript
+
+QuestFind67:
+	setval FIND_67
 	jumpstd QuestFindScript
 
 Route42_MapEvents:
@@ -355,7 +360,8 @@ Route42_MapEvents:
 	coord_event 24, 14, SCENE_ROUTE42_SUICUNE, Route42SuicuneScript
 
 	def_bg_events
-	bg_event 13,  2, BGEVENT_READ, QuestFind63 ; quest
+	bg_event 24,  7, BGEVENT_READ, QuestFind67 ; quest
+	bg_event 48, 12, BGEVENT_READ, QuestFind66 ; quest
 	bg_event  4, 10, BGEVENT_READ, Route42Sign1
 	bg_event  7,  5, BGEVENT_READ, MtMortarSign1
 	bg_event 45,  9, BGEVENT_READ, MtMortarSign2

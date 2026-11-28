@@ -516,20 +516,20 @@ NationalParkTrainerTipsText:
 
 
 
+
+
+
+
 QuestFind13:
 	setval FIND_13
 	jumpstd QuestFindScript
 
-QuestFind49:
-	setval FIND_49
-	jumpstd QuestFindScript
-
-QuestFind50:
-	setval FIND_50
-	jumpstd QuestFindScript
-
 QuestFind51:
 	setval FIND_51
+	jumpstd QuestFindScript
+
+QuestFind52:
+	setval FIND_52
 	jumpstd QuestFindScript
 
 NationalPark_MapEvents:
@@ -544,10 +544,9 @@ NationalPark_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9, 27, BGEVENT_READ, QuestFind51 ; quest
-	bg_event 30, 15, BGEVENT_READ, QuestFind50 ; quest
-	bg_event 21, 14, BGEVENT_READ, QuestFind49 ; quest
-	bg_event 20, 44, BGEVENT_READ, QuestFind13 ; quest
+	bg_event 12, 23, BGEVENT_READ, QuestFind52 ; quest
+	bg_event 19, 45, BGEVENT_READ, QuestFind51 ; quest
+	bg_event 20, 41, BGEVENT_READ, QuestFind13 ; quest
 	bg_event 14, 44, BGEVENT_READ, NationalParkRelaxationSquareSign
 	bg_event 27, 31, BGEVENT_READ, NationalParkBattleNoticeSign
 	bg_event  6, 47, BGEVENT_ITEM, NationalParkHiddenFullHeal

@@ -253,6 +253,7 @@ RuinsOfAlphKabutoChamberDescriptionText:
 
 
 
+
 QuestFind5:
 	setval FIND_5
 	jumpstd QuestFindScript
@@ -270,7 +271,7 @@ RuinsOfAlphKabutoChamber_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  6,  6, BGEVENT_READ, QuestFind5 ; quest
+	bg_event  6,  7, BGEVENT_READ, QuestFind5 ; quest
 	bg_event  2,  3, BGEVENT_READ, RuinsOfAlphKabutoChamberAncientReplica
 	bg_event  5,  3, BGEVENT_READ, RuinsOfAlphKabutoChamberAncientReplica
 	bg_event  3,  2, BGEVENT_UP, RuinsOfAlphKabutoChamberPuzzle

@@ -544,12 +544,14 @@ Route45TMIronHead:
 
 
 
-QuestFind66:
-	setval FIND_66
+
+
+QuestFind70:
+	setval FIND_70
 	jumpstd QuestFindScript
 
-QuestFind68:
-	setval FIND_68
+QuestFind72:
+	setval FIND_72
 	jumpstd QuestFindScript
 
 Route45_MapEvents:
@@ -561,8 +563,8 @@ Route45_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  3, 62, BGEVENT_READ, QuestFind68 ; quest
-	bg_event 10, 21, BGEVENT_READ, QuestFind66 ; quest
+	bg_event 17, 53, BGEVENT_READ, QuestFind72 ; quest
+	bg_event  3, 17, BGEVENT_READ, QuestFind70 ; quest
 	bg_event 10,  4, BGEVENT_READ, Route45Sign
 	bg_event 13, 80, BGEVENT_ITEM, Route45HiddenPpUp
 

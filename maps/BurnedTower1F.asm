@@ -373,16 +373,23 @@ BurnedTower1FSageScript: ; hack
 
 
 
+
+
+
 QuestFind14:
 	setval FIND_14
 	jumpstd QuestFindScript
 
-QuestFind52:
-	setval FIND_52
+QuestFind50:
+	setval FIND_50
 	jumpstd QuestFindScript
 
-QuestFind55:
-	setval FIND_55
+QuestFind53:
+	setval FIND_53
+	jumpstd QuestFindScript
+
+QuestFind57:
+	setval FIND_57
 	jumpstd QuestFindScript
 
 BurnedTower1F_MapEvents:
@@ -408,9 +415,10 @@ BurnedTower1F_MapEvents:
 	coord_event 11,  9, SCENE_BURNEDTOWER1F_RIVAL_BATTLE, BurnedTowerRivalBattleScript
 
 	def_bg_events
-	bg_event 17,  3, BGEVENT_READ, QuestFind55 ; quest
-	bg_event  9,  2, BGEVENT_READ, QuestFind52 ; quest
-	bg_event  3,  1, BGEVENT_READ, QuestFind14 ; quest
+	bg_event  4, 11, BGEVENT_READ, QuestFind57 ; quest
+	bg_event  3,  8, BGEVENT_READ, QuestFind53 ; quest
+	bg_event 10, 12, BGEVENT_READ, QuestFind50 ; quest
+	bg_event  2, 13, BGEVENT_READ, QuestFind14 ; quest
 	bg_event  8,  7, BGEVENT_ITEM, BurnedTower1FHiddenEther
 	bg_event 13, 11, BGEVENT_ITEM, BurnedTower1FHiddenUltraBall
 

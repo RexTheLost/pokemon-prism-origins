@@ -13,8 +13,6 @@ MahoganyPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 MahoganyPokecenter1FPokefanMScript:
-	setval TALKER_157 ; quest
-	callstd QuestTalkScript ; quest
 	jumptextfaceplayer MahoganyPokecenter1FPokefanMText
 
 MahoganyPokecenter1FYoungsterScript:

@@ -431,20 +431,30 @@ Route29TMTrailblaze:
 
 
 
-QuestFind95:
-	setval FIND_95
+
+
+
+
+
+
+QuestFind98:
+	setval FIND_98
 	jumpstd QuestFindScript
 
-QuestFind96:
-	setval FIND_96
+QuestFind100:
+	setval FIND_100
 	jumpstd QuestFindScript
 
-QuestFind97:
-	setval FIND_97
+QuestFind103:
+	setval FIND_103
 	jumpstd QuestFindScript
 
-QuestFind108:
-	setval FIND_108
+QuestFind104:
+	setval FIND_104
+	jumpstd QuestFindScript
+
+QuestFind110:
+	setval FIND_110
 	jumpstd QuestFindScript
 
 QuestFind111:
@@ -453,6 +463,10 @@ QuestFind111:
 
 QuestFind112:
 	setval FIND_112
+	jumpstd QuestFindScript
+
+QuestFind116:
+	setval FIND_116
 	jumpstd QuestFindScript
 
 Route29_MapEvents:
@@ -466,12 +480,14 @@ Route29_MapEvents:
 	coord_event 53,  9, SCENE_ROUTE29_CATCH_TUTORIAL, Route29Tutorial2
 
 	def_bg_events
-	bg_event 40,  7, BGEVENT_READ, QuestFind112 ; quest
-	bg_event 37,  4, BGEVENT_READ, QuestFind111 ; quest
-	bg_event 31,  8, BGEVENT_READ, QuestFind108 ; quest
-	bg_event 33, 14, BGEVENT_READ, QuestFind97 ; quest
-	bg_event  4,  4, BGEVENT_READ, QuestFind96 ; quest
-	bg_event 52,  9, BGEVENT_READ, QuestFind95 ; quest
+	bg_event 46,  9, BGEVENT_READ, QuestFind116 ; quest
+	bg_event 37,  5, BGEVENT_READ, QuestFind112 ; quest
+	bg_event 26,  7, BGEVENT_READ, QuestFind111 ; quest
+	bg_event 48, 11, BGEVENT_READ, QuestFind110 ; quest
+	bg_event 21,  4, BGEVENT_READ, QuestFind104 ; quest
+	bg_event 27, 10, BGEVENT_READ, QuestFind103 ; quest
+	bg_event 43,  3, BGEVENT_READ, QuestFind100 ; quest
+	bg_event 45,  2, BGEVENT_READ, QuestFind98 ; quest
 	bg_event 51,  7, BGEVENT_READ, Route29Sign1
 	bg_event  3,  5, BGEVENT_READ, Route29Sign2
 

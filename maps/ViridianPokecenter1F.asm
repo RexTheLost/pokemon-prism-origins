@@ -31,9 +31,13 @@ ViridianPokecenter1FCooltrainerMScript:
 	end
 
 ViridianPokecenter1FCooltrainerFScript:
+	setval TALKER_161 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer ViridianPokecenter1FCooltrainerFText
 
 ViridianPokecenter1FBugCatcherScript:
+	setval TALKER_160 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer ViridianPokecenter1FBugCatcherText
 
 ViridianPokecenter1FCooltrainerMText:

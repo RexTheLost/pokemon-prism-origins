@@ -13,6 +13,8 @@ VermilionPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 VermilionPokecenter1FFishingGuruScript:
+	setval TALKER_163 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_FOUGHT_SNORLAX
@@ -29,6 +31,8 @@ VermilionPokecenter1FFishingGuruScript:
 	end
 
 VermilionPokecenter1FSailorScript:
+	setval TALKER_166 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer VermilionPokecenter1FSailorText
 
 VermilionPokecenter1FBugCatcherScript:

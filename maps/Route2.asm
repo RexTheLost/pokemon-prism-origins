@@ -155,8 +155,13 @@ Route2TMElectroweb:
 
 
 
-QuestFind79:
-	setval FIND_79
+
+QuestFind81:
+	setval FIND_81
+	jumpstd QuestFindScript
+
+QuestFind84:
+	setval FIND_84
 	jumpstd QuestFindScript
 
 Route2_MapEvents:
@@ -172,7 +177,8 @@ Route2_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 14, 46, BGEVENT_READ, QuestFind79 ; quest
+	bg_event 18, 41, BGEVENT_READ, QuestFind84 ; quest
+	bg_event 19, 41, BGEVENT_READ, QuestFind81 ; quest
 	bg_event  7, 51, BGEVENT_READ, Route2Sign
 	bg_event 11,  9, BGEVENT_READ, Route2DiglettsCaveSign
 	bg_event  7, 23, BGEVENT_ITEM, Route2HiddenMaxEther

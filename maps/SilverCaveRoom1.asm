@@ -29,6 +29,7 @@ SilverCaveRoom1HiddenUltraBall:
 
 
 
+
 QuestFind23:
 	setval FIND_23
 	jumpstd QuestFindScript
@@ -43,7 +44,7 @@ SilverCaveRoom1_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 11, 21, BGEVENT_READ, QuestFind23 ; quest
+	bg_event 11, 22, BGEVENT_READ, QuestFind23 ; quest
 	bg_event 16, 23, BGEVENT_ITEM, SilverCaveRoom1HiddenDireHit
 	bg_event 17, 12, BGEVENT_ITEM, SilverCaveRoom1HiddenUltraBall
 

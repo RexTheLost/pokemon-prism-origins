@@ -3,12 +3,11 @@
 More rumour board step kinds (engine/events/quests.asm), notes carried by setting RAM:
   - BATTLE: R3 (R2 done, its TALK step done): Camper Ted's rematch is won, R3 is done and
     Obstagoon seen
-  - EGG: Cherrygrove generic quest 20 (a LEDYBA Egg for Camper Ted, its TALK step done): a
-    PIDGEY Egg is taken but doesn't count; a LEDYBA Egg finishes it (the note is freed)
-  - KO: Cherrygrove generic quest 11 (4 LEDYBA on Route 30; 3 already): knocking out a wild
-    Ledyba there does the step
-  - FIND: Cherrygrove generic quest 18 (a sketchbook on Route 30, its TALK step done): the
-    spot from tools/hack/data/quest_finds.txt does the step
+  The generic quests are picked from the Cherrygrove board's list as the generator makes it:
+  - EGG: the first Egg request whose giver stands still (its TALK step done): a wrong Egg is
+    taken but doesn't count; the right one (knowing its move, if asked) finishes it
+  - KO: the first Route 30 clear-out, one short: knocking out that wild Pokémon does the step
+  - FIND: the first Route 30 lost item (its TALK step done): its spot does the step
 
 Usage: quest_more_test.py ROM SYM OUT_DIR
 """
@@ -112,21 +111,63 @@ def main():
     finally:
         p.close()
 
-    # ---- EGG: generic 20, a LEDYBA Egg for Camper Ted
+    # the Cherrygrove board's generic quests, as the generator made them
+    sys.path.insert(0, os.path.join(ROOT, 'tools', 'hack'))
+    import quests as qmod
+    import route_benches as rb
+    import sv_tm_balls as tb
+    boards, qlist = qmod.parse()
+    by_const, _ = qmod.map_consts()
+    G = qmod.make_generic(boards, qlist, by_const)[0]['CHERRYGROVE']
+    MOVES = bl.move_numbers()
+
+    def first(kinds, test=lambda q: True):
+        return next(i for i, q in enumerate(G) if [st.kind for st in q.steps] == kinds and test(q))
+
+    def stand_by(key):
+        """(map const, x, y, facing, trainer event or None) to talk to the person at Map:label"""
+        mlabel, slabel = key.split(':')
+        ms = open(os.path.join(ROOT, 'maps', mlabel + '.asm'), encoding='utf-8').read()
+        m = re.search(r'object_event\s+(\d+),\s*(\d+), \w+, (\w+),[^\n]*, %s,' % re.escape(slabel), ms)
+        x, y = int(m.group(1)), int(m.group(2))
+        ev = re.search(r'^%s:\s*\n\ttrainer \w+, \w+, (\w+),' % re.escape(slabel), ms, re.M)
+        reach = tb.walk_reachable(rb.MapData(mlabel))
+        sx, sy, face = next((x + dx, y + dy, f) for dx, dy, f in ((0, 1, 'up'), (0, -1, 'down'), (1, 0, 'left'), (-1, 0, 'right'))
+                            if (x + dx, y + dy) in reach)
+        const = rb.map_info()[1][mlabel]
+        return const, sx, sy, face, ev.group(1) if ev else None
+
+    def still(q):
+        mlabel, slabel = q.steps[0].args[0].split(':')
+        ms = open(os.path.join(ROOT, 'maps', mlabel + '.asm'), encoding='utf-8').read()
+        m = re.search(r'object_event[^\n]*, (\w+),[^\n]*, %s,' % re.escape(slabel), ms)
+        return m and 'STANDING' in m.group(0)
+
+    # ---- EGG: the first Egg request whose giver stands still (its TALK step done)
+    ei = first(['TALK', 'EGG'], still)
+    est = G[ei].steps[1]
+    want, move = est.args[1], (est.args[2] if len(est.args) > 2 else None)
+    wrong = 'RATTATA' if want != 'RATTATA' else 'PIDGEY'
+    mapc, sx, sy, face, event = stand_by(est.args[0])
+
     def egg(species):
         def put(p, mem):
-            tp.set_event(p, 'EVENT_BEAT_CAMPER_TED', True)
+            if event:
+                tp.set_event(p, event, True)
             sid = alloc_species(p, SP[species])
             mem[p.L['wPartyCount']] = 2
             mem[p.L['wPartySpecies'] + 1] = EGG
             mem[p.L['wPartySpecies'] + 2] = 0xff
-            mon2 = p.L['wPartyMon1Species'] + (p.L['wPartyMon2Species'] - p.L['wPartyMon1Species'])
+            mon2 = p.L['wPartyMon2Species']
             mem[mon2] = sid
+            if move:
+                moves = mon2 + (p.L['wPartyMon1Moves'] - p.L['wPartyMon1Species'])
+                mem[moves] = bl.Lab.alloc(p, MOVES[move])
         return put
-    for species, should in (('PIDGEY', False), ('LEDYBA', True)):
-        p = tp.teleport(rom, sym, out, 'ROUTE_46', 4, 13, generic(20, 1, 0, egg(species)))
+    for species, should in ((wrong, False), (want, True)):
+        p = tp.teleport(rom, sym, out, mapc, sx, sy, generic(ei, 1, 0, egg(species)))
         try:
-            p.step(('down',), 4)
+            p.step((face,), 4)
             p.step((), 10)
             p.step(('a',), 4)
             p.step((), 60)
@@ -135,15 +176,17 @@ def main():
             r = rec(p)
             took = p.ram('wPartyCount') == 1
             done = r[0] == 0
-            check(took and done == should, 'EGG with a %s Egg: taken (%s), quest done (%s; record %s): %r'
-                  % (species, took, done, r, text))
+            check(took and done == should, 'EGG (generic %d, %s%s) with a %s Egg: taken (%s), quest done (%s; record %s): %r'
+                  % (ei + 1, want, ' knowing %s' % move if move else '', species, took, done, r, text))
         finally:
             p.close()
 
-    # ---- KO: generic 11, 4 LEDYBA on Route 30 (3 already)
-    p = tp.teleport(rom, sym, out, 'ROUTE_30', 2, 14, generic(11, 0, 3))
+    # ---- KO: the first Route 30 clear-out (one knock-out short)
+    ki = first(['KO', 'TALK'], lambda q: q.steps[0].args[1] == 'ROUTE_30')
+    kspecies, kcount = G[ki].steps[0].args[0], int(G[ki].steps[0].args[2])
+    p = tp.teleport(rom, sym, out, 'ROUTE_30', 2, 14, generic(ki, 0, kcount - 1))
     try:
-        ledyba = None
+        target = None
         for _ in range(400):
             for d in ('down', 'up'):
                 p.walk(d)
@@ -158,26 +201,26 @@ def main():
                 if 'FIGHT' in p.screen_text():
                     break
             mem = p.emu.memory(2)
-            ledyba = alloc_species(p, SP['LEDYBA'])
-            mem[p.L['wTempEnemyMonSpecies']] = ledyba
+            target = alloc_species(p, SP[kspecies])
+            mem[p.L['wTempEnemyMonSpecies']] = target
             win_battle(p)
             p.mash(600, 'b')
         r = rec(p)
-        check(ledyba is not None and r[2] == 1, 'KO: knocking out the 4th LEDYBA does the step (record %s)' % r)
+        check(target is not None and r[2] == 1, 'KO (generic %d): knocking out the %dth %s does the step (record %s)'
+              % (ki + 1, kcount, kspecies, r))
     finally:
         p.close()
 
-    # ---- FIND: generic 18, the sketchbook spot on Route 30
+    # ---- FIND: the first Route 30 lost item (its TALK step done)
+    fi = first(['TALK', 'FIND', 'TALK'], lambda q: q.steps[1].args[0] == 'ROUTE_30')
+    thing = G[fi].steps[1].args[1]
     finds = open(os.path.join(ROOT, 'tools', 'hack', 'data', 'quest_finds.txt'), encoding='utf-8').read()
-    m = re.search(r'G_CHERRYGROVE_18 sketchbook: Route30 \((\d+), (\d+)\)', finds)
+    m = re.search(r'G_CHERRYGROVE_%d %s: Route30 \((\d+), (\d+)\)' % (fi, re.escape(thing)), finds)
     fx, fy = int(m.group(1)), int(m.group(2))
-    sys.path.insert(0, os.path.join(ROOT, 'tools', 'hack'))
-    import route_benches as rb
-    import sv_tm_balls as tb
     reach = tb.walk_reachable(rb.MapData('Route30'))
-    stand = next((fx + dx, fy + dy, face) for dx, dy, face in ((0, 1, 'up'), (0, -1, 'down'), (1, 0, 'left'), (-1, 0, 'right'))
+    stand = next((fx + dx, fy + dy, f) for dx, dy, f in ((0, 1, 'up'), (0, -1, 'down'), (1, 0, 'left'), (-1, 0, 'right'))
                  if (fx + dx, fy + dy) in reach)
-    p = tp.teleport(rom, sym, out, 'ROUTE_30', stand[0], stand[1], generic(18, 1))
+    p = tp.teleport(rom, sym, out, 'ROUTE_30', stand[0], stand[1], generic(fi, 1))
     try:
         p.step((stand[2],), 4)
         p.step((), 10)
@@ -186,7 +229,8 @@ def main():
         text = ' '.join(p.screen_text().split())
         p.mash(400, 'b')
         r = rec(p)
-        check(r[2] == 2, 'FIND: the sketchbook spot at (%d, %d) does the step (record %s): %r' % (fx, fy, r, text))
+        check(r[2] == 2, 'FIND (generic %d): the %s spot at (%d, %d) does the step (record %s): %r'
+              % (fi + 1, thing, fx, fy, r, text))
     finally:
         p.close()
     return 0 if all(results) else 1

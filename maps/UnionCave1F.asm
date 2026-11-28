@@ -207,16 +207,19 @@ UnionCave1FUnusedSignText:
 
 
 
+
+
+
+QuestFind39:
+	setval FIND_39
+	jumpstd QuestFindScript
+
 QuestFind40:
 	setval FIND_40
 	jumpstd QuestFindScript
 
 QuestFind41:
 	setval FIND_41
-	jumpstd QuestFindScript
-
-QuestFind42:
-	setval FIND_42
 	jumpstd QuestFindScript
 
 UnionCave1F_MapEvents:
@@ -231,9 +234,9 @@ UnionCave1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 12, 22, BGEVENT_READ, QuestFind42 ; quest
-	bg_event  6,  6, BGEVENT_READ, QuestFind41 ; quest
-	bg_event 17,  5, BGEVENT_READ, QuestFind40 ; quest
+	bg_event 15, 17, BGEVENT_READ, QuestFind41 ; quest
+	bg_event 16,  9, BGEVENT_READ, QuestFind40 ; quest
+	bg_event  0, 15, BGEVENT_READ, QuestFind39 ; quest
 
 	def_object_events
 	object_event  3,  6, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerHikerDaniel, -1

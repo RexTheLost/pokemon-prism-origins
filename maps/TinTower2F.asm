@@ -3,6 +3,10 @@ TinTower2F_MapScripts:
 
 	def_callbacks
 
+QuestFind55:
+	setval FIND_55
+	jumpstd QuestFindScript
+
 TinTower2F_MapEvents:
 	db 0, 0 ; filler
 
@@ -13,5 +17,6 @@ TinTower2F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 13,  2, BGEVENT_READ, QuestFind55 ; quest
 
 	def_object_events

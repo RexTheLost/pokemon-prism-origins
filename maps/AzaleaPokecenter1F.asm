@@ -22,7 +22,7 @@ AzaleaPokecenter1FGentlemanScript:
 	jumptextfaceplayer AzaleaPokecenter1FGentlemanText
 
 AzaleaPokecenter1FFishingGuruScript:
-	setval TALKER_150 ; quest
+	setval TALKER_152 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer AzaleaPokecenter1FFishingGuruText
 

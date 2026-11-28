@@ -129,9 +129,6 @@ Route4TMLeechLife:
 
 
 
-QuestFind87:
-	setval FIND_87
-	jumpstd QuestFindScript
 
 Route4_MapEvents:
 	db 0, 0 ; filler
@@ -142,7 +139,6 @@ Route4_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  7, 16, BGEVENT_READ, QuestFind87 ; quest
 	bg_event  3,  7, BGEVENT_READ, MtMoonSquareSign
 	bg_event 10,  3, BGEVENT_ITEM, Route4HiddenUltraBall
 

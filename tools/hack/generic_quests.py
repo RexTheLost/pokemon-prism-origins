@@ -12,6 +12,7 @@ Kinds: deliver, show, battle, find, exterminate, silly situations, breeding.
 import os
 import random
 import re
+import textwrap
 
 import route_benches as rb
 
@@ -124,6 +125,7 @@ def read(*p):
 
 
 def camel_to_place(label):
+    label = re.sub(r'B?\d+F$', '', label)
     s = re.sub(r'Pokecenter1F$', ' CENTER', label)
     s = re.sub(r'(City|Town|Island)$', '', s)
     s = re.sub(r'([a-z])([A-Z0-9])', r'\1 \2', s)
@@ -136,6 +138,38 @@ def species_name(const):
     const = re.sub(r'_(ALOLA|GALAR|HISUI|PALDEA)(_\w+)?$', '', const)
     return {'MR_MIME': 'MR.MIME', 'FARFETCH_D': "FARFETCH'D", 'MIME_JR': 'MIME JR.', 'HO_OH': 'HO-OH',
             'PORYGON_Z': 'PORYGON-Z', 'MR_RIME': 'MR.RIME'}.get(const, const.replace('_', ' '))
+
+
+def place_phrase(label):
+    """where someone at map LABEL is: "on ROUTE 30", "in the CHERRYGROVE CENTER", "in a
+    CHERRYGROVE house", "in the ROUTE 29 gate", "in CHERRYGROVE", "in UNION CAVE" """
+    words = re.findall(r'[A-Z][a-z]*|\d+', label)
+    if label.endswith('Pokecenter1F'):
+        return 'in the %s CENTER' % camel_to_place(label[:-len('Pokecenter1F')])
+    if re.search(r'Gate$', label):
+        first = re.match(r'(Route\d+)', label)
+        return 'in the %s gate' % (camel_to_place(first.group(1)) if first else camel_to_place(label[:-4]))
+    if re.search(r'(House|Mart|Shop|Kiln|Cafe|Room|Hall|Apartment|Mansion\d*F?)\b|House', label):
+        return 'in a %s house' % words[0].upper()
+    if label.startswith('Route'):
+        return 'on %s' % camel_to_place(label)
+    return 'in %s' % camel_to_place(label)
+
+
+def fit_hint(template, forms, *rest):
+    """template % (form, ...) with the fullest person form that fits a note (3 lines of 15)"""
+    for f in forms:
+        text = articles(template % ((f,) + rest))
+        if len(textwrap.wrap(text, 15)) <= 3:
+            return text
+    return articles(template % ((forms[-1],) + rest))
+
+
+def articles(t, caps=False):
+    """"a ARON" -> "an ARON" (in a title in capitals: "A ARON" -> "AN ARON")"""
+    if caps:
+        return re.sub(r'\bA ([AEIOU][A-Z])', r'AN \1', t)
+    return re.sub(r'\b([Aa]) ([AEIOU][A-Z])', lambda m: ('An ' if m.group(1) == 'A' else 'an ') + m.group(2), t)
 
 
 class World:
@@ -168,17 +202,18 @@ class World:
                     self.egg_moves[m.group(1).lower()] = moves
 
     def person(self, key):
-        """(short, long) descriptions of the person at Map:label"""
+        """(forms, long) for the person at Map:label: forms from fullest to shortest, for hints
+        ("the man on ROUTE 30", "the man"), long for dialogue"""
         mlabel, slabel = key.split(':')
         s = read('maps', mlabel + '.asm')
-        place = camel_to_place(mlabel)
+        where = place_phrase(mlabel)
         m = re.search(r'^%s:\s*\n\ttrainer (\w+), (\w+),' % re.escape(slabel), s, re.M)
         if m:
             name = '%s %s' % (self.class_names.get(m.group(1), m.group(1)), m.group(2).rstrip('0123456789'))
-            return name, '%s on %s' % (name, place)
+            return [name], '%s %s' % (name, where)
         sp = re.search(r'object_event[^\n]*SPRITE_(\w+)[^\n]*, %s,' % re.escape(slabel), s)
         noun = NOUNS.get(sp.group(1), 'person') if sp else 'person'
-        return '%s, %s' % (noun, place), 'the %s in %s' % (noun, place)
+        return ['the %s %s' % (noun, where), 'the %s' % noun], 'the %s %s' % (noun, where)
 
     def egg_move(self, species, rnd):
         moves = self.egg_moves.get(species.replace('_', '').lower())
@@ -254,6 +289,8 @@ def make(boards, quests_by_board, hidden, by_const, Quest, Step, fits):
             for attempt in range(40):
                 q = Quest('G_%s_%d' % (b['id'], n), 'JOB', None, b['id'])
                 ok = build(kind, q, Step, rnd, world, people, targets, routes, species, breedable, trainers, by_const)
+                if ok:
+                    fix_articles(q)
                 if ok and fits(q):
                     break
                 kind = rnd.choice(['SHOW', 'SILLY', 'DELIVER']) if attempt > 10 else kind
@@ -262,6 +299,17 @@ def make(boards, quests_by_board, hidden, by_const, Quest, Step, fits):
             made.append(q)
         out[b['id']] = made
     return out
+
+
+def fix_articles(q):
+    """"a ARON" -> "an ARON", "A ARON" -> "AN ARON" (names in capitals starting with a vowel)"""
+    def fix(t, caps=False):
+        if caps:   # a title in capitals: A ARON -> AN ARON
+            return re.sub(r'\bA ([AEIOU][A-Z])', r'AN \1', t)
+        return re.sub(r'\b([Aa]) ([AEIOU][A-Z])', lambda m: ('An ' if m.group(1) == 'A' else 'an ') + m.group(2), t)
+    q.title, q.teaser = fix(q.title, True), fix(q.teaser)
+    for st in q.steps:
+        st.hint, st.say = fix(st.hint), fix(st.say)
 
 
 def pay(rnd):
@@ -284,16 +332,16 @@ def build(kind, q, Step, rnd, world, people, targets, routes, species, breedable
     if not people:
         return False
     giver = rnd.choice(people)
-    g_short, g_long = world.person(giver)
+    g_forms, g_long = world.person(giver)
     q.pay = pay(rnd)
     place = camel_to_place(by_const.get(rnd.choice(routes), 'Route1')) if routes else 'ROUTE 1'
     if kind == 'DELIVER':
         target = rnd.choice([t for t in targets if t != giver] or targets)
-        t_short, t_long = world.person(target)
+        t_forms, t_long = world.person(target)
         q.title, q.teaser = 'PLEASE DELIVER A PARCEL', 'Wanted: someone to carry a parcel.'
-        q.steps = [step(Step, 'TALK', [giver], 'Get the parcel: %s.' % g_short,
+        q.steps = [step(Step, 'TALK', [giver], fit_hint('Get the parcel from %s.', g_forms),
                         'Oh, you took my note! Please take this parcel to %s.' % t_long),
-                   step(Step, 'TALK', [target], 'Take it to the %s.' % t_short,
+                   step(Step, 'TALK', [target], fit_hint('Take it to %s.', t_forms),
                         'A parcel for me? How nice! Thank you for bringing it.')]
     elif kind == 'SHOW':
         if not species:
@@ -301,20 +349,19 @@ def build(kind, q, Step, rnd, world, people, targets, routes, species, breedable
         sp = rnd.choice(species)
         name = species_name(sp)
         q.title, q.teaser = 'SHOW ME A %s' % name, 'Wanted: a look at a %s.' % name
-        q.steps = [step(Step, 'SHOW', [giver, sp], 'Show a %s to the %s.' % (name, g_short),
+        q.steps = [step(Step, 'SHOW', [giver, sp], fit_hint('Show %s a %s.', g_forms, name),
                         'A %s! I have wanted to see one up close. Thank you!' % name)]
     elif kind == 'BATTLE':
         if not trainers:
             return False
         tr = rnd.choice(trainers)
-        t_short, t_long = world.person(tr)
+        t_forms, t_long = world.person(tr)
         q.title, q.teaser = 'BEAT THE BRAGGART', 'Someone keeps bragging. Beat them!'
-        q.steps = [step(Step, 'TALK', [giver], 'Ask the %s.' % g_short,
-                        '%s keeps bragging about never losing. Please, beat them once!' % t_long.capitalize()
-                        if not t_long[0].isupper() else '%s keeps bragging about never losing. Please, beat them once!' % t_long),
-                   step(Step, 'BATTLE', [tr], 'Beat %s in a rematch.' % t_short,
+        q.steps = [step(Step, 'TALK', [giver], fit_hint('Ask %s.', g_forms),
+                        '%s keeps bragging about never losing. Please, beat them once!' % (t_long[0].upper() + t_long[1:])),
+                   step(Step, 'BATTLE', [tr], fit_hint('Beat %s in a rematch.', t_forms),
                         'Fine, fine! You win. I will brag a little less.'),
-                   step(Step, 'TALK', [giver], 'Tell the %s.' % g_short,
+                   step(Step, 'TALK', [giver], fit_hint('Tell %s.', g_forms),
                         'You beat them? Ha! Maybe now it will be quiet around here. Thanks!')]
     elif kind == 'FIND':
         if not routes:
@@ -323,11 +370,11 @@ def build(kind, q, Step, rnd, world, people, targets, routes, species, breedable
         mapc = rnd.choice(routes)
         where = camel_to_place(by_const[mapc])
         q.title, q.teaser = 'LOST: MY %s' % thing.upper(), 'Lost: a %s on %s.' % (thing, where)
-        q.steps = [step(Step, 'TALK', [giver], 'Ask the %s.' % g_short,
+        q.steps = [step(Step, 'TALK', [giver], fit_hint('Ask %s.', g_forms),
                         'I lost my %s on %s. Could you look for it?' % (thing, where)),
                    step(Step, 'FIND', [mapc, thing], 'Search %s for the %s.' % (where, thing),
                         'Found it! A %s, just like the note said.' % thing),
-                   step(Step, 'TALK', [giver], 'Return it to the %s.' % g_short,
+                   step(Step, 'TALK', [giver], fit_hint('Return it to %s.', g_forms),
                         'My %s! Thank you so much!' % thing)]
     elif kind == 'KO':
         cands = [(c, s) for c in routes for s in sorted(world.wild.get(c, ())) if s in species]
@@ -338,7 +385,7 @@ def build(kind, q, Step, rnd, world, people, targets, routes, species, breedable
         q.title, q.teaser = '%d %s TROUBLE' % (count, name), 'Too many %s on %s!' % (name, where)
         q.steps = [step(Step, 'KO', [sp, mapc, str(count)], 'Knock out %d %s on %s.' % (count, name, where),
                         'That is enough %s for now.' % name),
-                   step(Step, 'TALK', [giver], 'Report to the %s.' % g_short,
+                   step(Step, 'TALK', [giver], fit_hint('Report to %s.', g_forms),
                         'You calmed the %s down? Thank you! Things will be quiet again.' % name)]
     elif kind == 'SILLY':
         title, teaser, mech, ask, mid, end = rnd.choice(SILLY)
@@ -348,16 +395,16 @@ def build(kind, q, Step, rnd, world, people, targets, routes, species, breedable
         q.title, q.teaser = title.format(**fill), teaser.format(**fill)
         if mech == 'VISIT':
             mapc = next(c for c, l in by_const.items() if camel_to_place(l) == place) if place else routes[0]
-            q.steps = [step(Step, 'TALK', [giver], 'Ask the %s.' % g_short, ask.format(**fill)),
+            q.steps = [step(Step, 'TALK', [giver], fit_hint('Ask %s.', g_forms), ask.format(**fill)),
                        step(Step, 'VISIT', [mapc], 'Go look on %s.' % place, mid.format(**fill)),
-                       step(Step, 'TALK', [giver], 'Tell the %s.' % g_short, end.format(**fill))]
+                       step(Step, 'TALK', [giver], fit_hint('Tell %s.', g_forms), end.format(**fill))]
         elif mech == 'GIVE':
-            q.steps = [step(Step, 'TALK', [giver], 'Ask the %s.' % g_short, ask.format(**fill)),
-                       step(Step, 'GIVE', [giver, item, '1'], 'Bring a %s to the %s.' % (fill['item'], g_short),
+            q.steps = [step(Step, 'TALK', [giver], fit_hint('Ask %s.', g_forms), ask.format(**fill)),
+                       step(Step, 'GIVE', [giver, item, '1'], fit_hint('Bring %s a %s.', g_forms, fill['item']),
                             mid.format(**fill))]
         else:
-            q.steps = [step(Step, 'TALK', [giver], 'Ask the %s.' % g_short, ask.format(**fill)),
-                       step(Step, 'SHOW', [giver, sp], 'Show a %s to the %s.' % (fill['species'], g_short),
+            q.steps = [step(Step, 'TALK', [giver], fit_hint('Ask %s.', g_forms), ask.format(**fill)),
+                       step(Step, 'SHOW', [giver, sp], fit_hint('Show %s a %s.', g_forms, fill['species']),
                             mid.format(**fill))]
     elif kind == 'BREED':
         if not breedable:
@@ -367,9 +414,9 @@ def build(kind, q, Step, rnd, world, people, targets, routes, species, breedable
         move = world.egg_move(sp, rnd) if rnd.random() < 0.5 else None
         q.title, q.teaser = 'WANTED: AN EGG', 'Wanted: a %s EGG.' % name
         want = '%s EGG' % name if not move else '%s EGG with %s' % (name, move.replace('_', ' '))
-        q.steps = [step(Step, 'TALK', [giver], 'Ask the %s.' % g_short,
+        q.steps = [step(Step, 'TALK', [giver], fit_hint('Ask %s.', g_forms),
                         'I would love to raise a %s from an EGG%s. The DAY-CARE can help you.'
                         % (name, '' if not move else ', one that knows %s' % move.replace('_', ' '))),
-                   step(Step, 'EGG', [giver, sp] + ([move] if move else []), 'Bring the %s a %s.' % (g_short, want),
+                   step(Step, 'EGG', [giver, sp] + ([move] if move else []), fit_hint('Bring %s a %s.', g_forms, want),
                         'This EGG is just right! I will raise it with love. Please take this.')]
     return True

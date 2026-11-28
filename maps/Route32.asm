@@ -934,9 +934,6 @@ Route32TMWaterPulse:
 
 
 
-QuestFind39:
-	setval FIND_39
-	jumpstd QuestFindScript
 
 Route32_MapEvents:
 	db 0, 0 ; filler
@@ -952,7 +949,6 @@ Route32_MapEvents:
 	coord_event  7, 71, SCENE_ROUTE32_OFFER_SLOWPOKETAIL, Route32WannaBuyASlowpokeTailScript
 
 	def_bg_events
-	bg_event 19, 10, BGEVENT_READ, QuestFind39 ; quest
 	bg_event 13,  5, BGEVENT_READ, Route32Sign
 	bg_event  9,  1, BGEVENT_READ, Route32RuinsSign
 	bg_event 10, 84, BGEVENT_READ, Route32UnionCaveSign

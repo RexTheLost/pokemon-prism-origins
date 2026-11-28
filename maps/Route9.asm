@@ -227,16 +227,11 @@ Route9ProtectorBall:
 
 
 
+
+
+
 QuestFind33:
 	setval FIND_33
-	jumpstd QuestFindScript
-
-QuestFind114:
-	setval FIND_114
-	jumpstd QuestFindScript
-
-QuestFind116:
-	setval FIND_116
 	jumpstd QuestFindScript
 
 Route9_MapEvents:
@@ -248,9 +243,7 @@ Route9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  6, 12, BGEVENT_READ, QuestFind116 ; quest
-	bg_event 27,  0, BGEVENT_READ, QuestFind114 ; quest
-	bg_event 53,  8, BGEVENT_READ, QuestFind33 ; quest
+	bg_event 53,  9, BGEVENT_READ, QuestFind33 ; quest
 	bg_event 15,  7, BGEVENT_READ, Route9Sign
 	bg_event 41, 15, BGEVENT_ITEM, Route9HiddenEther
 

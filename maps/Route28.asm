@@ -22,8 +22,13 @@ Route28TMBraveBird:
 
 
 
+
 QuestFind24:
 	setval FIND_24
+	jumpstd QuestFindScript
+
+QuestFind78:
+	setval FIND_78
 	jumpstd QuestFindScript
 
 Route28_MapEvents:
@@ -36,7 +41,8 @@ Route28_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  0, 17, BGEVENT_READ, QuestFind24 ; quest
+	bg_event 39, 13, BGEVENT_READ, QuestFind78 ; quest
+	bg_event  0, 16, BGEVENT_READ, QuestFind24 ; quest
 	bg_event 31,  5, BGEVENT_READ, Route28Sign
 	bg_event 25,  2, BGEVENT_ITEM, Route28HiddenRareCandy
 

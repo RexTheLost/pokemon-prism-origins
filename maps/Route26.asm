@@ -425,8 +425,17 @@ Route26TMSwordsDance:
 
 
 
-QuestFind72:
-	setval FIND_72
+
+QuestFind75:
+	setval FIND_75
+	jumpstd QuestFindScript
+
+QuestFind76:
+	setval FIND_76
+	jumpstd QuestFindScript
+
+QuestFind77:
+	setval FIND_77
 	jumpstd QuestFindScript
 
 Route26_MapEvents:
@@ -440,7 +449,9 @@ Route26_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 13,  4, BGEVENT_READ, QuestFind72 ; quest
+	bg_event  2, 38, BGEVENT_READ, QuestFind77 ; quest
+	bg_event  9, 30, BGEVENT_READ, QuestFind76 ; quest
+	bg_event  1, 32, BGEVENT_READ, QuestFind75 ; quest
 	bg_event  8,  6, BGEVENT_READ, Route26Sign
 
 	def_object_events

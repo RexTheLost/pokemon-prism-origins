@@ -1,0 +1,419 @@
+<title>Prism Crystal Change Report</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Archivo:wght@600;700&display=swap">
+<style>
+/* Layout: one reading column with a sticky contents rail on wide screens; tables scroll in place. */
+:root {
+  --bg: #f6f5f1;
+  --surface: #ffffff;
+  --fg: #1f2329;
+  --muted: #5d6470;
+  --line: #dcd9d0;
+  --accent: #b5402a;
+  --accent-soft: #f4e3dd;
+  --ok: #2f7a4f;
+  --code-bg: #efede7;
+  --font-display: "Archivo", "Segoe UI", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #16181c; --surface: #1e2126; --fg: #e6e4df; --muted: #a2a8b2; --line: #33373e;
+    --accent: #e3795f; --accent-soft: #3a2621; --ok: #6cc08e; --code-bg: #262a30; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #16181c; --surface: #1e2126; --fg: #e6e4df; --muted: #a2a8b2; --line: #33373e;
+  --accent: #e3795f; --accent-soft: #3a2621; --ok: #6cc08e; --code-bg: #262a30; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 32px 64px;
+}
+.wrap { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 40px; }
+@media (max-width: 860px) { .wrap { grid-template-columns: minmax(0, 1fr); } nav.toc { position: static !important; } }
+nav.toc { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 24px); align-self: start; font-size: 13px; }
+nav.toc p { font-family: var(--font-display); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: 11px; color: var(--muted); margin: 0 0 8px; }
+nav.toc ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
+nav.toc a { color: var(--fg); text-decoration: none; display: block; padding: 3px 8px; border-left: 2px solid var(--line); }
+nav.toc a:hover, nav.toc a:focus-visible { border-left-color: var(--accent); color: var(--accent); outline: none; }
+main { min-width: 0; }
+header.top { border-bottom: 2px solid var(--fg); padding-bottom: 20px; margin-bottom: 8px; }
+.eyebrow { font-family: var(--font-mono); font-size: 12px; color: var(--accent); letter-spacing: .04em; }
+h1 { font-family: var(--font-display); font-size: clamp(28px, 4vw, 40px); line-height: 1.1; margin: 6px 0 12px; text-wrap: balance; }
+h2 { font-family: var(--font-display); font-size: 22px; margin: 48px 0 8px; padding-top: 12px; border-top: 1px solid var(--line); text-wrap: balance; }
+h3 { font-size: 16px; font-weight: 600; margin: 24px 0 6px; }
+p, li { max-width: 68ch; }
+.lede { color: var(--muted); font-size: 16px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; color: var(--muted); margin-top: 12px; }
+.meta b { color: var(--fg); font-weight: 500; }
+code, .mono { font-family: var(--font-mono); font-size: .88em; background: var(--code-bg); padding: 1px 5px; border-radius: 3px; }
+.tablebox { overflow-x: auto; margin: 12px 0; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+th { font-family: var(--font-display); font-weight: 600; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+td.k { font-family: var(--font-mono); font-size: 13px; white-space: nowrap; }
+.issue { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: 14px 16px; margin: 12px 0; display: grid; gap: 6px; }
+.issue h4 { margin: 0; font-size: 15px; font-weight: 600; }
+.issue dl { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 4px 12px; margin: 0; font-size: 14px; }
+.issue dt { color: var(--muted); font-family: var(--font-mono); font-size: 12px; padding-top: 2px; }
+.issue dd { margin: 0; }
+.tag { display: inline-block; font-family: var(--font-mono); font-size: 11px; padding: 1px 6px; border-radius: 3px; border: 1px solid var(--line); color: var(--muted); }
+.tag.game { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.tag.done { border-color: var(--ok); color: var(--ok); }
+.port { border-left: 3px solid var(--accent); padding: 4px 0 4px 14px; margin: 14px 0; }
+.port p { margin: 4px 0; }
+ul, ol.plain { padding-left: 20px; }
+footer { margin-top: 56px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; }
+a { color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Contents">
+    <p>Contents</p>
+    <ol>
+      <li><a href="#summary">Summary and commits</a></li>
+      <li><a href="#poster">Nurse Joy poster fix</a></li>
+      <li><a href="#deepsea">Deep Sea Tooth and Scale</a></li>
+      <li><a href="#footprints">Pokédex footprints</a></li>
+      <li><a href="#boards">Rumour boards: design</a></li>
+      <li><a href="#build">Rumour boards: how it's built</a></li>
+      <li><a href="#content">Rumour boards: content</a></li>
+      <li><a href="#bugs">What went wrong, and the fixes</a></li>
+      <li><a href="#items">Wild held items</a></li>
+      <li><a href="#porting">Notes for the port</a></li>
+      <li><a href="#open">Still open</a></li>
+      <li><a href="#files">Where everything is</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <header class="top">
+      <div class="eyebrow">POKÉMON PRISM · CRYSTAL BRANCH · HANDOFF</div>
+      <h1>Prism Crystal Change Report</h1>
+      <p class="lede">What changed on the Crystal side of Prism in this round, how each feature is meant to behave, what broke along the way and how it was fixed. Written so the Prism Advance team can rebuild the same behaviour on their engine.</p>
+      <div class="meta">
+        <span>Repository: <b>pokecrystal</b>, branch <b>hack</b></span>
+        <span>Commits: <b>c8fe6736c</b> to <b>03016e0cf</b></span>
+        <span>ROM: <b>pokemon_prism.gbc</b></span>
+      </div>
+    </header>
+
+    <section id="summary">
+      <h2>Summary and commits</h2>
+      <p>Six pieces of work: a display fix for the Pokémon Center poster, battle effects for Clamperl's two Deep Sea items, Pokédex footprints for every added Pokémon, the rumour board quest system (the big one), a 1-in-10 wild held item rate with fitting items for every species, and the notes files. Every feature has a harness test that plays the ROM in an emulator.</p>
+      <div class="tablebox"><table>
+        <thead><tr><th>Commit</th><th>What it contains</th></tr></thead>
+        <tbody>
+          <tr><td class="k">c8fe6736c</td><td>Nurse Joy poster: drawn at the wrong scroll; the room scrambled after closing it.</td></tr>
+          <tr><td class="k">7f8773997</td><td>CHANGELOG corrections (old saves don't load, Gen 4+ status, side-view benches).</td></tr>
+          <tr><td class="k">80fdab30e</td><td>Deep Sea Tooth and Deep Sea Scale battle effects for Clamperl.</td></tr>
+          <tr><td class="k">9b6f9e4f2</td><td>Pokédex footprints for the 223 added Pokémon.</td></tr>
+          <tr><td class="k">1cab065ce</td><td>Rumour boards phase 1: the board, the quest engine, Pokégear NOTES, first two boards.</td></tr>
+          <tr><td class="k">d656788b9</td><td>All 22 boards' notes, 704 generic quests, the extra step kinds.</td></tr>
+          <tr><td class="k">064f0c47a</td><td>Indigo Plateau board, wild held items 1 in 10, NAP and FISH tests, notes files.</td></tr>
+          <tr><td class="k">03016e0cf</td><td>Fixes: carried generic quests never advanced; winning a quest rematch froze the game.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="poster">
+      <h2>Nurse Joy poster fix</h2>
+      <p><b>How it should work.</b> Reading the poster beside the PC in a Pokémon Center shows a full-screen picture; A or B closes it and the room comes back as it was.</p>
+      <div class="issue">
+        <h4>The picture was shifted, and the room was scrambled after closing it <span class="tag game">game bug</span></h4>
+        <dl>
+          <dt>Seen</dt><dd>On a real save (mGBA), junk tiles filled the top four rows and right two columns of the picture. After closing, the room was drawn offset until the player left through the door. The harness missed it because its test start happened to have the map scroll at zero.</dd>
+          <dt>Cause</dt><dd>The picture is written to the top-left of the background map, but the overworld's scroll registers and background anchor were left wherever walking had put them. Closing redrew the room at the anchor the overworld no longer used.</dd>
+          <dt>Fix</dt><dd>Re-anchor the background map first, the same way a text box does when it opens (<code>ReanchorBGMap_NoOAMUpdate</code>). That also turns the window layer on with a copy of the room, which then covered the picture, so the window is hidden while the poster is up (<code>hWY</code> past the bottom). Closing ends with <code>CloseText</code>, which puts everything back the way a closed text box does.</dd>
+        </dl>
+      </div>
+      <div class="port"><p><b>For the port:</b> any full-screen view opened from the overworld has to reset the camera or scroll before drawing at fixed screen positions, and restore it on exit. Test from a spot where the map is scrolled, not just from a warp-in position.</p></div>
+    </section>
+
+    <section id="deepsea">
+      <h2>Deep Sea Tooth and Scale</h2>
+      <p><b>How it should work.</b> As in Gen 3: held by Clamperl, the Deep Sea Tooth doubles its Special Attack and the Deep Sea Scale doubles its Special Defense. On anyone else they do nothing in battle. Both still work as trade-evolution items.</p>
+      <p><b>How it's built.</b> The Tooth is checked next to the Light Ball (attacker's special stat). The Scale is a new check on the defender's Special Defense, run in both the player's and the enemy's damage routines.</p>
+      <div class="issue">
+        <h4>Test first said the Tooth did nothing <span class="tag">test setup</span></h4>
+        <dl>
+          <dt>Cause</dt><dd>The species check reads the party structure's species, not the battle copy. The test had only changed the battle copy.</dd>
+          <dt>Result</dt><dd>With both set: 12 damage without the Tooth, 24 with it; another species holding it, 12; a wild Clamperl holding the Scale took 7 instead of 13.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="footprints">
+      <h2>Pokédex footprints</h2>
+      <p><b>How it should work.</b> Every added Pokémon shows a footprint in its Pokédex entry.</p>
+      <div class="issue">
+        <h4>The 223 added Pokémon showed a solid black square <span class="tag game">game bug</span></h4>
+        <dl>
+          <dt>Cause</dt><dd>Their footprint data was all zeros. In Crystal's footprint format a set bit is background, so zeros draw a full square. Crystal's own footless Pokémon (Magikarp, Geodude) use all ones.</dd>
+          <dt>Fix</dt><dd>20 original prints were drawn, 10 foot types in a large and a small size: paw, claw, talon, webbed, flipper, hoof, stomp, hand, insect and tiny feet. Each species got a type and size. Regional variants copy their base form's print, and Pokémon without feet get the empty print.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="boards">
+      <h2>Rumour boards: design</h2>
+      <p>This is the approved design, as the player sees it.</p>
+      <h3>The board</h3>
+      <ul>
+        <li>A corkboard on the wall of every Pokémon Center (22 of them). Reading it shows the board full-screen with up to 12 notes pinned on it.</li>
+        <li>Each town's board has notes about its own area. 4 notes are up at the start, and 2 more open with each badge (any badge, Johto or Kanto).</li>
+        <li>Rumour notes are cream with a red pin. Side jobs and generic quests are blue with a blue pin. A slot that isn't open yet shows a bare pin. The selected note turns yellow and its teaser shows in the box below.</li>
+        <li>A reads a note: its title, then a checklist of steps (done steps ticked, the next step's hint, later steps hidden as dots). A again takes it down.</li>
+      </ul>
+      <h3>Notes</h3>
+      <ul>
+        <li><b>Rumours:</b> one per hidden species: every regional variant and its evolved forms, every wild Pokémon at 5% or less, the special-spot ones (Lake of Rage Feebas, Tin Tower Chimecho, Whirl Islands fishing) and the legendaries. A rumour is a short chain of steps: common Pokémon take 1–2, rare ones and legendaries 3–5. Finishing it fills in that Pokémon's Pokédex entry (picture and area). It doesn't give the Pokémon.</li>
+        <li><b>Side jobs:</b> at least one per regional-variant line, plus short errands. They pay money and items, not Pokédex info.</li>
+        <li><b>Steps only count while you carry the note.</b> Talking to the right person does nothing special until the note is taken.</li>
+        <li>Legendary rumours can be started early; their last step only works after the Elite Four.</li>
+        <li>The radio rumours (daily swarms and Oak's talk) are a separate system that stays as it was.</li>
+      </ul>
+      <h3>Carrying notes</h3>
+      <ul>
+        <li>Taken notes go into the Pokégear's NOTES screen: press SELECT on the clock card. It's a flip-book of posted notes, one note per page with the others stacked behind it. Left and right flip, and a page count shows where you are. There's no limit on how many you carry.</li>
+        <li>A finished note drops off: a rumour on its last step, a job or generic quest when it pays.</li>
+      </ul>
+      <h3>Generic quests</h3>
+      <ul>
+        <li>A spot emptied by taking a note fills with a generic quest the next day (game clock). The specific notes still open by badge, so boards never run dry.</li>
+        <li>Kinds: deliver a parcel, show a Pokémon, rematch a trainer, find a lost item, knock out a number of one wild Pokémon, silly situations, and breeding (an Egg of a species, sometimes knowing an egg move). An Egg's contents are hidden; a wrong one is kept and you breed another.</li>
+        <li>Pay: a little money that grows with badges, plus a common or uncommon item, sometimes a rare ball.</li>
+      </ul>
+      <h3>Who gives the steps</h3>
+      <p>Only existing NPCs: townsfolk, house and Center visitors, and route trainers (once beaten, they get the new lines). Nobody tied to Crystal's story is used: Elm and his aide, Kurt's family, gym leaders and gym trainers, Clair, Lance, Eusine, Morty, the Kimono Girls, the Moomoo Farm family, the Pharmacist, the Mahogany souvenir granny, the Dragon Shrine elder, Team Rocket, the rival, the story sages, the Day-Care couple. The hack's own variant gift and trade NPCs are used as they are.</p>
+    </section>
+
+    <section id="build">
+      <h2>Rumour boards: how it's built</h2>
+      <h3>Data, then a generator</h3>
+      <p>The notes are plain text files (<code>tools/hack/data/quests.txt</code>, <code>quests_johto.txt</code>, <code>quests_kanto.txt</code>). <code>tools/hack/quests.py</code> turns them into game tables and patches the maps. Its <code>check</code> mode reports every problem at once: missing labels, unknown items or species, text that won't fit, and so on. Text is wrapped automatically: dialogue at 18 letters a line, note hints at 15 letters and 3 lines, titles at 15 and 2, teasers at 18 and 2.</p>
+      <h3>Step kinds</h3>
+      <div class="tablebox"><table>
+        <thead><tr><th>Kind</th><th>Done when the player…</th><th>Arguments</th></tr></thead>
+        <tbody>
+          <tr><td class="k">TALK</td><td>talks to that person</td><td>map and script label</td></tr>
+          <tr><td class="k">BATTLE</td><td>wins a rematch with that person</td><td>a route trainer's header, or any person plus a trainer class and team</td></tr>
+          <tr><td class="k">SHOW</td><td>talks to them with that Pokémon in the party</td><td>one species, or a list (any of them counts)</td></tr>
+          <tr><td class="k">SHOWITEM</td><td>talks to them with that item in the bag (it's kept)</td><td>item</td></tr>
+          <tr><td class="k">GIVE</td><td>talks to them and hands the items over</td><td>item, count</td></tr>
+          <tr><td class="k">EGG</td><td>hands over an Egg of that Pokémon (knowing a move, if given)</td><td>species, optional move</td></tr>
+          <tr><td class="k">VISIT</td><td>takes a step on that map (at a time of day, on a radio rumour day)</td><td>map, time, rumour species</td></tr>
+          <tr><td class="k">FIND</td><td>searches a spot on that map (placed by the generator on a reachable square)</td><td>map, item description</td></tr>
+          <tr><td class="k">KO</td><td>knocks out that many of a wild Pokémon on that map</td><td>species, map, count</td></tr>
+          <tr><td class="k">NAP</td><td>takes an outdoor nap (bench or Sleeping Bag) in a region</td><td>Johto, Kanto or anywhere</td></tr>
+          <tr><td class="k">GRASS</td><td>takes a step in tall grass anywhere (for roaming legendaries)</td><td>none</td></tr>
+          <tr><td class="k">FISH</td><td>fishes on that map with that rod or a better one</td><td>map, rod</td></tr>
+        </tbody>
+      </table></div>
+      <p>Any step can be marked "after the Elite Four". A note can need another note finished first. Pay can be money or coins, an item, or a random TM. A note has at most 7 steps.</p>
+      <h3>Hooking the NPCs</h3>
+      <p>Each person a step uses gets two lines at the top of their script: set their talker number, then call the quest check. If a carried note needs them, the quest text runs and their own script is skipped; otherwise their script runs as before. For route trainers the lines go into the script they run after being beaten, after the "just battled" check.</p>
+      <h3>State and save</h3>
+      <ul>
+        <li>Per note, one byte: steps done (4 bits), taken, finished.</li>
+        <li>Per board slot, one byte: the seed of the generic quest on it (0 = none). The seed picks one of the board's 32 ready-made generic quests.</li>
+        <li>Carried generic quests: up to 63 records of 4 bytes (board + 1, which quest, steps done, knock-out count). 0 means a free record, so a freshly zeroed save is valid.</li>
+        <li>The carried list keeps the order notes were taken, for the flip-book.</li>
+        <li>All of it lives in WRAM bank 2 and is saved in SRAM bank 4, which the hack doesn't otherwise use. It loads as empty from saves made before the boards existed.</li>
+      </ul>
+      <h3>Generic quests</h3>
+      <p><code>tools/hack/generic_quests.py</code> builds 32 per board from templates and the board's own area: its people, the maps its notes use, the wild Pokémon there (minus hidden species and regional forms) and the trainers there. Breeding only asks for Pokémon that can hatch from an Egg as that species, and egg moves come from the egg move data. Any quest whose text doesn't fit is rebuilt. The daily reset refills every emptied slot; the first time any board is read, all free slots fill.</p>
+    </section>
+
+    <section id="content">
+      <h2>Rumour boards: content</h2>
+      <p>138 notes (94 rumours, 44 side jobs) on 22 boards, and 704 generic quests. The full approved list, by board, is in <code>review/rumour_boards.txt</code>.</p>
+      <p>Where Crystal couldn't match the approved sheet exactly, this is what the data does:</p>
+      <div class="tablebox"><table>
+        <thead><tr><th>Note</th><th>Approved</th><th>In the data</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td class="k">J18</td><td>a Pecha Berry; pays a Silk Scarf</td><td>PSNCUREBERRY; pays a Pink Bow</td><td>Crystal's own versions of those items</td></tr>
+          <tr><td class="k">J20</td><td>the sailor at the Olivine dock</td><td>a sailor in Olivine City</td><td>the port sailors belong to the ship story</td></tr>
+          <tr><td class="k">J28</td><td>battle the Indigo cooltrainer once a day</td><td>battle him once</td><td>jobs are one-time</td></tr>
+          <tr><td class="k">R19–R21</td><td>each Ruins chamber's guard</td><td>the three guards share one script</td><td>Crystal gives them one script, so any guard works for all three</td></tr>
+          <tr><td class="k">R90</td><td>sketch by the Safari Zone gate</td><td>in Fuchsia City</td><td>the gate map is empty in Crystal</td></tr>
+          <tr><td class="k">R91</td><td>sketch in the mansion ruins</td><td>on Cinnabar Island</td><td>the ruins have no map of their own</td></tr>
+        </tbody>
+      </table></div>
+      <p>Earlier, the data format couldn't express naps, roaming "any grass", coin pay, "show any of these", item shows, rod requirements or rematches with non-trainers. Those were added as step kinds and pay options, and the notes went back to the approved versions.</p>
+    </section>
+
+    <section id="bugs">
+      <h2>What went wrong, and the fixes</h2>
+      <p>Game bugs are tagged in red. Problems in the tests or tools, not the game, are tagged grey; they're listed because they cost time and the same traps apply to any port.</p>
+
+      <div class="issue">
+        <h4>Opening the board reset the game <span class="tag game">game bug</span></h4>
+        <dl>
+          <dt>Cause</dt><dd>The board code and the quest helpers it calls were in different ROM banks, joined by plain calls instead of far calls.</dd>
+          <dt>Fix</dt><dd>Both files now share one section, so they're always in the same bank.</dd>
+        </dl>
+      </div>
+
+      <div class="issue">
+        <h4>The board's plate and note pages were red instead of cream <span class="tag game">game bug</span></h4>
+        <dl>
+          <dt>Cause</dt><dd>The game's font draws its background with palette colour 1, not colour 0. The note palette used colour 1 for the pin.</dd>
+          <dt>Fix</dt><dd>A separate palette for paper behind text, with colour 1 set to the paper colour. The text box palette's colour 1 was made white too.</dd>
+        </dl>
+      </div>
+
+      <div class="issue">
+        <h4>The board drew over a copy of the room <span class="tag game">game bug</span></h4>
+        <dl>
+          <dt>Cause</dt><dd>The same re-anchoring used for the poster turns the window layer on.</dd>
+          <dt>Fix</dt><dd>The window is hidden while the board is up, and the board closes like a text box.</dd>
+        </dl>
+      </div>
+
+      <div class="issue">
+        <h4>The Pokégear's "SELECT: NOTES" label never showed <span class="tag game">game bug</span></h4>
+        <dl>
+          <dt>Cause</dt><dd>The clock card prints "Press any button to exit." into the same box afterwards.</dd>
+          <dt>Fix</dt><dd>That text now reads "SELECT: NOTES / Others: exit." SELECT opens NOTES only from the clock card; every other button still exits.</dd>
+        </dl>
+      </div>
+
+      <div class="issue">
+        <h4>Carried generic quests could never advance <span class="tag game">game bug</span></h4>
+        <dl>
+          <dt>Cause</dt><dd>Carried generic notes are numbered from $C0. The loop over them stopped at $C0 + 64, which is 256 and wraps to 0 in a byte, so it ended before checking any. Taking a generic quest worked; doing it didn't.</dd>
+          <dt>Fix</dt><dd>At most 63 carried generic notes ($C0–$FE; $FF is the board preview), so the end value fits in a byte. Found by the extermination, Egg and lost-item tests.</dd>
+        </dl>
+      </div>
+
+      <div class="issue">
+        <h4>Winning a quest rematch froze the game <span class="tag game">game bug</span></h4>
+        <dl>
+          <dt>Cause</dt><dd>The trainer's "defeated" line is read from the current map's script bank. The rematch's line was in the quest engine's bank, so the game read garbage there and hung.</dd>
+          <dt>Fix</dt><dd>That one short text now lives in home ROM (bank 0), which every bank can read.</dd>
+        </dl>
+      </div>
+
+      <div class="issue">
+        <h4>Zeroed save data looked like carried quests <span class="tag game">design fix</span></h4>
+        <dl>
+          <dt>Cause</dt><dd>A generic record first stored the board number, so 0 meant "board 0, in use". A new game or an old save would have shown phantom quests.</dd>
+          <dt>Fix</dt><dd>Records store board + 1, and 0 means free.</dd>
+        </dl>
+      </div>
+
+      <div class="issue">
+        <h4>Board teasers ran onto the text box border <span class="tag game">game bug</span></h4>
+        <dl>
+          <dt>Fix</dt><dd>Teasers use a one-row line break instead of the two-row one.</dd>
+        </dl>
+      </div>
+
+      <div class="issue">
+        <h4>Tool problems while generating <span class="tag">tools</span></h4>
+        <dl>
+          <dt>Trainers</dt><dd>The generator first read the wrong fields from the trainer macro (it's class, team, event, …). One trainer's after-battle label had no colon and a line before "just battled". Both handled now.</dd>
+          <dt>Banks</dt><dd>The generic quests' step table outgrew a 16 KB bank and is split across sections.</dd>
+          <dt>Items</dt><dd>Some sheet items don't exist in Crystal (Net Ball, Pecha Berry, Silk Scarf); the check now rejects unknown items.</dd>
+        </dl>
+      </div>
+
+      <div class="issue">
+        <h4>Test-only traps <span class="tag">test setup</span></h4>
+        <dl>
+          <dt>Text</dt><dd>Mashing A after a quest line starts a new conversation with the same NPC; tests mash B to advance text.</dd>
+          <dt>NPCs</dt><dd>Wandering NPCs move away from fixed coordinates; the test finds them first.</dd>
+          <dt>Battles</dt><dd>A level-5 starter loses rematches to a level-17 Mankey, and its first move can be Leer. Writing the foe's HP back to 1 every frame revived it after it fainted. Learn-move and "switch Pokémon?" prompts need different buttons.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="items">
+      <h2>Wild held items</h2>
+      <p><b>How it should work.</b> 1 in 10 wild Pokémon hold an item, and the item suits them. It was 1 in 4.</p>
+      <ul>
+        <li>10% hold an item: the first slot 8% of the time, the second 2%. Crystal's old split was 23% and 2%.</li>
+        <li>Items a species already had stay (Pikachu's Berry, Dratini's Dragon Scale, Clamperl's Deep Sea items and so on).</li>
+        <li>Empty slots were filled by the Pokémon's first type: a Berry that suits it in the first slot, its type's power-up item in the second. 447 species got items.</li>
+      </ul>
+      <div class="tablebox"><table>
+        <thead><tr><th>Type</th><th>First slot (8%)</th><th>Second slot (2%)</th></tr></thead>
+        <tbody>
+          <tr><td>Normal</td><td>Berry</td><td>Pink Bow</td></tr>
+          <tr><td>Fire</td><td>Ice Berry (burn)</td><td>Charcoal</td></tr>
+          <tr><td>Water</td><td>Berry</td><td>Mystic Water</td></tr>
+          <tr><td>Grass</td><td>MiracleBerry</td><td>Miracle Seed</td></tr>
+          <tr><td>Electric</td><td>PrzCureBerry</td><td>Magnet</td></tr>
+          <tr><td>Ice</td><td>Burnt Berry (freeze)</td><td>NeverMeltIce</td></tr>
+          <tr><td>Fighting</td><td>Berry</td><td>Black Belt</td></tr>
+          <tr><td>Poison</td><td>PsnCureBerry</td><td>Poison Barb</td></tr>
+          <tr><td>Ground</td><td>Berry</td><td>Soft Sand</td></tr>
+          <tr><td>Flying</td><td>Berry</td><td>Sharp Beak</td></tr>
+          <tr><td>Psychic</td><td>Mint Berry (sleep)</td><td>TwistedSpoon</td></tr>
+          <tr><td>Bug</td><td>Berry</td><td>SilverPowder</td></tr>
+          <tr><td>Rock</td><td>Berry</td><td>Hard Stone</td></tr>
+          <tr><td>Ghost</td><td>Mint Berry</td><td>Spell Tag</td></tr>
+          <tr><td>Dragon</td><td>Gold Berry</td><td>Dragon Fang</td></tr>
+          <tr><td>Dark</td><td>Bitter Berry (confusion)</td><td>BlackGlasses</td></tr>
+          <tr><td>Steel</td><td>Berry</td><td>Metal Coat</td></tr>
+          <tr><td>Fairy</td><td>Mint Berry</td><td>Fairy Feather</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="porting">
+      <h2>Notes for the port</h2>
+      <p>The behaviour and the data carry over; the Crystal plumbing doesn't need to. Suggestions for rebuilding it on the Advance side:</p>
+      <ol class="plain">
+        <li><b>Use the text files as the source.</b> <code>quests*.txt</code> hold every note, step, hint and line of dialogue in an engine-neutral form. Map and script names are Crystal's, so they need a lookup to your maps and NPCs, but the structure maps one-to-one.</li>
+        <li><b>Keep "steps only count while carried."</b> It's what makes taking a note meaningful, and it keeps NPCs' normal lines intact for everyone else.</li>
+        <li><b>Hook NPCs before their own script.</b> One check at the top of each involved NPC's script, falling through to their normal behaviour, was the least invasive approach. For trainers, hook the after-battle script only.</li>
+        <li><b>Keep free = 0 in save data.</b> Zeroed memory has to mean "nothing here", or new games and old saves show phantom quests.</li>
+        <li><b>Watch your counters' widths.</b> The worst bug here was an 8-bit end value that wrapped to 0. Any loop over note numbers should have its bound checked against the type's range.</li>
+        <li><b>Text read by other systems</b> (trainer defeat lines, sign text) may be fetched from the current map's data. Put shared quest text somewhere every map can reach.</li>
+        <li><b>Generic quests can be pre-built.</b> Making 32 per board at build time and choosing one with a daily seed kept the runtime simple and the text reviewable. A port could generate them at runtime instead, but the build-time list is easier to check.</li>
+        <li><b>Test from realistic positions.</b> Scrolled maps, wandering NPCs and long trainer battles all hid bugs that warp-in tests didn't show.</li>
+      </ol>
+    </section>
+
+    <section id="open">
+      <h2>Still open</h2>
+      <ul>
+        <li>Nobody has reviewed the wording of the 704 generic quests yet. Some person descriptions read stiffly (for example "man, ROUTE 30").</li>
+        <li>The Berry and power-up choices for each type haven't been reviewed, and the 1-in-10 rate hasn't been measured in real battles.</li>
+        <li>Pokémon from Generation 4 onward that aren't in a Gen 1–3 family aren't in the game.</li>
+      </ul>
+    </section>
+
+    <section id="files">
+      <h2>Where everything is</h2>
+      <div class="tablebox"><table>
+        <thead><tr><th>Area</th><th>Files</th></tr></thead>
+        <tbody>
+          <tr><td>Poster</td><td class="k">engine/events/nurse_poster.asm</td></tr>
+          <tr><td>Deep Sea items</td><td class="k">engine/battle/effect_commands.asm (LightBallBoost, DeepSeaScaleBoost)</td></tr>
+          <tr><td>Footprints</td><td class="k">tools/hack/footprints.py, gfx/footprints/</td></tr>
+          <tr><td>Board screen, NOTES</td><td class="k">engine/events/rumour_board.asm, tools/hack/board_gfx.py, gfx/rumour_board/</td></tr>
+          <tr><td>Board on the wall</td><td class="k">tools/hack/rumour_board.py, maps/Pokecenter1F.blk, maps/IndigoPlateauPokecenter1F.*</td></tr>
+          <tr><td>Quest engine</td><td class="k">engine/events/quests.asm, constants/quest_engine_constants.asm</td></tr>
+          <tr><td>Quest data</td><td class="k">tools/hack/data/quests*.txt, tools/hack/quests.py, tools/hack/generic_quests.py</td></tr>
+          <tr><td>Generated</td><td class="k">data/events/quest_data.asm, constants/quest_constants.asm, tools/hack/data/quest_finds.txt</td></tr>
+          <tr><td>Hooks</td><td class="k">engine/overworld/events.asm (VISIT, GRASS), engine/battle/core.asm (KO), engine/events/nap.asm (NAP), engine/events/overworld.asm (FISH), engine/overworld/time.asm (daily refill), engine/pokegear/pokegear.asm (SELECT)</td></tr>
+          <tr><td>Save</td><td class="k">ram/wram.asm (Quest RAM), ram/sram.asm (Saved quests), engine/menus/save.asm</td></tr>
+          <tr><td>Wild items</td><td class="k">tools/hack/wild_items.py, data/pokemon/base_stats/, engine/battle/core.asm (.WildItem)</td></tr>
+          <tr><td>Design and review</td><td class="k">review/rumour_boards.txt, review/board_mockup.png</td></tr>
+          <tr><td>Tests</td><td class="k">tools/hacktest/: board_test, notes_test, generic_test, quest_kinds_test, quest_more_test, nap_fish_quest_test, poster_test, deep_sea_test</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <footer>All tests listed above pass on commit 03016e0cf. The player-facing summary is in CHANGELOG.txt; technical notes are in HACK.txt.</footer>
+  </main>
+</div>

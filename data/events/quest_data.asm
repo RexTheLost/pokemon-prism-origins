@@ -1184,40 +1184,40 @@ GenericTable::
 ; GENERIC_PER_BOARD a board, as QuestTable
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 600
-	db FULL_HEAL, 1
+	dw 800
+	db POKE_BALL, 2
 	dba QuestTitle_G_CHERRYGROVE_0
 	dba QuestTeaser_G_CHERRYGROVE_0
 	dba QuestSteps_G_CHERRYGROVE_0
-	db 3
+	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 500
-	db BERRY, 2
+	dw 600
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_CHERRYGROVE_1
 	dba QuestTeaser_G_CHERRYGROVE_1
 	dba QuestSteps_G_CHERRYGROVE_1
 	db 3
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 300
-	db MAX_REPEL, 1
+	dw 500
+	db POTION, 2
 	dba QuestTitle_G_CHERRYGROVE_2
 	dba QuestTeaser_G_CHERRYGROVE_2
 	dba QuestSteps_G_CHERRYGROVE_2
 	db 1
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 300
-	db LURE_BALL, 1
+	dw 700
+	db ETHER, 1
 	dba QuestTitle_G_CHERRYGROVE_3
 	dba QuestTeaser_G_CHERRYGROVE_3
 	dba QuestSteps_G_CHERRYGROVE_3
 	db 3
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 700
-	db MOON_BALL, 1
+	dw 500
+	db BERRY, 1
 	dba QuestTitle_G_CHERRYGROVE_4
 	dba QuestTeaser_G_CHERRYGROVE_4
 	dba QuestSteps_G_CHERRYGROVE_4
@@ -1225,55 +1225,55 @@ GenericTable::
 	dw 0
 	db BOARD_CHERRYGROVE, 0
 	dw 700
-	db X_ATTACK, 1
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_CHERRYGROVE_5
 	dba QuestTeaser_G_CHERRYGROVE_5
 	dba QuestSteps_G_CHERRYGROVE_5
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 800
-	db REPEL, 2
+	dw 300
+	db GREAT_BALL, 1
 	dba QuestTitle_G_CHERRYGROVE_6
 	dba QuestTeaser_G_CHERRYGROVE_6
 	dba QuestSteps_G_CHERRYGROVE_6
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 600
-	db ULTRA_BALL, 1
+	dw 500
+	db FULL_HEAL, 2
 	dba QuestTitle_G_CHERRYGROVE_7
 	dba QuestTeaser_G_CHERRYGROVE_7
 	dba QuestSteps_G_CHERRYGROVE_7
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 700
-	db HYPER_POTION, 1
+	dw 600
+	db MAX_REPEL, 1
 	dba QuestTitle_G_CHERRYGROVE_8
 	dba QuestTeaser_G_CHERRYGROVE_8
 	dba QuestSteps_G_CHERRYGROVE_8
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 600
-	db GOLD_BERRY, 1
+	dw 700
+	db FRESH_WATER, 1
 	dba QuestTitle_G_CHERRYGROVE_9
 	dba QuestTeaser_G_CHERRYGROVE_9
 	dba QuestSteps_G_CHERRYGROVE_9
 	db 3
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 500
-	db POTION, 1
+	dw 300
+	db X_DEFEND, 1
 	dba QuestTitle_G_CHERRYGROVE_10
 	dba QuestTeaser_G_CHERRYGROVE_10
 	dba QuestSteps_G_CHERRYGROVE_10
 	db 1
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 800
-	db MAX_REPEL, 1
+	dw 600
+	db REPEL, 1
 	dba QuestTitle_G_CHERRYGROVE_11
 	dba QuestTeaser_G_CHERRYGROVE_11
 	dba QuestSteps_G_CHERRYGROVE_11
@@ -1281,199 +1281,199 @@ GenericTable::
 	dw 0
 	db BOARD_CHERRYGROVE, 0
 	dw 400
-	db REVIVE, 1
+	db X_DEFEND, 1
 	dba QuestTitle_G_CHERRYGROVE_12
 	dba QuestTeaser_G_CHERRYGROVE_12
 	dba QuestSteps_G_CHERRYGROVE_12
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 400
-	db FULL_HEAL, 2
+	dw 800
+	db BERRY, 3
 	dba QuestTitle_G_CHERRYGROVE_13
 	dba QuestTeaser_G_CHERRYGROVE_13
 	dba QuestSteps_G_CHERRYGROVE_13
-	db 2
+	db 3
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 300
-	db SODA_POP, 1
+	dw 700
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_CHERRYGROVE_14
 	dba QuestTeaser_G_CHERRYGROVE_14
 	dba QuestSteps_G_CHERRYGROVE_14
 	db 3
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 400
-	db REVIVE, 1
+	dw 300
+	db LURE_BALL, 1
 	dba QuestTitle_G_CHERRYGROVE_15
 	dba QuestTeaser_G_CHERRYGROVE_15
 	dba QuestSteps_G_CHERRYGROVE_15
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 500
-	db PARLYZ_HEAL, 1
+	dw 700
+	db X_DEFEND, 1
 	dba QuestTitle_G_CHERRYGROVE_16
 	dba QuestTeaser_G_CHERRYGROVE_16
 	dba QuestSteps_G_CHERRYGROVE_16
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 400
-	db MOOMOO_MILK, 1
+	dw 700
+	db POKE_BALL, 1
 	dba QuestTitle_G_CHERRYGROVE_17
 	dba QuestTeaser_G_CHERRYGROVE_17
 	dba QuestSteps_G_CHERRYGROVE_17
-	db 1
+	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 700
-	db AWAKENING, 3
+	dw 600
+	db REPEL, 3
 	dba QuestTitle_G_CHERRYGROVE_18
 	dba QuestTeaser_G_CHERRYGROVE_18
 	dba QuestSteps_G_CHERRYGROVE_18
 	db 3
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 600
-	db ESCAPE_ROPE, 3
+	dw 300
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_CHERRYGROVE_19
 	dba QuestTeaser_G_CHERRYGROVE_19
 	dba QuestSteps_G_CHERRYGROVE_19
 	db 1
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 300
-	db GREAT_BALL, 1
+	dw 400
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_CHERRYGROVE_20
 	dba QuestTeaser_G_CHERRYGROVE_20
 	dba QuestSteps_G_CHERRYGROVE_20
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 500
-	db REPEL, 2
+	dw 600
+	db SUPER_POTION, 2
 	dba QuestTitle_G_CHERRYGROVE_21
 	dba QuestTeaser_G_CHERRYGROVE_21
 	dba QuestSteps_G_CHERRYGROVE_21
 	db 1
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 300
-	db REVIVE, 1
+	dw 400
+	db SODA_POP, 2
 	dba QuestTitle_G_CHERRYGROVE_22
 	dba QuestTeaser_G_CHERRYGROVE_22
 	dba QuestSteps_G_CHERRYGROVE_22
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 800
-	db GOLD_BERRY, 1
+	dw 300
+	db SUPER_POTION, 1
 	dba QuestTitle_G_CHERRYGROVE_23
 	dba QuestTeaser_G_CHERRYGROVE_23
 	dba QuestSteps_G_CHERRYGROVE_23
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 400
-	db ANTIDOTE, 1
+	dw 800
+	db ESCAPE_ROPE, 3
 	dba QuestTitle_G_CHERRYGROVE_24
 	dba QuestTeaser_G_CHERRYGROVE_24
 	dba QuestSteps_G_CHERRYGROVE_24
 	db 3
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 800
-	db POTION, 1
+	dw 500
+	db POKE_BALL, 3
 	dba QuestTitle_G_CHERRYGROVE_25
 	dba QuestTeaser_G_CHERRYGROVE_25
 	dba QuestSteps_G_CHERRYGROVE_25
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 500
-	db FRIEND_BALL, 1
+	dw 300
+	db FULL_HEAL, 2
 	dba QuestTitle_G_CHERRYGROVE_26
 	dba QuestTeaser_G_CHERRYGROVE_26
 	dba QuestSteps_G_CHERRYGROVE_26
 	db 1
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 600
-	db SODA_POP, 3
+	dw 700
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_CHERRYGROVE_27
 	dba QuestTeaser_G_CHERRYGROVE_27
 	dba QuestSteps_G_CHERRYGROVE_27
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 800
-	db MOOMOO_MILK, 1
+	dw 500
+	db X_ATTACK, 1
 	dba QuestTitle_G_CHERRYGROVE_28
 	dba QuestTeaser_G_CHERRYGROVE_28
 	dba QuestSteps_G_CHERRYGROVE_28
-	db 3
+	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 400
-	db SUPER_POTION, 3
+	dw 600
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_CHERRYGROVE_29
 	dba QuestTeaser_G_CHERRYGROVE_29
 	dba QuestSteps_G_CHERRYGROVE_29
-	db 1
+	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 500
-	db ANTIDOTE, 3
+	dw 400
+	db BERRY, 3
 	dba QuestTitle_G_CHERRYGROVE_30
 	dba QuestTeaser_G_CHERRYGROVE_30
 	dba QuestSteps_G_CHERRYGROVE_30
 	db 2
 	dw 0
 	db BOARD_CHERRYGROVE, 0
-	dw 700
-	db ANTIDOTE, 1
+	dw 500
+	db GREAT_BALL, 1
 	dba QuestTitle_G_CHERRYGROVE_31
 	dba QuestTeaser_G_CHERRYGROVE_31
 	dba QuestSteps_G_CHERRYGROVE_31
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 700
-	db HYPER_POTION, 1
+	dw 300
+	db REPEL, 1
 	dba QuestTitle_G_ROUTE32_0
 	dba QuestTeaser_G_ROUTE32_0
 	dba QuestSteps_G_ROUTE32_0
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 600
-	db FRIEND_BALL, 1
+	dw 700
+	db SUPER_POTION, 2
 	dba QuestTitle_G_ROUTE32_1
 	dba QuestTeaser_G_ROUTE32_1
 	dba QuestSteps_G_ROUTE32_1
 	db 1
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 700
-	db MOON_BALL, 1
+	dw 800
+	db LEMONADE, 3
 	dba QuestTitle_G_ROUTE32_2
 	dba QuestTeaser_G_ROUTE32_2
 	dba QuestSteps_G_ROUTE32_2
-	db 2
+	db 3
 	dw 0
 	db BOARD_ROUTE32, 0
 	dw 500
-	db POKE_BALL, 1
+	db AWAKENING, 3
 	dba QuestTitle_G_ROUTE32_3
 	dba QuestTeaser_G_ROUTE32_3
 	dba QuestSteps_G_ROUTE32_3
-	db 2
+	db 3
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 300
-	db PARLYZ_HEAL, 3
+	dw 400
+	db SUPER_POTION, 1
 	dba QuestTitle_G_ROUTE32_4
 	dba QuestTeaser_G_ROUTE32_4
 	dba QuestSteps_G_ROUTE32_4
@@ -1481,55 +1481,55 @@ GenericTable::
 	dw 0
 	db BOARD_ROUTE32, 0
 	dw 700
-	db POKE_BALL, 1
+	db HYPER_POTION, 1
 	dba QuestTitle_G_ROUTE32_5
 	dba QuestTeaser_G_ROUTE32_5
 	dba QuestSteps_G_ROUTE32_5
 	db 1
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 300
-	db X_DEFEND, 1
+	dw 800
+	db LOVE_BALL, 1
 	dba QuestTitle_G_ROUTE32_6
 	dba QuestTeaser_G_ROUTE32_6
 	dba QuestSteps_G_ROUTE32_6
-	db 2
+	db 3
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 800
-	db ULTRA_BALL, 1
+	dw 600
+	db MAX_REPEL, 1
 	dba QuestTitle_G_ROUTE32_7
 	dba QuestTeaser_G_ROUTE32_7
 	dba QuestSteps_G_ROUTE32_7
-	db 2
+	db 3
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 400
-	db AWAKENING, 1
+	dw 300
+	db HEAVY_BALL, 1
 	dba QuestTitle_G_ROUTE32_8
 	dba QuestTeaser_G_ROUTE32_8
 	dba QuestSteps_G_ROUTE32_8
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 800
-	db REPEL, 3
+	dw 400
+	db REPEL, 1
 	dba QuestTitle_G_ROUTE32_9
 	dba QuestTeaser_G_ROUTE32_9
 	dba QuestSteps_G_ROUTE32_9
 	db 3
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 800
-	db FRESH_WATER, 3
+	dw 500
+	db REVIVE, 1
 	dba QuestTitle_G_ROUTE32_10
 	dba QuestTeaser_G_ROUTE32_10
 	dba QuestSteps_G_ROUTE32_10
 	db 1
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 400
-	db SUPER_POTION, 2
+	dw 300
+	db BERRY, 2
 	dba QuestTitle_G_ROUTE32_11
 	dba QuestTeaser_G_ROUTE32_11
 	dba QuestSteps_G_ROUTE32_11
@@ -1537,7 +1537,7 @@ GenericTable::
 	dw 0
 	db BOARD_ROUTE32, 0
 	dw 500
-	db MOOMOO_MILK, 1
+	db SODA_POP, 1
 	dba QuestTitle_G_ROUTE32_12
 	dba QuestTeaser_G_ROUTE32_12
 	dba QuestSteps_G_ROUTE32_12
@@ -1545,23 +1545,23 @@ GenericTable::
 	dw 0
 	db BOARD_ROUTE32, 0
 	dw 300
-	db BERRY, 2
+	db SODA_POP, 2
 	dba QuestTitle_G_ROUTE32_13
 	dba QuestTeaser_G_ROUTE32_13
 	dba QuestSteps_G_ROUTE32_13
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 700
-	db LEMONADE, 1
+	dw 800
+	db POKE_BALL, 1
 	dba QuestTitle_G_ROUTE32_14
 	dba QuestTeaser_G_ROUTE32_14
 	dba QuestSteps_G_ROUTE32_14
 	db 3
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 500
-	db GREAT_BALL, 1
+	dw 700
+	db POKE_BALL, 1
 	dba QuestTitle_G_ROUTE32_15
 	dba QuestTeaser_G_ROUTE32_15
 	dba QuestSteps_G_ROUTE32_15
@@ -1569,22 +1569,22 @@ GenericTable::
 	dw 0
 	db BOARD_ROUTE32, 0
 	dw 300
-	db AWAKENING, 1
+	db X_DEFEND, 1
 	dba QuestTitle_G_ROUTE32_16
 	dba QuestTeaser_G_ROUTE32_16
 	dba QuestSteps_G_ROUTE32_16
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 300
-	db MOOMOO_MILK, 1
+	dw 700
+	db X_DEFEND, 1
 	dba QuestTitle_G_ROUTE32_17
 	dba QuestTeaser_G_ROUTE32_17
 	dba QuestSteps_G_ROUTE32_17
-	db 3
+	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 800
+	dw 400
 	db AWAKENING, 1
 	dba QuestTitle_G_ROUTE32_18
 	dba QuestTeaser_G_ROUTE32_18
@@ -1592,24 +1592,24 @@ GenericTable::
 	db 3
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 500
-	db PARLYZ_HEAL, 3
+	dw 700
+	db POKE_BALL, 2
 	dba QuestTitle_G_ROUTE32_19
 	dba QuestTeaser_G_ROUTE32_19
 	dba QuestSteps_G_ROUTE32_19
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 700
-	db BERRY, 3
+	dw 300
+	db SUPER_POTION, 3
 	dba QuestTitle_G_ROUTE32_20
 	dba QuestTeaser_G_ROUTE32_20
 	dba QuestSteps_G_ROUTE32_20
-	db 1
+	db 3
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 400
-	db ETHER, 1
+	dw 600
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_ROUTE32_21
 	dba QuestTeaser_G_ROUTE32_21
 	dba QuestSteps_G_ROUTE32_21
@@ -1617,14 +1617,14 @@ GenericTable::
 	dw 0
 	db BOARD_ROUTE32, 0
 	dw 400
-	db POKE_BALL, 3
+	db LEMONADE, 1
 	dba QuestTitle_G_ROUTE32_22
 	dba QuestTeaser_G_ROUTE32_22
 	dba QuestSteps_G_ROUTE32_22
-	db 2
+	db 3
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 700
+	dw 500
 	db GREAT_BALL, 2
 	dba QuestTitle_G_ROUTE32_23
 	dba QuestTeaser_G_ROUTE32_23
@@ -1632,64 +1632,64 @@ GenericTable::
 	db 1
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 400
-	db LEVEL_BALL, 1
+	dw 800
+	db ETHER, 1
 	dba QuestTitle_G_ROUTE32_24
 	dba QuestTeaser_G_ROUTE32_24
 	dba QuestSteps_G_ROUTE32_24
 	db 1
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 800
-	db LEVEL_BALL, 1
+	dw 400
+	db ETHER, 1
 	dba QuestTitle_G_ROUTE32_25
 	dba QuestTeaser_G_ROUTE32_25
 	dba QuestSteps_G_ROUTE32_25
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 600
-	db SUPER_POTION, 3
+	dw 400
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_ROUTE32_26
 	dba QuestTeaser_G_ROUTE32_26
 	dba QuestSteps_G_ROUTE32_26
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 300
-	db SUPER_POTION, 3
+	dw 700
+	db FRESH_WATER, 1
 	dba QuestTitle_G_ROUTE32_27
 	dba QuestTeaser_G_ROUTE32_27
 	dba QuestSteps_G_ROUTE32_27
-	db 1
+	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
 	dw 600
-	db LEMONADE, 3
+	db GREAT_BALL, 1
 	dba QuestTitle_G_ROUTE32_28
 	dba QuestTeaser_G_ROUTE32_28
 	dba QuestSteps_G_ROUTE32_28
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 500
-	db ESCAPE_ROPE, 3
+	dw 800
+	db ESCAPE_ROPE, 2
 	dba QuestTitle_G_ROUTE32_29
 	dba QuestTeaser_G_ROUTE32_29
 	dba QuestSteps_G_ROUTE32_29
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 400
-	db SUPER_REPEL, 1
+	dw 500
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_ROUTE32_30
 	dba QuestTeaser_G_ROUTE32_30
 	dba QuestSteps_G_ROUTE32_30
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 400
-	db ANTIDOTE, 1
+	dw 800
+	db POKE_BALL, 1
 	dba QuestTitle_G_ROUTE32_31
 	dba QuestTeaser_G_ROUTE32_31
 	dba QuestSteps_G_ROUTE32_31
@@ -1697,7 +1697,7 @@ GenericTable::
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 800
-	db FRESH_WATER, 2
+	db LEVEL_BALL, 1
 	dba QuestTitle_G_VIOLET_0
 	dba QuestTeaser_G_VIOLET_0
 	dba QuestSteps_G_VIOLET_0
@@ -1705,55 +1705,55 @@ GenericTable::
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 800
-	db GREAT_BALL, 3
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_VIOLET_1
 	dba QuestTeaser_G_VIOLET_1
 	dba QuestSteps_G_VIOLET_1
 	db 1
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 600
-	db FRESH_WATER, 1
+	dw 300
+	db HYPER_POTION, 1
 	dba QuestTitle_G_VIOLET_2
 	dba QuestTeaser_G_VIOLET_2
 	dba QuestSteps_G_VIOLET_2
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 800
-	db SODA_POP, 1
+	dw 700
+	db AWAKENING, 1
 	dba QuestTitle_G_VIOLET_3
 	dba QuestTeaser_G_VIOLET_3
 	dba QuestSteps_G_VIOLET_3
-	db 3
+	db 1
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 800
-	db PARLYZ_HEAL, 1
+	dw 400
+	db X_DEFEND, 1
 	dba QuestTitle_G_VIOLET_4
 	dba QuestTeaser_G_VIOLET_4
 	dba QuestSteps_G_VIOLET_4
 	db 1
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 800
-	db REVIVE, 1
+	dw 700
+	db ESCAPE_ROPE, 3
 	dba QuestTitle_G_VIOLET_5
 	dba QuestTeaser_G_VIOLET_5
 	dba QuestSteps_G_VIOLET_5
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 300
-	db REPEL, 3
+	dw 600
+	db REPEL, 1
 	dba QuestTitle_G_VIOLET_6
 	dba QuestTeaser_G_VIOLET_6
 	dba QuestSteps_G_VIOLET_6
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 300
-	db ULTRA_BALL, 1
+	dw 600
+	db HYPER_POTION, 1
 	dba QuestTitle_G_VIOLET_7
 	dba QuestTeaser_G_VIOLET_7
 	dba QuestSteps_G_VIOLET_7
@@ -1761,23 +1761,23 @@ GenericTable::
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 600
-	db FRESH_WATER, 2
+	db LURE_BALL, 1
 	dba QuestTitle_G_VIOLET_8
 	dba QuestTeaser_G_VIOLET_8
 	dba QuestSteps_G_VIOLET_8
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 500
-	db ULTRA_BALL, 1
+	dw 800
+	db LEVEL_BALL, 1
 	dba QuestTitle_G_VIOLET_9
 	dba QuestTeaser_G_VIOLET_9
 	dba QuestSteps_G_VIOLET_9
-	db 2
+	db 3
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 500
-	db LEMONADE, 2
+	dw 300
+	db ETHER, 1
 	dba QuestTitle_G_VIOLET_10
 	dba QuestTeaser_G_VIOLET_10
 	dba QuestSteps_G_VIOLET_10
@@ -1785,171 +1785,171 @@ GenericTable::
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 500
-	db MOOMOO_MILK, 1
+	db FAST_BALL, 1
 	dba QuestTitle_G_VIOLET_11
 	dba QuestTeaser_G_VIOLET_11
 	dba QuestSteps_G_VIOLET_11
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 700
-	db HYPER_POTION, 1
+	dw 300
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_VIOLET_12
 	dba QuestTeaser_G_VIOLET_12
 	dba QuestSteps_G_VIOLET_12
-	db 1
+	db 3
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 300
-	db GREAT_BALL, 1
+	db PARLYZ_HEAL, 2
 	dba QuestTitle_G_VIOLET_13
 	dba QuestTeaser_G_VIOLET_13
 	dba QuestSteps_G_VIOLET_13
 	db 3
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 600
-	db MOON_BALL, 1
+	dw 300
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_VIOLET_14
 	dba QuestTeaser_G_VIOLET_14
 	dba QuestSteps_G_VIOLET_14
-	db 2
+	db 3
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 600
-	db LOVE_BALL, 1
+	dw 500
+	db AWAKENING, 1
 	dba QuestTitle_G_VIOLET_15
 	dba QuestTeaser_G_VIOLET_15
 	dba QuestSteps_G_VIOLET_15
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 800
-	db POTION, 3
+	dw 400
+	db FAST_BALL, 1
 	dba QuestTitle_G_VIOLET_16
 	dba QuestTeaser_G_VIOLET_16
 	dba QuestSteps_G_VIOLET_16
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 400
-	db PARLYZ_HEAL, 3
+	dw 300
+	db SODA_POP, 1
 	dba QuestTitle_G_VIOLET_17
 	dba QuestTeaser_G_VIOLET_17
 	dba QuestSteps_G_VIOLET_17
-	db 3
+	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 400
-	db REPEL, 3
+	dw 700
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_VIOLET_18
 	dba QuestTeaser_G_VIOLET_18
 	dba QuestSteps_G_VIOLET_18
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 700
-	db BERRY, 3
+	dw 400
+	db ETHER, 1
 	dba QuestTitle_G_VIOLET_19
 	dba QuestTeaser_G_VIOLET_19
 	dba QuestSteps_G_VIOLET_19
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 300
-	db REVIVE, 1
+	dw 500
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_VIOLET_20
 	dba QuestTeaser_G_VIOLET_20
 	dba QuestSteps_G_VIOLET_20
-	db 3
+	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 700
-	db HYPER_POTION, 1
+	dw 500
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_VIOLET_21
 	dba QuestTeaser_G_VIOLET_21
 	dba QuestSteps_G_VIOLET_21
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 600
-	db HYPER_POTION, 1
+	dw 300
+	db LEVEL_BALL, 1
 	dba QuestTitle_G_VIOLET_22
 	dba QuestTeaser_G_VIOLET_22
 	dba QuestSteps_G_VIOLET_22
 	db 1
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 500
-	db X_ATTACK, 1
+	dw 700
+	db HYPER_POTION, 1
 	dba QuestTitle_G_VIOLET_23
 	dba QuestTeaser_G_VIOLET_23
 	dba QuestSteps_G_VIOLET_23
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 700
-	db REPEL, 3
+	dw 500
+	db ANTIDOTE, 1
 	dba QuestTitle_G_VIOLET_24
 	dba QuestTeaser_G_VIOLET_24
 	dba QuestSteps_G_VIOLET_24
 	db 3
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 700
-	db REVIVE, 1
+	dw 400
+	db FRESH_WATER, 1
 	dba QuestTitle_G_VIOLET_25
 	dba QuestTeaser_G_VIOLET_25
 	dba QuestSteps_G_VIOLET_25
-	db 1
+	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 300
-	db AWAKENING, 3
+	dw 400
+	db GREAT_BALL, 1
 	dba QuestTitle_G_VIOLET_26
 	dba QuestTeaser_G_VIOLET_26
 	dba QuestSteps_G_VIOLET_26
-	db 3
+	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 600
-	db PARLYZ_HEAL, 1
+	dw 400
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_VIOLET_27
 	dba QuestTeaser_G_VIOLET_27
 	dba QuestSteps_G_VIOLET_27
-	db 3
+	db 2
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 500
-	db AWAKENING, 3
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_VIOLET_28
 	dba QuestTeaser_G_VIOLET_28
 	dba QuestSteps_G_VIOLET_28
 	db 1
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 500
-	db POTION, 2
+	dw 300
+	db X_DEFEND, 1
 	dba QuestTitle_G_VIOLET_29
 	dba QuestTeaser_G_VIOLET_29
 	dba QuestSteps_G_VIOLET_29
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 700
-	db X_ATTACK, 1
+	dw 300
+	db ETHER, 1
 	dba QuestTitle_G_VIOLET_30
 	dba QuestTeaser_G_VIOLET_30
 	dba QuestSteps_G_VIOLET_30
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 300
-	db AWAKENING, 3
+	dw 500
+	db X_SPEED, 1
 	dba QuestTitle_G_VIOLET_31
 	dba QuestTeaser_G_VIOLET_31
 	dba QuestSteps_G_VIOLET_31
-	db 1
+	db 2
 	dw 0
 	db BOARD_AZALEA, 0
 	dw 800
@@ -1984,44 +1984,44 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 700
-	db LEMONADE, 1
+	dw 800
+	db GREAT_BALL, 1
 	dba QuestTitle_G_AZALEA_4
 	dba QuestTeaser_G_AZALEA_4
 	dba QuestSteps_G_AZALEA_4
 	db 3
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 600
-	db ETHER, 1
+	dw 700
+	db LEMONADE, 1
 	dba QuestTitle_G_AZALEA_5
 	dba QuestTeaser_G_AZALEA_5
 	dba QuestSteps_G_AZALEA_5
 	db 2
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 300
-	db X_ATTACK, 1
+	dw 600
+	db LURE_BALL, 1
 	dba QuestTitle_G_AZALEA_6
 	dba QuestTeaser_G_AZALEA_6
 	dba QuestSteps_G_AZALEA_6
 	db 2
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 600
-	db HYPER_POTION, 1
+	dw 300
+	db LEMONADE, 3
 	dba QuestTitle_G_AZALEA_7
 	dba QuestTeaser_G_AZALEA_7
 	dba QuestSteps_G_AZALEA_7
-	db 3
+	db 1
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 800
-	db LEVEL_BALL, 1
+	dw 600
+	db MAX_REPEL, 1
 	dba QuestTitle_G_AZALEA_8
 	dba QuestTeaser_G_AZALEA_8
 	dba QuestSteps_G_AZALEA_8
-	db 1
+	db 3
 	dw 0
 	db BOARD_AZALEA, 0
 	dw 300
@@ -2041,63 +2041,63 @@ GenericTable::
 	dw 0
 	db BOARD_AZALEA, 0
 	dw 400
-	db ULTRA_BALL, 1
+	db GREAT_BALL, 2
 	dba QuestTitle_G_AZALEA_11
 	dba QuestTeaser_G_AZALEA_11
 	dba QuestSteps_G_AZALEA_11
 	db 3
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 600
-	db POTION, 1
+	dw 400
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_AZALEA_12
 	dba QuestTeaser_G_AZALEA_12
 	dba QuestSteps_G_AZALEA_12
 	db 2
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 800
-	db FULL_HEAL, 3
+	dw 600
+	db LURE_BALL, 1
 	dba QuestTitle_G_AZALEA_13
 	dba QuestTeaser_G_AZALEA_13
 	dba QuestSteps_G_AZALEA_13
 	db 1
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 800
-	db REPEL, 2
+	dw 400
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_AZALEA_14
 	dba QuestTeaser_G_AZALEA_14
 	dba QuestSteps_G_AZALEA_14
 	db 3
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 500
-	db POTION, 1
+	dw 800
+	db PARLYZ_HEAL, 2
 	dba QuestTitle_G_AZALEA_15
 	dba QuestTeaser_G_AZALEA_15
 	dba QuestSteps_G_AZALEA_15
 	db 2
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 500
-	db ULTRA_BALL, 1
+	dw 400
+	db AWAKENING, 3
 	dba QuestTitle_G_AZALEA_16
 	dba QuestTeaser_G_AZALEA_16
 	dba QuestSteps_G_AZALEA_16
 	db 2
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 600
+	dw 800
 	db SUPER_POTION, 3
 	dba QuestTitle_G_AZALEA_17
 	dba QuestTeaser_G_AZALEA_17
 	dba QuestSteps_G_AZALEA_17
-	db 3
+	db 1
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 400
-	db POTION, 3
+	dw 700
+	db AWAKENING, 3
 	dba QuestTitle_G_AZALEA_18
 	dba QuestTeaser_G_AZALEA_18
 	dba QuestSteps_G_AZALEA_18
@@ -2105,23 +2105,23 @@ GenericTable::
 	dw 0
 	db BOARD_AZALEA, 0
 	dw 300
-	db BERRY, 1
+	db X_DEFEND, 1
 	dba QuestTitle_G_AZALEA_19
 	dba QuestTeaser_G_AZALEA_19
 	dba QuestSteps_G_AZALEA_19
 	db 2
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 800
-	db GOLD_BERRY, 1
+	dw 500
+	db X_DEFEND, 1
 	dba QuestTitle_G_AZALEA_20
 	dba QuestTeaser_G_AZALEA_20
 	dba QuestSteps_G_AZALEA_20
 	db 2
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 600
-	db FULL_HEAL, 1
+	dw 800
+	db X_ATTACK, 1
 	dba QuestTitle_G_AZALEA_21
 	dba QuestTeaser_G_AZALEA_21
 	dba QuestSteps_G_AZALEA_21
@@ -2129,95 +2129,95 @@ GenericTable::
 	dw 0
 	db BOARD_AZALEA, 0
 	dw 800
-	db ANTIDOTE, 3
+	db SODA_POP, 3
 	dba QuestTitle_G_AZALEA_22
 	dba QuestTeaser_G_AZALEA_22
 	dba QuestSteps_G_AZALEA_22
 	db 2
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 300
-	db MAX_REPEL, 1
+	dw 600
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_AZALEA_23
 	dba QuestTeaser_G_AZALEA_23
 	dba QuestSteps_G_AZALEA_23
-	db 2
+	db 3
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 600
-	db ANTIDOTE, 1
+	dw 400
+	db REVIVE, 1
 	dba QuestTitle_G_AZALEA_24
 	dba QuestTeaser_G_AZALEA_24
 	dba QuestSteps_G_AZALEA_24
 	db 2
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 800
-	db MOOMOO_MILK, 1
+	dw 700
+	db HEAVY_BALL, 1
 	dba QuestTitle_G_AZALEA_25
 	dba QuestTeaser_G_AZALEA_25
 	dba QuestSteps_G_AZALEA_25
 	db 3
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 800
-	db ETHER, 1
+	dw 600
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_AZALEA_26
 	dba QuestTeaser_G_AZALEA_26
 	dba QuestSteps_G_AZALEA_26
 	db 1
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 300
-	db ETHER, 1
+	dw 800
+	db POKE_BALL, 1
 	dba QuestTitle_G_AZALEA_27
 	dba QuestTeaser_G_AZALEA_27
 	dba QuestSteps_G_AZALEA_27
 	db 1
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 600
-	db FULL_HEAL, 1
+	dw 400
+	db POKE_BALL, 1
 	dba QuestTitle_G_AZALEA_28
 	dba QuestTeaser_G_AZALEA_28
 	dba QuestSteps_G_AZALEA_28
 	db 2
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 400
-	db POKE_BALL, 1
+	dw 300
+	db PARLYZ_HEAL, 2
 	dba QuestTitle_G_AZALEA_29
 	dba QuestTeaser_G_AZALEA_29
 	dba QuestSteps_G_AZALEA_29
 	db 2
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 800
-	db REPEL, 1
+	dw 500
+	db X_ATTACK, 1
 	dba QuestTitle_G_AZALEA_30
 	dba QuestTeaser_G_AZALEA_30
 	dba QuestSteps_G_AZALEA_30
-	db 2
+	db 3
 	dw 0
 	db BOARD_AZALEA, 0
-	dw 400
-	db X_SPEED, 1
+	dw 600
+	db REPEL, 1
 	dba QuestTitle_G_AZALEA_31
 	dba QuestTeaser_G_AZALEA_31
 	dba QuestSteps_G_AZALEA_31
 	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 700
-	db LURE_BALL, 1
+	dw 300
+	db ETHER, 1
 	dba QuestTitle_G_GOLDENROD_0
 	dba QuestTeaser_G_GOLDENROD_0
 	dba QuestSteps_G_GOLDENROD_0
-	db 3
+	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 800
-	db GREAT_BALL, 1
+	dw 400
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_GOLDENROD_1
 	dba QuestTeaser_G_GOLDENROD_1
 	dba QuestSteps_G_GOLDENROD_1
@@ -2225,79 +2225,79 @@ GenericTable::
 	dw 0
 	db BOARD_GOLDENROD, 0
 	dw 300
-	db LEMONADE, 3
+	db FULL_HEAL, 1
 	dba QuestTitle_G_GOLDENROD_2
 	dba QuestTeaser_G_GOLDENROD_2
 	dba QuestSteps_G_GOLDENROD_2
 	db 1
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 300
-	db HYPER_POTION, 1
+	dw 400
+	db LEMONADE, 1
 	dba QuestTitle_G_GOLDENROD_3
 	dba QuestTeaser_G_GOLDENROD_3
 	dba QuestSteps_G_GOLDENROD_3
 	db 3
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 300
-	db FRESH_WATER, 1
+	dw 800
+	db FULL_HEAL, 2
 	dba QuestTitle_G_GOLDENROD_4
 	dba QuestTeaser_G_GOLDENROD_4
 	dba QuestSteps_G_GOLDENROD_4
 	db 3
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 500
-	db MAX_REPEL, 1
+	dw 300
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_GOLDENROD_5
 	dba QuestTeaser_G_GOLDENROD_5
 	dba QuestSteps_G_GOLDENROD_5
-	db 2
+	db 3
 	dw 0
 	db BOARD_GOLDENROD, 0
 	dw 600
-	db POTION, 3
+	db HYPER_POTION, 1
 	dba QuestTitle_G_GOLDENROD_6
 	dba QuestTeaser_G_GOLDENROD_6
 	dba QuestSteps_G_GOLDENROD_6
 	db 3
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 600
-	db SODA_POP, 2
+	dw 700
+	db ETHER, 1
 	dba QuestTitle_G_GOLDENROD_7
 	dba QuestTeaser_G_GOLDENROD_7
 	dba QuestSteps_G_GOLDENROD_7
 	db 1
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 300
-	db POKE_BALL, 3
+	dw 700
+	db FULL_HEAL, 1
 	dba QuestTitle_G_GOLDENROD_8
 	dba QuestTeaser_G_GOLDENROD_8
 	dba QuestSteps_G_GOLDENROD_8
 	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 500
-	db MAX_REPEL, 1
+	dw 800
+	db LOVE_BALL, 1
 	dba QuestTitle_G_GOLDENROD_9
 	dba QuestTeaser_G_GOLDENROD_9
 	dba QuestSteps_G_GOLDENROD_9
 	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 500
-	db LOVE_BALL, 1
+	dw 300
+	db SODA_POP, 3
 	dba QuestTitle_G_GOLDENROD_10
 	dba QuestTeaser_G_GOLDENROD_10
 	dba QuestSteps_G_GOLDENROD_10
 	db 1
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 500
-	db HEAVY_BALL, 1
+	dw 300
+	db X_DEFEND, 1
 	dba QuestTitle_G_GOLDENROD_11
 	dba QuestTeaser_G_GOLDENROD_11
 	dba QuestSteps_G_GOLDENROD_11
@@ -2305,39 +2305,39 @@ GenericTable::
 	dw 0
 	db BOARD_GOLDENROD, 0
 	dw 700
-	db SODA_POP, 1
+	db FRESH_WATER, 2
 	dba QuestTitle_G_GOLDENROD_12
 	dba QuestTeaser_G_GOLDENROD_12
 	dba QuestSteps_G_GOLDENROD_12
 	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 400
-	db MOON_BALL, 1
+	dw 700
+	db SODA_POP, 3
 	dba QuestTitle_G_GOLDENROD_13
 	dba QuestTeaser_G_GOLDENROD_13
 	dba QuestSteps_G_GOLDENROD_13
-	db 1
+	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 300
-	db GREAT_BALL, 2
+	dw 400
+	db SUPER_POTION, 2
 	dba QuestTitle_G_GOLDENROD_14
 	dba QuestTeaser_G_GOLDENROD_14
 	dba QuestSteps_G_GOLDENROD_14
 	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 300
-	db SUPER_REPEL, 1
+	dw 600
+	db AWAKENING, 1
 	dba QuestTitle_G_GOLDENROD_15
 	dba QuestTeaser_G_GOLDENROD_15
 	dba QuestSteps_G_GOLDENROD_15
 	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 800
-	db FAST_BALL, 1
+	dw 300
+	db LEMONADE, 1
 	dba QuestTitle_G_GOLDENROD_16
 	dba QuestTeaser_G_GOLDENROD_16
 	dba QuestSteps_G_GOLDENROD_16
@@ -2345,15 +2345,15 @@ GenericTable::
 	dw 0
 	db BOARD_GOLDENROD, 0
 	dw 700
-	db PARLYZ_HEAL, 2
+	db ESCAPE_ROPE, 3
 	dba QuestTitle_G_GOLDENROD_17
 	dba QuestTeaser_G_GOLDENROD_17
 	dba QuestSteps_G_GOLDENROD_17
 	db 3
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 600
-	db LURE_BALL, 1
+	dw 400
+	db POKE_BALL, 3
 	dba QuestTitle_G_GOLDENROD_18
 	dba QuestTeaser_G_GOLDENROD_18
 	dba QuestSteps_G_GOLDENROD_18
@@ -2361,47 +2361,47 @@ GenericTable::
 	dw 0
 	db BOARD_GOLDENROD, 0
 	dw 800
-	db FRESH_WATER, 1
+	db FAST_BALL, 1
 	dba QuestTitle_G_GOLDENROD_19
 	dba QuestTeaser_G_GOLDENROD_19
 	dba QuestSteps_G_GOLDENROD_19
 	db 1
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 400
-	db PARLYZ_HEAL, 1
+	dw 800
+	db FULL_HEAL, 1
 	dba QuestTitle_G_GOLDENROD_20
 	dba QuestTeaser_G_GOLDENROD_20
 	dba QuestSteps_G_GOLDENROD_20
-	db 3
+	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 800
-	db AWAKENING, 1
+	dw 500
+	db ESCAPE_ROPE, 3
 	dba QuestTitle_G_GOLDENROD_21
 	dba QuestTeaser_G_GOLDENROD_21
 	dba QuestSteps_G_GOLDENROD_21
 	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 300
-	db LEMONADE, 1
+	dw 800
+	db FULL_HEAL, 1
 	dba QuestTitle_G_GOLDENROD_22
 	dba QuestTeaser_G_GOLDENROD_22
 	dba QuestSteps_G_GOLDENROD_22
 	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 700
-	db POTION, 1
+	dw 800
+	db REVIVE, 1
 	dba QuestTitle_G_GOLDENROD_23
 	dba QuestTeaser_G_GOLDENROD_23
 	dba QuestSteps_G_GOLDENROD_23
 	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 800
-	db GREAT_BALL, 1
+	dw 700
+	db SUPER_POTION, 2
 	dba QuestTitle_G_GOLDENROD_24
 	dba QuestTeaser_G_GOLDENROD_24
 	dba QuestSteps_G_GOLDENROD_24
@@ -2409,7 +2409,7 @@ GenericTable::
 	dw 0
 	db BOARD_GOLDENROD, 0
 	dw 600
-	db FULL_HEAL, 3
+	db LURE_BALL, 1
 	dba QuestTitle_G_GOLDENROD_25
 	dba QuestTeaser_G_GOLDENROD_25
 	dba QuestSteps_G_GOLDENROD_25
@@ -2417,39 +2417,39 @@ GenericTable::
 	dw 0
 	db BOARD_GOLDENROD, 0
 	dw 600
-	db LEMONADE, 2
+	db POTION, 1
 	dba QuestTitle_G_GOLDENROD_26
 	dba QuestTeaser_G_GOLDENROD_26
 	dba QuestSteps_G_GOLDENROD_26
 	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 800
-	db REVIVE, 1
+	dw 600
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_GOLDENROD_27
 	dba QuestTeaser_G_GOLDENROD_27
 	dba QuestSteps_G_GOLDENROD_27
 	db 1
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 400
-	db SODA_POP, 2
+	dw 500
+	db SODA_POP, 1
 	dba QuestTitle_G_GOLDENROD_28
 	dba QuestTeaser_G_GOLDENROD_28
 	dba QuestSteps_G_GOLDENROD_28
 	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 300
-	db SUPER_POTION, 2
+	dw 800
+	db BERRY, 1
 	dba QuestTitle_G_GOLDENROD_29
 	dba QuestTeaser_G_GOLDENROD_29
 	dba QuestSteps_G_GOLDENROD_29
 	db 2
 	dw 0
 	db BOARD_GOLDENROD, 0
-	dw 500
-	db POTION, 1
+	dw 400
+	db MOON_BALL, 1
 	dba QuestTitle_G_GOLDENROD_30
 	dba QuestTeaser_G_GOLDENROD_30
 	dba QuestSteps_G_GOLDENROD_30
@@ -2457,7 +2457,7 @@ GenericTable::
 	dw 0
 	db BOARD_GOLDENROD, 0
 	dw 300
-	db LEMONADE, 3
+	db GREAT_BALL, 2
 	dba QuestTitle_G_GOLDENROD_31
 	dba QuestTeaser_G_GOLDENROD_31
 	dba QuestSteps_G_GOLDENROD_31
@@ -2496,223 +2496,223 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 700
-	db FAST_BALL, 1
+	dw 800
+	db BERRY, 2
 	dba QuestTitle_G_ECRUTEAK_4
 	dba QuestTeaser_G_ECRUTEAK_4
 	dba QuestSteps_G_ECRUTEAK_4
-	db 3
+	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 800
-	db LOVE_BALL, 1
+	dw 600
+	db LEMONADE, 2
 	dba QuestTitle_G_ECRUTEAK_5
 	dba QuestTeaser_G_ECRUTEAK_5
 	dba QuestSteps_G_ECRUTEAK_5
 	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 700
-	db SODA_POP, 1
+	dw 500
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_ECRUTEAK_6
 	dba QuestTeaser_G_ECRUTEAK_6
 	dba QuestSteps_G_ECRUTEAK_6
 	db 1
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 800
-	db HEAVY_BALL, 1
+	dw 600
+	db SODA_POP, 1
 	dba QuestTitle_G_ECRUTEAK_7
 	dba QuestTeaser_G_ECRUTEAK_7
 	dba QuestSteps_G_ECRUTEAK_7
 	db 1
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 800
-	db LURE_BALL, 1
+	dw 300
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_ECRUTEAK_8
 	dba QuestTeaser_G_ECRUTEAK_8
 	dba QuestSteps_G_ECRUTEAK_8
 	db 1
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 700
-	db LEMONADE, 1
+	dw 400
+	db AWAKENING, 2
 	dba QuestTitle_G_ECRUTEAK_9
 	dba QuestTeaser_G_ECRUTEAK_9
 	dba QuestSteps_G_ECRUTEAK_9
 	db 3
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 400
-	db ESCAPE_ROPE, 2
+	dw 300
+	db ANTIDOTE, 1
 	dba QuestTitle_G_ECRUTEAK_10
 	dba QuestTeaser_G_ECRUTEAK_10
 	dba QuestSteps_G_ECRUTEAK_10
-	db 2
+	db 3
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 600
-	db FULL_HEAL, 1
+	dw 700
+	db ESCAPE_ROPE, 3
 	dba QuestTitle_G_ECRUTEAK_11
 	dba QuestTeaser_G_ECRUTEAK_11
 	dba QuestSteps_G_ECRUTEAK_11
 	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 400
-	db ESCAPE_ROPE, 3
+	dw 700
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_ECRUTEAK_12
 	dba QuestTeaser_G_ECRUTEAK_12
 	dba QuestSteps_G_ECRUTEAK_12
 	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 600
-	db MOOMOO_MILK, 1
+	dw 500
+	db POTION, 1
 	dba QuestTitle_G_ECRUTEAK_13
 	dba QuestTeaser_G_ECRUTEAK_13
 	dba QuestSteps_G_ECRUTEAK_13
-	db 1
+	db 3
 	dw 0
 	db BOARD_ECRUTEAK, 0
 	dw 300
-	db ANTIDOTE, 3
+	db FRESH_WATER, 3
 	dba QuestTitle_G_ECRUTEAK_14
 	dba QuestTeaser_G_ECRUTEAK_14
 	dba QuestSteps_G_ECRUTEAK_14
 	db 3
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 300
-	db ULTRA_BALL, 1
+	dw 600
+	db LEMONADE, 3
 	dba QuestTitle_G_ECRUTEAK_15
 	dba QuestTeaser_G_ECRUTEAK_15
 	dba QuestSteps_G_ECRUTEAK_15
-	db 3
+	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
 	dw 400
-	db SUPER_REPEL, 1
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_ECRUTEAK_16
 	dba QuestTeaser_G_ECRUTEAK_16
 	dba QuestSteps_G_ECRUTEAK_16
 	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 300
-	db BERRY, 1
+	dw 700
+	db LEMONADE, 1
 	dba QuestTitle_G_ECRUTEAK_17
 	dba QuestTeaser_G_ECRUTEAK_17
 	dba QuestSteps_G_ECRUTEAK_17
 	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 600
-	db HEAVY_BALL, 1
+	dw 300
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_ECRUTEAK_18
 	dba QuestTeaser_G_ECRUTEAK_18
 	dba QuestSteps_G_ECRUTEAK_18
-	db 2
-	dw 0
-	db BOARD_ECRUTEAK, 0
-	dw 600
-	db SODA_POP, 2
-	dba QuestTitle_G_ECRUTEAK_19
-	dba QuestTeaser_G_ECRUTEAK_19
-	dba QuestSteps_G_ECRUTEAK_19
 	db 3
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 400
-	db ETHER, 1
+	dw 300
+	db MAX_REPEL, 1
+	dba QuestTitle_G_ECRUTEAK_19
+	dba QuestTeaser_G_ECRUTEAK_19
+	dba QuestSteps_G_ECRUTEAK_19
+	db 2
+	dw 0
+	db BOARD_ECRUTEAK, 0
+	dw 500
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_ECRUTEAK_20
 	dba QuestTeaser_G_ECRUTEAK_20
 	dba QuestSteps_G_ECRUTEAK_20
 	db 1
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 700
-	db MOOMOO_MILK, 1
+	dw 800
+	db LEMONADE, 2
 	dba QuestTitle_G_ECRUTEAK_21
 	dba QuestTeaser_G_ECRUTEAK_21
 	dba QuestSteps_G_ECRUTEAK_21
 	db 3
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 600
-	db FULL_HEAL, 2
+	dw 400
+	db PARLYZ_HEAL, 3
 	dba QuestTitle_G_ECRUTEAK_22
 	dba QuestTeaser_G_ECRUTEAK_22
 	dba QuestSteps_G_ECRUTEAK_22
 	db 1
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 400
-	db FULL_HEAL, 1
+	dw 800
+	db ESCAPE_ROPE, 2
 	dba QuestTitle_G_ECRUTEAK_23
 	dba QuestTeaser_G_ECRUTEAK_23
 	dba QuestSteps_G_ECRUTEAK_23
 	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 700
-	db ESCAPE_ROPE, 1
+	dw 400
+	db FRESH_WATER, 3
 	dba QuestTitle_G_ECRUTEAK_24
 	dba QuestTeaser_G_ECRUTEAK_24
 	dba QuestSteps_G_ECRUTEAK_24
 	db 3
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 700
-	db ULTRA_BALL, 1
+	dw 600
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_ECRUTEAK_25
 	dba QuestTeaser_G_ECRUTEAK_25
 	dba QuestSteps_G_ECRUTEAK_25
 	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 500
-	db REPEL, 1
+	dw 600
+	db LEMONADE, 2
 	dba QuestTitle_G_ECRUTEAK_26
 	dba QuestTeaser_G_ECRUTEAK_26
 	dba QuestSteps_G_ECRUTEAK_26
 	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 800
-	db SUPER_POTION, 1
+	dw 600
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_ECRUTEAK_27
 	dba QuestTeaser_G_ECRUTEAK_27
 	dba QuestSteps_G_ECRUTEAK_27
 	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 500
-	db LOVE_BALL, 1
+	dw 600
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_ECRUTEAK_28
 	dba QuestTeaser_G_ECRUTEAK_28
 	dba QuestSteps_G_ECRUTEAK_28
 	db 3
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 800
-	db MAX_REPEL, 1
+	dw 600
+	db ETHER, 1
 	dba QuestTitle_G_ECRUTEAK_29
 	dba QuestTeaser_G_ECRUTEAK_29
 	dba QuestSteps_G_ECRUTEAK_29
 	db 2
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 800
-	db FAST_BALL, 1
+	dw 600
+	db HYPER_POTION, 1
 	dba QuestTitle_G_ECRUTEAK_30
 	dba QuestTeaser_G_ECRUTEAK_30
 	dba QuestSteps_G_ECRUTEAK_30
-	db 2
+	db 1
 	dw 0
 	db BOARD_ECRUTEAK, 0
-	dw 500
+	dw 800
 	db X_ATTACK, 1
 	dba QuestTitle_G_ECRUTEAK_31
 	dba QuestTeaser_G_ECRUTEAK_31
@@ -2736,24 +2736,24 @@ GenericTable::
 	db 3
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 300
-	db LEMONADE, 1
+	dw 500
+	db GREAT_BALL, 2
 	dba QuestTitle_G_OLIVINE_2
 	dba QuestTeaser_G_OLIVINE_2
 	dba QuestSteps_G_OLIVINE_2
 	db 2
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 500
-	db FULL_HEAL, 3
+	dw 700
+	db BERRY, 1
 	dba QuestTitle_G_OLIVINE_3
 	dba QuestTeaser_G_OLIVINE_3
 	dba QuestSteps_G_OLIVINE_3
-	db 1
+	db 2
 	dw 0
 	db BOARD_OLIVINE, 0
 	dw 800
-	db HEAVY_BALL, 1
+	db SODA_POP, 2
 	dba QuestTitle_G_OLIVINE_4
 	dba QuestTeaser_G_OLIVINE_4
 	dba QuestSteps_G_OLIVINE_4
@@ -2761,14 +2761,14 @@ GenericTable::
 	dw 0
 	db BOARD_OLIVINE, 0
 	dw 600
-	db LEMONADE, 1
+	db REVIVE, 1
 	dba QuestTitle_G_OLIVINE_5
 	dba QuestTeaser_G_OLIVINE_5
 	dba QuestSteps_G_OLIVINE_5
 	db 3
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 700
+	dw 600
 	db LEMONADE, 1
 	dba QuestTitle_G_OLIVINE_6
 	dba QuestTeaser_G_OLIVINE_6
@@ -2776,80 +2776,80 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 500
-	db LEVEL_BALL, 1
+	dw 400
+	db MOON_BALL, 1
 	dba QuestTitle_G_OLIVINE_7
 	dba QuestTeaser_G_OLIVINE_7
 	dba QuestSteps_G_OLIVINE_7
 	db 2
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 600
-	db GREAT_BALL, 1
+	dw 500
+	db HYPER_POTION, 1
 	dba QuestTitle_G_OLIVINE_8
 	dba QuestTeaser_G_OLIVINE_8
 	dba QuestSteps_G_OLIVINE_8
-	db 2
+	db 1
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 300
-	db LOVE_BALL, 1
+	dw 800
+	db REPEL, 1
 	dba QuestTitle_G_OLIVINE_9
 	dba QuestTeaser_G_OLIVINE_9
 	dba QuestSteps_G_OLIVINE_9
 	db 3
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 300
-	db X_SPEED, 1
+	dw 500
+	db GREAT_BALL, 1
 	dba QuestTitle_G_OLIVINE_10
 	dba QuestTeaser_G_OLIVINE_10
 	dba QuestSteps_G_OLIVINE_10
 	db 3
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 500
-	db ESCAPE_ROPE, 2
+	dw 800
+	db POTION, 1
 	dba QuestTitle_G_OLIVINE_11
 	dba QuestTeaser_G_OLIVINE_11
 	dba QuestSteps_G_OLIVINE_11
-	db 3
+	db 2
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 300
-	db REPEL, 1
+	dw 500
+	db HYPER_POTION, 1
 	dba QuestTitle_G_OLIVINE_12
 	dba QuestTeaser_G_OLIVINE_12
 	dba QuestSteps_G_OLIVINE_12
 	db 1
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 400
-	db GREAT_BALL, 1
+	dw 800
+	db REPEL, 2
 	dba QuestTitle_G_OLIVINE_13
 	dba QuestTeaser_G_OLIVINE_13
 	dba QuestSteps_G_OLIVINE_13
 	db 2
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 800
-	db ESCAPE_ROPE, 3
+	dw 500
+	db LEMONADE, 1
 	dba QuestTitle_G_OLIVINE_14
 	dba QuestTeaser_G_OLIVINE_14
 	dba QuestSteps_G_OLIVINE_14
 	db 2
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 600
-	db PARLYZ_HEAL, 2
+	dw 400
+	db FRIEND_BALL, 1
 	dba QuestTitle_G_OLIVINE_15
 	dba QuestTeaser_G_OLIVINE_15
 	dba QuestSteps_G_OLIVINE_15
 	db 2
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 300
-	db FRIEND_BALL, 1
+	dw 700
+	db POKE_BALL, 2
 	dba QuestTitle_G_OLIVINE_16
 	dba QuestTeaser_G_OLIVINE_16
 	dba QuestSteps_G_OLIVINE_16
@@ -2857,47 +2857,47 @@ GenericTable::
 	dw 0
 	db BOARD_OLIVINE, 0
 	dw 300
-	db POTION, 1
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_OLIVINE_17
 	dba QuestTeaser_G_OLIVINE_17
 	dba QuestSteps_G_OLIVINE_17
 	db 1
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 600
-	db BERRY, 1
+	dw 300
+	db LURE_BALL, 1
 	dba QuestTitle_G_OLIVINE_18
 	dba QuestTeaser_G_OLIVINE_18
 	dba QuestSteps_G_OLIVINE_18
-	db 2
+	db 1
 	dw 0
 	db BOARD_OLIVINE, 0
 	dw 600
-	db FULL_HEAL, 2
+	db PARLYZ_HEAL, 2
 	dba QuestTitle_G_OLIVINE_19
 	dba QuestTeaser_G_OLIVINE_19
 	dba QuestSteps_G_OLIVINE_19
 	db 2
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 400
-	db HEAVY_BALL, 1
+	dw 600
+	db SUPER_POTION, 2
 	dba QuestTitle_G_OLIVINE_20
 	dba QuestTeaser_G_OLIVINE_20
 	dba QuestSteps_G_OLIVINE_20
 	db 3
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 500
-	db MOOMOO_MILK, 1
+	dw 700
+	db LEVEL_BALL, 1
 	dba QuestTitle_G_OLIVINE_21
 	dba QuestTeaser_G_OLIVINE_21
 	dba QuestSteps_G_OLIVINE_21
 	db 3
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 700
-	db SODA_POP, 3
+	dw 600
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_OLIVINE_22
 	dba QuestTeaser_G_OLIVINE_22
 	dba QuestSteps_G_OLIVINE_22
@@ -2905,54 +2905,54 @@ GenericTable::
 	dw 0
 	db BOARD_OLIVINE, 0
 	dw 700
-	db POTION, 1
+	db LOVE_BALL, 1
 	dba QuestTitle_G_OLIVINE_23
 	dba QuestTeaser_G_OLIVINE_23
 	dba QuestSteps_G_OLIVINE_23
 	db 1
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 800
-	db HEAVY_BALL, 1
+	dw 400
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_OLIVINE_24
 	dba QuestTeaser_G_OLIVINE_24
 	dba QuestSteps_G_OLIVINE_24
 	db 3
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 600
-	db LEMONADE, 3
+	dw 700
+	db SUPER_POTION, 2
 	dba QuestTitle_G_OLIVINE_25
 	dba QuestTeaser_G_OLIVINE_25
 	dba QuestSteps_G_OLIVINE_25
-	db 1
+	db 2
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 700
-	db GOLD_BERRY, 1
+	dw 500
+	db LEMONADE, 3
 	dba QuestTitle_G_OLIVINE_26
 	dba QuestTeaser_G_OLIVINE_26
 	dba QuestSteps_G_OLIVINE_26
 	db 1
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 600
-	db POKE_BALL, 1
+	dw 300
+	db LEMONADE, 2
 	dba QuestTitle_G_OLIVINE_27
 	dba QuestTeaser_G_OLIVINE_27
 	dba QuestSteps_G_OLIVINE_27
 	db 2
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 700
-	db X_SPEED, 1
+	dw 600
+	db X_DEFEND, 1
 	dba QuestTitle_G_OLIVINE_28
 	dba QuestTeaser_G_OLIVINE_28
 	dba QuestSteps_G_OLIVINE_28
 	db 2
 	dw 0
 	db BOARD_OLIVINE, 0
-	dw 600
+	dw 300
 	db MAX_REPEL, 1
 	dba QuestTitle_G_OLIVINE_29
 	dba QuestTeaser_G_OLIVINE_29
@@ -2961,7 +2961,7 @@ GenericTable::
 	dw 0
 	db BOARD_OLIVINE, 0
 	dw 800
-	db FRESH_WATER, 1
+	db POKE_BALL, 2
 	dba QuestTitle_G_OLIVINE_30
 	dba QuestTeaser_G_OLIVINE_30
 	dba QuestSteps_G_OLIVINE_30
@@ -2969,7 +2969,7 @@ GenericTable::
 	dw 0
 	db BOARD_OLIVINE, 0
 	dw 600
-	db FAST_BALL, 1
+	db FULL_HEAL, 1
 	dba QuestTitle_G_OLIVINE_31
 	dba QuestTeaser_G_OLIVINE_31
 	dba QuestSteps_G_OLIVINE_31
@@ -2977,22 +2977,22 @@ GenericTable::
 	dw 0
 	db BOARD_CIANWOOD, 0
 	dw 500
-	db GREAT_BALL, 2
+	db GREAT_BALL, 1
 	dba QuestTitle_G_CIANWOOD_0
 	dba QuestTeaser_G_CIANWOOD_0
 	dba QuestSteps_G_CIANWOOD_0
 	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 800
-	db FRIEND_BALL, 1
+	dw 400
+	db SODA_POP, 1
 	dba QuestTitle_G_CIANWOOD_1
 	dba QuestTeaser_G_CIANWOOD_1
 	dba QuestSteps_G_CIANWOOD_1
-	db 2
+	db 3
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 600
+	dw 800
 	db POTION, 1
 	dba QuestTitle_G_CIANWOOD_2
 	dba QuestTeaser_G_CIANWOOD_2
@@ -3000,32 +3000,32 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 300
-	db POKE_BALL, 2
+	dw 500
+	db HYPER_POTION, 1
 	dba QuestTitle_G_CIANWOOD_3
 	dba QuestTeaser_G_CIANWOOD_3
 	dba QuestSteps_G_CIANWOOD_3
 	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 600
-	db X_SPEED, 1
+	dw 500
+	db BERRY, 1
 	dba QuestTitle_G_CIANWOOD_4
 	dba QuestTeaser_G_CIANWOOD_4
 	dba QuestSteps_G_CIANWOOD_4
-	db 2
+	db 3
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 800
-	db X_SPEED, 1
+	dw 600
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_CIANWOOD_5
 	dba QuestTeaser_G_CIANWOOD_5
 	dba QuestSteps_G_CIANWOOD_5
-	db 2
+	db 1
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 300
-	db BERRY, 3
+	dw 400
+	db LEMONADE, 1
 	dba QuestTitle_G_CIANWOOD_6
 	dba QuestTeaser_G_CIANWOOD_6
 	dba QuestSteps_G_CIANWOOD_6
@@ -3033,7 +3033,7 @@ GenericTable::
 	dw 0
 	db BOARD_CIANWOOD, 0
 	dw 700
-	db ETHER, 1
+	db POKE_BALL, 1
 	dba QuestTitle_G_CIANWOOD_7
 	dba QuestTeaser_G_CIANWOOD_7
 	dba QuestSteps_G_CIANWOOD_7
@@ -3041,111 +3041,111 @@ GenericTable::
 	dw 0
 	db BOARD_CIANWOOD, 0
 	dw 400
-	db SODA_POP, 3
+	db LOVE_BALL, 1
 	dba QuestTitle_G_CIANWOOD_8
 	dba QuestTeaser_G_CIANWOOD_8
 	dba QuestSteps_G_CIANWOOD_8
 	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 300
-	db X_SPEED, 1
+	dw 600
+	db FRESH_WATER, 2
 	dba QuestTitle_G_CIANWOOD_9
 	dba QuestTeaser_G_CIANWOOD_9
 	dba QuestSteps_G_CIANWOOD_9
 	db 3
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 400
-	db SUPER_POTION, 2
+	dw 700
+	db FRESH_WATER, 1
 	dba QuestTitle_G_CIANWOOD_10
 	dba QuestTeaser_G_CIANWOOD_10
 	dba QuestSteps_G_CIANWOOD_10
 	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 600
-	db SODA_POP, 1
+	dw 700
+	db POKE_BALL, 1
 	dba QuestTitle_G_CIANWOOD_11
 	dba QuestTeaser_G_CIANWOOD_11
 	dba QuestSteps_G_CIANWOOD_11
 	db 1
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 700
-	db GREAT_BALL, 1
+	dw 800
+	db FULL_HEAL, 2
 	dba QuestTitle_G_CIANWOOD_12
 	dba QuestTeaser_G_CIANWOOD_12
 	dba QuestSteps_G_CIANWOOD_12
 	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 800
-	db X_DEFEND, 1
+	dw 300
+	db ANTIDOTE, 2
 	dba QuestTitle_G_CIANWOOD_13
 	dba QuestTeaser_G_CIANWOOD_13
 	dba QuestSteps_G_CIANWOOD_13
 	db 1
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 700
-	db SUPER_POTION, 1
+	dw 300
+	db LEMONADE, 1
 	dba QuestTitle_G_CIANWOOD_14
 	dba QuestTeaser_G_CIANWOOD_14
 	dba QuestSteps_G_CIANWOOD_14
-	db 3
+	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 800
-	db FRESH_WATER, 2
+	dw 600
+	db ANTIDOTE, 1
 	dba QuestTitle_G_CIANWOOD_15
 	dba QuestTeaser_G_CIANWOOD_15
 	dba QuestSteps_G_CIANWOOD_15
 	db 3
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 400
-	db REVIVE, 1
+	dw 300
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_CIANWOOD_16
 	dba QuestTeaser_G_CIANWOOD_16
 	dba QuestSteps_G_CIANWOOD_16
-	db 1
+	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 300
-	db ESCAPE_ROPE, 1
+	dw 500
+	db SUPER_POTION, 2
 	dba QuestTitle_G_CIANWOOD_17
 	dba QuestTeaser_G_CIANWOOD_17
 	dba QuestSteps_G_CIANWOOD_17
 	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 300
-	db X_DEFEND, 1
+	dw 500
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_CIANWOOD_18
 	dba QuestTeaser_G_CIANWOOD_18
 	dba QuestSteps_G_CIANWOOD_18
 	db 3
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 400
-	db BERRY, 1
+	dw 800
+	db X_SPEED, 1
 	dba QuestTitle_G_CIANWOOD_19
 	dba QuestTeaser_G_CIANWOOD_19
 	dba QuestSteps_G_CIANWOOD_19
-	db 2
+	db 3
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 300
-	db MOON_BALL, 1
+	dw 800
+	db POTION, 1
 	dba QuestTitle_G_CIANWOOD_20
 	dba QuestTeaser_G_CIANWOOD_20
 	dba QuestSteps_G_CIANWOOD_20
 	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 600
-	db SUPER_POTION, 1
+	dw 400
+	db SODA_POP, 2
 	dba QuestTitle_G_CIANWOOD_21
 	dba QuestTeaser_G_CIANWOOD_21
 	dba QuestSteps_G_CIANWOOD_21
@@ -3153,7 +3153,7 @@ GenericTable::
 	dw 0
 	db BOARD_CIANWOOD, 0
 	dw 800
-	db AWAKENING, 2
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_CIANWOOD_22
 	dba QuestTeaser_G_CIANWOOD_22
 	dba QuestSteps_G_CIANWOOD_22
@@ -3161,15 +3161,15 @@ GenericTable::
 	dw 0
 	db BOARD_CIANWOOD, 0
 	dw 300
-	db ESCAPE_ROPE, 1
+	db X_ATTACK, 1
 	dba QuestTitle_G_CIANWOOD_23
 	dba QuestTeaser_G_CIANWOOD_23
 	dba QuestSteps_G_CIANWOOD_23
 	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 300
-	db FULL_HEAL, 1
+	dw 800
+	db LEVEL_BALL, 1
 	dba QuestTitle_G_CIANWOOD_24
 	dba QuestTeaser_G_CIANWOOD_24
 	dba QuestSteps_G_CIANWOOD_24
@@ -3177,15 +3177,15 @@ GenericTable::
 	dw 0
 	db BOARD_CIANWOOD, 0
 	dw 300
-	db MAX_REPEL, 1
+	db LOVE_BALL, 1
 	dba QuestTitle_G_CIANWOOD_25
 	dba QuestTeaser_G_CIANWOOD_25
 	dba QuestSteps_G_CIANWOOD_25
 	db 1
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 600
-	db X_SPEED, 1
+	dw 300
+	db AWAKENING, 1
 	dba QuestTitle_G_CIANWOOD_26
 	dba QuestTeaser_G_CIANWOOD_26
 	dba QuestSteps_G_CIANWOOD_26
@@ -3193,15 +3193,15 @@ GenericTable::
 	dw 0
 	db BOARD_CIANWOOD, 0
 	dw 400
-	db MOON_BALL, 1
+	db POTION, 2
 	dba QuestTitle_G_CIANWOOD_27
 	dba QuestTeaser_G_CIANWOOD_27
 	dba QuestSteps_G_CIANWOOD_27
 	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 700
-	db AWAKENING, 1
+	dw 300
+	db X_SPEED, 1
 	dba QuestTitle_G_CIANWOOD_28
 	dba QuestTeaser_G_CIANWOOD_28
 	dba QuestSteps_G_CIANWOOD_28
@@ -3209,38 +3209,38 @@ GenericTable::
 	dw 0
 	db BOARD_CIANWOOD, 0
 	dw 700
-	db POTION, 1
+	db ANTIDOTE, 3
 	dba QuestTitle_G_CIANWOOD_29
 	dba QuestTeaser_G_CIANWOOD_29
 	dba QuestSteps_G_CIANWOOD_29
 	db 2
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 600
-	db LEMONADE, 1
+	dw 700
+	db REVIVE, 1
 	dba QuestTitle_G_CIANWOOD_30
 	dba QuestTeaser_G_CIANWOOD_30
 	dba QuestSteps_G_CIANWOOD_30
 	db 3
 	dw 0
 	db BOARD_CIANWOOD, 0
-	dw 600
-	db POKE_BALL, 3
+	dw 500
+	db FAST_BALL, 1
 	dba QuestTitle_G_CIANWOOD_31
 	dba QuestTeaser_G_CIANWOOD_31
 	dba QuestSteps_G_CIANWOOD_31
 	db 3
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 600
-	db SUPER_REPEL, 1
+	dw 300
+	db POKE_BALL, 1
 	dba QuestTitle_G_MAHOGANY_0
 	dba QuestTeaser_G_MAHOGANY_0
 	dba QuestSteps_G_MAHOGANY_0
 	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 400
+	dw 600
 	db SUPER_REPEL, 1
 	dba QuestTitle_G_MAHOGANY_1
 	dba QuestTeaser_G_MAHOGANY_1
@@ -3248,56 +3248,56 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 400
-	db SUPER_POTION, 1
+	dw 700
+	db GREAT_BALL, 3
 	dba QuestTitle_G_MAHOGANY_2
 	dba QuestTeaser_G_MAHOGANY_2
 	dba QuestSteps_G_MAHOGANY_2
 	db 1
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 700
-	db AWAKENING, 1
+	dw 400
+	db FULL_HEAL, 3
 	dba QuestTitle_G_MAHOGANY_3
 	dba QuestTeaser_G_MAHOGANY_3
 	dba QuestSteps_G_MAHOGANY_3
 	db 1
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 300
-	db GREAT_BALL, 1
+	dw 600
+	db REPEL, 1
 	dba QuestTitle_G_MAHOGANY_4
 	dba QuestTeaser_G_MAHOGANY_4
 	dba QuestSteps_G_MAHOGANY_4
-	db 3
+	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
 	dw 500
-	db GREAT_BALL, 2
+	db SUPER_POTION, 1
 	dba QuestTitle_G_MAHOGANY_5
 	dba QuestTeaser_G_MAHOGANY_5
 	dba QuestSteps_G_MAHOGANY_5
 	db 3
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 300
-	db LEMONADE, 1
+	dw 600
+	db LEMONADE, 3
 	dba QuestTitle_G_MAHOGANY_6
 	dba QuestTeaser_G_MAHOGANY_6
 	dba QuestSteps_G_MAHOGANY_6
 	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 400
-	db SUPER_POTION, 1
+	dw 700
+	db FULL_HEAL, 1
 	dba QuestTitle_G_MAHOGANY_7
 	dba QuestTeaser_G_MAHOGANY_7
 	dba QuestSteps_G_MAHOGANY_7
 	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 700
-	db X_SPEED, 1
+	dw 300
+	db LURE_BALL, 1
 	dba QuestTitle_G_MAHOGANY_8
 	dba QuestTeaser_G_MAHOGANY_8
 	dba QuestSteps_G_MAHOGANY_8
@@ -3305,47 +3305,47 @@ GenericTable::
 	dw 0
 	db BOARD_MAHOGANY, 0
 	dw 500
-	db LURE_BALL, 1
+	db SUPER_POTION, 2
 	dba QuestTitle_G_MAHOGANY_9
 	dba QuestTeaser_G_MAHOGANY_9
 	dba QuestSteps_G_MAHOGANY_9
-	db 3
-	dw 0
-	db BOARD_MAHOGANY, 0
-	dw 300
-	db HEAVY_BALL, 1
-	dba QuestTitle_G_MAHOGANY_10
-	dba QuestTeaser_G_MAHOGANY_10
-	dba QuestSteps_G_MAHOGANY_10
 	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 500
-	db FULL_HEAL, 1
-	dba QuestTitle_G_MAHOGANY_11
-	dba QuestTeaser_G_MAHOGANY_11
-	dba QuestSteps_G_MAHOGANY_11
+	dw 600
+	db PARLYZ_HEAL, 1
+	dba QuestTitle_G_MAHOGANY_10
+	dba QuestTeaser_G_MAHOGANY_10
+	dba QuestSteps_G_MAHOGANY_10
 	db 3
 	dw 0
 	db BOARD_MAHOGANY, 0
 	dw 600
-	db POTION, 3
+	db BERRY, 2
+	dba QuestTitle_G_MAHOGANY_11
+	dba QuestTeaser_G_MAHOGANY_11
+	dba QuestSteps_G_MAHOGANY_11
+	db 2
+	dw 0
+	db BOARD_MAHOGANY, 0
+	dw 800
+	db FULL_HEAL, 2
 	dba QuestTitle_G_MAHOGANY_12
 	dba QuestTeaser_G_MAHOGANY_12
 	dba QuestSteps_G_MAHOGANY_12
 	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 600
-	db AWAKENING, 2
+	dw 400
+	db SUPER_POTION, 1
 	dba QuestTitle_G_MAHOGANY_13
 	dba QuestTeaser_G_MAHOGANY_13
 	dba QuestSteps_G_MAHOGANY_13
 	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 300
-	db POTION, 3
+	dw 800
+	db ESCAPE_ROPE, 3
 	dba QuestTitle_G_MAHOGANY_14
 	dba QuestTeaser_G_MAHOGANY_14
 	dba QuestSteps_G_MAHOGANY_14
@@ -3353,39 +3353,39 @@ GenericTable::
 	dw 0
 	db BOARD_MAHOGANY, 0
 	dw 400
-	db X_DEFEND, 1
+	db ANTIDOTE, 2
 	dba QuestTitle_G_MAHOGANY_15
 	dba QuestTeaser_G_MAHOGANY_15
 	dba QuestSteps_G_MAHOGANY_15
 	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 800
-	db LEMONADE, 1
+	dw 300
+	db POTION, 3
 	dba QuestTitle_G_MAHOGANY_16
 	dba QuestTeaser_G_MAHOGANY_16
 	dba QuestSteps_G_MAHOGANY_16
-	db 3
+	db 1
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 500
-	db REPEL, 1
+	dw 400
+	db LEMONADE, 1
 	dba QuestTitle_G_MAHOGANY_17
 	dba QuestTeaser_G_MAHOGANY_17
 	dba QuestSteps_G_MAHOGANY_17
 	db 3
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 700
-	db ETHER, 1
+	dw 400
+	db X_SPEED, 1
 	dba QuestTitle_G_MAHOGANY_18
 	dba QuestTeaser_G_MAHOGANY_18
 	dba QuestSteps_G_MAHOGANY_18
-	db 3
+	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 700
-	db POTION, 1
+	dw 600
+	db POKE_BALL, 1
 	dba QuestTitle_G_MAHOGANY_19
 	dba QuestTeaser_G_MAHOGANY_19
 	dba QuestSteps_G_MAHOGANY_19
@@ -3393,15 +3393,15 @@ GenericTable::
 	dw 0
 	db BOARD_MAHOGANY, 0
 	dw 400
-	db LEMONADE, 2
+	db MAX_REPEL, 1
 	dba QuestTitle_G_MAHOGANY_20
 	dba QuestTeaser_G_MAHOGANY_20
 	dba QuestSteps_G_MAHOGANY_20
 	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 400
-	db POKE_BALL, 1
+	dw 700
+	db HYPER_POTION, 1
 	dba QuestTitle_G_MAHOGANY_21
 	dba QuestTeaser_G_MAHOGANY_21
 	dba QuestSteps_G_MAHOGANY_21
@@ -3416,16 +3416,16 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 300
-	db ANTIDOTE, 3
+	dw 500
+	db MAX_REPEL, 1
 	dba QuestTitle_G_MAHOGANY_23
 	dba QuestTeaser_G_MAHOGANY_23
 	dba QuestSteps_G_MAHOGANY_23
 	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 700
-	db ESCAPE_ROPE, 1
+	dw 500
+	db REPEL, 1
 	dba QuestTitle_G_MAHOGANY_24
 	dba QuestTeaser_G_MAHOGANY_24
 	dba QuestSteps_G_MAHOGANY_24
@@ -3433,23 +3433,23 @@ GenericTable::
 	dw 0
 	db BOARD_MAHOGANY, 0
 	dw 300
-	db ANTIDOTE, 3
+	db SUPER_POTION, 1
 	dba QuestTitle_G_MAHOGANY_25
 	dba QuestTeaser_G_MAHOGANY_25
 	dba QuestSteps_G_MAHOGANY_25
-	db 2
+	db 3
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 600
-	db ETHER, 1
+	dw 800
+	db SUPER_POTION, 1
 	dba QuestTitle_G_MAHOGANY_26
 	dba QuestTeaser_G_MAHOGANY_26
 	dba QuestSteps_G_MAHOGANY_26
 	db 1
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 300
-	db FRESH_WATER, 1
+	dw 700
+	db POKE_BALL, 3
 	dba QuestTitle_G_MAHOGANY_27
 	dba QuestTeaser_G_MAHOGANY_27
 	dba QuestSteps_G_MAHOGANY_27
@@ -3457,7 +3457,7 @@ GenericTable::
 	dw 0
 	db BOARD_MAHOGANY, 0
 	dw 500
-	db POTION, 3
+	db X_ATTACK, 1
 	dba QuestTitle_G_MAHOGANY_28
 	dba QuestTeaser_G_MAHOGANY_28
 	dba QuestSteps_G_MAHOGANY_28
@@ -3465,7 +3465,7 @@ GenericTable::
 	dw 0
 	db BOARD_MAHOGANY, 0
 	dw 500
-	db MAX_REPEL, 1
+	db REVIVE, 1
 	dba QuestTitle_G_MAHOGANY_29
 	dba QuestTeaser_G_MAHOGANY_29
 	dba QuestSteps_G_MAHOGANY_29
@@ -3473,15 +3473,15 @@ GenericTable::
 	dw 0
 	db BOARD_MAHOGANY, 0
 	dw 700
-	db X_ATTACK, 1
+	db FAST_BALL, 1
 	dba QuestTitle_G_MAHOGANY_30
 	dba QuestTeaser_G_MAHOGANY_30
 	dba QuestSteps_G_MAHOGANY_30
 	db 2
 	dw 0
 	db BOARD_MAHOGANY, 0
-	dw 400
-	db X_ATTACK, 1
+	dw 600
+	db X_SPEED, 1
 	dba QuestTitle_G_MAHOGANY_31
 	dba QuestTeaser_G_MAHOGANY_31
 	dba QuestSteps_G_MAHOGANY_31
@@ -3496,8 +3496,8 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 800
-	db GOLD_BERRY, 1
+	dw 300
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_BLACKTHORN_1
 	dba QuestTeaser_G_BLACKTHORN_1
 	dba QuestSteps_G_BLACKTHORN_1
@@ -3505,15 +3505,15 @@ GenericTable::
 	dw 0
 	db BOARD_BLACKTHORN, 0
 	dw 700
-	db X_SPEED, 1
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_BLACKTHORN_2
 	dba QuestTeaser_G_BLACKTHORN_2
 	dba QuestSteps_G_BLACKTHORN_2
-	db 2
+	db 1
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 500
-	db REPEL, 1
+	dw 300
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_BLACKTHORN_3
 	dba QuestTeaser_G_BLACKTHORN_3
 	dba QuestSteps_G_BLACKTHORN_3
@@ -3521,47 +3521,47 @@ GenericTable::
 	dw 0
 	db BOARD_BLACKTHORN, 0
 	dw 700
-	db SUPER_POTION, 2
+	db FAST_BALL, 1
 	dba QuestTitle_G_BLACKTHORN_4
 	dba QuestTeaser_G_BLACKTHORN_4
 	dba QuestSteps_G_BLACKTHORN_4
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 800
-	db GREAT_BALL, 2
+	dw 400
+	db LEVEL_BALL, 1
 	dba QuestTitle_G_BLACKTHORN_5
 	dba QuestTeaser_G_BLACKTHORN_5
 	dba QuestSteps_G_BLACKTHORN_5
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 700
-	db SODA_POP, 1
+	dw 800
+	db AWAKENING, 1
 	dba QuestTitle_G_BLACKTHORN_6
 	dba QuestTeaser_G_BLACKTHORN_6
 	dba QuestSteps_G_BLACKTHORN_6
 	db 3
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 600
-	db PARLYZ_HEAL, 1
+	dw 300
+	db FRIEND_BALL, 1
 	dba QuestTitle_G_BLACKTHORN_7
 	dba QuestTeaser_G_BLACKTHORN_7
 	dba QuestSteps_G_BLACKTHORN_7
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 800
-	db AWAKENING, 3
+	dw 400
+	db FULL_HEAL, 1
 	dba QuestTitle_G_BLACKTHORN_8
 	dba QuestTeaser_G_BLACKTHORN_8
 	dba QuestSteps_G_BLACKTHORN_8
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 300
-	db REPEL, 3
+	dw 500
+	db FRESH_WATER, 1
 	dba QuestTitle_G_BLACKTHORN_9
 	dba QuestTeaser_G_BLACKTHORN_9
 	dba QuestSteps_G_BLACKTHORN_9
@@ -3569,39 +3569,39 @@ GenericTable::
 	dw 0
 	db BOARD_BLACKTHORN, 0
 	dw 700
-	db LEVEL_BALL, 1
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_BLACKTHORN_10
 	dba QuestTeaser_G_BLACKTHORN_10
 	dba QuestSteps_G_BLACKTHORN_10
 	db 1
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 700
-	db AWAKENING, 3
+	dw 300
+	db MAX_REPEL, 1
 	dba QuestTitle_G_BLACKTHORN_11
 	dba QuestTeaser_G_BLACKTHORN_11
 	dba QuestSteps_G_BLACKTHORN_11
-	db 3
+	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 800
-	db LEMONADE, 1
+	dw 400
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_BLACKTHORN_12
 	dba QuestTeaser_G_BLACKTHORN_12
 	dba QuestSteps_G_BLACKTHORN_12
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 300
-	db X_SPEED, 1
+	dw 700
+	db AWAKENING, 3
 	dba QuestTitle_G_BLACKTHORN_13
 	dba QuestTeaser_G_BLACKTHORN_13
 	dba QuestSteps_G_BLACKTHORN_13
 	db 3
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 600
-	db AWAKENING, 3
+	dw 800
+	db LEMONADE, 1
 	dba QuestTitle_G_BLACKTHORN_14
 	dba QuestTeaser_G_BLACKTHORN_14
 	dba QuestSteps_G_BLACKTHORN_14
@@ -3609,87 +3609,87 @@ GenericTable::
 	dw 0
 	db BOARD_BLACKTHORN, 0
 	dw 400
-	db X_SPEED, 1
+	db FAST_BALL, 1
 	dba QuestTitle_G_BLACKTHORN_15
 	dba QuestTeaser_G_BLACKTHORN_15
 	dba QuestSteps_G_BLACKTHORN_15
 	db 1
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 500
-	db HYPER_POTION, 1
+	dw 700
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_BLACKTHORN_16
 	dba QuestTeaser_G_BLACKTHORN_16
 	dba QuestSteps_G_BLACKTHORN_16
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 500
-	db HYPER_POTION, 1
+	dw 300
+	db SUPER_POTION, 1
 	dba QuestTitle_G_BLACKTHORN_17
 	dba QuestTeaser_G_BLACKTHORN_17
 	dba QuestSteps_G_BLACKTHORN_17
 	db 3
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 800
-	db FAST_BALL, 1
+	dw 300
+	db MOON_BALL, 1
 	dba QuestTitle_G_BLACKTHORN_18
 	dba QuestTeaser_G_BLACKTHORN_18
 	dba QuestSteps_G_BLACKTHORN_18
 	db 3
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 300
-	db ESCAPE_ROPE, 1
+	dw 700
+	db ANTIDOTE, 3
 	dba QuestTitle_G_BLACKTHORN_19
 	dba QuestTeaser_G_BLACKTHORN_19
 	dba QuestSteps_G_BLACKTHORN_19
 	db 1
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 700
-	db FRESH_WATER, 1
+	dw 600
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_BLACKTHORN_20
 	dba QuestTeaser_G_BLACKTHORN_20
 	dba QuestSteps_G_BLACKTHORN_20
-	db 1
+	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 600
-	db X_ATTACK, 1
+	dw 300
+	db REPEL, 3
 	dba QuestTitle_G_BLACKTHORN_21
 	dba QuestTeaser_G_BLACKTHORN_21
 	dba QuestSteps_G_BLACKTHORN_21
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 800
-	db SUPER_REPEL, 1
+	dw 400
+	db POTION, 1
 	dba QuestTitle_G_BLACKTHORN_22
 	dba QuestTeaser_G_BLACKTHORN_22
 	dba QuestSteps_G_BLACKTHORN_22
 	db 3
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 600
-	db POKE_BALL, 3
+	dw 400
+	db ETHER, 1
 	dba QuestTitle_G_BLACKTHORN_23
 	dba QuestTeaser_G_BLACKTHORN_23
 	dba QuestSteps_G_BLACKTHORN_23
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 300
-	db BERRY, 1
+	dw 700
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_BLACKTHORN_24
 	dba QuestTeaser_G_BLACKTHORN_24
 	dba QuestSteps_G_BLACKTHORN_24
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 600
-	db ULTRA_BALL, 1
+	dw 700
+	db POTION, 1
 	dba QuestTitle_G_BLACKTHORN_25
 	dba QuestTeaser_G_BLACKTHORN_25
 	dba QuestSteps_G_BLACKTHORN_25
@@ -3697,47 +3697,47 @@ GenericTable::
 	dw 0
 	db BOARD_BLACKTHORN, 0
 	dw 400
-	db FAST_BALL, 1
+	db X_DEFEND, 1
 	dba QuestTitle_G_BLACKTHORN_26
 	dba QuestTeaser_G_BLACKTHORN_26
 	dba QuestSteps_G_BLACKTHORN_26
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 500
-	db LURE_BALL, 1
+	dw 400
+	db HYPER_POTION, 1
 	dba QuestTitle_G_BLACKTHORN_27
 	dba QuestTeaser_G_BLACKTHORN_27
 	dba QuestSteps_G_BLACKTHORN_27
 	db 1
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 700
-	db ESCAPE_ROPE, 1
+	dw 800
+	db LEMONADE, 2
 	dba QuestTitle_G_BLACKTHORN_28
 	dba QuestTeaser_G_BLACKTHORN_28
 	dba QuestSteps_G_BLACKTHORN_28
 	db 1
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 400
-	db ESCAPE_ROPE, 1
+	dw 800
+	db FULL_HEAL, 1
 	dba QuestTitle_G_BLACKTHORN_29
 	dba QuestTeaser_G_BLACKTHORN_29
 	dba QuestSteps_G_BLACKTHORN_29
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 400
-	db SODA_POP, 1
+	dw 800
+	db X_SPEED, 1
 	dba QuestTitle_G_BLACKTHORN_30
 	dba QuestTeaser_G_BLACKTHORN_30
 	dba QuestSteps_G_BLACKTHORN_30
 	db 2
 	dw 0
 	db BOARD_BLACKTHORN, 0
-	dw 300
-	db REPEL, 1
+	dw 400
+	db MAX_REPEL, 1
 	dba QuestTitle_G_BLACKTHORN_31
 	dba QuestTeaser_G_BLACKTHORN_31
 	dba QuestSteps_G_BLACKTHORN_31
@@ -3745,111 +3745,111 @@ GenericTable::
 	dw 0
 	db BOARD_INDIGO, 0
 	dw 700
-	db ANTIDOTE, 2
+	db POTION, 1
 	dba QuestTitle_G_INDIGO_0
 	dba QuestTeaser_G_INDIGO_0
 	dba QuestSteps_G_INDIGO_0
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 500
-	db FULL_HEAL, 1
+	dw 700
+	db ANTIDOTE, 2
 	dba QuestTitle_G_INDIGO_1
 	dba QuestTeaser_G_INDIGO_1
 	dba QuestSteps_G_INDIGO_1
-	db 2
+	db 3
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 500
-	db ETHER, 1
+	dw 600
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_INDIGO_2
 	dba QuestTeaser_G_INDIGO_2
 	dba QuestSteps_G_INDIGO_2
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 300
-	db ESCAPE_ROPE, 3
+	dw 600
+	db X_ATTACK, 1
 	dba QuestTitle_G_INDIGO_3
 	dba QuestTeaser_G_INDIGO_3
 	dba QuestSteps_G_INDIGO_3
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 700
-	db ULTRA_BALL, 1
+	dw 500
+	db ETHER, 1
 	dba QuestTitle_G_INDIGO_4
 	dba QuestTeaser_G_INDIGO_4
 	dba QuestSteps_G_INDIGO_4
-	db 3
+	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 300
-	db FAST_BALL, 1
+	dw 800
+	db AWAKENING, 2
 	dba QuestTitle_G_INDIGO_5
 	dba QuestTeaser_G_INDIGO_5
 	dba QuestSteps_G_INDIGO_5
-	db 3
+	db 2
 	dw 0
 	db BOARD_INDIGO, 0
 	dw 700
-	db POTION, 2
+	db ANTIDOTE, 3
 	dba QuestTitle_G_INDIGO_6
 	dba QuestTeaser_G_INDIGO_6
 	dba QuestSteps_G_INDIGO_6
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 500
-	db BERRY, 3
+	dw 600
+	db SUPER_POTION, 1
 	dba QuestTitle_G_INDIGO_7
 	dba QuestTeaser_G_INDIGO_7
 	dba QuestSteps_G_INDIGO_7
-	db 3
+	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 500
-	db REPEL, 1
+	dw 800
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_INDIGO_8
 	dba QuestTeaser_G_INDIGO_8
 	dba QuestSteps_G_INDIGO_8
-	db 3
+	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 600
-	db ESCAPE_ROPE, 2
+	dw 400
+	db MAX_REPEL, 1
 	dba QuestTitle_G_INDIGO_9
 	dba QuestTeaser_G_INDIGO_9
 	dba QuestSteps_G_INDIGO_9
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 600
-	db ESCAPE_ROPE, 3
+	dw 700
+	db HEAVY_BALL, 1
 	dba QuestTitle_G_INDIGO_10
 	dba QuestTeaser_G_INDIGO_10
 	dba QuestSteps_G_INDIGO_10
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 600
-	db REPEL, 3
+	dw 500
+	db X_DEFEND, 1
 	dba QuestTitle_G_INDIGO_11
 	dba QuestTeaser_G_INDIGO_11
 	dba QuestSteps_G_INDIGO_11
-	db 1
+	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 300
-	db ANTIDOTE, 1
+	dw 700
+	db FULL_HEAL, 2
 	dba QuestTitle_G_INDIGO_12
 	dba QuestTeaser_G_INDIGO_12
 	dba QuestSteps_G_INDIGO_12
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 500
-	db POTION, 2
+	dw 700
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_INDIGO_13
 	dba QuestTeaser_G_INDIGO_13
 	dba QuestSteps_G_INDIGO_13
@@ -3857,7 +3857,7 @@ GenericTable::
 	dw 0
 	db BOARD_INDIGO, 0
 	dw 300
-	db GREAT_BALL, 1
+	db LEMONADE, 2
 	dba QuestTitle_G_INDIGO_14
 	dba QuestTeaser_G_INDIGO_14
 	dba QuestSteps_G_INDIGO_14
@@ -3865,127 +3865,127 @@ GenericTable::
 	dw 0
 	db BOARD_INDIGO, 0
 	dw 600
-	db LEVEL_BALL, 1
+	db REPEL, 3
 	dba QuestTitle_G_INDIGO_15
 	dba QuestTeaser_G_INDIGO_15
 	dba QuestSteps_G_INDIGO_15
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 500
-	db FRESH_WATER, 1
+	dw 400
+	db HYPER_POTION, 1
 	dba QuestTitle_G_INDIGO_16
 	dba QuestTeaser_G_INDIGO_16
 	dba QuestSteps_G_INDIGO_16
 	db 1
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 400
-	db ESCAPE_ROPE, 2
+	dw 800
+	db AWAKENING, 1
 	dba QuestTitle_G_INDIGO_17
 	dba QuestTeaser_G_INDIGO_17
 	dba QuestSteps_G_INDIGO_17
 	db 3
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 500
-	db ESCAPE_ROPE, 2
+	dw 600
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_INDIGO_18
 	dba QuestTeaser_G_INDIGO_18
 	dba QuestSteps_G_INDIGO_18
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 400
-	db SUPER_POTION, 1
+	dw 300
+	db POKE_BALL, 1
 	dba QuestTitle_G_INDIGO_19
 	dba QuestTeaser_G_INDIGO_19
 	dba QuestSteps_G_INDIGO_19
 	db 1
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 800
-	db X_ATTACK, 1
+	dw 600
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_INDIGO_20
 	dba QuestTeaser_G_INDIGO_20
 	dba QuestSteps_G_INDIGO_20
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 800
-	db ULTRA_BALL, 1
+	dw 500
+	db ESCAPE_ROPE, 3
 	dba QuestTitle_G_INDIGO_21
 	dba QuestTeaser_G_INDIGO_21
 	dba QuestSteps_G_INDIGO_21
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 500
-	db X_SPEED, 1
+	dw 800
+	db SUPER_POTION, 3
 	dba QuestTitle_G_INDIGO_22
 	dba QuestTeaser_G_INDIGO_22
 	dba QuestSteps_G_INDIGO_22
-	db 3
+	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 500
-	db LEMONADE, 1
+	dw 400
+	db HYPER_POTION, 1
 	dba QuestTitle_G_INDIGO_23
 	dba QuestTeaser_G_INDIGO_23
 	dba QuestSteps_G_INDIGO_23
 	db 3
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 800
-	db AWAKENING, 1
+	dw 500
+	db SUPER_POTION, 1
 	dba QuestTitle_G_INDIGO_24
 	dba QuestTeaser_G_INDIGO_24
 	dba QuestSteps_G_INDIGO_24
 	db 1
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 600
-	db MAX_REPEL, 1
+	dw 400
+	db X_SPEED, 1
 	dba QuestTitle_G_INDIGO_25
 	dba QuestTeaser_G_INDIGO_25
 	dba QuestSteps_G_INDIGO_25
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 800
-	db REPEL, 1
+	dw 600
+	db ANTIDOTE, 3
 	dba QuestTitle_G_INDIGO_26
 	dba QuestTeaser_G_INDIGO_26
 	dba QuestSteps_G_INDIGO_26
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 500
-	db X_ATTACK, 1
+	dw 800
+	db POKE_BALL, 3
 	dba QuestTitle_G_INDIGO_27
 	dba QuestTeaser_G_INDIGO_27
 	dba QuestSteps_G_INDIGO_27
 	db 1
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 300
-	db PARLYZ_HEAL, 1
+	dw 500
+	db BERRY, 2
 	dba QuestTitle_G_INDIGO_28
 	dba QuestTeaser_G_INDIGO_28
 	dba QuestSteps_G_INDIGO_28
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 800
-	db X_DEFEND, 1
+	dw 600
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_INDIGO_29
 	dba QuestTeaser_G_INDIGO_29
 	dba QuestSteps_G_INDIGO_29
 	db 2
 	dw 0
 	db BOARD_INDIGO, 0
-	dw 400
-	db POTION, 2
+	dw 800
+	db GREAT_BALL, 2
 	dba QuestTitle_G_INDIGO_30
 	dba QuestTeaser_G_INDIGO_30
 	dba QuestSteps_G_INDIGO_30
@@ -3993,7 +3993,7 @@ GenericTable::
 	dw 0
 	db BOARD_INDIGO, 0
 	dw 400
-	db ANTIDOTE, 3
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_INDIGO_31
 	dba QuestTeaser_G_INDIGO_31
 	dba QuestSteps_G_INDIGO_31
@@ -4024,8 +4024,8 @@ GenericTable::
 	db 3
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 800
-	db PARLYZ_HEAL, 1
+	dw 400
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_SILVERCAVE_3
 	dba QuestTeaser_G_SILVERCAVE_3
 	dba QuestSteps_G_SILVERCAVE_3
@@ -4033,63 +4033,63 @@ GenericTable::
 	dw 0
 	db BOARD_SILVERCAVE, 0
 	dw 800
-	db X_DEFEND, 1
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_SILVERCAVE_4
 	dba QuestTeaser_G_SILVERCAVE_4
 	dba QuestSteps_G_SILVERCAVE_4
 	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 300
-	db LEMONADE, 1
+	dw 800
+	db AWAKENING, 1
 	dba QuestTitle_G_SILVERCAVE_5
 	dba QuestTeaser_G_SILVERCAVE_5
 	dba QuestSteps_G_SILVERCAVE_5
 	db 3
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 300
-	db X_DEFEND, 1
+	dw 700
+	db REPEL, 1
 	dba QuestTitle_G_SILVERCAVE_6
 	dba QuestTeaser_G_SILVERCAVE_6
 	dba QuestSteps_G_SILVERCAVE_6
 	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 400
-	db ANTIDOTE, 3
+	dw 300
+	db SUPER_POTION, 2
 	dba QuestTitle_G_SILVERCAVE_7
 	dba QuestTeaser_G_SILVERCAVE_7
 	dba QuestSteps_G_SILVERCAVE_7
 	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 600
-	db PARLYZ_HEAL, 1
+	dw 500
+	db FULL_HEAL, 3
 	dba QuestTitle_G_SILVERCAVE_8
 	dba QuestTeaser_G_SILVERCAVE_8
 	dba QuestSteps_G_SILVERCAVE_8
-	db 2
+	db 3
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 800
-	db PARLYZ_HEAL, 1
+	dw 300
+	db MAX_REPEL, 1
 	dba QuestTitle_G_SILVERCAVE_9
 	dba QuestTeaser_G_SILVERCAVE_9
 	dba QuestSteps_G_SILVERCAVE_9
-	db 2
+	db 3
 	dw 0
 	db BOARD_SILVERCAVE, 0
 	dw 800
-	db FAST_BALL, 1
+	db X_SPEED, 1
 	dba QuestTitle_G_SILVERCAVE_10
 	dba QuestTeaser_G_SILVERCAVE_10
 	dba QuestSteps_G_SILVERCAVE_10
 	db 1
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 300
-	db LEVEL_BALL, 1
+	dw 700
+	db FRIEND_BALL, 1
 	dba QuestTitle_G_SILVERCAVE_11
 	dba QuestTeaser_G_SILVERCAVE_11
 	dba QuestSteps_G_SILVERCAVE_11
@@ -4097,14 +4097,14 @@ GenericTable::
 	dw 0
 	db BOARD_SILVERCAVE, 0
 	dw 800
-	db MOOMOO_MILK, 1
+	db FULL_HEAL, 3
 	dba QuestTitle_G_SILVERCAVE_12
 	dba QuestTeaser_G_SILVERCAVE_12
 	dba QuestSteps_G_SILVERCAVE_12
 	db 3
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 300
+	dw 700
 	db MAX_REPEL, 1
 	dba QuestTitle_G_SILVERCAVE_13
 	dba QuestTeaser_G_SILVERCAVE_13
@@ -4112,24 +4112,24 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 600
-	db X_DEFEND, 1
+	dw 400
+	db SUPER_POTION, 3
 	dba QuestTitle_G_SILVERCAVE_14
 	dba QuestTeaser_G_SILVERCAVE_14
 	dba QuestSteps_G_SILVERCAVE_14
 	db 1
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 500
-	db SODA_POP, 2
+	dw 800
+	db LEVEL_BALL, 1
 	dba QuestTitle_G_SILVERCAVE_15
 	dba QuestTeaser_G_SILVERCAVE_15
 	dba QuestSteps_G_SILVERCAVE_15
 	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 500
-	db FRIEND_BALL, 1
+	dw 400
+	db REPEL, 3
 	dba QuestTitle_G_SILVERCAVE_16
 	dba QuestTeaser_G_SILVERCAVE_16
 	dba QuestSteps_G_SILVERCAVE_16
@@ -4137,103 +4137,103 @@ GenericTable::
 	dw 0
 	db BOARD_SILVERCAVE, 0
 	dw 300
-	db FRESH_WATER, 2
+	db REPEL, 1
 	dba QuestTitle_G_SILVERCAVE_17
 	dba QuestTeaser_G_SILVERCAVE_17
 	dba QuestSteps_G_SILVERCAVE_17
 	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 500
-	db PARLYZ_HEAL, 1
+	dw 700
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_SILVERCAVE_18
 	dba QuestTeaser_G_SILVERCAVE_18
 	dba QuestSteps_G_SILVERCAVE_18
 	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 700
-	db REPEL, 1
+	dw 800
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_SILVERCAVE_19
 	dba QuestTeaser_G_SILVERCAVE_19
 	dba QuestSteps_G_SILVERCAVE_19
 	db 1
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 600
-	db REVIVE, 1
+	dw 400
+	db MOON_BALL, 1
 	dba QuestTitle_G_SILVERCAVE_20
 	dba QuestTeaser_G_SILVERCAVE_20
 	dba QuestSteps_G_SILVERCAVE_20
-	db 3
+	db 1
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 700
-	db REPEL, 1
+	dw 600
+	db REPEL, 3
 	dba QuestTitle_G_SILVERCAVE_21
 	dba QuestTeaser_G_SILVERCAVE_21
 	dba QuestSteps_G_SILVERCAVE_21
 	db 3
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 600
-	db SUPER_REPEL, 1
+	dw 500
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_SILVERCAVE_22
 	dba QuestTeaser_G_SILVERCAVE_22
 	dba QuestSteps_G_SILVERCAVE_22
 	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 600
-	db ANTIDOTE, 2
+	dw 700
+	db POKE_BALL, 3
 	dba QuestTitle_G_SILVERCAVE_23
 	dba QuestTeaser_G_SILVERCAVE_23
 	dba QuestSteps_G_SILVERCAVE_23
 	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 400
-	db LEMONADE, 1
+	dw 300
+	db X_SPEED, 1
 	dba QuestTitle_G_SILVERCAVE_24
 	dba QuestTeaser_G_SILVERCAVE_24
 	dba QuestSteps_G_SILVERCAVE_24
 	db 3
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 600
-	db ANTIDOTE, 2
+	dw 400
+	db REVIVE, 1
 	dba QuestTitle_G_SILVERCAVE_25
 	dba QuestTeaser_G_SILVERCAVE_25
 	dba QuestSteps_G_SILVERCAVE_25
 	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 600
-	db AWAKENING, 2
+	dw 400
+	db FRESH_WATER, 1
 	dba QuestTitle_G_SILVERCAVE_26
 	dba QuestTeaser_G_SILVERCAVE_26
 	dba QuestSteps_G_SILVERCAVE_26
-	db 3
+	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 300
-	db HYPER_POTION, 1
+	dw 800
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_SILVERCAVE_27
 	dba QuestTeaser_G_SILVERCAVE_27
 	dba QuestSteps_G_SILVERCAVE_27
 	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 700
-	db ESCAPE_ROPE, 2
+	dw 600
+	db POKE_BALL, 2
 	dba QuestTitle_G_SILVERCAVE_28
 	dba QuestTeaser_G_SILVERCAVE_28
 	dba QuestSteps_G_SILVERCAVE_28
 	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 300
-	db LEVEL_BALL, 1
+	dw 400
+	db FULL_HEAL, 3
 	dba QuestTitle_G_SILVERCAVE_29
 	dba QuestTeaser_G_SILVERCAVE_29
 	dba QuestSteps_G_SILVERCAVE_29
@@ -4241,31 +4241,31 @@ GenericTable::
 	dw 0
 	db BOARD_SILVERCAVE, 0
 	dw 600
-	db AWAKENING, 1
+	db REPEL, 1
 	dba QuestTitle_G_SILVERCAVE_30
 	dba QuestTeaser_G_SILVERCAVE_30
 	dba QuestSteps_G_SILVERCAVE_30
-	db 3
+	db 2
 	dw 0
 	db BOARD_SILVERCAVE, 0
-	dw 700
-	db GREAT_BALL, 3
+	dw 300
+	db SODA_POP, 1
 	dba QuestTitle_G_SILVERCAVE_31
 	dba QuestTeaser_G_SILVERCAVE_31
 	dba QuestSteps_G_SILVERCAVE_31
 	db 3
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 700
-	db ANTIDOTE, 1
+	dw 300
+	db FRESH_WATER, 1
 	dba QuestTitle_G_VIRIDIAN_0
 	dba QuestTeaser_G_VIRIDIAN_0
 	dba QuestSteps_G_VIRIDIAN_0
 	db 1
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 500
-	db FULL_HEAL, 2
+	dw 700
+	db ANTIDOTE, 1
 	dba QuestTitle_G_VIRIDIAN_1
 	dba QuestTeaser_G_VIRIDIAN_1
 	dba QuestSteps_G_VIRIDIAN_1
@@ -4273,7 +4273,7 @@ GenericTable::
 	dw 0
 	db BOARD_VIRIDIAN, 0
 	dw 500
-	db MAX_REPEL, 1
+	db FULL_HEAL, 2
 	dba QuestTitle_G_VIRIDIAN_2
 	dba QuestTeaser_G_VIRIDIAN_2
 	dba QuestSteps_G_VIRIDIAN_2
@@ -4281,79 +4281,79 @@ GenericTable::
 	dw 0
 	db BOARD_VIRIDIAN, 0
 	dw 700
-	db BERRY, 1
+	db MAX_REPEL, 1
 	dba QuestTitle_G_VIRIDIAN_3
 	dba QuestTeaser_G_VIRIDIAN_3
 	dba QuestSteps_G_VIRIDIAN_3
 	db 1
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 800
-	db SUPER_REPEL, 1
+	dw 400
+	db POKE_BALL, 1
 	dba QuestTitle_G_VIRIDIAN_4
 	dba QuestTeaser_G_VIRIDIAN_4
 	dba QuestSteps_G_VIRIDIAN_4
 	db 3
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 600
-	db FRESH_WATER, 1
+	dw 400
+	db FULL_HEAL, 1
 	dba QuestTitle_G_VIRIDIAN_5
 	dba QuestTeaser_G_VIRIDIAN_5
 	dba QuestSteps_G_VIRIDIAN_5
 	db 3
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 300
-	db MOOMOO_MILK, 1
+	dw 500
+	db PARLYZ_HEAL, 3
 	dba QuestTitle_G_VIRIDIAN_6
 	dba QuestTeaser_G_VIRIDIAN_6
 	dba QuestSteps_G_VIRIDIAN_6
-	db 3
+	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 500
-	db FRIEND_BALL, 1
+	dw 600
+	db SUPER_POTION, 3
 	dba QuestTitle_G_VIRIDIAN_7
 	dba QuestTeaser_G_VIRIDIAN_7
 	dba QuestSteps_G_VIRIDIAN_7
 	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 500
-	db MOOMOO_MILK, 1
+	dw 700
+	db POKE_BALL, 1
 	dba QuestTitle_G_VIRIDIAN_8
 	dba QuestTeaser_G_VIRIDIAN_8
 	dba QuestSteps_G_VIRIDIAN_8
 	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 600
-	db GREAT_BALL, 3
+	dw 800
+	db SODA_POP, 3
 	dba QuestTitle_G_VIRIDIAN_9
 	dba QuestTeaser_G_VIRIDIAN_9
 	dba QuestSteps_G_VIRIDIAN_9
 	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 700
-	db LOVE_BALL, 1
+	dw 600
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_VIRIDIAN_10
 	dba QuestTeaser_G_VIRIDIAN_10
 	dba QuestSteps_G_VIRIDIAN_10
 	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 400
-	db GREAT_BALL, 3
+	dw 300
+	db HYPER_POTION, 1
 	dba QuestTitle_G_VIRIDIAN_11
 	dba QuestTeaser_G_VIRIDIAN_11
 	dba QuestSteps_G_VIRIDIAN_11
 	db 1
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 600
-	db ESCAPE_ROPE, 2
+	dw 300
+	db X_DEFEND, 1
 	dba QuestTitle_G_VIRIDIAN_12
 	dba QuestTeaser_G_VIRIDIAN_12
 	dba QuestSteps_G_VIRIDIAN_12
@@ -4361,15 +4361,15 @@ GenericTable::
 	dw 0
 	db BOARD_VIRIDIAN, 0
 	dw 800
-	db ANTIDOTE, 2
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_VIRIDIAN_13
 	dba QuestTeaser_G_VIRIDIAN_13
 	dba QuestSteps_G_VIRIDIAN_13
 	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 400
-	db FAST_BALL, 1
+	dw 300
+	db LEMONADE, 2
 	dba QuestTitle_G_VIRIDIAN_14
 	dba QuestTeaser_G_VIRIDIAN_14
 	dba QuestSteps_G_VIRIDIAN_14
@@ -4377,119 +4377,119 @@ GenericTable::
 	dw 0
 	db BOARD_VIRIDIAN, 0
 	dw 400
-	db SUPER_POTION, 1
+	db MOON_BALL, 1
 	dba QuestTitle_G_VIRIDIAN_15
 	dba QuestTeaser_G_VIRIDIAN_15
 	dba QuestSteps_G_VIRIDIAN_15
 	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 600
-	db HEAVY_BALL, 1
+	dw 300
+	db FRESH_WATER, 1
 	dba QuestTitle_G_VIRIDIAN_16
 	dba QuestTeaser_G_VIRIDIAN_16
 	dba QuestSteps_G_VIRIDIAN_16
-	db 3
+	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 700
-	db POTION, 1
+	dw 500
+	db ETHER, 1
 	dba QuestTitle_G_VIRIDIAN_17
 	dba QuestTeaser_G_VIRIDIAN_17
 	dba QuestSteps_G_VIRIDIAN_17
 	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 300
-	db MOON_BALL, 1
+	dw 400
+	db ANTIDOTE, 1
 	dba QuestTitle_G_VIRIDIAN_18
 	dba QuestTeaser_G_VIRIDIAN_18
 	dba QuestSteps_G_VIRIDIAN_18
 	db 1
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 500
-	db POKE_BALL, 1
+	dw 600
+	db FRESH_WATER, 1
 	dba QuestTitle_G_VIRIDIAN_19
 	dba QuestTeaser_G_VIRIDIAN_19
 	dba QuestSteps_G_VIRIDIAN_19
 	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 300
-	db LEMONADE, 1
+	dw 400
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_VIRIDIAN_20
 	dba QuestTeaser_G_VIRIDIAN_20
 	dba QuestSteps_G_VIRIDIAN_20
-	db 3
+	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 300
-	db X_DEFEND, 1
+	dw 600
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_VIRIDIAN_21
 	dba QuestTeaser_G_VIRIDIAN_21
 	dba QuestSteps_G_VIRIDIAN_21
 	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 300
-	db POTION, 2
+	dw 700
+	db SODA_POP, 3
 	dba QuestTitle_G_VIRIDIAN_22
 	dba QuestTeaser_G_VIRIDIAN_22
 	dba QuestSteps_G_VIRIDIAN_22
-	db 3
-	dw 0
-	db BOARD_VIRIDIAN, 0
-	dw 300
-	db SUPER_REPEL, 1
-	dba QuestTitle_G_VIRIDIAN_23
-	dba QuestTeaser_G_VIRIDIAN_23
-	dba QuestSteps_G_VIRIDIAN_23
 	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 300
-	db REPEL, 1
+	dw 600
+	db BERRY, 1
+	dba QuestTitle_G_VIRIDIAN_23
+	dba QuestTeaser_G_VIRIDIAN_23
+	dba QuestSteps_G_VIRIDIAN_23
+	db 3
+	dw 0
+	db BOARD_VIRIDIAN, 0
+	dw 700
+	db SODA_POP, 1
 	dba QuestTitle_G_VIRIDIAN_24
 	dba QuestTeaser_G_VIRIDIAN_24
 	dba QuestSteps_G_VIRIDIAN_24
 	db 3
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 700
-	db X_DEFEND, 1
+	dw 500
+	db PARLYZ_HEAL, 2
 	dba QuestTitle_G_VIRIDIAN_25
 	dba QuestTeaser_G_VIRIDIAN_25
 	dba QuestSteps_G_VIRIDIAN_25
-	db 1
+	db 3
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 300
-	db PARLYZ_HEAL, 1
+	dw 700
+	db FRESH_WATER, 2
 	dba QuestTitle_G_VIRIDIAN_26
 	dba QuestTeaser_G_VIRIDIAN_26
 	dba QuestSteps_G_VIRIDIAN_26
 	db 3
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 600
-	db ULTRA_BALL, 1
+	dw 700
+	db POTION, 3
 	dba QuestTitle_G_VIRIDIAN_27
 	dba QuestTeaser_G_VIRIDIAN_27
 	dba QuestSteps_G_VIRIDIAN_27
 	db 3
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 400
-	db POTION, 1
+	dw 300
+	db MAX_REPEL, 1
 	dba QuestTitle_G_VIRIDIAN_28
 	dba QuestTeaser_G_VIRIDIAN_28
 	dba QuestSteps_G_VIRIDIAN_28
-	db 3
+	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 400
-	db POTION, 2
+	dw 700
+	db AWAKENING, 1
 	dba QuestTitle_G_VIRIDIAN_29
 	dba QuestTeaser_G_VIRIDIAN_29
 	dba QuestSteps_G_VIRIDIAN_29
@@ -4497,19 +4497,19 @@ GenericTable::
 	dw 0
 	db BOARD_VIRIDIAN, 0
 	dw 800
-	db ULTRA_BALL, 1
+	db ANTIDOTE, 1
 	dba QuestTitle_G_VIRIDIAN_30
 	dba QuestTeaser_G_VIRIDIAN_30
 	dba QuestSteps_G_VIRIDIAN_30
 	db 2
 	dw 0
 	db BOARD_VIRIDIAN, 0
-	dw 400
-	db ESCAPE_ROPE, 2
+	dw 700
+	db ANTIDOTE, 1
 	dba QuestTitle_G_VIRIDIAN_31
 	dba QuestTeaser_G_VIRIDIAN_31
 	dba QuestSteps_G_VIRIDIAN_31
-	db 1
+	db 2
 	dw 0
 	db BOARD_PEWTER, 0
 	dw 300
@@ -4528,72 +4528,72 @@ GenericTable::
 	db 3
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 400
-	db LURE_BALL, 1
+	dw 700
+	db FAST_BALL, 1
 	dba QuestTitle_G_PEWTER_2
 	dba QuestTeaser_G_PEWTER_2
 	dba QuestSteps_G_PEWTER_2
 	db 1
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 500
-	db X_ATTACK, 1
+	dw 400
+	db LURE_BALL, 1
 	dba QuestTitle_G_PEWTER_3
 	dba QuestTeaser_G_PEWTER_3
 	dba QuestSteps_G_PEWTER_3
 	db 2
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 600
-	db MAX_REPEL, 1
+	dw 800
+	db ETHER, 1
 	dba QuestTitle_G_PEWTER_4
 	dba QuestTeaser_G_PEWTER_4
 	dba QuestSteps_G_PEWTER_4
 	db 2
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 400
-	db LEMONADE, 2
+	dw 800
+	db MAX_REPEL, 1
 	dba QuestTitle_G_PEWTER_5
 	dba QuestTeaser_G_PEWTER_5
 	dba QuestSteps_G_PEWTER_5
 	db 2
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 600
-	db FAST_BALL, 1
+	dw 500
+	db LEMONADE, 1
 	dba QuestTitle_G_PEWTER_6
 	dba QuestTeaser_G_PEWTER_6
 	dba QuestSteps_G_PEWTER_6
-	db 1
+	db 2
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 400
-	db HYPER_POTION, 1
+	dw 300
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_PEWTER_7
 	dba QuestTeaser_G_PEWTER_7
 	dba QuestSteps_G_PEWTER_7
-	db 1
+	db 2
 	dw 0
 	db BOARD_PEWTER, 0
 	dw 500
-	db FULL_HEAL, 1
+	db FAST_BALL, 1
 	dba QuestTitle_G_PEWTER_8
 	dba QuestTeaser_G_PEWTER_8
 	dba QuestSteps_G_PEWTER_8
 	db 2
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 600
-	db REPEL, 2
+	dw 700
+	db REPEL, 1
 	dba QuestTitle_G_PEWTER_9
 	dba QuestTeaser_G_PEWTER_9
 	dba QuestSteps_G_PEWTER_9
-	db 2
+	db 3
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 300
-	db FULL_HEAL, 2
+	dw 700
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_PEWTER_10
 	dba QuestTeaser_G_PEWTER_10
 	dba QuestSteps_G_PEWTER_10
@@ -4608,40 +4608,40 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 300
-	db X_DEFEND, 1
+	dw 700
+	db LEVEL_BALL, 1
 	dba QuestTitle_G_PEWTER_12
 	dba QuestTeaser_G_PEWTER_12
 	dba QuestSteps_G_PEWTER_12
 	db 3
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 700
-	db FRESH_WATER, 3
+	dw 800
+	db ANTIDOTE, 3
 	dba QuestTitle_G_PEWTER_13
 	dba QuestTeaser_G_PEWTER_13
 	dba QuestSteps_G_PEWTER_13
 	db 3
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 500
-	db POKE_BALL, 1
+	dw 800
+	db HEAVY_BALL, 1
 	dba QuestTitle_G_PEWTER_14
 	dba QuestTeaser_G_PEWTER_14
 	dba QuestSteps_G_PEWTER_14
 	db 1
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 800
-	db SUPER_POTION, 2
+	dw 400
+	db ESCAPE_ROPE, 2
 	dba QuestTitle_G_PEWTER_15
 	dba QuestTeaser_G_PEWTER_15
 	dba QuestSteps_G_PEWTER_15
 	db 2
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 700
-	db LEVEL_BALL, 1
+	dw 800
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_PEWTER_16
 	dba QuestTeaser_G_PEWTER_16
 	dba QuestSteps_G_PEWTER_16
@@ -4649,39 +4649,39 @@ GenericTable::
 	dw 0
 	db BOARD_PEWTER, 0
 	dw 600
-	db FAST_BALL, 1
+	db MOON_BALL, 1
 	dba QuestTitle_G_PEWTER_17
 	dba QuestTeaser_G_PEWTER_17
 	dba QuestSteps_G_PEWTER_17
 	db 2
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 700
-	db HEAVY_BALL, 1
+	dw 500
+	db FRESH_WATER, 1
 	dba QuestTitle_G_PEWTER_18
 	dba QuestTeaser_G_PEWTER_18
 	dba QuestSteps_G_PEWTER_18
 	db 3
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 400
-	db ULTRA_BALL, 1
+	dw 500
+	db FRESH_WATER, 3
 	dba QuestTitle_G_PEWTER_19
 	dba QuestTeaser_G_PEWTER_19
 	dba QuestSteps_G_PEWTER_19
 	db 1
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 700
-	db SUPER_REPEL, 1
+	dw 600
+	db REPEL, 2
 	dba QuestTitle_G_PEWTER_20
 	dba QuestTeaser_G_PEWTER_20
 	dba QuestSteps_G_PEWTER_20
 	db 2
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 700
-	db FULL_HEAL, 1
+	dw 800
+	db FAST_BALL, 1
 	dba QuestTitle_G_PEWTER_21
 	dba QuestTeaser_G_PEWTER_21
 	dba QuestSteps_G_PEWTER_21
@@ -4689,7 +4689,7 @@ GenericTable::
 	dw 0
 	db BOARD_PEWTER, 0
 	dw 600
-	db BERRY, 1
+	db AWAKENING, 1
 	dba QuestTitle_G_PEWTER_22
 	dba QuestTeaser_G_PEWTER_22
 	dba QuestSteps_G_PEWTER_22
@@ -4697,7 +4697,7 @@ GenericTable::
 	dw 0
 	db BOARD_PEWTER, 0
 	dw 600
-	db AWAKENING, 2
+	db SODA_POP, 1
 	dba QuestTitle_G_PEWTER_23
 	dba QuestTeaser_G_PEWTER_23
 	dba QuestSteps_G_PEWTER_23
@@ -4705,63 +4705,63 @@ GenericTable::
 	dw 0
 	db BOARD_PEWTER, 0
 	dw 500
-	db FRESH_WATER, 1
+	db SUPER_POTION, 3
 	dba QuestTitle_G_PEWTER_24
 	dba QuestTeaser_G_PEWTER_24
 	dba QuestSteps_G_PEWTER_24
 	db 1
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 400
-	db FRESH_WATER, 1
+	dw 600
+	db BERRY, 1
 	dba QuestTitle_G_PEWTER_25
 	dba QuestTeaser_G_PEWTER_25
 	dba QuestSteps_G_PEWTER_25
 	db 3
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 700
-	db ETHER, 1
+	dw 600
+	db LEMONADE, 1
 	dba QuestTitle_G_PEWTER_26
 	dba QuestTeaser_G_PEWTER_26
 	dba QuestSteps_G_PEWTER_26
 	db 2
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 600
-	db POKE_BALL, 2
+	dw 400
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_PEWTER_27
 	dba QuestTeaser_G_PEWTER_27
 	dba QuestSteps_G_PEWTER_27
 	db 2
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 500
-	db GOLD_BERRY, 1
+	dw 400
+	db X_ATTACK, 1
 	dba QuestTitle_G_PEWTER_28
 	dba QuestTeaser_G_PEWTER_28
 	dba QuestSteps_G_PEWTER_28
 	db 1
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 400
-	db ETHER, 1
+	dw 600
+	db GREAT_BALL, 1
 	dba QuestTitle_G_PEWTER_29
 	dba QuestTeaser_G_PEWTER_29
 	dba QuestSteps_G_PEWTER_29
 	db 3
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 600
-	db X_DEFEND, 1
+	dw 500
+	db SUPER_POTION, 2
 	dba QuestTitle_G_PEWTER_30
 	dba QuestTeaser_G_PEWTER_30
 	dba QuestSteps_G_PEWTER_30
 	db 2
 	dw 0
 	db BOARD_PEWTER, 0
-	dw 500
-	db LEMONADE, 2
+	dw 800
+	db AWAKENING, 1
 	dba QuestTitle_G_PEWTER_31
 	dba QuestTeaser_G_PEWTER_31
 	dba QuestSteps_G_PEWTER_31
@@ -4776,32 +4776,32 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 700
-	db FRIEND_BALL, 1
+	dw 400
+	db FULL_HEAL, 2
 	dba QuestTitle_G_CERULEAN_1
 	dba QuestTeaser_G_CERULEAN_1
 	dba QuestSteps_G_CERULEAN_1
 	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 700
-	db POKE_BALL, 1
+	dw 600
+	db BERRY, 1
 	dba QuestTitle_G_CERULEAN_2
 	dba QuestTeaser_G_CERULEAN_2
 	dba QuestSteps_G_CERULEAN_2
-	db 3
+	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 800
-	db LEMONADE, 1
+	dw 500
+	db SODA_POP, 1
 	dba QuestTitle_G_CERULEAN_3
 	dba QuestTeaser_G_CERULEAN_3
 	dba QuestSteps_G_CERULEAN_3
-	db 3
+	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 300
-	db POTION, 2
+	dw 700
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_CERULEAN_4
 	dba QuestTeaser_G_CERULEAN_4
 	dba QuestSteps_G_CERULEAN_4
@@ -4809,47 +4809,47 @@ GenericTable::
 	dw 0
 	db BOARD_CERULEAN, 0
 	dw 500
-	db SUPER_REPEL, 1
+	db POKE_BALL, 3
 	dba QuestTitle_G_CERULEAN_5
 	dba QuestTeaser_G_CERULEAN_5
 	dba QuestSteps_G_CERULEAN_5
 	db 1
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 700
-	db HYPER_POTION, 1
+	dw 800
+	db REPEL, 3
 	dba QuestTitle_G_CERULEAN_6
 	dba QuestTeaser_G_CERULEAN_6
 	dba QuestSteps_G_CERULEAN_6
-	db 3
+	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 500
-	db MAX_REPEL, 1
+	dw 300
+	db POTION, 2
 	dba QuestTitle_G_CERULEAN_7
 	dba QuestTeaser_G_CERULEAN_7
 	dba QuestSteps_G_CERULEAN_7
-	db 3
+	db 1
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 500
-	db ANTIDOTE, 1
+	dw 800
+	db SODA_POP, 1
 	dba QuestTitle_G_CERULEAN_8
 	dba QuestTeaser_G_CERULEAN_8
 	dba QuestSteps_G_CERULEAN_8
 	db 3
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 800
-	db X_SPEED, 1
+	dw 400
+	db X_ATTACK, 1
 	dba QuestTitle_G_CERULEAN_9
 	dba QuestTeaser_G_CERULEAN_9
 	dba QuestSteps_G_CERULEAN_9
 	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 800
-	db ANTIDOTE, 1
+	dw 400
+	db MAX_REPEL, 1
 	dba QuestTitle_G_CERULEAN_10
 	dba QuestTeaser_G_CERULEAN_10
 	dba QuestSteps_G_CERULEAN_10
@@ -4857,30 +4857,30 @@ GenericTable::
 	dw 0
 	db BOARD_CERULEAN, 0
 	dw 800
-	db LEVEL_BALL, 1
+	db ETHER, 1
 	dba QuestTitle_G_CERULEAN_11
 	dba QuestTeaser_G_CERULEAN_11
 	dba QuestSteps_G_CERULEAN_11
-	db 3
+	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
 	dw 300
-	db REVIVE, 1
+	db SUPER_POTION, 1
 	dba QuestTitle_G_CERULEAN_12
 	dba QuestTeaser_G_CERULEAN_12
 	dba QuestSteps_G_CERULEAN_12
 	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 300
-	db MAX_REPEL, 1
+	dw 700
+	db LOVE_BALL, 1
 	dba QuestTitle_G_CERULEAN_13
 	dba QuestTeaser_G_CERULEAN_13
 	dba QuestSteps_G_CERULEAN_13
 	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 700
+	dw 300
 	db HYPER_POTION, 1
 	dba QuestTitle_G_CERULEAN_14
 	dba QuestTeaser_G_CERULEAN_14
@@ -4889,63 +4889,63 @@ GenericTable::
 	dw 0
 	db BOARD_CERULEAN, 0
 	dw 700
-	db ESCAPE_ROPE, 1
+	db GREAT_BALL, 3
 	dba QuestTitle_G_CERULEAN_15
 	dba QuestTeaser_G_CERULEAN_15
 	dba QuestSteps_G_CERULEAN_15
 	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 600
-	db ETHER, 1
+	dw 700
+	db SODA_POP, 1
 	dba QuestTitle_G_CERULEAN_16
 	dba QuestTeaser_G_CERULEAN_16
 	dba QuestSteps_G_CERULEAN_16
 	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 700
-	db FULL_HEAL, 2
+	dw 400
+	db AWAKENING, 1
 	dba QuestTitle_G_CERULEAN_17
 	dba QuestTeaser_G_CERULEAN_17
 	dba QuestSteps_G_CERULEAN_17
 	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 500
-	db ANTIDOTE, 2
+	dw 300
+	db REPEL, 2
 	dba QuestTitle_G_CERULEAN_18
 	dba QuestTeaser_G_CERULEAN_18
 	dba QuestSteps_G_CERULEAN_18
 	db 1
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 700
-	db REPEL, 1
+	dw 600
+	db AWAKENING, 3
 	dba QuestTitle_G_CERULEAN_19
 	dba QuestTeaser_G_CERULEAN_19
 	dba QuestSteps_G_CERULEAN_19
 	db 3
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 400
-	db POKE_BALL, 1
+	dw 600
+	db LURE_BALL, 1
 	dba QuestTitle_G_CERULEAN_20
 	dba QuestTeaser_G_CERULEAN_20
 	dba QuestSteps_G_CERULEAN_20
-	db 3
+	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
 	dw 300
-	db ESCAPE_ROPE, 1
+	db POTION, 2
 	dba QuestTitle_G_CERULEAN_21
 	dba QuestTeaser_G_CERULEAN_21
 	dba QuestSteps_G_CERULEAN_21
-	db 3
+	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 800
-	db BERRY, 1
+	dw 500
+	db LURE_BALL, 1
 	dba QuestTitle_G_CERULEAN_22
 	dba QuestTeaser_G_CERULEAN_22
 	dba QuestSteps_G_CERULEAN_22
@@ -4953,23 +4953,23 @@ GenericTable::
 	dw 0
 	db BOARD_CERULEAN, 0
 	dw 700
-	db ESCAPE_ROPE, 1
+	db X_DEFEND, 1
 	dba QuestTitle_G_CERULEAN_23
 	dba QuestTeaser_G_CERULEAN_23
 	dba QuestSteps_G_CERULEAN_23
 	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 500
-	db ESCAPE_ROPE, 3
+	dw 700
+	db LEMONADE, 3
 	dba QuestTitle_G_CERULEAN_24
 	dba QuestTeaser_G_CERULEAN_24
 	dba QuestSteps_G_CERULEAN_24
 	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 400
-	db REPEL, 3
+	dw 600
+	db ETHER, 1
 	dba QuestTitle_G_CERULEAN_25
 	dba QuestTeaser_G_CERULEAN_25
 	dba QuestSteps_G_CERULEAN_25
@@ -4977,15 +4977,15 @@ GenericTable::
 	dw 0
 	db BOARD_CERULEAN, 0
 	dw 800
-	db LURE_BALL, 1
+	db HEAVY_BALL, 1
 	dba QuestTitle_G_CERULEAN_26
 	dba QuestTeaser_G_CERULEAN_26
 	dba QuestSteps_G_CERULEAN_26
 	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 800
-	db BERRY, 2
+	dw 400
+	db LURE_BALL, 1
 	dba QuestTitle_G_CERULEAN_27
 	dba QuestTeaser_G_CERULEAN_27
 	dba QuestSteps_G_CERULEAN_27
@@ -4993,23 +4993,23 @@ GenericTable::
 	dw 0
 	db BOARD_CERULEAN, 0
 	dw 600
-	db SUPER_REPEL, 1
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_CERULEAN_28
 	dba QuestTeaser_G_CERULEAN_28
 	dba QuestSteps_G_CERULEAN_28
 	db 1
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 800
-	db MOOMOO_MILK, 1
+	dw 300
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_CERULEAN_29
 	dba QuestTeaser_G_CERULEAN_29
 	dba QuestSteps_G_CERULEAN_29
 	db 2
 	dw 0
 	db BOARD_CERULEAN, 0
-	dw 500
-	db REVIVE, 1
+	dw 300
+	db BERRY, 1
 	dba QuestTitle_G_CERULEAN_30
 	dba QuestTeaser_G_CERULEAN_30
 	dba QuestSteps_G_CERULEAN_30
@@ -5017,87 +5017,87 @@ GenericTable::
 	dw 0
 	db BOARD_CERULEAN, 0
 	dw 400
-	db SODA_POP, 1
+	db FULL_HEAL, 2
 	dba QuestTitle_G_CERULEAN_31
 	dba QuestTeaser_G_CERULEAN_31
 	dba QuestSteps_G_CERULEAN_31
 	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 800
-	db LEMONADE, 3
+	dw 600
+	db SODA_POP, 2
 	dba QuestTitle_G_VERMILION_0
 	dba QuestTeaser_G_VERMILION_0
 	dba QuestSteps_G_VERMILION_0
 	db 3
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 600
-	db MAX_REPEL, 1
+	dw 800
+	db LEMONADE, 3
 	dba QuestTitle_G_VERMILION_1
 	dba QuestTeaser_G_VERMILION_1
 	dba QuestSteps_G_VERMILION_1
 	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 500
-	db MAX_REPEL, 1
+	dw 300
+	db AWAKENING, 1
 	dba QuestTitle_G_VERMILION_2
 	dba QuestTeaser_G_VERMILION_2
 	dba QuestSteps_G_VERMILION_2
-	db 3
+	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 800
-	db AWAKENING, 3
+	dw 500
+	db HYPER_POTION, 1
 	dba QuestTitle_G_VERMILION_3
 	dba QuestTeaser_G_VERMILION_3
 	dba QuestSteps_G_VERMILION_3
-	db 3
+	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 800
-	db POTION, 1
+	dw 500
+	db SODA_POP, 3
 	dba QuestTitle_G_VERMILION_4
 	dba QuestTeaser_G_VERMILION_4
 	dba QuestSteps_G_VERMILION_4
 	db 1
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 500
-	db BERRY, 1
+	dw 400
+	db ANTIDOTE, 3
 	dba QuestTitle_G_VERMILION_5
 	dba QuestTeaser_G_VERMILION_5
 	dba QuestSteps_G_VERMILION_5
 	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 800
-	db AWAKENING, 1
+	dw 600
+	db BERRY, 3
 	dba QuestTitle_G_VERMILION_6
 	dba QuestTeaser_G_VERMILION_6
 	dba QuestSteps_G_VERMILION_6
 	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 600
-	db ANTIDOTE, 1
+	dw 800
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_VERMILION_7
 	dba QuestTeaser_G_VERMILION_7
 	dba QuestSteps_G_VERMILION_7
 	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 800
-	db HEAVY_BALL, 1
+	dw 500
+	db FAST_BALL, 1
 	dba QuestTitle_G_VERMILION_8
 	dba QuestTeaser_G_VERMILION_8
 	dba QuestSteps_G_VERMILION_8
-	db 2
+	db 3
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 800
-	db REVIVE, 1
+	dw 300
+	db MAX_REPEL, 1
 	dba QuestTitle_G_VERMILION_9
 	dba QuestTeaser_G_VERMILION_9
 	dba QuestSteps_G_VERMILION_9
@@ -5105,63 +5105,63 @@ GenericTable::
 	dw 0
 	db BOARD_VERMILION, 0
 	dw 600
-	db SUPER_POTION, 1
+	db FULL_HEAL, 3
 	dba QuestTitle_G_VERMILION_10
 	dba QuestTeaser_G_VERMILION_10
 	dba QuestSteps_G_VERMILION_10
 	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 400
-	db SUPER_REPEL, 1
+	dw 500
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_VERMILION_11
 	dba QuestTeaser_G_VERMILION_11
 	dba QuestSteps_G_VERMILION_11
 	db 3
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 500
-	db FULL_HEAL, 3
+	dw 300
+	db AWAKENING, 1
 	dba QuestTitle_G_VERMILION_12
 	dba QuestTeaser_G_VERMILION_12
 	dba QuestSteps_G_VERMILION_12
 	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 400
-	db POKE_BALL, 2
+	dw 500
+	db FRESH_WATER, 3
 	dba QuestTitle_G_VERMILION_13
 	dba QuestTeaser_G_VERMILION_13
 	dba QuestSteps_G_VERMILION_13
 	db 1
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 400
-	db ESCAPE_ROPE, 1
+	dw 600
+	db GREAT_BALL, 3
 	dba QuestTitle_G_VERMILION_14
 	dba QuestTeaser_G_VERMILION_14
 	dba QuestSteps_G_VERMILION_14
 	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 300
-	db GREAT_BALL, 1
+	dw 500
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_VERMILION_15
 	dba QuestTeaser_G_VERMILION_15
 	dba QuestSteps_G_VERMILION_15
 	db 3
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 500
-	db SUPER_REPEL, 1
+	dw 400
+	db BERRY, 3
 	dba QuestTitle_G_VERMILION_16
 	dba QuestTeaser_G_VERMILION_16
 	dba QuestSteps_G_VERMILION_16
-	db 3
+	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 400
-	db FRESH_WATER, 1
+	dw 300
+	db X_DEFEND, 1
 	dba QuestTitle_G_VERMILION_17
 	dba QuestTeaser_G_VERMILION_17
 	dba QuestSteps_G_VERMILION_17
@@ -5169,39 +5169,39 @@ GenericTable::
 	dw 0
 	db BOARD_VERMILION, 0
 	dw 500
-	db ESCAPE_ROPE, 1
+	db LURE_BALL, 1
 	dba QuestTitle_G_VERMILION_18
 	dba QuestTeaser_G_VERMILION_18
 	dba QuestSteps_G_VERMILION_18
 	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 800
-	db REVIVE, 1
+	dw 700
+	db SODA_POP, 1
 	dba QuestTitle_G_VERMILION_19
 	dba QuestTeaser_G_VERMILION_19
 	dba QuestSteps_G_VERMILION_19
 	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 700
-	db GOLD_BERRY, 1
+	dw 600
+	db BERRY, 2
 	dba QuestTitle_G_VERMILION_20
 	dba QuestTeaser_G_VERMILION_20
 	dba QuestSteps_G_VERMILION_20
 	db 3
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 400
-	db X_SPEED, 1
+	dw 600
+	db ETHER, 1
 	dba QuestTitle_G_VERMILION_21
 	dba QuestTeaser_G_VERMILION_21
 	dba QuestSteps_G_VERMILION_21
 	db 1
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 600
-	db AWAKENING, 3
+	dw 500
+	db ESCAPE_ROPE, 3
 	dba QuestTitle_G_VERMILION_22
 	dba QuestTeaser_G_VERMILION_22
 	dba QuestSteps_G_VERMILION_22
@@ -5209,31 +5209,31 @@ GenericTable::
 	dw 0
 	db BOARD_VERMILION, 0
 	dw 600
-	db GREAT_BALL, 1
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_VERMILION_23
 	dba QuestTeaser_G_VERMILION_23
 	dba QuestSteps_G_VERMILION_23
 	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 800
-	db X_SPEED, 1
+	dw 700
+	db BERRY, 1
 	dba QuestTitle_G_VERMILION_24
 	dba QuestTeaser_G_VERMILION_24
 	dba QuestSteps_G_VERMILION_24
 	db 1
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 800
-	db FRESH_WATER, 1
+	dw 500
+	db BERRY, 3
 	dba QuestTitle_G_VERMILION_25
 	dba QuestTeaser_G_VERMILION_25
 	dba QuestSteps_G_VERMILION_25
 	db 3
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 400
-	db REPEL, 1
+	dw 500
+	db FULL_HEAL, 1
 	dba QuestTitle_G_VERMILION_26
 	dba QuestTeaser_G_VERMILION_26
 	dba QuestSteps_G_VERMILION_26
@@ -5241,39 +5241,39 @@ GenericTable::
 	dw 0
 	db BOARD_VERMILION, 0
 	dw 600
-	db LOVE_BALL, 1
+	db SUPER_POTION, 1
 	dba QuestTitle_G_VERMILION_27
 	dba QuestTeaser_G_VERMILION_27
 	dba QuestSteps_G_VERMILION_27
 	db 3
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 700
-	db REPEL, 1
+	dw 300
+	db X_SPEED, 1
 	dba QuestTitle_G_VERMILION_28
 	dba QuestTeaser_G_VERMILION_28
 	dba QuestSteps_G_VERMILION_28
 	db 1
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 700
-	db SUPER_REPEL, 1
+	dw 300
+	db ETHER, 1
 	dba QuestTitle_G_VERMILION_29
 	dba QuestTeaser_G_VERMILION_29
 	dba QuestSteps_G_VERMILION_29
 	db 1
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 400
-	db BERRY, 3
+	dw 800
+	db GREAT_BALL, 1
 	dba QuestTitle_G_VERMILION_30
 	dba QuestTeaser_G_VERMILION_30
 	dba QuestSteps_G_VERMILION_30
-	db 3
+	db 2
 	dw 0
 	db BOARD_VERMILION, 0
-	dw 400
-	db BERRY, 3
+	dw 300
+	db ETHER, 1
 	dba QuestTitle_G_VERMILION_31
 	dba QuestTeaser_G_VERMILION_31
 	dba QuestSteps_G_VERMILION_31
@@ -5297,7 +5297,7 @@ GenericTable::
 	dw 0
 	db BOARD_LAVENDER, 0
 	dw 800
-	db X_ATTACK, 1
+	db POKE_BALL, 1
 	dba QuestTitle_G_LAVENDER_2
 	dba QuestTeaser_G_LAVENDER_2
 	dba QuestSteps_G_LAVENDER_2
@@ -5305,15 +5305,15 @@ GenericTable::
 	dw 0
 	db BOARD_LAVENDER, 0
 	dw 600
-	db AWAKENING, 3
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_LAVENDER_3
 	dba QuestTeaser_G_LAVENDER_3
 	dba QuestSteps_G_LAVENDER_3
 	db 2
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 700
-	db GREAT_BALL, 3
+	dw 400
+	db LURE_BALL, 1
 	dba QuestTitle_G_LAVENDER_4
 	dba QuestTeaser_G_LAVENDER_4
 	dba QuestSteps_G_LAVENDER_4
@@ -5321,263 +5321,263 @@ GenericTable::
 	dw 0
 	db BOARD_LAVENDER, 0
 	dw 700
-	db POKE_BALL, 2
+	db FRIEND_BALL, 1
 	dba QuestTitle_G_LAVENDER_5
 	dba QuestTeaser_G_LAVENDER_5
 	dba QuestSteps_G_LAVENDER_5
-	db 3
+	db 1
 	dw 0
 	db BOARD_LAVENDER, 0
 	dw 700
-	db BERRY, 1
+	db FULL_HEAL, 1
 	dba QuestTitle_G_LAVENDER_6
 	dba QuestTeaser_G_LAVENDER_6
 	dba QuestSteps_G_LAVENDER_6
 	db 2
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 500
-	db ULTRA_BALL, 1
+	dw 600
+	db ESCAPE_ROPE, 3
 	dba QuestTitle_G_LAVENDER_7
 	dba QuestTeaser_G_LAVENDER_7
 	dba QuestSteps_G_LAVENDER_7
 	db 2
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 600
-	db AWAKENING, 3
+	dw 700
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_LAVENDER_8
 	dba QuestTeaser_G_LAVENDER_8
 	dba QuestSteps_G_LAVENDER_8
 	db 2
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 500
-	db FRIEND_BALL, 1
+	dw 400
+	db AWAKENING, 1
 	dba QuestTitle_G_LAVENDER_9
 	dba QuestTeaser_G_LAVENDER_9
 	dba QuestSteps_G_LAVENDER_9
 	db 3
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 700
-	db REPEL, 1
+	dw 500
+	db BERRY, 3
 	dba QuestTitle_G_LAVENDER_10
 	dba QuestTeaser_G_LAVENDER_10
 	dba QuestSteps_G_LAVENDER_10
 	db 3
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 300
-	db AWAKENING, 1
+	dw 800
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_LAVENDER_11
 	dba QuestTeaser_G_LAVENDER_11
 	dba QuestSteps_G_LAVENDER_11
 	db 2
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 600
-	db ULTRA_BALL, 1
+	dw 300
+	db FAST_BALL, 1
 	dba QuestTitle_G_LAVENDER_12
 	dba QuestTeaser_G_LAVENDER_12
 	dba QuestSteps_G_LAVENDER_12
 	db 1
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 800
-	db REPEL, 3
+	dw 500
+	db BERRY, 3
 	dba QuestTitle_G_LAVENDER_13
 	dba QuestTeaser_G_LAVENDER_13
 	dba QuestSteps_G_LAVENDER_13
 	db 3
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 400
-	db MOOMOO_MILK, 1
+	dw 600
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_LAVENDER_14
 	dba QuestTeaser_G_LAVENDER_14
 	dba QuestSteps_G_LAVENDER_14
 	db 3
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 300
-	db MAX_REPEL, 1
+	dw 600
+	db LURE_BALL, 1
 	dba QuestTitle_G_LAVENDER_15
 	dba QuestTeaser_G_LAVENDER_15
 	dba QuestSteps_G_LAVENDER_15
 	db 1
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 400
-	db ETHER, 1
+	dw 700
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_LAVENDER_16
 	dba QuestTeaser_G_LAVENDER_16
 	dba QuestSteps_G_LAVENDER_16
 	db 3
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 500
-	db SODA_POP, 1
+	dw 300
+	db X_DEFEND, 1
 	dba QuestTitle_G_LAVENDER_17
 	dba QuestTeaser_G_LAVENDER_17
 	dba QuestSteps_G_LAVENDER_17
-	db 2
+	db 3
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 300
-	db AWAKENING, 1
+	dw 600
+	db PARLYZ_HEAL, 3
 	dba QuestTitle_G_LAVENDER_18
 	dba QuestTeaser_G_LAVENDER_18
 	dba QuestSteps_G_LAVENDER_18
 	db 2
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 700
-	db GREAT_BALL, 2
+	dw 600
+	db X_SPEED, 1
 	dba QuestTitle_G_LAVENDER_19
 	dba QuestTeaser_G_LAVENDER_19
 	dba QuestSteps_G_LAVENDER_19
 	db 3
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 700
-	db PARLYZ_HEAL, 3
+	dw 300
+	db ETHER, 1
 	dba QuestTitle_G_LAVENDER_20
 	dba QuestTeaser_G_LAVENDER_20
 	dba QuestSteps_G_LAVENDER_20
-	db 2
+	db 1
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 400
-	db SODA_POP, 1
+	dw 500
+	db PARLYZ_HEAL, 2
 	dba QuestTitle_G_LAVENDER_21
 	dba QuestTeaser_G_LAVENDER_21
 	dba QuestSteps_G_LAVENDER_21
 	db 2
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 700
-	db GREAT_BALL, 2
+	dw 800
+	db LEVEL_BALL, 1
 	dba QuestTitle_G_LAVENDER_22
 	dba QuestTeaser_G_LAVENDER_22
 	dba QuestSteps_G_LAVENDER_22
 	db 2
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 800
-	db X_DEFEND, 1
+	dw 500
+	db MAX_REPEL, 1
 	dba QuestTitle_G_LAVENDER_23
 	dba QuestTeaser_G_LAVENDER_23
 	dba QuestSteps_G_LAVENDER_23
 	db 3
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 800
-	db POTION, 2
+	dw 400
+	db LEMONADE, 1
 	dba QuestTitle_G_LAVENDER_24
 	dba QuestTeaser_G_LAVENDER_24
 	dba QuestSteps_G_LAVENDER_24
 	db 1
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 700
-	db ANTIDOTE, 3
+	dw 400
+	db REVIVE, 1
 	dba QuestTitle_G_LAVENDER_25
 	dba QuestTeaser_G_LAVENDER_25
 	dba QuestSteps_G_LAVENDER_25
-	db 3
+	db 2
 	dw 0
 	db BOARD_LAVENDER, 0
 	dw 600
-	db X_DEFEND, 1
+	db FRIEND_BALL, 1
 	dba QuestTitle_G_LAVENDER_26
 	dba QuestTeaser_G_LAVENDER_26
 	dba QuestSteps_G_LAVENDER_26
 	db 2
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 700
-	db FAST_BALL, 1
+	dw 800
+	db LEMONADE, 1
 	dba QuestTitle_G_LAVENDER_27
 	dba QuestTeaser_G_LAVENDER_27
 	dba QuestSteps_G_LAVENDER_27
 	db 2
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 500
-	db LEMONADE, 1
+	dw 600
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_LAVENDER_28
 	dba QuestTeaser_G_LAVENDER_28
 	dba QuestSteps_G_LAVENDER_28
 	db 2
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 800
-	db PARLYZ_HEAL, 3
+	dw 300
+	db ANTIDOTE, 2
 	dba QuestTitle_G_LAVENDER_29
 	dba QuestTeaser_G_LAVENDER_29
 	dba QuestSteps_G_LAVENDER_29
-	db 2
+	db 3
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 400
-	db LURE_BALL, 1
+	dw 600
+	db SODA_POP, 1
 	dba QuestTitle_G_LAVENDER_30
 	dba QuestTeaser_G_LAVENDER_30
 	dba QuestSteps_G_LAVENDER_30
 	db 1
 	dw 0
 	db BOARD_LAVENDER, 0
-	dw 600
-	db SUPER_REPEL, 1
+	dw 800
+	db LEMONADE, 1
 	dba QuestTitle_G_LAVENDER_31
 	dba QuestTeaser_G_LAVENDER_31
 	dba QuestSteps_G_LAVENDER_31
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 400
-	db ESCAPE_ROPE, 3
+	dw 500
+	db LEMONADE, 2
 	dba QuestTitle_G_CELADON_0
 	dba QuestTeaser_G_CELADON_0
 	dba QuestSteps_G_CELADON_0
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 500
-	db REPEL, 1
+	dw 800
+	db PARLYZ_HEAL, 3
 	dba QuestTitle_G_CELADON_1
 	dba QuestTeaser_G_CELADON_1
 	dba QuestSteps_G_CELADON_1
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 700
-	db FRESH_WATER, 1
+	dw 500
+	db POTION, 1
 	dba QuestTitle_G_CELADON_2
 	dba QuestTeaser_G_CELADON_2
 	dba QuestSteps_G_CELADON_2
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 500
-	db FULL_HEAL, 1
+	dw 700
+	db X_ATTACK, 1
 	dba QuestTitle_G_CELADON_3
 	dba QuestTeaser_G_CELADON_3
 	dba QuestSteps_G_CELADON_3
 	db 3
 	dw 0
 	db BOARD_CELADON, 0
-	dw 300
-	db SUPER_REPEL, 1
+	dw 500
+	db REPEL, 1
 	dba QuestTitle_G_CELADON_4
 	dba QuestTeaser_G_CELADON_4
 	dba QuestSteps_G_CELADON_4
 	db 3
 	dw 0
 	db BOARD_CELADON, 0
-	dw 800
-	db LURE_BALL, 1
+	dw 400
+	db X_SPEED, 1
 	dba QuestTitle_G_CELADON_5
 	dba QuestTeaser_G_CELADON_5
 	dba QuestSteps_G_CELADON_5
@@ -5585,143 +5585,143 @@ GenericTable::
 	dw 0
 	db BOARD_CELADON, 0
 	dw 300
-	db X_SPEED, 1
+	db PARLYZ_HEAL, 3
 	dba QuestTitle_G_CELADON_6
 	dba QuestTeaser_G_CELADON_6
 	dba QuestSteps_G_CELADON_6
-	db 3
-	dw 0
-	db BOARD_CELADON, 0
-	dw 300
-	db MAX_REPEL, 1
-	dba QuestTitle_G_CELADON_7
-	dba QuestTeaser_G_CELADON_7
-	dba QuestSteps_G_CELADON_7
-	db 3
-	dw 0
-	db BOARD_CELADON, 0
-	dw 600
-	db POKE_BALL, 2
-	dba QuestTitle_G_CELADON_8
-	dba QuestTeaser_G_CELADON_8
-	dba QuestSteps_G_CELADON_8
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
 	dw 700
-	db GREAT_BALL, 2
+	db FRESH_WATER, 1
+	dba QuestTitle_G_CELADON_7
+	dba QuestTeaser_G_CELADON_7
+	dba QuestSteps_G_CELADON_7
+	db 2
+	dw 0
+	db BOARD_CELADON, 0
+	dw 700
+	db REVIVE, 1
+	dba QuestTitle_G_CELADON_8
+	dba QuestTeaser_G_CELADON_8
+	dba QuestSteps_G_CELADON_8
+	db 1
+	dw 0
+	db BOARD_CELADON, 0
+	dw 400
+	db LEMONADE, 3
 	dba QuestTitle_G_CELADON_9
 	dba QuestTeaser_G_CELADON_9
 	dba QuestSteps_G_CELADON_9
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 400
-	db SUPER_POTION, 3
+	dw 800
+	db GREAT_BALL, 3
 	dba QuestTitle_G_CELADON_10
 	dba QuestTeaser_G_CELADON_10
 	dba QuestSteps_G_CELADON_10
-	db 3
+	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 300
-	db HYPER_POTION, 1
+	dw 800
+	db X_SPEED, 1
 	dba QuestTitle_G_CELADON_11
 	dba QuestTeaser_G_CELADON_11
 	dba QuestSteps_G_CELADON_11
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 400
-	db ESCAPE_ROPE, 1
+	dw 700
+	db X_SPEED, 1
 	dba QuestTitle_G_CELADON_12
 	dba QuestTeaser_G_CELADON_12
 	dba QuestSteps_G_CELADON_12
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 700
-	db BERRY, 2
+	dw 600
+	db HEAVY_BALL, 1
 	dba QuestTitle_G_CELADON_13
 	dba QuestTeaser_G_CELADON_13
 	dba QuestSteps_G_CELADON_13
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 800
-	db POKE_BALL, 1
+	dw 300
+	db GREAT_BALL, 3
 	dba QuestTitle_G_CELADON_14
 	dba QuestTeaser_G_CELADON_14
 	dba QuestSteps_G_CELADON_14
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 600
-	db X_ATTACK, 1
+	dw 800
+	db HYPER_POTION, 1
 	dba QuestTitle_G_CELADON_15
 	dba QuestTeaser_G_CELADON_15
 	dba QuestSteps_G_CELADON_15
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 500
-	db SODA_POP, 2
+	dw 600
+	db LEMONADE, 1
 	dba QuestTitle_G_CELADON_16
 	dba QuestTeaser_G_CELADON_16
 	dba QuestSteps_G_CELADON_16
 	db 3
 	dw 0
 	db BOARD_CELADON, 0
-	dw 300
-	db POTION, 1
+	dw 600
+	db X_ATTACK, 1
 	dba QuestTitle_G_CELADON_17
 	dba QuestTeaser_G_CELADON_17
 	dba QuestSteps_G_CELADON_17
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 800
-	db X_ATTACK, 1
+	dw 500
+	db LEVEL_BALL, 1
 	dba QuestTitle_G_CELADON_18
 	dba QuestTeaser_G_CELADON_18
 	dba QuestSteps_G_CELADON_18
-	db 1
-	dw 0
-	db BOARD_CELADON, 0
-	dw 800
-	db ANTIDOTE, 2
-	dba QuestTitle_G_CELADON_19
-	dba QuestTeaser_G_CELADON_19
-	dba QuestSteps_G_CELADON_19
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 400
-	db ULTRA_BALL, 1
+	dw 500
+	db SODA_POP, 2
+	dba QuestTitle_G_CELADON_19
+	dba QuestTeaser_G_CELADON_19
+	dba QuestSteps_G_CELADON_19
+	db 3
+	dw 0
+	db BOARD_CELADON, 0
+	dw 500
+	db POTION, 1
 	dba QuestTitle_G_CELADON_20
 	dba QuestTeaser_G_CELADON_20
 	dba QuestSteps_G_CELADON_20
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 400
-	db X_SPEED, 1
+	dw 500
+	db FULL_HEAL, 1
 	dba QuestTitle_G_CELADON_21
 	dba QuestTeaser_G_CELADON_21
 	dba QuestSteps_G_CELADON_21
-	db 2
+	db 3
 	dw 0
 	db BOARD_CELADON, 0
-	dw 600
-	db PARLYZ_HEAL, 1
+	dw 500
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_CELADON_22
 	dba QuestTeaser_G_CELADON_22
 	dba QuestSteps_G_CELADON_22
 	db 1
 	dw 0
 	db BOARD_CELADON, 0
-	dw 800
-	db MOOMOO_MILK, 1
+	dw 300
+	db POKE_BALL, 2
 	dba QuestTitle_G_CELADON_23
 	dba QuestTeaser_G_CELADON_23
 	dba QuestSteps_G_CELADON_23
@@ -5729,47 +5729,47 @@ GenericTable::
 	dw 0
 	db BOARD_CELADON, 0
 	dw 600
-	db FULL_HEAL, 3
+	db SODA_POP, 1
 	dba QuestTitle_G_CELADON_24
 	dba QuestTeaser_G_CELADON_24
 	dba QuestSteps_G_CELADON_24
 	db 1
 	dw 0
 	db BOARD_CELADON, 0
-	dw 800
-	db SUPER_REPEL, 1
+	dw 400
+	db ANTIDOTE, 1
 	dba QuestTitle_G_CELADON_25
 	dba QuestTeaser_G_CELADON_25
 	dba QuestSteps_G_CELADON_25
 	db 1
 	dw 0
 	db BOARD_CELADON, 0
-	dw 300
-	db SODA_POP, 1
+	dw 800
+	db POTION, 1
 	dba QuestTitle_G_CELADON_26
 	dba QuestTeaser_G_CELADON_26
 	dba QuestSteps_G_CELADON_26
 	db 1
 	dw 0
 	db BOARD_CELADON, 0
-	dw 600
-	db BERRY, 3
+	dw 500
+	db MOON_BALL, 1
 	dba QuestTitle_G_CELADON_27
 	dba QuestTeaser_G_CELADON_27
 	dba QuestSteps_G_CELADON_27
 	db 1
 	dw 0
 	db BOARD_CELADON, 0
-	dw 700
-	db HYPER_POTION, 1
+	dw 600
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_CELADON_28
 	dba QuestTeaser_G_CELADON_28
 	dba QuestSteps_G_CELADON_28
 	db 3
 	dw 0
 	db BOARD_CELADON, 0
-	dw 700
-	db REVIVE, 1
+	dw 600
+	db REPEL, 1
 	dba QuestTitle_G_CELADON_29
 	dba QuestTeaser_G_CELADON_29
 	dba QuestSteps_G_CELADON_29
@@ -5777,15 +5777,15 @@ GenericTable::
 	dw 0
 	db BOARD_CELADON, 0
 	dw 400
-	db POKE_BALL, 1
+	db FRESH_WATER, 1
 	dba QuestTitle_G_CELADON_30
 	dba QuestTeaser_G_CELADON_30
 	dba QuestSteps_G_CELADON_30
 	db 2
 	dw 0
 	db BOARD_CELADON, 0
-	dw 600
-	db PARLYZ_HEAL, 1
+	dw 700
+	db LOVE_BALL, 1
 	dba QuestTitle_G_CELADON_31
 	dba QuestTeaser_G_CELADON_31
 	dba QuestSteps_G_CELADON_31
@@ -5800,96 +5800,96 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 700
-	db X_SPEED, 1
+	dw 500
+	db X_ATTACK, 1
 	dba QuestTitle_G_SAFFRON_1
 	dba QuestTeaser_G_SAFFRON_1
 	dba QuestSteps_G_SAFFRON_1
 	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 500
-	db GOLD_BERRY, 1
+	dw 300
+	db LEMONADE, 2
 	dba QuestTitle_G_SAFFRON_2
 	dba QuestTeaser_G_SAFFRON_2
 	dba QuestSteps_G_SAFFRON_2
 	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 600
-	db POKE_BALL, 1
+	dw 500
+	db REVIVE, 1
 	dba QuestTitle_G_SAFFRON_3
 	dba QuestTeaser_G_SAFFRON_3
 	dba QuestSteps_G_SAFFRON_3
 	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 500
-	db AWAKENING, 2
+	dw 700
+	db ANTIDOTE, 1
 	dba QuestTitle_G_SAFFRON_4
 	dba QuestTeaser_G_SAFFRON_4
 	dba QuestSteps_G_SAFFRON_4
 	db 1
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 300
-	db MAX_REPEL, 1
+	dw 800
+	db POKE_BALL, 2
 	dba QuestTitle_G_SAFFRON_5
 	dba QuestTeaser_G_SAFFRON_5
 	dba QuestSteps_G_SAFFRON_5
 	db 1
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 600
-	db SUPER_POTION, 1
+	dw 700
+	db HYPER_POTION, 1
 	dba QuestTitle_G_SAFFRON_6
 	dba QuestTeaser_G_SAFFRON_6
 	dba QuestSteps_G_SAFFRON_6
 	db 1
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 400
-	db MAX_REPEL, 1
+	dw 700
+	db HEAVY_BALL, 1
 	dba QuestTitle_G_SAFFRON_7
 	dba QuestTeaser_G_SAFFRON_7
 	dba QuestSteps_G_SAFFRON_7
 	db 3
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 400
-	db POTION, 1
+	dw 600
+	db X_SPEED, 1
 	dba QuestTitle_G_SAFFRON_8
 	dba QuestTeaser_G_SAFFRON_8
 	dba QuestSteps_G_SAFFRON_8
 	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 400
-	db HYPER_POTION, 1
+	dw 800
+	db AWAKENING, 2
 	dba QuestTitle_G_SAFFRON_9
 	dba QuestTeaser_G_SAFFRON_9
 	dba QuestSteps_G_SAFFRON_9
 	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 400
-	db GOLD_BERRY, 1
+	dw 500
+	db POTION, 1
 	dba QuestTitle_G_SAFFRON_10
 	dba QuestTeaser_G_SAFFRON_10
 	dba QuestSteps_G_SAFFRON_10
 	db 3
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 300
-	db FRESH_WATER, 3
+	dw 600
+	db SODA_POP, 3
 	dba QuestTitle_G_SAFFRON_11
 	dba QuestTeaser_G_SAFFRON_11
 	dba QuestSteps_G_SAFFRON_11
 	db 3
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 800
-	db AWAKENING, 2
+	dw 700
+	db MAX_REPEL, 1
 	dba QuestTitle_G_SAFFRON_12
 	dba QuestTeaser_G_SAFFRON_12
 	dba QuestSteps_G_SAFFRON_12
@@ -5897,15 +5897,15 @@ GenericTable::
 	dw 0
 	db BOARD_SAFFRON, 0
 	dw 700
-	db X_DEFEND, 1
+	db FULL_HEAL, 3
 	dba QuestTitle_G_SAFFRON_13
 	dba QuestTeaser_G_SAFFRON_13
 	dba QuestSteps_G_SAFFRON_13
 	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 500
-	db LOVE_BALL, 1
+	dw 300
+	db ANTIDOTE, 1
 	dba QuestTitle_G_SAFFRON_14
 	dba QuestTeaser_G_SAFFRON_14
 	dba QuestSteps_G_SAFFRON_14
@@ -5913,7 +5913,7 @@ GenericTable::
 	dw 0
 	db BOARD_SAFFRON, 0
 	dw 500
-	db PARLYZ_HEAL, 2
+	db PARLYZ_HEAL, 3
 	dba QuestTitle_G_SAFFRON_15
 	dba QuestTeaser_G_SAFFRON_15
 	dba QuestSteps_G_SAFFRON_15
@@ -5921,23 +5921,23 @@ GenericTable::
 	dw 0
 	db BOARD_SAFFRON, 0
 	dw 800
-	db LEMONADE, 3
+	db REVIVE, 1
 	dba QuestTitle_G_SAFFRON_16
 	dba QuestTeaser_G_SAFFRON_16
 	dba QuestSteps_G_SAFFRON_16
-	db 2
+	db 1
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 500
-	db FULL_HEAL, 3
+	dw 600
+	db ESCAPE_ROPE, 3
 	dba QuestTitle_G_SAFFRON_17
 	dba QuestTeaser_G_SAFFRON_17
 	dba QuestSteps_G_SAFFRON_17
-	db 3
+	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 800
-	db SUPER_POTION, 1
+	dw 600
+	db PARLYZ_HEAL, 3
 	dba QuestTitle_G_SAFFRON_18
 	dba QuestTeaser_G_SAFFRON_18
 	dba QuestSteps_G_SAFFRON_18
@@ -5945,31 +5945,31 @@ GenericTable::
 	dw 0
 	db BOARD_SAFFRON, 0
 	dw 600
-	db SODA_POP, 2
+	db ANTIDOTE, 1
 	dba QuestTitle_G_SAFFRON_19
 	dba QuestTeaser_G_SAFFRON_19
 	dba QuestSteps_G_SAFFRON_19
 	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 500
-	db PARLYZ_HEAL, 1
+	dw 400
+	db X_ATTACK, 1
 	dba QuestTitle_G_SAFFRON_20
 	dba QuestTeaser_G_SAFFRON_20
 	dba QuestSteps_G_SAFFRON_20
 	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 700
-	db POTION, 1
+	dw 400
+	db PARLYZ_HEAL, 2
 	dba QuestTitle_G_SAFFRON_21
 	dba QuestTeaser_G_SAFFRON_21
 	dba QuestSteps_G_SAFFRON_21
 	db 1
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 700
-	db SUPER_REPEL, 1
+	dw 600
+	db LEMONADE, 2
 	dba QuestTitle_G_SAFFRON_22
 	dba QuestTeaser_G_SAFFRON_22
 	dba QuestSteps_G_SAFFRON_22
@@ -5977,55 +5977,55 @@ GenericTable::
 	dw 0
 	db BOARD_SAFFRON, 0
 	dw 700
-	db FRESH_WATER, 3
+	db MOON_BALL, 1
 	dba QuestTitle_G_SAFFRON_23
 	dba QuestTeaser_G_SAFFRON_23
 	dba QuestSteps_G_SAFFRON_23
-	db 3
+	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 700
-	db ETHER, 1
+	dw 800
+	db GREAT_BALL, 3
 	dba QuestTitle_G_SAFFRON_24
 	dba QuestTeaser_G_SAFFRON_24
 	dba QuestSteps_G_SAFFRON_24
 	db 1
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 700
-	db LEMONADE, 2
+	dw 800
+	db AWAKENING, 3
 	dba QuestTitle_G_SAFFRON_25
 	dba QuestTeaser_G_SAFFRON_25
 	dba QuestSteps_G_SAFFRON_25
 	db 3
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 500
-	db AWAKENING, 1
+	dw 800
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_SAFFRON_26
 	dba QuestTeaser_G_SAFFRON_26
 	dba QuestSteps_G_SAFFRON_26
-	db 3
+	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 400
-	db FULL_HEAL, 2
+	dw 600
+	db AWAKENING, 1
 	dba QuestTitle_G_SAFFRON_27
 	dba QuestTeaser_G_SAFFRON_27
 	dba QuestSteps_G_SAFFRON_27
 	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 500
-	db SODA_POP, 2
+	dw 700
+	db MAX_REPEL, 1
 	dba QuestTitle_G_SAFFRON_28
 	dba QuestTeaser_G_SAFFRON_28
 	dba QuestSteps_G_SAFFRON_28
-	db 3
+	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 400
-	db LURE_BALL, 1
+	dw 300
+	db ETHER, 1
 	dba QuestTitle_G_SAFFRON_29
 	dba QuestTeaser_G_SAFFRON_29
 	dba QuestSteps_G_SAFFRON_29
@@ -6033,15 +6033,15 @@ GenericTable::
 	dw 0
 	db BOARD_SAFFRON, 0
 	dw 500
-	db REPEL, 1
+	db LEMONADE, 1
 	dba QuestTitle_G_SAFFRON_30
 	dba QuestTeaser_G_SAFFRON_30
 	dba QuestSteps_G_SAFFRON_30
 	db 2
 	dw 0
 	db BOARD_SAFFRON, 0
-	dw 500
-	db HEAVY_BALL, 1
+	dw 400
+	db AWAKENING, 1
 	dba QuestTitle_G_SAFFRON_31
 	dba QuestTeaser_G_SAFFRON_31
 	dba QuestSteps_G_SAFFRON_31
@@ -6056,24 +6056,24 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 400
-	db REPEL, 2
+	dw 300
+	db SODA_POP, 1
 	dba QuestTitle_G_FUCHSIA_1
 	dba QuestTeaser_G_FUCHSIA_1
 	dba QuestSteps_G_FUCHSIA_1
 	db 1
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 500
-	db POTION, 3
+	dw 400
+	db REPEL, 2
 	dba QuestTitle_G_FUCHSIA_2
 	dba QuestTeaser_G_FUCHSIA_2
 	dba QuestSteps_G_FUCHSIA_2
-	db 3
+	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 500
-	db HYPER_POTION, 1
+	dw 700
+	db SODA_POP, 1
 	dba QuestTitle_G_FUCHSIA_3
 	dba QuestTeaser_G_FUCHSIA_3
 	dba QuestSteps_G_FUCHSIA_3
@@ -6081,22 +6081,22 @@ GenericTable::
 	dw 0
 	db BOARD_FUCHSIA, 0
 	dw 400
-	db POTION, 2
+	db FRESH_WATER, 1
 	dba QuestTitle_G_FUCHSIA_4
 	dba QuestTeaser_G_FUCHSIA_4
 	dba QuestSteps_G_FUCHSIA_4
 	db 3
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 400
-	db POTION, 1
+	dw 300
+	db SUPER_POTION, 2
 	dba QuestTitle_G_FUCHSIA_5
 	dba QuestTeaser_G_FUCHSIA_5
 	dba QuestSteps_G_FUCHSIA_5
 	db 1
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 800
+	dw 500
 	db HYPER_POTION, 1
 	dba QuestTitle_G_FUCHSIA_6
 	dba QuestTeaser_G_FUCHSIA_6
@@ -6104,88 +6104,88 @@ GenericTable::
 	db 1
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 400
-	db X_ATTACK, 1
+	dw 500
+	db REPEL, 2
 	dba QuestTitle_G_FUCHSIA_7
 	dba QuestTeaser_G_FUCHSIA_7
 	dba QuestSteps_G_FUCHSIA_7
 	db 3
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 800
-	db FRESH_WATER, 2
+	dw 700
+	db POTION, 1
 	dba QuestTitle_G_FUCHSIA_8
 	dba QuestTeaser_G_FUCHSIA_8
 	dba QuestSteps_G_FUCHSIA_8
 	db 3
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 500
-	db FAST_BALL, 1
+	dw 300
+	db MOON_BALL, 1
 	dba QuestTitle_G_FUCHSIA_9
 	dba QuestTeaser_G_FUCHSIA_9
 	dba QuestSteps_G_FUCHSIA_9
 	db 1
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 400
-	db X_DEFEND, 1
+	dw 500
+	db FULL_HEAL, 1
 	dba QuestTitle_G_FUCHSIA_10
 	dba QuestTeaser_G_FUCHSIA_10
 	dba QuestSteps_G_FUCHSIA_10
 	db 1
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 400
-	db FULL_HEAL, 2
+	dw 700
+	db POKE_BALL, 3
 	dba QuestTitle_G_FUCHSIA_11
 	dba QuestTeaser_G_FUCHSIA_11
 	dba QuestSteps_G_FUCHSIA_11
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 400
-	db X_SPEED, 1
+	dw 800
+	db SODA_POP, 1
 	dba QuestTitle_G_FUCHSIA_12
 	dba QuestTeaser_G_FUCHSIA_12
 	dba QuestSteps_G_FUCHSIA_12
-	db 3
+	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 800
-	db MOOMOO_MILK, 1
+	dw 600
+	db FULL_HEAL, 2
 	dba QuestTitle_G_FUCHSIA_13
 	dba QuestTeaser_G_FUCHSIA_13
 	dba QuestSteps_G_FUCHSIA_13
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 400
-	db FAST_BALL, 1
+	dw 700
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_FUCHSIA_14
 	dba QuestTeaser_G_FUCHSIA_14
 	dba QuestSteps_G_FUCHSIA_14
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 700
-	db MOON_BALL, 1
+	dw 600
+	db ETHER, 1
 	dba QuestTitle_G_FUCHSIA_15
 	dba QuestTeaser_G_FUCHSIA_15
 	dba QuestSteps_G_FUCHSIA_15
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 500
-	db FRESH_WATER, 2
+	dw 300
+	db ESCAPE_ROPE, 3
 	dba QuestTitle_G_FUCHSIA_16
 	dba QuestTeaser_G_FUCHSIA_16
 	dba QuestSteps_G_FUCHSIA_16
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 800
-	db SUPER_POTION, 2
+	dw 600
+	db POKE_BALL, 1
 	dba QuestTitle_G_FUCHSIA_17
 	dba QuestTeaser_G_FUCHSIA_17
 	dba QuestSteps_G_FUCHSIA_17
@@ -6193,79 +6193,79 @@ GenericTable::
 	dw 0
 	db BOARD_FUCHSIA, 0
 	dw 700
-	db SUPER_POTION, 3
+	db ANTIDOTE, 1
 	dba QuestTitle_G_FUCHSIA_18
 	dba QuestTeaser_G_FUCHSIA_18
 	dba QuestSteps_G_FUCHSIA_18
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 700
-	db MOOMOO_MILK, 1
+	dw 300
+	db POKE_BALL, 2
 	dba QuestTitle_G_FUCHSIA_19
 	dba QuestTeaser_G_FUCHSIA_19
 	dba QuestSteps_G_FUCHSIA_19
 	db 3
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 400
-	db HYPER_POTION, 1
+	dw 800
+	db POKE_BALL, 2
 	dba QuestTitle_G_FUCHSIA_20
 	dba QuestTeaser_G_FUCHSIA_20
 	dba QuestSteps_G_FUCHSIA_20
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 700
-	db REPEL, 1
+	dw 300
+	db MAX_REPEL, 1
 	dba QuestTitle_G_FUCHSIA_21
 	dba QuestTeaser_G_FUCHSIA_21
 	dba QuestSteps_G_FUCHSIA_21
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 400
-	db ULTRA_BALL, 1
+	dw 500
+	db FULL_HEAL, 1
 	dba QuestTitle_G_FUCHSIA_22
 	dba QuestTeaser_G_FUCHSIA_22
 	dba QuestSteps_G_FUCHSIA_22
 	db 1
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 600
-	db AWAKENING, 1
+	dw 800
+	db GREAT_BALL, 3
 	dba QuestTitle_G_FUCHSIA_23
 	dba QuestTeaser_G_FUCHSIA_23
 	dba QuestSteps_G_FUCHSIA_23
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 800
-	db SUPER_REPEL, 1
+	dw 400
+	db BERRY, 1
 	dba QuestTitle_G_FUCHSIA_24
 	dba QuestTeaser_G_FUCHSIA_24
 	dba QuestSteps_G_FUCHSIA_24
-	db 3
+	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 600
-	db POTION, 1
+	dw 700
+	db ETHER, 1
 	dba QuestTitle_G_FUCHSIA_25
 	dba QuestTeaser_G_FUCHSIA_25
 	dba QuestSteps_G_FUCHSIA_25
-	db 3
+	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 300
-	db LEVEL_BALL, 1
+	dw 500
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_FUCHSIA_26
 	dba QuestTeaser_G_FUCHSIA_26
 	dba QuestSteps_G_FUCHSIA_26
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 800
-	db ETHER, 1
+	dw 300
+	db REPEL, 1
 	dba QuestTitle_G_FUCHSIA_27
 	dba QuestTeaser_G_FUCHSIA_27
 	dba QuestSteps_G_FUCHSIA_27
@@ -6273,111 +6273,111 @@ GenericTable::
 	dw 0
 	db BOARD_FUCHSIA, 0
 	dw 500
-	db LEMONADE, 1
+	db LOVE_BALL, 1
 	dba QuestTitle_G_FUCHSIA_28
 	dba QuestTeaser_G_FUCHSIA_28
 	dba QuestSteps_G_FUCHSIA_28
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 300
-	db BERRY, 1
+	dw 500
+	db REPEL, 1
 	dba QuestTitle_G_FUCHSIA_29
 	dba QuestTeaser_G_FUCHSIA_29
 	dba QuestSteps_G_FUCHSIA_29
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 700
-	db MOOMOO_MILK, 1
+	dw 300
+	db HEAVY_BALL, 1
 	dba QuestTitle_G_FUCHSIA_30
 	dba QuestTeaser_G_FUCHSIA_30
 	dba QuestSteps_G_FUCHSIA_30
 	db 2
 	dw 0
 	db BOARD_FUCHSIA, 0
-	dw 600
-	db ESCAPE_ROPE, 2
+	dw 300
+	db GOLD_BERRY, 1
 	dba QuestTitle_G_FUCHSIA_31
 	dba QuestTeaser_G_FUCHSIA_31
 	dba QuestSteps_G_FUCHSIA_31
 	db 1
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 500
-	db POKE_BALL, 2
+	dw 300
+	db POTION, 1
 	dba QuestTitle_G_CINNABAR_0
 	dba QuestTeaser_G_CINNABAR_0
 	dba QuestSteps_G_CINNABAR_0
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 700
-	db SUPER_REPEL, 1
+	dw 500
+	db POKE_BALL, 2
 	dba QuestTitle_G_CINNABAR_1
 	dba QuestTeaser_G_CINNABAR_1
 	dba QuestSteps_G_CINNABAR_1
 	db 1
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 800
-	db LOVE_BALL, 1
+	dw 400
+	db X_ATTACK, 1
 	dba QuestTitle_G_CINNABAR_2
 	dba QuestTeaser_G_CINNABAR_2
 	dba QuestSteps_G_CINNABAR_2
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 500
-	db MOOMOO_MILK, 1
+	dw 800
+	db REVIVE, 1
 	dba QuestTitle_G_CINNABAR_3
 	dba QuestTeaser_G_CINNABAR_3
 	dba QuestSteps_G_CINNABAR_3
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 800
-	db MOON_BALL, 1
+	dw 400
+	db SODA_POP, 1
 	dba QuestTitle_G_CINNABAR_4
 	dba QuestTeaser_G_CINNABAR_4
 	dba QuestSteps_G_CINNABAR_4
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 600
-	db HYPER_POTION, 1
+	dw 700
+	db PARLYZ_HEAL, 3
 	dba QuestTitle_G_CINNABAR_5
 	dba QuestTeaser_G_CINNABAR_5
 	dba QuestSteps_G_CINNABAR_5
+	db 3
+	dw 0
+	db BOARD_CINNABAR, 0
+	dw 500
+	db LEMONADE, 1
+	dba QuestTitle_G_CINNABAR_6
+	dba QuestTeaser_G_CINNABAR_6
+	dba QuestSteps_G_CINNABAR_6
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
 	dw 500
-	db MOOMOO_MILK, 1
-	dba QuestTitle_G_CINNABAR_6
-	dba QuestTeaser_G_CINNABAR_6
-	dba QuestSteps_G_CINNABAR_6
-	db 3
-	dw 0
-	db BOARD_CINNABAR, 0
-	dw 600
-	db X_ATTACK, 1
+	db PARLYZ_HEAL, 1
 	dba QuestTitle_G_CINNABAR_7
 	dba QuestTeaser_G_CINNABAR_7
 	dba QuestSteps_G_CINNABAR_7
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 700
-	db AWAKENING, 3
+	dw 400
+	db BERRY, 1
 	dba QuestTitle_G_CINNABAR_8
 	dba QuestTeaser_G_CINNABAR_8
 	dba QuestSteps_G_CINNABAR_8
 	db 3
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 700
-	db POTION, 1
+	dw 300
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_CINNABAR_9
 	dba QuestTeaser_G_CINNABAR_9
 	dba QuestSteps_G_CINNABAR_9
@@ -6385,15 +6385,15 @@ GenericTable::
 	dw 0
 	db BOARD_CINNABAR, 0
 	dw 500
-	db X_ATTACK, 1
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_CINNABAR_10
 	dba QuestTeaser_G_CINNABAR_10
 	dba QuestSteps_G_CINNABAR_10
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 600
-	db HYPER_POTION, 1
+	dw 400
+	db ANTIDOTE, 3
 	dba QuestTitle_G_CINNABAR_11
 	dba QuestTeaser_G_CINNABAR_11
 	dba QuestSteps_G_CINNABAR_11
@@ -6401,7 +6401,7 @@ GenericTable::
 	dw 0
 	db BOARD_CINNABAR, 0
 	dw 500
-	db BERRY, 1
+	db X_ATTACK, 1
 	dba QuestTitle_G_CINNABAR_12
 	dba QuestTeaser_G_CINNABAR_12
 	dba QuestSteps_G_CINNABAR_12
@@ -6409,87 +6409,87 @@ GenericTable::
 	dw 0
 	db BOARD_CINNABAR, 0
 	dw 800
-	db GREAT_BALL, 2
+	db FULL_HEAL, 3
 	dba QuestTitle_G_CINNABAR_13
 	dba QuestTeaser_G_CINNABAR_13
 	dba QuestSteps_G_CINNABAR_13
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 400
-	db LOVE_BALL, 1
+	dw 800
+	db AWAKENING, 1
 	dba QuestTitle_G_CINNABAR_14
 	dba QuestTeaser_G_CINNABAR_14
 	dba QuestSteps_G_CINNABAR_14
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 500
-	db BERRY, 1
+	dw 800
+	db AWAKENING, 1
 	dba QuestTitle_G_CINNABAR_15
 	dba QuestTeaser_G_CINNABAR_15
 	dba QuestSteps_G_CINNABAR_15
-	db 1
+	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 500
-	db ETHER, 1
+	dw 300
+	db PARLYZ_HEAL, 3
 	dba QuestTitle_G_CINNABAR_16
 	dba QuestTeaser_G_CINNABAR_16
 	dba QuestSteps_G_CINNABAR_16
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 300
-	db FULL_HEAL, 1
+	dw 800
+	db ANTIDOTE, 2
 	dba QuestTitle_G_CINNABAR_17
 	dba QuestTeaser_G_CINNABAR_17
 	dba QuestSteps_G_CINNABAR_17
 	db 3
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 500
-	db BERRY, 1
+	dw 400
+	db REPEL, 3
 	dba QuestTitle_G_CINNABAR_18
 	dba QuestTeaser_G_CINNABAR_18
 	dba QuestSteps_G_CINNABAR_18
 	db 3
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 600
-	db REPEL, 1
+	dw 400
+	db ANTIDOTE, 3
 	dba QuestTitle_G_CINNABAR_19
 	dba QuestTeaser_G_CINNABAR_19
 	dba QuestSteps_G_CINNABAR_19
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 600
-	db MAX_REPEL, 1
+	dw 700
+	db AWAKENING, 3
 	dba QuestTitle_G_CINNABAR_20
 	dba QuestTeaser_G_CINNABAR_20
 	dba QuestSteps_G_CINNABAR_20
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 500
-	db HYPER_POTION, 1
+	dw 600
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_CINNABAR_21
 	dba QuestTeaser_G_CINNABAR_21
 	dba QuestSteps_G_CINNABAR_21
-	db 3
+	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
 	dw 600
-	db POKE_BALL, 1
+	db REVIVE, 1
 	dba QuestTitle_G_CINNABAR_22
 	dba QuestTeaser_G_CINNABAR_22
 	dba QuestSteps_G_CINNABAR_22
 	db 1
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 600
-	db HEAVY_BALL, 1
+	dw 700
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_CINNABAR_23
 	dba QuestTeaser_G_CINNABAR_23
 	dba QuestSteps_G_CINNABAR_23
@@ -6497,39 +6497,39 @@ GenericTable::
 	dw 0
 	db BOARD_CINNABAR, 0
 	dw 300
-	db FULL_HEAL, 1
+	db ANTIDOTE, 2
 	dba QuestTitle_G_CINNABAR_24
 	dba QuestTeaser_G_CINNABAR_24
 	dba QuestSteps_G_CINNABAR_24
-	db 2
+	db 3
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 800
-	db ANTIDOTE, 1
+	dw 300
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_CINNABAR_25
 	dba QuestTeaser_G_CINNABAR_25
 	dba QuestSteps_G_CINNABAR_25
 	db 2
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 600
-	db ANTIDOTE, 2
+	dw 800
+	db HEAVY_BALL, 1
 	dba QuestTitle_G_CINNABAR_26
 	dba QuestTeaser_G_CINNABAR_26
 	dba QuestSteps_G_CINNABAR_26
 	db 3
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 700
-	db FRESH_WATER, 1
+	dw 300
+	db SODA_POP, 1
 	dba QuestTitle_G_CINNABAR_27
 	dba QuestTeaser_G_CINNABAR_27
 	dba QuestSteps_G_CINNABAR_27
 	db 3
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 700
-	db POTION, 1
+	dw 500
+	db BERRY, 3
 	dba QuestTitle_G_CINNABAR_28
 	dba QuestTeaser_G_CINNABAR_28
 	dba QuestSteps_G_CINNABAR_28
@@ -6537,7 +6537,7 @@ GenericTable::
 	dw 0
 	db BOARD_CINNABAR, 0
 	dw 300
-	db PARLYZ_HEAL, 1
+	db X_DEFEND, 1
 	dba QuestTitle_G_CINNABAR_29
 	dba QuestTeaser_G_CINNABAR_29
 	dba QuestSteps_G_CINNABAR_29
@@ -6545,151 +6545,151 @@ GenericTable::
 	dw 0
 	db BOARD_CINNABAR, 0
 	dw 600
-	db SUPER_POTION, 3
+	db PARLYZ_HEAL, 2
 	dba QuestTitle_G_CINNABAR_30
 	dba QuestTeaser_G_CINNABAR_30
 	dba QuestSteps_G_CINNABAR_30
 	db 1
 	dw 0
 	db BOARD_CINNABAR, 0
-	dw 400
-	db MAX_REPEL, 1
+	dw 600
+	db FULL_HEAL, 3
 	dba QuestTitle_G_CINNABAR_31
 	dba QuestTeaser_G_CINNABAR_31
 	dba QuestSteps_G_CINNABAR_31
 	db 1
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 800
-	db BERRY, 1
+	dw 700
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_ROUTE10_0
 	dba QuestTeaser_G_ROUTE10_0
 	dba QuestSteps_G_ROUTE10_0
 	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 300
-	db ANTIDOTE, 1
+	dw 800
+	db BERRY, 1
 	dba QuestTitle_G_ROUTE10_1
 	dba QuestTeaser_G_ROUTE10_1
 	dba QuestSteps_G_ROUTE10_1
-	db 2
+	db 3
 	dw 0
 	db BOARD_ROUTE10, 0
 	dw 500
-	db GREAT_BALL, 1
+	db PARLYZ_HEAL, 2
 	dba QuestTitle_G_ROUTE10_2
 	dba QuestTeaser_G_ROUTE10_2
 	dba QuestSteps_G_ROUTE10_2
 	db 1
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 300
-	db SUPER_POTION, 1
+	dw 500
+	db POTION, 1
 	dba QuestTitle_G_ROUTE10_3
 	dba QuestTeaser_G_ROUTE10_3
 	dba QuestSteps_G_ROUTE10_3
 	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 300
-	db POTION, 3
+	dw 400
+	db ETHER, 1
 	dba QuestTitle_G_ROUTE10_4
 	dba QuestTeaser_G_ROUTE10_4
 	dba QuestSteps_G_ROUTE10_4
 	db 1
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 500
-	db MOOMOO_MILK, 1
+	dw 400
+	db FRESH_WATER, 3
 	dba QuestTitle_G_ROUTE10_5
 	dba QuestTeaser_G_ROUTE10_5
 	dba QuestSteps_G_ROUTE10_5
 	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 600
-	db SUPER_POTION, 1
+	dw 400
+	db X_SPEED, 1
 	dba QuestTitle_G_ROUTE10_6
 	dba QuestTeaser_G_ROUTE10_6
 	dba QuestSteps_G_ROUTE10_6
-	db 3
+	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 500
-	db PARLYZ_HEAL, 2
+	dw 700
+	db FRESH_WATER, 1
 	dba QuestTitle_G_ROUTE10_7
 	dba QuestTeaser_G_ROUTE10_7
 	dba QuestSteps_G_ROUTE10_7
 	db 3
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 300
-	db FRESH_WATER, 2
+	dw 400
+	db HEAVY_BALL, 1
 	dba QuestTitle_G_ROUTE10_8
 	dba QuestTeaser_G_ROUTE10_8
 	dba QuestSteps_G_ROUTE10_8
 	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 600
-	db SUPER_REPEL, 1
+	dw 500
+	db GREAT_BALL, 1
 	dba QuestTitle_G_ROUTE10_9
 	dba QuestTeaser_G_ROUTE10_9
 	dba QuestSteps_G_ROUTE10_9
 	db 3
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 300
-	db BERRY, 1
+	dw 800
+	db LEMONADE, 3
 	dba QuestTitle_G_ROUTE10_10
 	dba QuestTeaser_G_ROUTE10_10
 	dba QuestSteps_G_ROUTE10_10
 	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 800
-	db SUPER_REPEL, 1
+	dw 400
+	db BERRY, 3
 	dba QuestTitle_G_ROUTE10_11
 	dba QuestTeaser_G_ROUTE10_11
 	dba QuestSteps_G_ROUTE10_11
-	db 3
+	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 700
-	db REPEL, 2
+	dw 800
+	db LEVEL_BALL, 1
 	dba QuestTitle_G_ROUTE10_12
 	dba QuestTeaser_G_ROUTE10_12
 	dba QuestSteps_G_ROUTE10_12
 	db 3
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 700
-	db REPEL, 2
+	dw 800
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_ROUTE10_13
 	dba QuestTeaser_G_ROUTE10_13
 	dba QuestSteps_G_ROUTE10_13
+	db 3
+	dw 0
+	db BOARD_ROUTE10, 0
+	dw 600
+	db REPEL, 3
+	dba QuestTitle_G_ROUTE10_14
+	dba QuestTeaser_G_ROUTE10_14
+	dba QuestSteps_G_ROUTE10_14
+	db 2
+	dw 0
+	db BOARD_ROUTE10, 0
+	dw 800
+	db GOLD_BERRY, 1
+	dba QuestTitle_G_ROUTE10_15
+	dba QuestTeaser_G_ROUTE10_15
+	dba QuestSteps_G_ROUTE10_15
 	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
 	dw 400
-	db FRESH_WATER, 1
-	dba QuestTitle_G_ROUTE10_14
-	dba QuestTeaser_G_ROUTE10_14
-	dba QuestSteps_G_ROUTE10_14
-	db 3
-	dw 0
-	db BOARD_ROUTE10, 0
-	dw 500
-	db MAX_REPEL, 1
-	dba QuestTitle_G_ROUTE10_15
-	dba QuestTeaser_G_ROUTE10_15
-	dba QuestSteps_G_ROUTE10_15
-	db 3
-	dw 0
-	db BOARD_ROUTE10, 0
-	dw 300
-	db ANTIDOTE, 1
+	db ESCAPE_ROPE, 1
 	dba QuestTitle_G_ROUTE10_16
 	dba QuestTeaser_G_ROUTE10_16
 	dba QuestSteps_G_ROUTE10_16
@@ -6697,78 +6697,78 @@ GenericTable::
 	dw 0
 	db BOARD_ROUTE10, 0
 	dw 500
-	db HEAVY_BALL, 1
+	db ESCAPE_ROPE, 3
 	dba QuestTitle_G_ROUTE10_17
 	dba QuestTeaser_G_ROUTE10_17
 	dba QuestSteps_G_ROUTE10_17
-	db 3
+	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 400
-	db X_DEFEND, 1
+	dw 500
+	db LEMONADE, 1
 	dba QuestTitle_G_ROUTE10_18
 	dba QuestTeaser_G_ROUTE10_18
 	dba QuestSteps_G_ROUTE10_18
-	db 1
+	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
 	dw 700
-	db AWAKENING, 2
+	db ETHER, 1
 	dba QuestTitle_G_ROUTE10_19
 	dba QuestTeaser_G_ROUTE10_19
 	dba QuestSteps_G_ROUTE10_19
 	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 300
-	db MOOMOO_MILK, 1
+	dw 500
+	db ETHER, 1
 	dba QuestTitle_G_ROUTE10_20
 	dba QuestTeaser_G_ROUTE10_20
 	dba QuestSteps_G_ROUTE10_20
 	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 400
-	db SODA_POP, 3
+	dw 700
+	db POKE_BALL, 3
 	dba QuestTitle_G_ROUTE10_21
 	dba QuestTeaser_G_ROUTE10_21
 	dba QuestSteps_G_ROUTE10_21
-	db 2
+	db 3
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 700
-	db LOVE_BALL, 1
+	dw 500
+	db X_SPEED, 1
 	dba QuestTitle_G_ROUTE10_22
 	dba QuestTeaser_G_ROUTE10_22
 	dba QuestSteps_G_ROUTE10_22
 	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 600
-	db POTION, 3
+	dw 800
+	db X_DEFEND, 1
 	dba QuestTitle_G_ROUTE10_23
 	dba QuestTeaser_G_ROUTE10_23
 	dba QuestSteps_G_ROUTE10_23
 	db 1
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 400
-	db POTION, 1
+	dw 700
+	db AWAKENING, 3
 	dba QuestTitle_G_ROUTE10_24
 	dba QuestTeaser_G_ROUTE10_24
 	dba QuestSteps_G_ROUTE10_24
 	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 800
-	db SUPER_POTION, 1
+	dw 600
+	db FULL_HEAL, 2
 	dba QuestTitle_G_ROUTE10_25
 	dba QuestTeaser_G_ROUTE10_25
 	dba QuestSteps_G_ROUTE10_25
-	db 3
+	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 500
+	dw 800
 	db AWAKENING, 3
 	dba QuestTitle_G_ROUTE10_26
 	dba QuestTeaser_G_ROUTE10_26
@@ -6776,24 +6776,24 @@ GenericTable::
 	db 3
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 700
-	db FRESH_WATER, 3
+	dw 500
+	db POKE_BALL, 2
 	dba QuestTitle_G_ROUTE10_27
 	dba QuestTeaser_G_ROUTE10_27
 	dba QuestSteps_G_ROUTE10_27
 	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 400
-	db AWAKENING, 1
+	dw 800
+	db LEMONADE, 3
 	dba QuestTitle_G_ROUTE10_28
 	dba QuestTeaser_G_ROUTE10_28
 	dba QuestSteps_G_ROUTE10_28
-	db 3
+	db 2
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 700
-	db AWAKENING, 1
+	dw 500
+	db REVIVE, 1
 	dba QuestTitle_G_ROUTE10_29
 	dba QuestTeaser_G_ROUTE10_29
 	dba QuestSteps_G_ROUTE10_29
@@ -6801,19 +6801,19 @@ GenericTable::
 	dw 0
 	db BOARD_ROUTE10, 0
 	dw 600
-	db LURE_BALL, 1
+	db SUPER_POTION, 1
 	dba QuestTitle_G_ROUTE10_30
 	dba QuestTeaser_G_ROUTE10_30
 	dba QuestSteps_G_ROUTE10_30
 	db 1
 	dw 0
 	db BOARD_ROUTE10, 0
-	dw 500
-	db FULL_HEAL, 1
+	dw 600
+	db LURE_BALL, 1
 	dba QuestTitle_G_ROUTE10_31
 	dba QuestTeaser_G_ROUTE10_31
 	dba QuestSteps_G_ROUTE10_31
-	db 1
+	db 2
 
 SECTION "Quest Text 1", ROMX
 
@@ -10211,141 +10211,130 @@ QuestTeaser_J44:
 	db "Wanted: a look at<LF>a ZAPDOS.@"
 
 QuestHint_G_CHERRYGROVE_0_1:
-	db "Ask the CAMPER<LF>TED.@"
+	db "Get the parcel<LF>from the girl.@"
 QuestSay_G_CHERRYGROVE_0_1:
-	text "A tree on DARK"
-	line "CAVE VIOLET"
-	cont "ENTRANCE sneezed"
-	cont "at me. Trees do"
-	cont "not sneeze! Go and"
-	cont "look."
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "fishing guru in"
+	cont "OLIVINE PORT."
 	prompt
 QuestHint_G_CHERRYGROVE_0_2:
-	db "Go look on DARK<LF>CAVE VIOLET<LF>ENTRANCE.@"
+	db "Take it to the<LF>fishing guru in<LF>OLIVINE PORT.@"
 QuestSay_G_CHERRYGROVE_0_2:
-	text "A POKéMON was"
-	line "hiding in the"
-	cont "leaves and"
-	cont "sneezing. Bless"
-	cont "you!"
-	prompt
-QuestHint_G_CHERRYGROVE_0_3:
-	db "Tell the CAMPER<LF>TED.@"
-QuestSay_G_CHERRYGROVE_0_3:
-	text "A POKéMON in the"
-	line "tree? That"
-	cont "explains it!"
-	cont "Thanks."
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_CHERRYGROVE_0:
-	db "A SNEEZING TREE@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_CHERRYGROVE_0:
-	db "A tree sneezed at<LF>me!@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CHERRYGROVE_1_1:
-	db "Ask the HIKER<LF>BAILEY.@"
+	db "Ask the girl in<LF>a CHERRYGROVE<LF>house.@"
 QuestSay_G_CHERRYGROVE_1_1:
-	text "Every time I shout"
-	line "on ROUTE 46,"
-	cont "something shouts"
-	cont "back wrong. Who is"
-	cont "it?"
+	text "There are huge"
+	line "footprints on"
+	cont "ROUTE 46! Could"
+	cont "you see what made"
+	cont "them?"
 	prompt
 QuestHint_G_CHERRYGROVE_1_2:
 	db "Go look on<LF>ROUTE 46.@"
 QuestSay_G_CHERRYGROVE_1_2:
-	text "You shout."
-	line "Something giggles"
-	cont "and runs off. A"
-	cont "prankster POKéMON!"
+	text "The footprints"
+	line "lead to a tiny"
+	cont "POKéMON wearing"
+	cont "big leaves on its"
+	cont "feet."
 	prompt
 QuestHint_G_CHERRYGROVE_1_3:
-	db "Tell the HIKER<LF>BAILEY.@"
+	db "Tell the girl.@"
 QuestSay_G_CHERRYGROVE_1_3:
-	text "A prankster"
-	line "POKéMON! I knew it"
-	cont "was not a ghost."
+	text "Tiny feet in big"
+	line "leaves? Ha!"
+	cont "Mystery solved."
 	cont "Thanks!"
 	prompt
 QuestTitle_G_CHERRYGROVE_1:
-	db "THE ECHO@"
+	db "FOOTPRINT<LF>MYSTERY@"
 QuestTeaser_G_CHERRYGROVE_1:
-	db "Who keeps copying<LF>my voice?@"
+	db "Giant footprints?!@"
 
 QuestHint_G_CHERRYGROVE_2_1:
-	db "Show a WEEDLE<LF>to the trainer,<LF>ROUTE 30.@"
+	db "Show the<LF>gentleman an<LF>ARON.@"
 QuestSay_G_CHERRYGROVE_2_1:
-	text "A WEEDLE! I have"
+	text "An ARON! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CHERRYGROVE_2:
-	db "SHOW ME A<LF>WEEDLE@"
+	db "SHOW ME AN ARON@"
 QuestTeaser_G_CHERRYGROVE_2:
-	db "Wanted: a look at<LF>a WEEDLE.@"
+	db "Wanted: a look at<LF>an ARON.@"
 
 QuestHint_G_CHERRYGROVE_3_1:
-	db "Ask the HIKER<LF>BAILEY.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_CHERRYGROVE_3_1:
-	text "I lost my fishing"
-	line "lure on ROUTE 30."
+	text "I lost my lucky"
+	line "hat on ROUTE 46."
 	cont "Could you look for"
 	cont "it?"
 	prompt
 QuestHint_G_CHERRYGROVE_3_2:
-	db "Search ROUTE 30<LF>for the fishing<LF>lure.@"
+	db "Search ROUTE 46<LF>for the lucky<LF>hat.@"
 QuestSay_G_CHERRYGROVE_3_2:
-	text "Found it! A"
-	line "fishing lure, just"
-	cont "like the note"
-	cont "said."
+	text "Found it! A lucky"
+	line "hat, just like the"
+	cont "note said."
 	prompt
 QuestHint_G_CHERRYGROVE_3_3:
-	db "Return it to<LF>the HIKER<LF>BAILEY.@"
+	db "Return it to<LF>the gentleman.@"
 QuestSay_G_CHERRYGROVE_3_3:
-	text "My fishing lure!"
+	text "My lucky hat!"
 	line "Thank you so much!"
 	prompt
 QuestTitle_G_CHERRYGROVE_3:
-	db "LOST: MY<LF>FISHING LURE@"
+	db "LOST: MY LUCKY<LF>HAT@"
 QuestTeaser_G_CHERRYGROVE_3:
-	db "Lost: a fishing<LF>lure on ROUTE 30.@"
+	db "Lost: a lucky hat<LF>on ROUTE 46.@"
+
+QuestHint_G_CHERRYGROVE_4_1:
+	db "Knock out 4<LF>ZUBAT on ROUTE<LF>30.@"
+QuestSay_G_CHERRYGROVE_4_1:
+	text "That is enough"
+	line "ZUBAT for now."
+	prompt
+QuestHint_G_CHERRYGROVE_4_2:
+	db "Report to the<LF>trainer on<LF>ROUTE 30.@"
+QuestSay_G_CHERRYGROVE_4_2:
+	text "You calmed the"
+	line "ZUBAT down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
+	prompt
+QuestTitle_G_CHERRYGROVE_4:
+	db "4 ZUBAT TROUBLE@"
+QuestTeaser_G_CHERRYGROVE_4:
+	db "Too many ZUBAT on<LF>ROUTE 30!@"
 
 
 SECTION "Quest Text 7", ROMX
 
-QuestHint_G_CHERRYGROVE_4_1:
-	db "Knock out 8<LF>POLIWAG on<LF>ROUTE 30.@"
-QuestSay_G_CHERRYGROVE_4_1:
-	text "That is enough"
-	line "POLIWAG for now."
-	prompt
-QuestHint_G_CHERRYGROVE_4_2:
-	db "Report to the<LF>CAMPER TED.@"
-QuestSay_G_CHERRYGROVE_4_2:
-	text "You calmed the"
-	line "POLIWAG down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
-	prompt
-QuestTitle_G_CHERRYGROVE_4:
-	db "8 POLIWAG<LF>TROUBLE@"
-QuestTeaser_G_CHERRYGROVE_4:
-	db "Too many POLIWAG<LF>on ROUTE 30!@"
-
 QuestHint_G_CHERRYGROVE_5_1:
-	db "Get the parcel:<LF>HIKER BAILEY.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_CHERRYGROVE_5_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to"
-	cont "HIKER DANIEL on"
-	cont "UNION CAVE 1 F."
+	cont "FISHER HENRY on"
+	cont "ROUTE 32."
 	prompt
 QuestHint_G_CHERRYGROVE_5_2:
-	db "Take it to the<LF>HIKER DANIEL.@"
+	db "Take it to<LF>FISHER HENRY.@"
 QuestSay_G_CHERRYGROVE_5_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -10358,28 +10347,29 @@ QuestTeaser_G_CHERRYGROVE_5:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CHERRYGROVE_6_1:
-	db "Ask the CAMPER<LF>TED.@"
+	db "Ask the girl in<LF>a CHERRYGROVE<LF>house.@"
 QuestSay_G_CHERRYGROVE_6_1:
-	text "I packed a picnic"
-	line "but forgot the"
-	cont "best part: a"
-	cont "AWAKENING. Could"
-	cont "you bring one?"
+	text "My PSYDUCK has a"
+	line "headache, and now"
+	cont "so do I. Bring a"
+	cont "BERRY, it helps us"
+	cont "both."
 	prompt
 QuestHint_G_CHERRYGROVE_6_2:
-	db "Bring a<LF>AWAKENING to<LF>the CAMPER TED.@"
+	db "Bring the girl<LF>a BERRY.@"
 QuestSay_G_CHERRYGROVE_6_2:
-	text "Now it is a real"
-	line "picnic! Share this"
-	cont "with your POKéMON."
+	text "Ahh, much better."
+	line "PSYDUCK says"
+	cont "thanks too."
+	cont "Probably."
 	prompt
 QuestTitle_G_CHERRYGROVE_6:
-	db "PICNIC FOR ONE@"
+	db "HEADACHE HELP@"
 QuestTeaser_G_CHERRYGROVE_6:
-	db "My picnic needs<LF>one more thing.@"
+	db "My PSYDUCK has a<LF>headache. Me too.@"
 
 QuestHint_G_CHERRYGROVE_7_1:
-	db "Ask the HIKER<LF>BAILEY.@"
+	db "Ask HIKER<LF>BAILEY.@"
 QuestSay_G_CHERRYGROVE_7_1:
 	text "I would love to"
 	line "raise a PIDGEY"
@@ -10388,7 +10378,7 @@ QuestSay_G_CHERRYGROVE_7_1:
 	cont "you."
 	prompt
 QuestHint_G_CHERRYGROVE_7_2:
-	db "Bring the HIKER<LF>BAILEY a PIDGEY<LF>EGG.@"
+	db "Bring HIKER<LF>BAILEY a PIDGEY<LF>EGG.@"
 QuestSay_G_CHERRYGROVE_7_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -10402,72 +10392,74 @@ QuestTeaser_G_CHERRYGROVE_7:
 	db "Wanted: a PIDGEY<LF>EGG.@"
 
 QuestHint_G_CHERRYGROVE_8_1:
-	db "Ask the CAMPER<LF>TED.@"
+	db "Ask the fisher.@"
 QuestSay_G_CHERRYGROVE_8_1:
-	text "I trained all day"
-	line "and forgot to"
-	cont "bring a drink!"
-	cont "Please, a SODA"
-	cont "POP, quick!"
+	text "It is my mom's"
+	line "birthday and I"
+	cont "have no gift! A"
+	cont "REPEL would make"
+	cont "her smile."
 	prompt
 QuestHint_G_CHERRYGROVE_8_2:
-	db "Bring a SODA<LF>POP to the<LF>CAMPER TED.@"
+	db "Bring the<LF>fisher a REPEL.@"
 QuestSay_G_CHERRYGROVE_8_2:
-	text "Gulp gulp… Ahh!"
-	line "You saved me! Take"
-	cont "this!"
+	text "She will love it!"
+	line "Thank you so much."
+	cont "Here, take this."
 	prompt
 QuestTitle_G_CHERRYGROVE_8:
-	db "SODA EMERGENCY@"
+	db "A GIFT FOR MOM@"
 QuestTeaser_G_CHERRYGROVE_8:
-	db "Urgent: I need a<LF>drink!@"
+	db "I need a gift for<LF>my mom.@"
 
 QuestHint_G_CHERRYGROVE_9_1:
-	db "Ask the HIKER<LF>BAILEY.@"
+	db "Ask the trainer<LF>on ROUTE 30.@"
 QuestSay_G_CHERRYGROVE_9_1:
-	text "I lost my whistle"
-	line "on ROUTE 30. Could"
-	cont "you look for it?"
+	text "I lost my fishing"
+	line "lure on ROUTE 30."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_CHERRYGROVE_9_2:
-	db "Search ROUTE 30<LF>for the<LF>whistle.@"
+	db "Search ROUTE 30<LF>for the fishing<LF>lure.@"
 QuestSay_G_CHERRYGROVE_9_2:
 	text "Found it! A"
-	line "whistle, just like"
-	cont "the note said."
+	line "fishing lure, just"
+	cont "like the note"
+	cont "said."
 	prompt
 QuestHint_G_CHERRYGROVE_9_3:
-	db "Return it to<LF>the HIKER<LF>BAILEY.@"
+	db "Return it to<LF>the trainer on<LF>ROUTE 30.@"
 QuestSay_G_CHERRYGROVE_9_3:
-	text "My whistle! Thank"
-	line "you so much!"
+	text "My fishing lure!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_CHERRYGROVE_9:
-	db "LOST: MY<LF>WHISTLE@"
+	db "LOST: MY<LF>FISHING LURE@"
 QuestTeaser_G_CHERRYGROVE_9:
-	db "Lost: a whistle on<LF>ROUTE 30.@"
+	db "Lost: a fishing<LF>lure on ROUTE 30.@"
 
 QuestHint_G_CHERRYGROVE_10_1:
-	db "Show a PHANPY<LF>to the CAMPER<LF>TED.@"
+	db "Show HIKER<LF>BAILEY a<LF>SPEAROW.@"
 QuestSay_G_CHERRYGROVE_10_1:
-	text "A PHANPY! I have"
+	text "A SPEAROW! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CHERRYGROVE_10:
-	db "SHOW ME A<LF>PHANPY@"
+	db "SHOW ME A<LF>SPEAROW@"
 QuestTeaser_G_CHERRYGROVE_10:
-	db "Wanted: a look at<LF>a PHANPY.@"
+	db "Wanted: a look at<LF>a SPEAROW.@"
 
 QuestHint_G_CHERRYGROVE_11_1:
-	db "Knock out 4<LF>LEDYBA on ROUTE<LF>30.@"
+	db "Knock out 6<LF>LEDYBA on ROUTE<LF>30.@"
 QuestSay_G_CHERRYGROVE_11_1:
 	text "That is enough"
 	line "LEDYBA for now."
 	prompt
 QuestHint_G_CHERRYGROVE_11_2:
-	db "Report to the<LF>trainer, ROUTE<LF>30.@"
+	db "Report to the<LF>boy in the<LF>ROUTE 29 gate.@"
 QuestSay_G_CHERRYGROVE_11_2:
 	text "You calmed the"
 	line "LEDYBA down? Thank"
@@ -10475,21 +10467,21 @@ QuestSay_G_CHERRYGROVE_11_2:
 	cont "be quiet again."
 	prompt
 QuestTitle_G_CHERRYGROVE_11:
-	db "4 LEDYBA<LF>TROUBLE@"
+	db "6 LEDYBA<LF>TROUBLE@"
 QuestTeaser_G_CHERRYGROVE_11:
 	db "Too many LEDYBA on<LF>ROUTE 30!@"
 
 QuestHint_G_CHERRYGROVE_12_1:
-	db "Get the parcel:<LF>CAMPER TED.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_CHERRYGROVE_12_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "FISHER HENRY on"
-	cont "ROUTE 32."
+	cont "this parcel to the"
+	cont "trainer in the"
+	cont "ROUTE 32 CENTER."
 	prompt
 QuestHint_G_CHERRYGROVE_12_2:
-	db "Take it to the<LF>FISHER HENRY.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_CHERRYGROVE_12_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -10502,36 +10494,42 @@ QuestTeaser_G_CHERRYGROVE_12:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CHERRYGROVE_13_1:
-	db "Ask the<LF>trainer, ROUTE<LF>30.@"
+	db "Ask the girl in<LF>a CHERRYGROVE<LF>house.@"
 QuestSay_G_CHERRYGROVE_13_1:
-	text "I have read all"
-	line "about MAWILE but"
-	cont "never met one."
-	cont "Could you show me"
-	cont "yours?"
+	text "Something goes"
+	line "boing, boing on"
+	cont "ROUTE 30 every"
+	cont "night. Please go"
+	cont "find out what!"
 	prompt
 QuestHint_G_CHERRYGROVE_13_2:
-	db "Show a MAWILE<LF>to the trainer,<LF>ROUTE 30.@"
+	db "Go look on<LF>ROUTE 30.@"
 QuestSay_G_CHERRYGROVE_13_2:
-	text "Wow, a real"
-	line "MAWILE! It is even"
-	cont "better than in"
-	cont "books. Thank you!"
+	text "A POKéMON bouncing"
+	line "on its tail in the"
+	cont "moonlight. Boing!"
+	prompt
+QuestHint_G_CHERRYGROVE_13_3:
+	db "Tell the girl.@"
+QuestSay_G_CHERRYGROVE_13_3:
+	text "Just a bouncing"
+	line "POKéMON? I can"
+	cont "sleep now. Thanks!"
 	prompt
 QuestTitle_G_CHERRYGROVE_13:
-	db "A POKéMON PEN<LF>PAL@"
+	db "NIGHT NOISES@"
 QuestTeaser_G_CHERRYGROVE_13:
-	db "I want to meet a<LF>MAWILE.@"
+	db "Strange noises at<LF>night!@"
 
 QuestHint_G_CHERRYGROVE_14_1:
-	db "Ask the HIKER<LF>BAILEY.@"
+	db "Ask HIKER<LF>BAILEY.@"
 QuestSay_G_CHERRYGROVE_14_1:
 	text "I lost my bracelet"
-	line "on ROUTE 46. Could"
+	line "on ROUTE 30. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_CHERRYGROVE_14_2:
-	db "Search ROUTE 46<LF>for the<LF>bracelet.@"
+	db "Search ROUTE 30<LF>for the<LF>bracelet.@"
 QuestSay_G_CHERRYGROVE_14_2:
 	text "Found it! A"
 	line "bracelet, just"
@@ -10539,7 +10537,7 @@ QuestSay_G_CHERRYGROVE_14_2:
 	cont "said."
 	prompt
 QuestHint_G_CHERRYGROVE_14_3:
-	db "Return it to<LF>the HIKER<LF>BAILEY.@"
+	db "Return it to<LF>HIKER BAILEY.@"
 QuestSay_G_CHERRYGROVE_14_3:
 	text "My bracelet! Thank"
 	line "you so much!"
@@ -10547,19 +10545,19 @@ QuestSay_G_CHERRYGROVE_14_3:
 QuestTitle_G_CHERRYGROVE_14:
 	db "LOST: MY<LF>BRACELET@"
 QuestTeaser_G_CHERRYGROVE_14:
-	db "Lost: a bracelet<LF>on ROUTE 46.@"
+	db "Lost: a bracelet<LF>on ROUTE 30.@"
 
 QuestHint_G_CHERRYGROVE_15_1:
-	db "Ask the CAMPER<LF>TED.@"
+	db "Ask HIKER<LF>BAILEY.@"
 QuestSay_G_CHERRYGROVE_15_1:
 	text "I would love to"
-	line "raise a HOPPIP"
-	cont "from an EGG. The"
+	line "raise an ARON from"
+	cont "an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_CHERRYGROVE_15_2:
-	db "Bring the<LF>CAMPER TED a<LF>HOPPIP EGG.@"
+	db "Bring HIKER<LF>BAILEY an ARON<LF>EGG.@"
 QuestSay_G_CHERRYGROVE_15_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -10570,42 +10568,53 @@ QuestSay_G_CHERRYGROVE_15_2:
 QuestTitle_G_CHERRYGROVE_15:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_CHERRYGROVE_15:
-	db "Wanted: a HOPPIP<LF>EGG.@"
+	db "Wanted: an ARON<LF>EGG.@"
 
 QuestHint_G_CHERRYGROVE_16_1:
-	db "Knock out 8<LF>PIDGEY on ROUTE<LF>30.@"
+	db "Knock out 5<LF>CATERPIE on<LF>ROUTE 30.@"
 QuestSay_G_CHERRYGROVE_16_1:
 	text "That is enough"
-	line "PIDGEY for now."
+	line "CATERPIE for now."
 	prompt
 QuestHint_G_CHERRYGROVE_16_2:
-	db "Report to the<LF>boy, ROUTE 29<LF>ROUTE 46 GATE.@"
+	db "Report to HIKER<LF>BAILEY.@"
 QuestSay_G_CHERRYGROVE_16_2:
 	text "You calmed the"
-	line "PIDGEY down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "CATERPIE down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_CHERRYGROVE_16:
-	db "8 PIDGEY<LF>TROUBLE@"
+	db "5 CATERPIE<LF>TROUBLE@"
 QuestTeaser_G_CHERRYGROVE_16:
-	db "Too many PIDGEY on<LF>ROUTE 30!@"
+	db "Too many CATERPIE<LF>on ROUTE 30!@"
 
 QuestHint_G_CHERRYGROVE_17_1:
-	db "Show a<LF>POOCHYENA to<LF>the CAMPER TED.@"
+	db "Get the parcel<LF>from the girl.@"
 QuestSay_G_CHERRYGROVE_17_1:
-	text "A POOCHYENA! I"
-	line "have wanted to see"
-	cont "one up close."
-	cont "Thank you!"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "fishing guru in"
+	cont "the ROUTE 32"
+	cont "CENTER."
+	prompt
+QuestHint_G_CHERRYGROVE_17_2:
+	db "Take it to the<LF>fishing guru.@"
+QuestSay_G_CHERRYGROVE_17_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_CHERRYGROVE_17:
-	db "SHOW ME A<LF>POOCHYENA@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_CHERRYGROVE_17:
-	db "Wanted: a look at<LF>a POOCHYENA.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CHERRYGROVE_18_1:
-	db "Ask the<LF>trainer, ROUTE<LF>30.@"
+	db "Ask the girl in<LF>a CHERRYGROVE<LF>house.@"
 QuestSay_G_CHERRYGROVE_18_1:
 	text "I lost my"
 	line "sketchbook on"
@@ -10621,7 +10630,7 @@ QuestSay_G_CHERRYGROVE_18_2:
 	cont "said."
 	prompt
 QuestHint_G_CHERRYGROVE_18_3:
-	db "Return it to<LF>the trainer,<LF>ROUTE 30.@"
+	db "Return it to<LF>the girl.@"
 QuestSay_G_CHERRYGROVE_18_3:
 	text "My sketchbook!"
 	line "Thank you so much!"
@@ -10632,29 +10641,31 @@ QuestTeaser_G_CHERRYGROVE_18:
 	db "Lost: a sketchbook<LF>on ROUTE 30.@"
 
 QuestHint_G_CHERRYGROVE_19_1:
-	db "Show a POLIWAG<LF>to the HIKER<LF>BAILEY.@"
+	db "Show the<LF>teacher a<LF>GEODUDE.@"
 QuestSay_G_CHERRYGROVE_19_1:
-	text "A POLIWAG! I have"
+	text "A GEODUDE! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CHERRYGROVE_19:
-	db "SHOW ME A<LF>POLIWAG@"
+	db "SHOW ME A<LF>GEODUDE@"
 QuestTeaser_G_CHERRYGROVE_19:
-	db "Wanted: a look at<LF>a POLIWAG.@"
+	db "Wanted: a look at<LF>a GEODUDE.@"
 
 QuestHint_G_CHERRYGROVE_20_1:
-	db "Ask the CAMPER<LF>TED.@"
+	db "Ask the boy in<LF>the ROUTE 29<LF>gate.@"
 QuestSay_G_CHERRYGROVE_20_1:
 	text "I would love to"
-	line "raise a LEDYBA"
-	cont "from an EGG. The"
+	line "raise a MAWILE"
+	cont "from an EGG, one"
+	cont "that knows POWER"
+	cont "UP PUNCH. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_CHERRYGROVE_20_2:
-	db "Bring the<LF>CAMPER TED a<LF>LEDYBA EGG.@"
+	db "Bring the boy a<LF>MAWILE EGG with<LF>POWER UP PUNCH.@"
 QuestSay_G_CHERRYGROVE_20_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -10665,32 +10676,32 @@ QuestSay_G_CHERRYGROVE_20_2:
 QuestTitle_G_CHERRYGROVE_20:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_CHERRYGROVE_20:
-	db "Wanted: a LEDYBA<LF>EGG.@"
+	db "Wanted: a MAWILE<LF>EGG.@"
 
 QuestHint_G_CHERRYGROVE_21_1:
-	db "Show a POLIWAG<LF>to the CAMPER<LF>TED.@"
+	db "Show the<LF>teacher a<LF>HOOTHOOT.@"
 QuestSay_G_CHERRYGROVE_21_1:
-	text "A POLIWAG! I have"
+	text "A HOOTHOOT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CHERRYGROVE_21:
-	db "SHOW ME A<LF>POLIWAG@"
+	db "SHOW ME A<LF>HOOTHOOT@"
 QuestTeaser_G_CHERRYGROVE_21:
-	db "Wanted: a look at<LF>a POLIWAG.@"
+	db "Wanted: a look at<LF>a HOOTHOOT.@"
 
 QuestHint_G_CHERRYGROVE_22_1:
-	db "Get the parcel:<LF>CAMPER TED.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_CHERRYGROVE_22_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "FIREBREATHER RAY"
-	cont "on UNION CAVE 1 F."
+	cont "this parcel to the"
+	cont "fishing guru in"
+	cont "OLIVINE PORT."
 	prompt
 QuestHint_G_CHERRYGROVE_22_2:
-	db "Take it to the<LF>FIREBREATHER<LF>RAY.@"
+	db "Take it to the<LF>fishing guru in<LF>OLIVINE PORT.@"
 QuestSay_G_CHERRYGROVE_22_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -10703,16 +10714,16 @@ QuestTeaser_G_CHERRYGROVE_22:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CHERRYGROVE_23_1:
-	db "Get the parcel:<LF>CAMPER TED.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_CHERRYGROVE_23_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to the"
-	cont "fishing guru in"
-	cont "OLIVINE PORT."
+	cont "this parcel to"
+	cont "FISHER HENRY on"
+	cont "ROUTE 32."
 	prompt
 QuestHint_G_CHERRYGROVE_23_2:
-	db "Take it to the<LF>fishing guru,<LF>OLIVINE PORT.@"
+	db "Take it to<LF>FISHER HENRY.@"
 QuestSay_G_CHERRYGROVE_23_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -10725,92 +10736,8 @@ QuestTeaser_G_CHERRYGROVE_23:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CHERRYGROVE_24_1:
-	db "Ask the<LF>trainer, ROUTE<LF>30.@"
+	db "Ask the boy in<LF>the ROUTE 29<LF>gate.@"
 QuestSay_G_CHERRYGROVE_24_1:
-	text "Every time I shout"
-	line "on DARK CAVE"
-	cont "VIOLET ENTRANCE,"
-	cont "something shouts"
-	cont "back wrong. Who is"
-	cont "it?"
-	prompt
-QuestHint_G_CHERRYGROVE_24_2:
-	db "Go look on DARK<LF>CAVE VIOLET<LF>ENTRANCE.@"
-QuestSay_G_CHERRYGROVE_24_2:
-	text "You shout."
-	line "Something giggles"
-	cont "and runs off. A"
-	cont "prankster POKéMON!"
-	prompt
-QuestHint_G_CHERRYGROVE_24_3:
-	db "Tell the<LF>trainer, ROUTE<LF>30.@"
-QuestSay_G_CHERRYGROVE_24_3:
-	text "A prankster"
-	line "POKéMON! I knew it"
-	cont "was not a ghost."
-	cont "Thanks!"
-	prompt
-QuestTitle_G_CHERRYGROVE_24:
-	db "THE ECHO@"
-QuestTeaser_G_CHERRYGROVE_24:
-	db "Who keeps copying<LF>my voice?@"
-
-QuestHint_G_CHERRYGROVE_25_1:
-	db "Knock out 5<LF>WURMPLE on<LF>ROUTE 30.@"
-QuestSay_G_CHERRYGROVE_25_1:
-	text "That is enough"
-	line "WURMPLE for now."
-	prompt
-QuestHint_G_CHERRYGROVE_25_2:
-	db "Report to the<LF>HIKER BAILEY.@"
-QuestSay_G_CHERRYGROVE_25_2:
-	text "You calmed the"
-	line "WURMPLE down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
-	prompt
-QuestTitle_G_CHERRYGROVE_25:
-	db "5 WURMPLE<LF>TROUBLE@"
-QuestTeaser_G_CHERRYGROVE_25:
-	db "Too many WURMPLE<LF>on ROUTE 30!@"
-
-QuestHint_G_CHERRYGROVE_26_1:
-	db "Show a<LF>TEDDIURSA to<LF>the CAMPER TED.@"
-QuestSay_G_CHERRYGROVE_26_1:
-	text "A TEDDIURSA! I"
-	line "have wanted to see"
-	cont "one up close."
-	cont "Thank you!"
-	prompt
-QuestTitle_G_CHERRYGROVE_26:
-	db "SHOW ME A<LF>TEDDIURSA@"
-QuestTeaser_G_CHERRYGROVE_26:
-	db "Wanted: a look at<LF>a TEDDIURSA.@"
-
-QuestHint_G_CHERRYGROVE_27_1:
-	db "Knock out 4<LF>SPINARAK on<LF>ROUTE 30.@"
-QuestSay_G_CHERRYGROVE_27_1:
-	text "That is enough"
-	line "SPINARAK for now."
-	prompt
-QuestHint_G_CHERRYGROVE_27_2:
-	db "Report to the<LF>HIKER BAILEY.@"
-QuestSay_G_CHERRYGROVE_27_2:
-	text "You calmed the"
-	line "SPINARAK down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
-	prompt
-QuestTitle_G_CHERRYGROVE_27:
-	db "4 SPINARAK<LF>TROUBLE@"
-QuestTeaser_G_CHERRYGROVE_27:
-	db "Too many SPINARAK<LF>on ROUTE 30!@"
-
-QuestHint_G_CHERRYGROVE_28_1:
-	db "Ask the<LF>trainer, ROUTE<LF>30.@"
-QuestSay_G_CHERRYGROVE_28_1:
 	text "Every morning a"
 	line "BERRY sits on my"
 	cont "doorstep. I bet a"
@@ -10818,53 +10745,136 @@ QuestSay_G_CHERRYGROVE_28_1:
 	cont "30 leaves it. Go"
 	cont "see?"
 	prompt
-QuestHint_G_CHERRYGROVE_28_2:
+QuestHint_G_CHERRYGROVE_24_2:
 	db "Go look on<LF>ROUTE 30.@"
-QuestSay_G_CHERRYGROVE_28_2:
+QuestSay_G_CHERRYGROVE_24_2:
 	text "Little paw prints"
 	line "and BERRY juice. A"
 	cont "shy POKéMON lives"
 	cont "around here!"
 	prompt
-QuestHint_G_CHERRYGROVE_28_3:
-	db "Tell the<LF>trainer, ROUTE<LF>30.@"
-QuestSay_G_CHERRYGROVE_28_3:
+QuestHint_G_CHERRYGROVE_24_3:
+	db "Tell the boy in<LF>the ROUTE 29<LF>gate.@"
+QuestSay_G_CHERRYGROVE_24_3:
 	text "A shy POKéMON? How"
 	line "sweet! Here, for"
 	cont "your trouble."
 	prompt
-QuestTitle_G_CHERRYGROVE_28:
+QuestTitle_G_CHERRYGROVE_24:
 	db "A BERRY A DAY@"
-QuestTeaser_G_CHERRYGROVE_28:
+QuestTeaser_G_CHERRYGROVE_24:
 	db "Someone leaves a<LF>BERRY at my door.@"
+
+QuestHint_G_CHERRYGROVE_25_1:
+	db "Knock out 4<LF>LEDYBA on ROUTE<LF>30.@"
+QuestSay_G_CHERRYGROVE_25_1:
+	text "That is enough"
+	line "LEDYBA for now."
+	prompt
+QuestHint_G_CHERRYGROVE_25_2:
+	db "Report to HIKER<LF>BAILEY.@"
+QuestSay_G_CHERRYGROVE_25_2:
+	text "You calmed the"
+	line "LEDYBA down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
+	prompt
+QuestTitle_G_CHERRYGROVE_25:
+	db "4 LEDYBA<LF>TROUBLE@"
+QuestTeaser_G_CHERRYGROVE_25:
+	db "Too many LEDYBA on<LF>ROUTE 30!@"
+
+QuestHint_G_CHERRYGROVE_26_1:
+	db "Show the boy in<LF>the ROUTE 29<LF>gate a RATTATA.@"
+QuestSay_G_CHERRYGROVE_26_1:
+	text "A RATTATA! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
+	prompt
+QuestTitle_G_CHERRYGROVE_26:
+	db "SHOW ME A<LF>RATTATA@"
+QuestTeaser_G_CHERRYGROVE_26:
+	db "Wanted: a look at<LF>a RATTATA.@"
+
+QuestHint_G_CHERRYGROVE_27_1:
+	db "Knock out 8<LF>PIDGEY on ROUTE<LF>30.@"
+QuestSay_G_CHERRYGROVE_27_1:
+	text "That is enough"
+	line "PIDGEY for now."
+	prompt
+QuestHint_G_CHERRYGROVE_27_2:
+	db "Report to HIKER<LF>BAILEY.@"
+QuestSay_G_CHERRYGROVE_27_2:
+	text "You calmed the"
+	line "PIDGEY down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
+	prompt
+QuestTitle_G_CHERRYGROVE_27:
+	db "8 PIDGEY<LF>TROUBLE@"
+QuestTeaser_G_CHERRYGROVE_27:
+	db "Too many PIDGEY on<LF>ROUTE 30!@"
+
+QuestHint_G_CHERRYGROVE_28_1:
+	db "Ask the<LF>teacher.@"
+QuestSay_G_CHERRYGROVE_28_1:
+	text "I have read all"
+	line "about RATTATA but"
+	cont "never met one."
+	cont "Could you show me"
+	cont "yours?"
+	prompt
+QuestHint_G_CHERRYGROVE_28_2:
+	db "Show the<LF>teacher a<LF>RATTATA.@"
+QuestSay_G_CHERRYGROVE_28_2:
+	text "Wow, a real"
+	line "RATTATA! It is"
+	cont "even better than"
+	cont "in books. Thank"
+	cont "you!"
+	prompt
+QuestTitle_G_CHERRYGROVE_28:
+	db "A POKéMON PEN<LF>PAL@"
+QuestTeaser_G_CHERRYGROVE_28:
+	db "I want to meet a<LF>RATTATA.@"
 
 
 SECTION "Quest Text 8", ROMX
 
 QuestHint_G_CHERRYGROVE_29_1:
-	db "Show a MAWILE<LF>to the trainer,<LF>ROUTE 30.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_CHERRYGROVE_29_1:
-	text "A MAWILE! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "trainer in the"
+	cont "ROUTE 32 CENTER."
+	prompt
+QuestHint_G_CHERRYGROVE_29_2:
+	db "Take it to the<LF>trainer.@"
+QuestSay_G_CHERRYGROVE_29_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_CHERRYGROVE_29:
-	db "SHOW ME A<LF>MAWILE@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_CHERRYGROVE_29:
-	db "Wanted: a look at<LF>a MAWILE.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CHERRYGROVE_30_1:
-	db "Get the parcel:<LF>CAMPER TED.@"
+	db "Get the parcel<LF>from the<LF>teacher.@"
 QuestSay_G_CHERRYGROVE_30_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to"
-	cont "CAMPER ROLAND on"
-	cont "ROUTE 32."
+	cont "HIKER DANIEL in"
+	cont "UNION CAVE."
 	prompt
 QuestHint_G_CHERRYGROVE_30_2:
-	db "Take it to the<LF>CAMPER ROLAND.@"
+	db "Take it to<LF>HIKER DANIEL.@"
 QuestSay_G_CHERRYGROVE_30_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -10877,16 +10887,16 @@ QuestTeaser_G_CHERRYGROVE_30:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CHERRYGROVE_31_1:
-	db "Get the parcel:<LF>HIKER BAILEY.@"
+	db "Get the parcel<LF>from the<LF>fisher.@"
 QuestSay_G_CHERRYGROVE_31_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to"
-	cont "FISHER RALPH on"
+	cont "FISHER HENRY on"
 	cont "ROUTE 32."
 	prompt
 QuestHint_G_CHERRYGROVE_31_2:
-	db "Take it to the<LF>FISHER RALPH.@"
+	db "Take it to<LF>FISHER HENRY.@"
 QuestSay_G_CHERRYGROVE_31_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -10899,16 +10909,16 @@ QuestTeaser_G_CHERRYGROVE_31:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE32_0_1:
-	db "Get the parcel:<LF>FISHER JUSTIN.@"
+	db "Get the parcel<LF>from FISHER<LF>JUSTIN.@"
 QuestSay_G_ROUTE32_0_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "gentleman in"
-	cont "VIOLET CENTER."
+	cont "trainer in RUINS"
+	cont "OF ALPH OUTSIDE."
 	prompt
 QuestHint_G_ROUTE32_0_2:
-	db "Take it to the<LF>gentleman,<LF>VIOLET CENTER.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_ROUTE32_0_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -10921,75 +10931,88 @@ QuestTeaser_G_ROUTE32_0:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE32_1_1:
-	db "Show a RATTATA<LF>to the FISHER<LF>JUSTIN.@"
+	db "Show CAMPER<LF>ROLAND a<LF>HOPPIP.@"
 QuestSay_G_ROUTE32_1_1:
-	text "A RATTATA! I have"
+	text "A HOPPIP! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ROUTE32_1:
-	db "SHOW ME A<LF>RATTATA@"
+	db "SHOW ME A<LF>HOPPIP@"
 QuestTeaser_G_ROUTE32_1:
-	db "Wanted: a look at<LF>a RATTATA.@"
+	db "Wanted: a look at<LF>a HOPPIP.@"
 
 QuestHint_G_ROUTE32_2_1:
-	db "Ask the FISHER<LF>HENRY.@"
+	db "Ask the fishing<LF>guru in OLIVINE<LF>PORT.@"
 QuestSay_G_ROUTE32_2_1:
-	text "I named my"
-	line "MAGIKARP KING. A"
-	cont "king needs a"
-	cont "crown! Bring me a"
-	cont "ESCAPE ROPE, it is"
-	cont "shiny enough."
+	text "Something goes"
+	line "boing, boing on"
+	cont "UNION CAVE every"
+	cont "night. Please go"
+	cont "find out what!"
 	prompt
 QuestHint_G_ROUTE32_2_2:
-	db "Bring a ESCAPE<LF>ROPE to the<LF>FISHER HENRY.@"
+	db "Go look on<LF>UNION CAVE.@"
 QuestSay_G_ROUTE32_2_2:
-	text "Perfect! KING"
-	line "looks so royal"
-	cont "now. Splash! Take"
-	cont "this!"
+	text "A POKéMON bouncing"
+	line "on its tail in the"
+	cont "moonlight. Boing!"
+	prompt
+QuestHint_G_ROUTE32_2_3:
+	db "Tell the<LF>fishing guru in<LF>OLIVINE PORT.@"
+QuestSay_G_ROUTE32_2_3:
+	text "Just a bouncing"
+	line "POKéMON? I can"
+	cont "sleep now. Thanks!"
 	prompt
 QuestTitle_G_ROUTE32_2:
-	db "KING NEEDS A<LF>CROWN@"
+	db "NIGHT NOISES@"
 QuestTeaser_G_ROUTE32_2:
-	db "My MAGIKARP KING<LF>needs a crown.@"
+	db "Strange noises at<LF>night!@"
 
 QuestHint_G_ROUTE32_3_1:
-	db "Ask the FISHER<LF>JUSTIN.@"
+	db "Ask FISHER<LF>RALPH.@"
 QuestSay_G_ROUTE32_3_1:
-	text "I named my"
-	line "MAGIKARP KING. A"
-	cont "king needs a"
-	cont "crown! Bring me a"
-	cont "POTION, it is"
-	cont "shiny enough."
+	text "It is way too"
+	line "quiet on UNION"
+	cont "CAVE lately. Could"
+	cont "you check that"
+	cont "nothing strange is"
+	cont "going on?"
 	prompt
 QuestHint_G_ROUTE32_3_2:
-	db "Bring a POTION<LF>to the FISHER<LF>JUSTIN.@"
+	db "Go look on<LF>UNION CAVE.@"
 QuestSay_G_ROUTE32_3_2:
-	text "Perfect! KING"
-	line "looks so royal"
-	cont "now. Splash! Take"
-	cont "this!"
+	text "Birds singing,"
+	line "POKéMON playing."
+	cont "It is just a calm"
+	cont "day."
+	prompt
+QuestHint_G_ROUTE32_3_3:
+	db "Tell FISHER<LF>RALPH.@"
+QuestSay_G_ROUTE32_3_3:
+	text "Just a calm day?"
+	line "Phew. I worry too"
+	cont "much. Thanks!"
 	prompt
 QuestTitle_G_ROUTE32_3:
-	db "KING NEEDS A<LF>CROWN@"
+	db "TOO QUIET@"
 QuestTeaser_G_ROUTE32_3:
-	db "My MAGIKARP KING<LF>needs a crown.@"
+	db "It is too quiet<LF>out there.@"
 
 QuestHint_G_ROUTE32_4_1:
-	db "Get the parcel:<LF>HIKER PHILLIP.@"
+	db "Get the parcel<LF>from HIKER<LF>PHILLIP.@"
 QuestSay_G_ROUTE32_4_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "kid in VIOLET"
+	cont "scientist in RUINS"
+	cont "OF ALPH RESEARCH"
 	cont "CENTER."
 	prompt
 QuestHint_G_ROUTE32_4_2:
-	db "Take it to the<LF>kid, VIOLET<LF>CENTER.@"
+	db "Take it to the<LF>scientist.@"
 QuestSay_G_ROUTE32_4_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11002,129 +11025,149 @@ QuestTeaser_G_ROUTE32_4:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE32_5_1:
-	db "Show a GASTLY<LF>to the FISHER<LF>RALPH.@"
+	db "Show FISHER<LF>JUSTIN a<LF>SANDSHREW.@"
 QuestSay_G_ROUTE32_5_1:
-	text "A GASTLY! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A SANDSHREW! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_ROUTE32_5:
-	db "SHOW ME A<LF>GASTLY@"
+	db "SHOW ME A<LF>SANDSHREW@"
 QuestTeaser_G_ROUTE32_5:
-	db "Wanted: a look at<LF>a GASTLY.@"
+	db "Wanted: a look at<LF>a SANDSHREW.@"
 
 QuestHint_G_ROUTE32_6_1:
-	db "Ask the FISHER<LF>JUSTIN.@"
+	db "Ask the fishing<LF>guru.@"
 QuestSay_G_ROUTE32_6_1:
-	text "I want a POKéMON"
-	line "friend. Is a EKANS"
-	cont "nice? Show me"
-	cont "yours, please!"
+	text "It is way too"
+	line "quiet on UNION"
+	cont "CAVE lately. Could"
+	cont "you check that"
+	cont "nothing strange is"
+	cont "going on?"
 	prompt
 QuestHint_G_ROUTE32_6_2:
-	db "Show a EKANS to<LF>the FISHER<LF>JUSTIN.@"
+	db "Go look on<LF>UNION CAVE.@"
 QuestSay_G_ROUTE32_6_2:
-	text "It is so friendly!"
-	line "I want one now."
-	cont "Thanks for showing"
-	cont "me!"
+	text "Birds singing,"
+	line "POKéMON playing."
+	cont "It is just a calm"
+	cont "day."
+	prompt
+QuestHint_G_ROUTE32_6_3:
+	db "Tell the<LF>fishing guru.@"
+QuestSay_G_ROUTE32_6_3:
+	text "Just a calm day?"
+	line "Phew. I worry too"
+	cont "much. Thanks!"
 	prompt
 QuestTitle_G_ROUTE32_6:
-	db "BEST FRIENDS@"
+	db "TOO QUIET@"
 QuestTeaser_G_ROUTE32_6:
-	db "Is a EKANS a good<LF>friend?@"
+	db "It is too quiet<LF>out there.@"
 
 QuestHint_G_ROUTE32_7_1:
-	db "Ask the HIKER<LF>PHILLIP.@"
+	db "Ask CAMPER<LF>ROLAND.@"
 QuestSay_G_ROUTE32_7_1:
-	text "My friend has been"
-	line "napping for hours."
-	cont "A BERRY might wake"
-	cont "them. Got one?"
+	text "It is way too"
+	line "quiet on UNION"
+	cont "CAVE lately. Could"
+	cont "you check that"
+	cont "nothing strange is"
+	cont "going on?"
 	prompt
 QuestHint_G_ROUTE32_7_2:
-	db "Bring a BERRY<LF>to the HIKER<LF>PHILLIP.@"
+	db "Go look on<LF>UNION CAVE.@"
 QuestSay_G_ROUTE32_7_2:
-	text "Ah! They are"
-	line "awake! Thanks, we"
-	cont "were going to be"
-	cont "late."
+	text "Birds singing,"
+	line "POKéMON playing."
+	cont "It is just a calm"
+	cont "day."
+	prompt
+QuestHint_G_ROUTE32_7_3:
+	db "Tell CAMPER<LF>ROLAND.@"
+QuestSay_G_ROUTE32_7_3:
+	text "Just a calm day?"
+	line "Phew. I worry too"
+	cont "much. Thanks!"
 	prompt
 QuestTitle_G_ROUTE32_7:
-	db "THE BIG NAP@"
+	db "TOO QUIET@"
 QuestTeaser_G_ROUTE32_7:
-	db "My SNORLAX friend<LF>will not wake up.@"
+	db "It is too quiet<LF>out there.@"
 
 QuestHint_G_ROUTE32_8_1:
-	db "Knock out 4<LF>EKANS on ROUTE<LF>32.@"
+	db "Knock out 6<LF>GASTLY on ROUTE<LF>32.@"
 QuestSay_G_ROUTE32_8_1:
 	text "That is enough"
-	line "EKANS for now."
+	line "GASTLY for now."
 	prompt
 QuestHint_G_ROUTE32_8_2:
-	db "Report to the<LF>FISHER HENRY.@"
+	db "Report to HIKER<LF>PHILLIP.@"
 QuestSay_G_ROUTE32_8_2:
 	text "You calmed the"
-	line "EKANS down? Thank"
+	line "GASTLY down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_ROUTE32_8:
-	db "4 EKANS TROUBLE@"
+	db "6 GASTLY<LF>TROUBLE@"
 QuestTeaser_G_ROUTE32_8:
-	db "Too many EKANS on<LF>ROUTE 32!@"
+	db "Too many GASTLY on<LF>ROUTE 32!@"
 
 QuestHint_G_ROUTE32_9_1:
-	db "Ask the FISHER<LF>RALPH.@"
+	db "Ask HIKER<LF>PHILLIP.@"
 QuestSay_G_ROUTE32_9_1:
-	text "I lost my fishing"
-	line "lure on ROUTE 32."
+	text "I lost my lunchbox"
+	line "on UNION CAVE."
 	cont "Could you look for"
 	cont "it?"
 	prompt
 QuestHint_G_ROUTE32_9_2:
-	db "Search ROUTE 32<LF>for the fishing<LF>lure.@"
+	db "Search UNION<LF>CAVE for the<LF>lunchbox.@"
 QuestSay_G_ROUTE32_9_2:
 	text "Found it! A"
-	line "fishing lure, just"
+	line "lunchbox, just"
 	cont "like the note"
 	cont "said."
 	prompt
 QuestHint_G_ROUTE32_9_3:
-	db "Return it to<LF>the FISHER<LF>RALPH.@"
+	db "Return it to<LF>HIKER PHILLIP.@"
 QuestSay_G_ROUTE32_9_3:
-	text "My fishing lure!"
-	line "Thank you so much!"
+	text "My lunchbox! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_ROUTE32_9:
-	db "LOST: MY<LF>FISHING LURE@"
+	db "LOST: MY<LF>LUNCHBOX@"
 QuestTeaser_G_ROUTE32_9:
-	db "Lost: a fishing<LF>lure on ROUTE 32.@"
+	db "Lost: a lunchbox<LF>on UNION CAVE.@"
 
 QuestHint_G_ROUTE32_10_1:
-	db "Show a LOTAD to<LF>the FISHER<LF>RALPH.@"
+	db "Show FISHER<LF>HENRY a WOOPER.@"
 QuestSay_G_ROUTE32_10_1:
-	text "A LOTAD! I have"
+	text "A WOOPER! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ROUTE32_10:
-	db "SHOW ME A LOTAD@"
+	db "SHOW ME A<LF>WOOPER@"
 QuestTeaser_G_ROUTE32_10:
-	db "Wanted: a look at<LF>a LOTAD.@"
+	db "Wanted: a look at<LF>a WOOPER.@"
 
 QuestHint_G_ROUTE32_11_1:
-	db "Get the parcel:<LF>HIKER PHILLIP.@"
+	db "Get the parcel<LF>from the<LF>fishing guru.@"
 QuestSay_G_ROUTE32_11_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "girl in VIOLET."
+	cont "scientist in RUINS"
+	cont "OF ALPH RESEARCH"
+	cont "CENTER."
 	prompt
 QuestHint_G_ROUTE32_11_2:
-	db "Take it to the<LF>girl, VIOLET.@"
+	db "Take it to the<LF>scientist.@"
 QuestSay_G_ROUTE32_11_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11137,189 +11180,179 @@ QuestTeaser_G_ROUTE32_11:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE32_12_1:
-	db "Knock out 8<LF>GEODUDE on<LF>UNION CAVE 1 F.@"
+	db "Knock out 8<LF>RATTATA on<LF>UNION CAVE.@"
 QuestSay_G_ROUTE32_12_1:
 	text "That is enough"
-	line "GEODUDE for now."
+	line "RATTATA for now."
 	prompt
 QuestHint_G_ROUTE32_12_2:
-	db "Report to the<LF>HIKER PHILLIP.@"
+	db "Report to HIKER<LF>PHILLIP.@"
 QuestSay_G_ROUTE32_12_2:
 	text "You calmed the"
-	line "GEODUDE down?"
+	line "RATTATA down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_ROUTE32_12:
-	db "8 GEODUDE<LF>TROUBLE@"
+	db "8 RATTATA<LF>TROUBLE@"
 QuestTeaser_G_ROUTE32_12:
-	db "Too many GEODUDE<LF>on UNION CAVE 1 F!@"
+	db "Too many RATTATA<LF>on UNION CAVE!@"
 
 QuestHint_G_ROUTE32_13_1:
-	db "Knock out 6<LF>WINGULL on<LF>ROUTE 32.@"
+	db "Knock out 4<LF>EKANS on ROUTE<LF>32.@"
 QuestSay_G_ROUTE32_13_1:
 	text "That is enough"
-	line "WINGULL for now."
+	line "EKANS for now."
 	prompt
 QuestHint_G_ROUTE32_13_2:
-	db "Report to the<LF>HIKER PHILLIP.@"
+	db "Report to<LF>FISHER JUSTIN.@"
 QuestSay_G_ROUTE32_13_2:
 	text "You calmed the"
-	line "WINGULL down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "EKANS down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_ROUTE32_13:
-	db "6 WINGULL<LF>TROUBLE@"
+	db "4 EKANS TROUBLE@"
 QuestTeaser_G_ROUTE32_13:
-	db "Too many WINGULL<LF>on ROUTE 32!@"
+	db "Too many EKANS on<LF>ROUTE 32!@"
 
 QuestHint_G_ROUTE32_14_1:
-	db "Ask the HIKER<LF>PHILLIP.@"
+	db "Ask FISHER<LF>JUSTIN.@"
 QuestSay_G_ROUTE32_14_1:
-	text "I lost my house"
-	line "key on UNION CAVE"
-	cont "1 F. Could you"
-	cont "look for it?"
+	text "I lost my compass"
+	line "on UNION CAVE."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_ROUTE32_14_2:
-	db "Search UNION<LF>CAVE 1 F for<LF>the house key.@"
+	db "Search UNION<LF>CAVE for the<LF>compass.@"
 QuestSay_G_ROUTE32_14_2:
-	text "Found it! A house"
-	line "key, just like the"
-	cont "note said."
+	text "Found it! A"
+	line "compass, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_ROUTE32_14_3:
-	db "Return it to<LF>the HIKER<LF>PHILLIP.@"
+	db "Return it to<LF>FISHER JUSTIN.@"
 QuestSay_G_ROUTE32_14_3:
-	text "My house key!"
-	line "Thank you so much!"
+	text "My compass! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_ROUTE32_14:
-	db "LOST: MY HOUSE<LF>KEY@"
+	db "LOST: MY<LF>COMPASS@"
 QuestTeaser_G_ROUTE32_14:
-	db "Lost: a house key<LF>on UNION CAVE 1 F.@"
+	db "Lost: a compass on<LF>UNION CAVE.@"
 
 QuestHint_G_ROUTE32_15_1:
-	db "Ask the CAMPER<LF>ROLAND.@"
+	db "Ask FISHER<LF>RALPH.@"
 QuestSay_G_ROUTE32_15_1:
-	text "I lost my scarf on"
-	line "UNION CAVE 1 F."
+	text "I lost my glasses"
+	line "on UNION CAVE."
 	cont "Could you look for"
 	cont "it?"
 	prompt
 QuestHint_G_ROUTE32_15_2:
-	db "Search UNION<LF>CAVE 1 F for<LF>the scarf.@"
+	db "Search UNION<LF>CAVE for the<LF>glasses.@"
 QuestSay_G_ROUTE32_15_2:
-	text "Found it! A scarf,"
-	line "just like the note"
-	cont "said."
+	text "Found it! A"
+	line "glasses, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_ROUTE32_15_3:
-	db "Return it to<LF>the CAMPER<LF>ROLAND.@"
+	db "Return it to<LF>FISHER RALPH.@"
 QuestSay_G_ROUTE32_15_3:
-	text "My scarf! Thank"
+	text "My glasses! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_ROUTE32_15:
-	db "LOST: MY SCARF@"
+	db "LOST: MY<LF>GLASSES@"
 QuestTeaser_G_ROUTE32_15:
-	db "Lost: a scarf on<LF>UNION CAVE 1 F.@"
+	db "Lost: a glasses on<LF>UNION CAVE.@"
 
 QuestHint_G_ROUTE32_16_1:
-	db "Knock out 4<LF>ONIX on UNION<LF>CAVE B1 F.@"
+	db "Knock out 4<LF>ZUBAT on UNION<LF>CAVE.@"
 QuestSay_G_ROUTE32_16_1:
 	text "That is enough"
-	line "ONIX for now."
+	line "ZUBAT for now."
 	prompt
 QuestHint_G_ROUTE32_16_2:
-	db "Report to the<LF>fishing guru,<LF>OLIVINE PORT.@"
+	db "Report to<LF>FISHER JUSTIN.@"
 QuestSay_G_ROUTE32_16_2:
 	text "You calmed the"
-	line "ONIX down? Thank"
+	line "ZUBAT down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_ROUTE32_16:
-	db "4 ONIX TROUBLE@"
+	db "4 ZUBAT TROUBLE@"
 QuestTeaser_G_ROUTE32_16:
-	db "Too many ONIX on<LF>UNION CAVE B1 F!@"
+	db "Too many ZUBAT on<LF>UNION CAVE!@"
 
 QuestHint_G_ROUTE32_17_1:
-	db "Ask the HIKER<LF>DANIEL.@"
+	db "Ask<LF>FIREBREATHER<LF>RAY.@"
 QuestSay_G_ROUTE32_17_1:
-	text "It is way too"
-	line "quiet on UNION"
-	cont "CAVE B1 F lately."
-	cont "Could you check"
-	cont "that nothing"
-	cont "strange is going"
-	cont "on?"
+	text "I named my"
+	line "MAGIKARP KING. A"
+	cont "king needs a"
+	cont "crown! Bring me a"
+	cont "BERRY, it is shiny"
+	cont "enough."
 	prompt
 QuestHint_G_ROUTE32_17_2:
-	db "Go look on<LF>UNION CAVE B1<LF>F.@"
+	db "Bring<LF>FIREBREATHER<LF>RAY a BERRY.@"
 QuestSay_G_ROUTE32_17_2:
-	text "Birds singing,"
-	line "POKéMON playing."
-	cont "It is just a calm"
-	cont "day."
-	prompt
-QuestHint_G_ROUTE32_17_3:
-	db "Tell the HIKER<LF>DANIEL.@"
-QuestSay_G_ROUTE32_17_3:
-	text "Just a calm day?"
-	line "Phew. I worry too"
-	cont "much. Thanks!"
+	text "Perfect! KING"
+	line "looks so royal"
+	cont "now. Splash! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_ROUTE32_17:
-	db "TOO QUIET@"
+	db "KING NEEDS A<LF>CROWN@"
 QuestTeaser_G_ROUTE32_17:
-	db "It is too quiet<LF>out there.@"
+	db "My MAGIKARP KING<LF>needs a crown.@"
 
 QuestHint_G_ROUTE32_18_1:
-	db "Ask the FISHER<LF>JUSTIN.@"
+	db "Ask FISHER<LF>HENRY.@"
 QuestSay_G_ROUTE32_18_1:
-	text "It is way too"
-	line "quiet on UNION"
-	cont "CAVE B1 F lately."
-	cont "Could you check"
-	cont "that nothing"
-	cont "strange is going"
-	cont "on?"
+	text "Every morning a"
+	line "BERRY sits on my"
+	cont "doorstep. I bet a"
+	cont "POKéMON from UNION"
+	cont "CAVE leaves it. Go"
+	cont "see?"
 	prompt
 QuestHint_G_ROUTE32_18_2:
-	db "Go look on<LF>UNION CAVE B1<LF>F.@"
+	db "Go look on<LF>UNION CAVE.@"
 QuestSay_G_ROUTE32_18_2:
-	text "Birds singing,"
-	line "POKéMON playing."
-	cont "It is just a calm"
-	cont "day."
+	text "Little paw prints"
+	line "and BERRY juice. A"
+	cont "shy POKéMON lives"
+	cont "around here!"
 	prompt
 QuestHint_G_ROUTE32_18_3:
-	db "Tell the FISHER<LF>JUSTIN.@"
+	db "Tell FISHER<LF>HENRY.@"
 QuestSay_G_ROUTE32_18_3:
-	text "Just a calm day?"
-	line "Phew. I worry too"
-	cont "much. Thanks!"
+	text "A shy POKéMON? How"
+	line "sweet! Here, for"
+	cont "your trouble."
 	prompt
 QuestTitle_G_ROUTE32_18:
-	db "TOO QUIET@"
+	db "A BERRY A DAY@"
 QuestTeaser_G_ROUTE32_18:
-	db "It is too quiet<LF>out there.@"
+	db "Someone leaves a<LF>BERRY at my door.@"
 
 QuestHint_G_ROUTE32_19_1:
-	db "Get the parcel:<LF>FISHER JUSTIN.@"
+	db "Get the parcel<LF>from FISHER<LF>JUSTIN.@"
 QuestSay_G_ROUTE32_19_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "gentleman in"
-	cont "VIOLET CENTER."
+	cont "scientist in RUINS"
+	cont "OF ALPH OUTSIDE."
 	prompt
 QuestHint_G_ROUTE32_19_2:
-	db "Take it to the<LF>gentleman,<LF>VIOLET CENTER.@"
+	db "Take it to the<LF>scientist.@"
 QuestSay_G_ROUTE32_19_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11332,29 +11365,50 @@ QuestTeaser_G_ROUTE32_19:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE32_20_1:
-	db "Show a RATTATA<LF>to the CAMPER<LF>ROLAND.@"
+	db "Ask<LF>FIREBREATHER<LF>RAY.@"
 QuestSay_G_ROUTE32_20_1:
-	text "A RATTATA! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "The trees on ROUTE"
+	line "32 dropped so many"
+	cont "BERRIES I cannot"
+	cont "carry them. Go"
+	cont "look, take some"
+	cont "home!"
+	prompt
+QuestHint_G_ROUTE32_20_2:
+	db "Go look on<LF>ROUTE 32.@"
+QuestSay_G_ROUTE32_20_2:
+	text "BERRIES"
+	line "everywhere! Wild"
+	cont "POKéMON are having"
+	cont "a feast."
+	prompt
+QuestHint_G_ROUTE32_20_3:
+	db "Tell<LF>FIREBREATHER<LF>RAY.@"
+QuestSay_G_ROUTE32_20_3:
+	text "The POKéMON ate"
+	line "them all? That is"
+	cont "a happy ending."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_ROUTE32_20:
-	db "SHOW ME A<LF>RATTATA@"
+	db "TOO MANY<LF>BERRIES@"
 QuestTeaser_G_ROUTE32_20:
-	db "Wanted: a look at<LF>a RATTATA.@"
+	db "Help! Too many<LF>BERRIES!@"
+
+
+SECTION "Quest Text 9", ROMX
 
 QuestHint_G_ROUTE32_21_1:
-	db "Get the parcel:<LF>CAMPER ROLAND.@"
+	db "Get the parcel<LF>from the<LF>fishing guru.@"
 QuestSay_G_ROUTE32_21_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "boy in VIOLET"
-	cont "CENTER."
+	cont "trainer in RUINS"
+	cont "OF ALPH OUTSIDE."
 	prompt
 QuestHint_G_ROUTE32_21_2:
-	db "Take it to the<LF>boy, VIOLET<LF>CENTER.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_ROUTE32_21_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11366,86 +11420,93 @@ QuestTitle_G_ROUTE32_21:
 QuestTeaser_G_ROUTE32_21:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
-
-SECTION "Quest Text 9", ROMX
-
 QuestHint_G_ROUTE32_22_1:
-	db "Ask the CAMPER<LF>ROLAND.@"
+	db "Ask<LF>FIREBREATHER<LF>RAY.@"
 QuestSay_G_ROUTE32_22_1:
-	text "I trained all day"
-	line "and forgot to"
-	cont "bring a drink!"
-	cont "Please, a POTION,"
-	cont "quick!"
+	text "There are huge"
+	line "footprints on"
+	cont "UNION CAVE! Could"
+	cont "you see what made"
+	cont "them?"
 	prompt
 QuestHint_G_ROUTE32_22_2:
-	db "Bring a POTION<LF>to the CAMPER<LF>ROLAND.@"
+	db "Go look on<LF>UNION CAVE.@"
 QuestSay_G_ROUTE32_22_2:
-	text "Gulp gulp… Ahh!"
-	line "You saved me! Take"
-	cont "this!"
+	text "The footprints"
+	line "lead to a tiny"
+	cont "POKéMON wearing"
+	cont "big leaves on its"
+	cont "feet."
+	prompt
+QuestHint_G_ROUTE32_22_3:
+	db "Tell<LF>FIREBREATHER<LF>RAY.@"
+QuestSay_G_ROUTE32_22_3:
+	text "Tiny feet in big"
+	line "leaves? Ha!"
+	cont "Mystery solved."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_ROUTE32_22:
-	db "SODA EMERGENCY@"
+	db "FOOTPRINT<LF>MYSTERY@"
 QuestTeaser_G_ROUTE32_22:
-	db "Urgent: I need a<LF>drink!@"
+	db "Giant footprints?!@"
 
 QuestHint_G_ROUTE32_23_1:
-	db "Show a ONIX to<LF>the CAMPER<LF>ROLAND.@"
+	db "Show CAMPER<LF>ROLAND an ONIX.@"
 QuestSay_G_ROUTE32_23_1:
-	text "A ONIX! I have"
+	text "An ONIX! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ROUTE32_23:
-	db "SHOW ME A ONIX@"
+	db "SHOW ME AN ONIX@"
 QuestTeaser_G_ROUTE32_23:
-	db "Wanted: a look at<LF>a ONIX.@"
+	db "Wanted: a look at<LF>an ONIX.@"
 
 QuestHint_G_ROUTE32_24_1:
-	db "Show a GASTLY<LF>to the HIKER<LF>DANIEL.@"
+	db "Show FISHER<LF>RALPH a<LF>RATTATA.@"
 QuestSay_G_ROUTE32_24_1:
-	text "A GASTLY! I have"
+	text "A RATTATA! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ROUTE32_24:
-	db "SHOW ME A<LF>GASTLY@"
+	db "SHOW ME A<LF>RATTATA@"
 QuestTeaser_G_ROUTE32_24:
-	db "Wanted: a look at<LF>a GASTLY.@"
+	db "Wanted: a look at<LF>a RATTATA.@"
 
 QuestHint_G_ROUTE32_25_1:
-	db "Knock out 5<LF>ZUBAT on ROUTE<LF>32.@"
+	db "Knock out 4<LF>WOOPER on UNION<LF>CAVE.@"
 QuestSay_G_ROUTE32_25_1:
 	text "That is enough"
-	line "ZUBAT for now."
+	line "WOOPER for now."
 	prompt
 QuestHint_G_ROUTE32_25_2:
-	db "Report to the<LF>trainer, ROUTE<LF>32 CENTER.@"
+	db "Report to<LF>CAMPER ROLAND.@"
 QuestSay_G_ROUTE32_25_2:
 	text "You calmed the"
-	line "ZUBAT down? Thank"
+	line "WOOPER down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_ROUTE32_25:
-	db "5 ZUBAT TROUBLE@"
+	db "4 WOOPER<LF>TROUBLE@"
 QuestTeaser_G_ROUTE32_25:
-	db "Too many ZUBAT on<LF>ROUTE 32!@"
+	db "Too many WOOPER on<LF>UNION CAVE!@"
 
 QuestHint_G_ROUTE32_26_1:
-	db "Get the parcel:<LF>FISHER HENRY.@"
+	db "Get the parcel<LF>from the<LF>fishing guru.@"
 QuestSay_G_ROUTE32_26_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "kid in VIOLET"
-	cont "CENTER."
+	cont "fisher in RUINS OF"
+	cont "ALPH OUTSIDE."
 	prompt
 QuestHint_G_ROUTE32_26_2:
-	db "Take it to the<LF>kid, VIOLET<LF>CENTER.@"
+	db "Take it to the<LF>fisher.@"
 QuestSay_G_ROUTE32_26_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11458,29 +11519,39 @@ QuestTeaser_G_ROUTE32_26:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE32_27_1:
-	db "Show a GEODUDE<LF>to the HIKER<LF>PHILLIP.@"
+	db "Get the parcel<LF>from CAMPER<LF>ROLAND.@"
 QuestSay_G_ROUTE32_27_1:
-	text "A GEODUDE! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "scientist in RUINS"
+	cont "OF ALPH RESEARCH"
+	cont "CENTER."
+	prompt
+QuestHint_G_ROUTE32_27_2:
+	db "Take it to the<LF>scientist.@"
+QuestSay_G_ROUTE32_27_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_ROUTE32_27:
-	db "SHOW ME A<LF>GEODUDE@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_ROUTE32_27:
-	db "Wanted: a look at<LF>a GEODUDE.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE32_28_1:
-	db "Ask the FISHER<LF>HENRY.@"
+	db "Ask the trainer<LF>in the ROUTE 32<LF>CENTER.@"
 QuestSay_G_ROUTE32_28_1:
 	text "I would love to"
-	line "raise a BELLSPROUT"
+	line "raise a HOOTHOOT"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_ROUTE32_28_2:
-	db "Bring the<LF>FISHER HENRY a<LF>BELLSPROUT EGG.@"
+	db "Bring the<LF>trainer a<LF>HOOTHOOT EGG.@"
 QuestSay_G_ROUTE32_28_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -11491,19 +11562,19 @@ QuestSay_G_ROUTE32_28_2:
 QuestTitle_G_ROUTE32_28:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_ROUTE32_28:
-	db "Wanted: a<LF>BELLSPROUT EGG.@"
+	db "Wanted: a HOOTHOOT<LF>EGG.@"
 
 QuestHint_G_ROUTE32_29_1:
-	db "Ask the CAMPER<LF>ROLAND.@"
+	db "Ask FISHER<LF>HENRY.@"
 QuestSay_G_ROUTE32_29_1:
 	text "I would love to"
-	line "raise a LOTAD from"
+	line "raise an ONIX from"
 	cont "an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_ROUTE32_29_2:
-	db "Bring the<LF>CAMPER ROLAND a<LF>LOTAD EGG.@"
+	db "Bring FISHER<LF>HENRY an ONIX<LF>EGG.@"
 QuestSay_G_ROUTE32_29_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -11514,19 +11585,19 @@ QuestSay_G_ROUTE32_29_2:
 QuestTitle_G_ROUTE32_29:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_ROUTE32_29:
-	db "Wanted: a LOTAD<LF>EGG.@"
+	db "Wanted: an ONIX<LF>EGG.@"
 
 QuestHint_G_ROUTE32_30_1:
-	db "Ask the FISHER<LF>RALPH.@"
+	db "Ask the fishing<LF>guru in OLIVINE<LF>PORT.@"
 QuestSay_G_ROUTE32_30_1:
 	text "I would love to"
-	line "raise a LOTAD from"
-	cont "an EGG. The"
+	line "raise an EKANS"
+	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_ROUTE32_30_2:
-	db "Bring the<LF>FISHER RALPH a<LF>LOTAD EGG.@"
+	db "Bring the<LF>fishing guru an<LF>EKANS EGG.@"
 QuestSay_G_ROUTE32_30_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -11537,36 +11608,36 @@ QuestSay_G_ROUTE32_30_2:
 QuestTitle_G_ROUTE32_30:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_ROUTE32_30:
-	db "Wanted: a LOTAD<LF>EGG.@"
+	db "Wanted: an EKANS<LF>EGG.@"
 
 QuestHint_G_ROUTE32_31_1:
-	db "Ask the CAMPER<LF>ROLAND.@"
+	db "Ask FISHER<LF>RALPH.@"
 QuestSay_G_ROUTE32_31_1:
-	text "I lost my whistle"
-	line "on UNION CAVE 1 F."
+	text "I lost my glasses"
+	line "on UNION CAVE."
 	cont "Could you look for"
 	cont "it?"
 	prompt
 QuestHint_G_ROUTE32_31_2:
-	db "Search UNION<LF>CAVE 1 F for<LF>the whistle.@"
+	db "Search UNION<LF>CAVE for the<LF>glasses.@"
 QuestSay_G_ROUTE32_31_2:
 	text "Found it! A"
-	line "whistle, just like"
+	line "glasses, just like"
 	cont "the note said."
 	prompt
 QuestHint_G_ROUTE32_31_3:
-	db "Return it to<LF>the CAMPER<LF>ROLAND.@"
+	db "Return it to<LF>FISHER RALPH.@"
 QuestSay_G_ROUTE32_31_3:
-	text "My whistle! Thank"
+	text "My glasses! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_ROUTE32_31:
-	db "LOST: MY<LF>WHISTLE@"
+	db "LOST: MY<LF>GLASSES@"
 QuestTeaser_G_ROUTE32_31:
-	db "Lost: a whistle on<LF>UNION CAVE 1 F.@"
+	db "Lost: a glasses on<LF>UNION CAVE.@"
 
 QuestHint_G_VIOLET_0_1:
-	db "Get the parcel:<LF>gentleman,<LF>VIOLET CENTER.@"
+	db "Get the parcel<LF>from the<LF>fisher.@"
 QuestSay_G_VIOLET_0_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -11575,7 +11646,7 @@ QuestSay_G_VIOLET_0_1:
 	cont "FOREST."
 	prompt
 QuestHint_G_VIOLET_0_2:
-	db "Take it to the<LF>guy, ILEX<LF>FOREST.@"
+	db "Take it to the<LF>guy in ILEX<LF>FOREST.@"
 QuestSay_G_VIOLET_0_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11588,29 +11659,29 @@ QuestTeaser_G_VIOLET_0:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIOLET_1_1:
-	db "Show a RATICATE<LF>to the kid,<LF>VIOLET CENTER.@"
+	db "Show the girl a<LF>TEDDIURSA.@"
 QuestSay_G_VIOLET_1_1:
-	text "A RATICATE! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A TEDDIURSA! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_VIOLET_1:
-	db "SHOW ME A<LF>RATICATE@"
+	db "SHOW ME A<LF>TEDDIURSA@"
 QuestTeaser_G_VIOLET_1:
-	db "Wanted: a look at<LF>a RATICATE.@"
+	db "Wanted: a look at<LF>a TEDDIURSA.@"
 
 QuestHint_G_VIOLET_2_1:
-	db "Ask the girl,<LF>VIOLET.@"
+	db "Ask the fisher<LF>in RUINS OF<LF>ALPH OUTSIDE.@"
 QuestSay_G_VIOLET_2_1:
 	text "I would love to"
-	line "raise a QUAGSIRE"
+	line "raise a BALTOY"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_VIOLET_2_2:
-	db "Bring the girl,<LF>VIOLET a<LF>QUAGSIRE EGG.@"
+	db "Bring the<LF>fisher a BALTOY<LF>EGG.@"
 QuestSay_G_VIOLET_2_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -11621,62 +11692,44 @@ QuestSay_G_VIOLET_2_2:
 QuestTitle_G_VIOLET_2:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_VIOLET_2:
-	db "Wanted: a QUAGSIRE<LF>EGG.@"
+	db "Wanted: a BALTOY<LF>EGG.@"
 
 QuestHint_G_VIOLET_3_1:
-	db "Ask the<LF>gentleman,<LF>VIOLET CENTER.@"
+	db "Show the boy a<LF>SNORUNT.@"
 QuestSay_G_VIOLET_3_1:
-	text "Every time I shout"
-	line "on RUINS OF ALPH"
-	cont "OUTSIDE, something"
-	cont "shouts back wrong."
-	cont "Who is it?"
-	prompt
-QuestHint_G_VIOLET_3_2:
-	db "Go look on<LF>RUINS OF ALPH<LF>OUTSIDE.@"
-QuestSay_G_VIOLET_3_2:
-	text "You shout."
-	line "Something giggles"
-	cont "and runs off. A"
-	cont "prankster POKéMON!"
-	prompt
-QuestHint_G_VIOLET_3_3:
-	db "Tell the<LF>gentleman,<LF>VIOLET CENTER.@"
-QuestSay_G_VIOLET_3_3:
-	text "A prankster"
-	line "POKéMON! I knew it"
-	cont "was not a ghost."
-	cont "Thanks!"
+	text "A SNORUNT! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_VIOLET_3:
-	db "THE ECHO@"
+	db "SHOW ME A<LF>SNORUNT@"
 QuestTeaser_G_VIOLET_3:
-	db "Who keeps copying<LF>my voice?@"
+	db "Wanted: a look at<LF>a SNORUNT.@"
 
 QuestHint_G_VIOLET_4_1:
-	db "Show a MACHOP<LF>to the girl,<LF>VIOLET.@"
+	db "Show the<LF>trainer a<LF>GOLBAT.@"
 QuestSay_G_VIOLET_4_1:
-	text "A MACHOP! I have"
+	text "A GOLBAT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VIOLET_4:
-	db "SHOW ME A<LF>MACHOP@"
+	db "SHOW ME A<LF>GOLBAT@"
 QuestTeaser_G_VIOLET_4:
-	db "Wanted: a look at<LF>a MACHOP.@"
+	db "Wanted: a look at<LF>a GOLBAT.@"
 
 QuestHint_G_VIOLET_5_1:
-	db "Get the parcel:<LF>kid, VIOLET<LF>CENTER.@"
+	db "Get the parcel<LF>from the girl.@"
 QuestSay_G_VIOLET_5_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "woman in AZALEA"
-	cont "CENTER."
+	cont "girl on ROUTE 33."
 	prompt
 QuestHint_G_VIOLET_5_2:
-	db "Take it to the<LF>woman, AZALEA<LF>CENTER.@"
+	db "Take it to the<LF>girl on ROUTE<LF>33.@"
 QuestSay_G_VIOLET_5_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11689,16 +11742,16 @@ QuestTeaser_G_VIOLET_5:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIOLET_6_1:
-	db "Ask the boy,<LF>VIOLET CENTER.@"
+	db "Ask the boy in<LF>the VIOLET<LF>CENTER.@"
 QuestSay_G_VIOLET_6_1:
 	text "I would love to"
-	line "raise a GEODUDE"
+	line "raise a DUNSPARCE"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_VIOLET_6_2:
-	db "Bring the boy,<LF>VIOLET CENTER a<LF>GEODUDE EGG.@"
+	db "Bring the boy a<LF>DUNSPARCE EGG.@"
 QuestSay_G_VIOLET_6_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -11709,72 +11762,75 @@ QuestSay_G_VIOLET_6_2:
 QuestTitle_G_VIOLET_6:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_VIOLET_6:
-	db "Wanted: a GEODUDE<LF>EGG.@"
+	db "Wanted: a<LF>DUNSPARCE EGG.@"
 
 QuestHint_G_VIOLET_7_1:
-	db "Show a RATTATA<LF>to the girl,<LF>VIOLET.@"
+	db "Show the kid a<LF>DUNSPARCE.@"
 QuestSay_G_VIOLET_7_1:
-	text "A RATTATA! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A DUNSPARCE! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_VIOLET_7:
-	db "SHOW ME A<LF>RATTATA@"
+	db "SHOW ME A<LF>DUNSPARCE@"
 QuestTeaser_G_VIOLET_7:
-	db "Wanted: a look at<LF>a RATTATA.@"
+	db "Wanted: a look at<LF>a DUNSPARCE.@"
 
 QuestHint_G_VIOLET_8_1:
-	db "Ask the boy,<LF>VIOLET CENTER.@"
+	db "Ask the<LF>scientist.@"
 QuestSay_G_VIOLET_8_1:
-	text "My friend has been"
-	line "napping for hours."
-	cont "A POTION might"
-	cont "wake them. Got"
-	cont "one?"
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: a"
+	cont "BERRY. Could you"
+	cont "bring one?"
 	prompt
 QuestHint_G_VIOLET_8_2:
-	db "Bring a POTION<LF>to the boy,<LF>VIOLET CENTER.@"
+	db "Bring the<LF>scientist a<LF>BERRY.@"
 QuestSay_G_VIOLET_8_2:
-	text "Ah! They are"
-	line "awake! Thanks, we"
-	cont "were going to be"
-	cont "late."
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
 	prompt
 QuestTitle_G_VIOLET_8:
-	db "THE BIG NAP@"
+	db "PICNIC FOR ONE@"
 QuestTeaser_G_VIOLET_8:
-	db "My SNORLAX friend<LF>will not wake up.@"
+	db "My picnic needs<LF>one more thing.@"
 
 QuestHint_G_VIOLET_9_1:
-	db "Ask the girl,<LF>VIOLET.@"
+	db "Ask the<LF>scientist.@"
 QuestSay_G_VIOLET_9_1:
-	text "I trained all day"
-	line "and forgot to"
-	cont "bring a drink!"
-	cont "Please, a BERRY,"
-	cont "quick!"
+	text "I lost my glasses"
+	line "on ICE PATH. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_VIOLET_9_2:
-	db "Bring a BERRY<LF>to the girl,<LF>VIOLET.@"
+	db "Search ICE PATH<LF>for the<LF>glasses.@"
 QuestSay_G_VIOLET_9_2:
-	text "Gulp gulp… Ahh!"
-	line "You saved me! Take"
-	cont "this!"
+	text "Found it! A"
+	line "glasses, just like"
+	cont "the note said."
+	prompt
+QuestHint_G_VIOLET_9_3:
+	db "Return it to<LF>the scientist.@"
+QuestSay_G_VIOLET_9_3:
+	text "My glasses! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_VIOLET_9:
-	db "SODA EMERGENCY@"
+	db "LOST: MY<LF>GLASSES@"
 QuestTeaser_G_VIOLET_9:
-	db "Urgent: I need a<LF>drink!@"
+	db "Lost: a glasses on<LF>ICE PATH.@"
 
 QuestHint_G_VIOLET_10_1:
-	db "Knock out 8<LF>DELIBIRD on ICE<LF>PATH 1 F.@"
+	db "Knock out 8<LF>DELIBIRD on ICE<LF>PATH.@"
 QuestSay_G_VIOLET_10_1:
 	text "That is enough"
 	line "DELIBIRD for now."
 	prompt
 QuestHint_G_VIOLET_10_2:
-	db "Report to the<LF>gentleman,<LF>VIOLET CENTER.@"
+	db "Report to the<LF>fisher.@"
 QuestSay_G_VIOLET_10_2:
 	text "You calmed the"
 	line "DELIBIRD down?"
@@ -11785,121 +11841,146 @@ QuestSay_G_VIOLET_10_2:
 QuestTitle_G_VIOLET_10:
 	db "8 DELIBIRD<LF>TROUBLE@"
 QuestTeaser_G_VIOLET_10:
-	db "Too many DELIBIRD<LF>on ICE PATH 1 F!@"
+	db "Too many DELIBIRD<LF>on ICE PATH!@"
 
 QuestHint_G_VIOLET_11_1:
-	db "Ask the kid,<LF>VIOLET CENTER.@"
+	db "Get the parcel<LF>from the boy.@"
 QuestSay_G_VIOLET_11_1:
-	text "It is my mom's"
-	line "birthday and I"
-	cont "have no gift! A"
-	cont "BERRY would make"
-	cont "her smile."
-	prompt
-QuestHint_G_VIOLET_11_2:
-	db "Bring a BERRY<LF>to the kid,<LF>VIOLET CENTER.@"
-QuestSay_G_VIOLET_11_2:
-	text "She will love it!"
-	line "Thank you so much."
-	cont "Here, take this."
-	prompt
-QuestTitle_G_VIOLET_11:
-	db "A GIFT FOR MOM@"
-QuestTeaser_G_VIOLET_11:
-	db "I need a gift for<LF>my mom.@"
-
-QuestHint_G_VIOLET_12_1:
-	db "Show a ARON to<LF>the boy, VIOLET<LF>CENTER.@"
-QuestSay_G_VIOLET_12_1:
-	text "A ARON! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_VIOLET_12:
-	db "SHOW ME A ARON@"
-QuestTeaser_G_VIOLET_12:
-	db "Wanted: a look at<LF>a ARON.@"
-
-QuestHint_G_VIOLET_13_1:
-	db "Ask the<LF>gentleman,<LF>VIOLET CENTER.@"
-QuestSay_G_VIOLET_13_1:
-	text "I lost my scarf on"
-	line "ICE PATH 1 F."
-	cont "Could you look for"
-	cont "it?"
-	prompt
-QuestHint_G_VIOLET_13_2:
-	db "Search ICE PATH<LF>1 F for the<LF>scarf.@"
-QuestSay_G_VIOLET_13_2:
-	text "Found it! A scarf,"
-	line "just like the note"
-	cont "said."
-	prompt
-QuestHint_G_VIOLET_13_3:
-	db "Return it to<LF>the gentleman,<LF>VIOLET CENTER.@"
-QuestSay_G_VIOLET_13_3:
-	text "My scarf! Thank"
-	line "you so much!"
-	prompt
-QuestTitle_G_VIOLET_13:
-	db "LOST: MY SCARF@"
-QuestTeaser_G_VIOLET_13:
-	db "Lost: a scarf on<LF>ICE PATH 1 F.@"
-
-QuestHint_G_VIOLET_14_1:
-	db "Get the parcel:<LF>girl, VIOLET.@"
-QuestSay_G_VIOLET_14_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "girl in ILEX"
-	cont "FOREST."
+	cont "woman in the"
+	cont "AZALEA CENTER."
 	prompt
-QuestHint_G_VIOLET_14_2:
-	db "Take it to the<LF>girl, ILEX<LF>FOREST.@"
-QuestSay_G_VIOLET_14_2:
+QuestHint_G_VIOLET_11_2:
+	db "Take it to the<LF>woman in the<LF>AZALEA CENTER.@"
+QuestSay_G_VIOLET_11_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
 	cont "you for bringing"
 	cont "it."
 	prompt
-QuestTitle_G_VIOLET_14:
+QuestTitle_G_VIOLET_11:
 	db "PLEASE DELIVER<LF>A PARCEL@"
-QuestTeaser_G_VIOLET_14:
+QuestTeaser_G_VIOLET_11:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
+QuestHint_G_VIOLET_12_1:
+	db "Ask the girl in<LF>a VIOLET house.@"
+QuestSay_G_VIOLET_12_1:
+	text "I lost my scarf on"
+	line "ICE PATH. Could"
+	cont "you look for it?"
+	prompt
+QuestHint_G_VIOLET_12_2:
+	db "Search ICE PATH<LF>for the scarf.@"
+QuestSay_G_VIOLET_12_2:
+	text "Found it! A scarf,"
+	line "just like the note"
+	cont "said."
+	prompt
+QuestHint_G_VIOLET_12_3:
+	db "Return it to<LF>the girl in a<LF>VIOLET house.@"
+QuestSay_G_VIOLET_12_3:
+	text "My scarf! Thank"
+	line "you so much!"
+	prompt
+QuestTitle_G_VIOLET_12:
+	db "LOST: MY SCARF@"
+QuestTeaser_G_VIOLET_12:
+	db "Lost: a scarf on<LF>ICE PATH.@"
+
+QuestHint_G_VIOLET_13_1:
+	db "Ask the<LF>scientist.@"
+QuestSay_G_VIOLET_13_1:
+	text "I lost my"
+	line "sketchbook on ICE"
+	cont "PATH. Could you"
+	cont "look for it?"
+	prompt
+QuestHint_G_VIOLET_13_2:
+	db "Search ICE PATH<LF>for the<LF>sketchbook.@"
+QuestSay_G_VIOLET_13_2:
+	text "Found it! A"
+	line "sketchbook, just"
+	cont "like the note"
+	cont "said."
+	prompt
+QuestHint_G_VIOLET_13_3:
+	db "Return it to<LF>the scientist.@"
+QuestSay_G_VIOLET_13_3:
+	text "My sketchbook!"
+	line "Thank you so much!"
+	prompt
+QuestTitle_G_VIOLET_13:
+	db "LOST: MY<LF>SKETCHBOOK@"
+QuestTeaser_G_VIOLET_13:
+	db "Lost: a sketchbook<LF>on ICE PATH.@"
+
+QuestHint_G_VIOLET_14_1:
+	db "Ask the<LF>gentleman.@"
+QuestSay_G_VIOLET_14_1:
+	text "Every morning a"
+	line "BERRY sits on my"
+	cont "doorstep. I bet a"
+	cont "POKéMON from RUINS"
+	cont "OF ALPH OUTSIDE"
+	cont "leaves it. Go see?"
+	prompt
+QuestHint_G_VIOLET_14_2:
+	db "Go look on<LF>RUINS OF ALPH<LF>OUTSIDE.@"
+QuestSay_G_VIOLET_14_2:
+	text "Little paw prints"
+	line "and BERRY juice. A"
+	cont "shy POKéMON lives"
+	cont "around here!"
+	prompt
+QuestHint_G_VIOLET_14_3:
+	db "Tell the<LF>gentleman.@"
+QuestSay_G_VIOLET_14_3:
+	text "A shy POKéMON? How"
+	line "sweet! Here, for"
+	cont "your trouble."
+	prompt
+QuestTitle_G_VIOLET_14:
+	db "A BERRY A DAY@"
+QuestTeaser_G_VIOLET_14:
+	db "Someone leaves a<LF>BERRY at my door.@"
+
+
+SECTION "Quest Text 10", ROMX
+
 QuestHint_G_VIOLET_15_1:
-	db "Ask the boy,<LF>VIOLET CENTER.@"
+	db "Knock out 6<LF>DELIBIRD on ICE<LF>PATH.@"
 QuestSay_G_VIOLET_15_1:
-	text "My friend has been"
-	line "napping for hours."
-	cont "A BERRY might wake"
-	cont "them. Got one?"
+	text "That is enough"
+	line "DELIBIRD for now."
 	prompt
 QuestHint_G_VIOLET_15_2:
-	db "Bring a BERRY<LF>to the boy,<LF>VIOLET CENTER.@"
+	db "Report to the<LF>fisher.@"
 QuestSay_G_VIOLET_15_2:
-	text "Ah! They are"
-	line "awake! Thanks, we"
-	cont "were going to be"
-	cont "late."
+	text "You calmed the"
+	line "DELIBIRD down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_VIOLET_15:
-	db "THE BIG NAP@"
+	db "6 DELIBIRD<LF>TROUBLE@"
 QuestTeaser_G_VIOLET_15:
-	db "My SNORLAX friend<LF>will not wake up.@"
+	db "Too many DELIBIRD<LF>on ICE PATH!@"
 
 QuestHint_G_VIOLET_16_1:
-	db "Get the parcel:<LF>boy, VIOLET<LF>CENTER.@"
+	db "Get the parcel<LF>from the girl.@"
 QuestSay_G_VIOLET_16_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "old man in AZALEA."
+	cont "fishing guru in"
+	cont "the AZALEA CENTER."
 	prompt
 QuestHint_G_VIOLET_16_2:
-	db "Take it to the<LF>old man,<LF>AZALEA.@"
+	db "Take it to the<LF>fishing guru.@"
 QuestSay_G_VIOLET_16_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11911,71 +11992,61 @@ QuestTitle_G_VIOLET_16:
 QuestTeaser_G_VIOLET_16:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
-
-SECTION "Quest Text 10", ROMX
-
 QuestHint_G_VIOLET_17_1:
-	db "Ask the<LF>gentleman,<LF>VIOLET CENTER.@"
+	db "Ask the<LF>scientist.@"
 QuestSay_G_VIOLET_17_1:
-	text "Every time I shout"
-	line "on ICE PATH 1 F,"
-	cont "something shouts"
-	cont "back wrong. Who is"
-	cont "it?"
+	text "My friend says"
+	line "nobody here has a"
+	cont "cute SNORUNT. Show"
+	cont "me one so I can"
+	cont "win the argument!"
 	prompt
 QuestHint_G_VIOLET_17_2:
-	db "Go look on ICE<LF>PATH 1 F.@"
+	db "Show the<LF>scientist a<LF>SNORUNT.@"
 QuestSay_G_VIOLET_17_2:
-	text "You shout."
-	line "Something giggles"
-	cont "and runs off. A"
-	cont "prankster POKéMON!"
-	prompt
-QuestHint_G_VIOLET_17_3:
-	db "Tell the<LF>gentleman,<LF>VIOLET CENTER.@"
-QuestSay_G_VIOLET_17_3:
-	text "A prankster"
-	line "POKéMON! I knew it"
-	cont "was not a ghost."
-	cont "Thanks!"
+	text "Ha! That SNORUNT"
+	line "is adorable. I"
+	cont "win! Here, a prize"
+	cont "for you."
 	prompt
 QuestTitle_G_VIOLET_17:
-	db "THE ECHO@"
+	db "SHOW-OFF<LF>CONTEST@"
 QuestTeaser_G_VIOLET_17:
-	db "Who keeps copying<LF>my voice?@"
+	db "Who has a cute<LF>SNORUNT?@"
 
 QuestHint_G_VIOLET_18_1:
-	db "Ask the kid,<LF>VIOLET CENTER.@"
+	db "Ask the trainer<LF>in RUINS OF<LF>ALPH OUTSIDE.@"
 QuestSay_G_VIOLET_18_1:
-	text "I packed a picnic"
-	line "but forgot the"
-	cont "best part: a"
-	cont "POTION. Could you"
-	cont "bring one?"
+	text "I paint POKéMON,"
+	line "and I need a"
+	cont "MACHOP to sit for"
+	cont "me. Will yours"
+	cont "pose?"
 	prompt
 QuestHint_G_VIOLET_18_2:
-	db "Bring a POTION<LF>to the kid,<LF>VIOLET CENTER.@"
+	db "Show the<LF>trainer a<LF>MACHOP.@"
 QuestSay_G_VIOLET_18_2:
-	text "Now it is a real"
-	line "picnic! Share this"
-	cont "with your POKéMON."
+	text "Hold still…"
+	line "perfect! A"
+	cont "masterpiece. Here"
+	cont "is your model fee."
 	prompt
 QuestTitle_G_VIOLET_18:
-	db "PICNIC FOR ONE@"
+	db "POKéMON<LF>PORTRAIT@"
 QuestTeaser_G_VIOLET_18:
-	db "My picnic needs<LF>one more thing.@"
+	db "Painter wants a<LF>MACHOP model.@"
 
 QuestHint_G_VIOLET_19_1:
-	db "Ask the girl,<LF>VIOLET.@"
+	db "Ask the<LF>scientist.@"
 QuestSay_G_VIOLET_19_1:
 	text "I would love to"
-	line "raise a WOOPER"
+	line "raise a GOLBAT"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_VIOLET_19_2:
-	db "Bring the girl,<LF>VIOLET a WOOPER<LF>EGG.@"
+	db "Bring the<LF>scientist a<LF>GOLBAT EGG.@"
 QuestSay_G_VIOLET_19_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -11986,47 +12057,40 @@ QuestSay_G_VIOLET_19_2:
 QuestTitle_G_VIOLET_19:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_VIOLET_19:
-	db "Wanted: a WOOPER<LF>EGG.@"
+	db "Wanted: a GOLBAT<LF>EGG.@"
 
 QuestHint_G_VIOLET_20_1:
-	db "Ask the boy,<LF>VIOLET CENTER.@"
+	db "Ask the kid in<LF>the VIOLET<LF>CENTER.@"
 QuestSay_G_VIOLET_20_1:
-	text "Something goes"
-	line "boing, boing on"
-	cont "RUINS OF ALPH"
-	cont "OUTSIDE every"
-	cont "night. Please go"
-	cont "find out what!"
+	text "It is my mom's"
+	line "birthday and I"
+	cont "have no gift! A"
+	cont "BERRY would make"
+	cont "her smile."
 	prompt
 QuestHint_G_VIOLET_20_2:
-	db "Go look on<LF>RUINS OF ALPH<LF>OUTSIDE.@"
+	db "Bring the kid<LF>in the VIOLET<LF>CENTER a BERRY.@"
 QuestSay_G_VIOLET_20_2:
-	text "A POKéMON bouncing"
-	line "on its tail in the"
-	cont "moonlight. Boing!"
-	prompt
-QuestHint_G_VIOLET_20_3:
-	db "Tell the boy,<LF>VIOLET CENTER.@"
-QuestSay_G_VIOLET_20_3:
-	text "Just a bouncing"
-	line "POKéMON? I can"
-	cont "sleep now. Thanks!"
+	text "She will love it!"
+	line "Thank you so much."
+	cont "Here, take this."
 	prompt
 QuestTitle_G_VIOLET_20:
-	db "NIGHT NOISES@"
+	db "A GIFT FOR MOM@"
 QuestTeaser_G_VIOLET_20:
-	db "Strange noises at<LF>night!@"
+	db "I need a gift for<LF>my mom.@"
 
 QuestHint_G_VIOLET_21_1:
-	db "Get the parcel:<LF>kid, VIOLET<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>scientist.@"
 QuestSay_G_VIOLET_21_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "boy in AZALEA."
+	cont "guy in ILEX"
+	cont "FOREST."
 	prompt
 QuestHint_G_VIOLET_21_2:
-	db "Take it to the<LF>boy, AZALEA.@"
+	db "Take it to the<LF>guy in ILEX<LF>FOREST.@"
 QuestSay_G_VIOLET_21_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -12039,226 +12103,220 @@ QuestTeaser_G_VIOLET_21:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIOLET_22_1:
-	db "Show a NATU to<LF>the kid, VIOLET<LF>CENTER.@"
+	db "Show the<LF>scientist a<LF>SWINUB.@"
 QuestSay_G_VIOLET_22_1:
-	text "A NATU! I have"
+	text "A SWINUB! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VIOLET_22:
-	db "SHOW ME A NATU@"
+	db "SHOW ME A<LF>SWINUB@"
 QuestTeaser_G_VIOLET_22:
-	db "Wanted: a look at<LF>a NATU.@"
+	db "Wanted: a look at<LF>a SWINUB.@"
 
 QuestHint_G_VIOLET_23_1:
-	db "Knock out 5<LF>SWINUB on ICE<LF>PATH 1 F.@"
+	db "Knock out 4<LF>ZUBAT on ICE<LF>PATH.@"
 QuestSay_G_VIOLET_23_1:
 	text "That is enough"
-	line "SWINUB for now."
+	line "ZUBAT for now."
 	prompt
 QuestHint_G_VIOLET_23_2:
-	db "Report to the<LF>boy, VIOLET<LF>CENTER.@"
+	db "Report to the<LF>scientist.@"
 QuestSay_G_VIOLET_23_2:
 	text "You calmed the"
-	line "SWINUB down? Thank"
+	line "ZUBAT down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_VIOLET_23:
-	db "5 SWINUB<LF>TROUBLE@"
+	db "4 ZUBAT TROUBLE@"
 QuestTeaser_G_VIOLET_23:
-	db "Too many SWINUB on<LF>ICE PATH 1 F!@"
+	db "Too many ZUBAT on<LF>ICE PATH!@"
 
 QuestHint_G_VIOLET_24_1:
-	db "Ask the girl,<LF>VIOLET NICKNAME<LF>SPEECH HOUSE.@"
+	db "Ask the trainer<LF>in RUINS OF<LF>ALPH OUTSIDE.@"
 QuestSay_G_VIOLET_24_1:
-	text "A tree on MOUNT"
-	line "MORTAR 1 FINSIDE"
-	cont "sneezed at me."
-	cont "Trees do not"
-	cont "sneeze! Go and"
-	cont "look."
+	text "There are huge"
+	line "footprints on ICE"
+	cont "PATH! Could you"
+	cont "see what made"
+	cont "them?"
 	prompt
 QuestHint_G_VIOLET_24_2:
-	db "Go look on<LF>MOUNT MORTAR 1<LF>FINSIDE.@"
+	db "Go look on ICE<LF>PATH.@"
 QuestSay_G_VIOLET_24_2:
-	text "A POKéMON was"
-	line "hiding in the"
-	cont "leaves and"
-	cont "sneezing. Bless"
-	cont "you!"
+	text "The footprints"
+	line "lead to a tiny"
+	cont "POKéMON wearing"
+	cont "big leaves on its"
+	cont "feet."
 	prompt
 QuestHint_G_VIOLET_24_3:
-	db "Tell the girl,<LF>VIOLET NICKNAME<LF>SPEECH HOUSE.@"
+	db "Tell the<LF>trainer.@"
 QuestSay_G_VIOLET_24_3:
-	text "A POKéMON in the"
-	line "tree? That"
-	cont "explains it!"
-	cont "Thanks."
+	text "Tiny feet in big"
+	line "leaves? Ha!"
+	cont "Mystery solved."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_VIOLET_24:
-	db "A SNEEZING TREE@"
+	db "FOOTPRINT<LF>MYSTERY@"
 QuestTeaser_G_VIOLET_24:
-	db "A tree sneezed at<LF>me!@"
+	db "Giant footprints?!@"
 
 QuestHint_G_VIOLET_25_1:
-	db "Show a RATTATA<LF>to the girl,<LF>VIOLET.@"
+	db "Get the parcel<LF>from the<LF>gentleman.@"
 QuestSay_G_VIOLET_25_1:
-	text "A RATTATA! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "boy in AZALEA."
+	prompt
+QuestHint_G_VIOLET_25_2:
+	db "Take it to the<LF>boy in AZALEA.@"
+QuestSay_G_VIOLET_25_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_VIOLET_25:
-	db "SHOW ME A<LF>RATTATA@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_VIOLET_25:
-	db "Wanted: a look at<LF>a RATTATA.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIOLET_26_1:
-	db "Ask the kid,<LF>VIOLET CENTER.@"
+	db "Get the parcel<LF>from the<LF>fisher.@"
 QuestSay_G_VIOLET_26_1:
-	text "I lost my bracelet"
-	line "on ICE PATH 1 F."
-	cont "Could you look for"
-	cont "it?"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "old man in AZALEA."
 	prompt
 QuestHint_G_VIOLET_26_2:
-	db "Search ICE PATH<LF>1 F for the<LF>bracelet.@"
+	db "Take it to the<LF>old man in<LF>AZALEA.@"
 QuestSay_G_VIOLET_26_2:
-	text "Found it! A"
-	line "bracelet, just"
-	cont "like the note"
-	cont "said."
-	prompt
-QuestHint_G_VIOLET_26_3:
-	db "Return it to<LF>the kid, VIOLET<LF>CENTER.@"
-QuestSay_G_VIOLET_26_3:
-	text "My bracelet! Thank"
-	line "you so much!"
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_VIOLET_26:
-	db "LOST: MY<LF>BRACELET@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_VIOLET_26:
-	db "Lost: a bracelet<LF>on ICE PATH 1 F.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIOLET_27_1:
-	db "Ask the boy,<LF>VIOLET CENTER.@"
+	db "Ask the<LF>scientist.@"
 QuestSay_G_VIOLET_27_1:
-	text "My POKéMON SPOT"
-	line "ran off toward"
-	cont "DARK CAVE VIOLET"
-	cont "ENTRANCE. It comes"
-	cont "back when it is"
-	cont "ready, but can you"
-	cont "check?"
+	text "I want a POKéMON"
+	line "friend. Is a"
+	cont "SWINUB nice? Show"
+	cont "me yours, please!"
 	prompt
 QuestHint_G_VIOLET_27_2:
-	db "Go look on DARK<LF>CAVE VIOLET<LF>ENTRANCE.@"
+	db "Show the<LF>scientist a<LF>SWINUB.@"
 QuestSay_G_VIOLET_27_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
-	prompt
-QuestHint_G_VIOLET_27_3:
-	db "Tell the boy,<LF>VIOLET CENTER.@"
-QuestSay_G_VIOLET_27_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "It is so friendly!"
+	line "I want one now."
+	cont "Thanks for showing"
+	cont "me!"
 	prompt
 QuestTitle_G_VIOLET_27:
-	db "WHERE IS SPOT?@"
+	db "BEST FRIENDS@"
 QuestTeaser_G_VIOLET_27:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "Is a SWINUB a good<LF>friend?@"
 
 QuestHint_G_VIOLET_28_1:
-	db "Show a ARON to<LF>the girl,<LF>VIOLET.@"
+	db "Show the<LF>scientist a<LF>ZUBAT.@"
 QuestSay_G_VIOLET_28_1:
-	text "A ARON! I have"
+	text "A ZUBAT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VIOLET_28:
-	db "SHOW ME A ARON@"
+	db "SHOW ME A ZUBAT@"
 QuestTeaser_G_VIOLET_28:
-	db "Wanted: a look at<LF>a ARON.@"
+	db "Wanted: a look at<LF>a ZUBAT.@"
 
 QuestHint_G_VIOLET_29_1:
-	db "Get the parcel:<LF>gentleman,<LF>VIOLET CENTER.@"
+	db "Knock out 4<LF>SWINUB on ICE<LF>PATH.@"
 QuestSay_G_VIOLET_29_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "girl in ILEX"
-	cont "FOREST."
+	text "That is enough"
+	line "SWINUB for now."
 	prompt
 QuestHint_G_VIOLET_29_2:
-	db "Take it to the<LF>girl, ILEX<LF>FOREST.@"
+	db "Report to the<LF>scientist.@"
 QuestSay_G_VIOLET_29_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "You calmed the"
+	line "SWINUB down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_VIOLET_29:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "4 SWINUB<LF>TROUBLE@"
 QuestTeaser_G_VIOLET_29:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Too many SWINUB on<LF>ICE PATH!@"
 
 QuestHint_G_VIOLET_30_1:
-	db "Get the parcel:<LF>kid, VIOLET<LF>CENTER.@"
+	db "Knock out 4<LF>SNORUNT on ICE<LF>PATH.@"
 QuestSay_G_VIOLET_30_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "girl in ILEX"
-	cont "FOREST."
+	text "That is enough"
+	line "SNORUNT for now."
 	prompt
 QuestHint_G_VIOLET_30_2:
-	db "Take it to the<LF>girl, ILEX<LF>FOREST.@"
+	db "Report to the<LF>scientist.@"
 QuestSay_G_VIOLET_30_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "You calmed the"
+	line "SNORUNT down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_VIOLET_30:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "4 SNORUNT<LF>TROUBLE@"
 QuestTeaser_G_VIOLET_30:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Too many SNORUNT<LF>on ICE PATH!@"
 
 QuestHint_G_VIOLET_31_1:
-	db "Show a MACHOP<LF>to the boy,<LF>VIOLET CENTER.@"
+	db "Ask the<LF>scientist.@"
 QuestSay_G_VIOLET_31_1:
-	text "A MACHOP! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "My friend has been"
+	line "napping for hours."
+	cont "A POTION might"
+	cont "wake them. Got"
+	cont "one?"
+	prompt
+QuestHint_G_VIOLET_31_2:
+	db "Bring the<LF>scientist a<LF>POTION.@"
+QuestSay_G_VIOLET_31_2:
+	text "Ah! They are"
+	line "awake! Thanks, we"
+	cont "were going to be"
+	cont "late."
 	prompt
 QuestTitle_G_VIOLET_31:
-	db "SHOW ME A<LF>MACHOP@"
+	db "THE BIG NAP@"
 QuestTeaser_G_VIOLET_31:
-	db "Wanted: a look at<LF>a MACHOP.@"
+	db "My SNORLAX friend<LF>will not wake up.@"
 
 QuestHint_G_AZALEA_0_1:
-	db "Show a ODDISH<LF>to the girl,<LF>ILEX FOREST.@"
+	db "Show the girl<LF>in ILEX FOREST<LF>an ODDISH.@"
 QuestSay_G_AZALEA_0_1:
-	text "A ODDISH! I have"
+	text "An ODDISH! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_AZALEA_0:
-	db "SHOW ME A<LF>ODDISH@"
+	db "SHOW ME AN<LF>ODDISH@"
 QuestTeaser_G_AZALEA_0:
-	db "Wanted: a look at<LF>a ODDISH.@"
+	db "Wanted: a look at<LF>an ODDISH.@"
 
 QuestHint_G_AZALEA_1_1:
-	db "Ask the old<LF>man, AZALEA.@"
+	db "Ask the old man<LF>in AZALEA.@"
 QuestSay_G_AZALEA_1_1:
 	text "I lost my"
 	line "sketchbook on"
@@ -12274,7 +12332,7 @@ QuestSay_G_AZALEA_1_2:
 	cont "said."
 	prompt
 QuestHint_G_AZALEA_1_3:
-	db "Return it to<LF>the old man,<LF>AZALEA.@"
+	db "Return it to<LF>the old man in<LF>AZALEA.@"
 QuestSay_G_AZALEA_1_3:
 	text "My sketchbook!"
 	line "Thank you so much!"
@@ -12285,7 +12343,7 @@ QuestTeaser_G_AZALEA_1:
 	db "Lost: a sketchbook<LF>on ROUTE 33.@"
 
 QuestHint_G_AZALEA_2_1:
-	db "Ask the<LF>gentleman,<LF>AZALEA CENTER.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_AZALEA_2_1:
 	text "I lost my"
 	line "sketchbook on ILEX"
@@ -12301,7 +12359,7 @@ QuestSay_G_AZALEA_2_2:
 	cont "said."
 	prompt
 QuestHint_G_AZALEA_2_3:
-	db "Return it to<LF>the gentleman,<LF>AZALEA CENTER.@"
+	db "Return it to<LF>the gentleman.@"
 QuestSay_G_AZALEA_2_3:
 	text "My sketchbook!"
 	line "Thank you so much!"
@@ -12318,7 +12376,7 @@ QuestSay_G_AZALEA_3_1:
 	line "RATTATA for now."
 	prompt
 QuestHint_G_AZALEA_3_2:
-	db "Report to the<LF>boy, AZALEA.@"
+	db "Report to the<LF>boy in AZALEA.@"
 QuestSay_G_AZALEA_3_2:
 	text "You calmed the"
 	line "RATTATA down?"
@@ -12332,62 +12390,61 @@ QuestTeaser_G_AZALEA_3:
 	db "Too many RATTATA<LF>on ROUTE 33!@"
 
 QuestHint_G_AZALEA_4_1:
-	db "Ask the old<LF>man, AZALEA.@"
+	db "Ask the fishing<LF>guru in the<LF>AZALEA CENTER.@"
 QuestSay_G_AZALEA_4_1:
-	text "I lost my"
-	line "sketchbook on ILEX"
-	cont "FOREST. Could you"
-	cont "look for it?"
+	text "I lost my compass"
+	line "on ROUTE 33. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_AZALEA_4_2:
-	db "Search ILEX<LF>FOREST for the<LF>sketchbook.@"
+	db "Search ROUTE 33<LF>for the<LF>compass.@"
 QuestSay_G_AZALEA_4_2:
 	text "Found it! A"
-	line "sketchbook, just"
-	cont "like the note"
-	cont "said."
+	line "compass, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_AZALEA_4_3:
-	db "Return it to<LF>the old man,<LF>AZALEA.@"
+	db "Return it to<LF>the fishing<LF>guru.@"
 QuestSay_G_AZALEA_4_3:
-	text "My sketchbook!"
-	line "Thank you so much!"
+	text "My compass! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_AZALEA_4:
-	db "LOST: MY<LF>SKETCHBOOK@"
+	db "LOST: MY<LF>COMPASS@"
 QuestTeaser_G_AZALEA_4:
-	db "Lost: a sketchbook<LF>on ILEX FOREST.@"
+	db "Lost: a compass on<LF>ROUTE 33.@"
 
 QuestHint_G_AZALEA_5_1:
-	db "Knock out 8<LF>ZUBAT on ROUTE<LF>33.@"
+	db "Knock out 8<LF>CASCOON on ILEX<LF>FOREST.@"
 QuestSay_G_AZALEA_5_1:
 	text "That is enough"
-	line "ZUBAT for now."
+	line "CASCOON for now."
 	prompt
 QuestHint_G_AZALEA_5_2:
-	db "Report to the<LF>boy, AZALEA.@"
+	db "Report to the<LF>old man in<LF>AZALEA.@"
 QuestSay_G_AZALEA_5_2:
 	text "You calmed the"
-	line "ZUBAT down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "CASCOON down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_AZALEA_5:
-	db "8 ZUBAT TROUBLE@"
+	db "8 CASCOON<LF>TROUBLE@"
 QuestTeaser_G_AZALEA_5:
-	db "Too many ZUBAT on<LF>ROUTE 33!@"
+	db "Too many CASCOON<LF>on ILEX FOREST!@"
 
 QuestHint_G_AZALEA_6_1:
-	db "Get the parcel:<LF>woman, AZALEA<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>teacher.@"
 QuestSay_G_AZALEA_6_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "old man in"
-	cont "GOLDENROD."
+	cont "girl in the"
+	cont "GOLDENROD CENTER."
 	prompt
 QuestHint_G_AZALEA_6_2:
-	db "Take it to the<LF>old man,<LF>GOLDENROD.@"
+	db "Take it to the<LF>girl.@"
 QuestSay_G_AZALEA_6_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -12400,54 +12457,54 @@ QuestTeaser_G_AZALEA_6:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_AZALEA_7_1:
-	db "Ask the<LF>gentleman,<LF>AZALEA CENTER.@"
+	db "Show the boy in<LF>AZALEA a<LF>VENONAT.@"
 QuestSay_G_AZALEA_7_1:
-	text "A tree on ILEX"
-	line "FOREST sneezed at"
-	cont "me. Trees do not"
-	cont "sneeze! Go and"
-	cont "look."
-	prompt
-QuestHint_G_AZALEA_7_2:
-	db "Go look on ILEX<LF>FOREST.@"
-QuestSay_G_AZALEA_7_2:
-	text "A POKéMON was"
-	line "hiding in the"
-	cont "leaves and"
-	cont "sneezing. Bless"
-	cont "you!"
-	prompt
-QuestHint_G_AZALEA_7_3:
-	db "Tell the<LF>gentleman,<LF>AZALEA CENTER.@"
-QuestSay_G_AZALEA_7_3:
-	text "A POKéMON in the"
-	line "tree? That"
-	cont "explains it!"
-	cont "Thanks."
-	prompt
-QuestTitle_G_AZALEA_7:
-	db "A SNEEZING TREE@"
-QuestTeaser_G_AZALEA_7:
-	db "A tree sneezed at<LF>me!@"
-
-QuestHint_G_AZALEA_8_1:
-	db "Show a GEODUDE<LF>to the boy,<LF>AZALEA.@"
-QuestSay_G_AZALEA_8_1:
-	text "A GEODUDE! I have"
+	text "A VENONAT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
+QuestTitle_G_AZALEA_7:
+	db "SHOW ME A<LF>VENONAT@"
+QuestTeaser_G_AZALEA_7:
+	db "Wanted: a look at<LF>a VENONAT.@"
+
+QuestHint_G_AZALEA_8_1:
+	db "Ask the girl on<LF>ROUTE 33.@"
+QuestSay_G_AZALEA_8_1:
+	text "My POKéMON SPOT"
+	line "ran off toward"
+	cont "ILEX FOREST. It"
+	cont "comes back when it"
+	cont "is ready, but can"
+	cont "you check?"
+	prompt
+QuestHint_G_AZALEA_8_2:
+	db "Go look on ILEX<LF>FOREST.@"
+QuestSay_G_AZALEA_8_2:
+	text "SPOT is chasing"
+	line "butterflies. It"
+	cont "looks happy and"
+	cont "heads home."
+	prompt
+QuestHint_G_AZALEA_8_3:
+	db "Tell the girl<LF>on ROUTE 33.@"
+QuestSay_G_AZALEA_8_3:
+	text "SPOT came home"
+	line "tired and happy."
+	cont "Thank you for"
+	cont "checking!"
+	prompt
 QuestTitle_G_AZALEA_8:
-	db "SHOW ME A<LF>GEODUDE@"
+	db "WHERE IS SPOT?@"
 QuestTeaser_G_AZALEA_8:
-	db "Wanted: a look at<LF>a GEODUDE.@"
+	db "Have you seen my<LF>POKéMON SPOT?@"
 
 
 SECTION "Quest Text 11", ROMX
 
 QuestHint_G_AZALEA_9_1:
-	db "Show a WEEDLE<LF>to the teacher,<LF>AZALEA.@"
+	db "Show the girl<LF>in ILEX FOREST<LF>a WEEDLE.@"
 QuestSay_G_AZALEA_9_1:
 	text "A WEEDLE! I have"
 	line "wanted to see one"
@@ -12460,7 +12517,7 @@ QuestTeaser_G_AZALEA_9:
 	db "Wanted: a look at<LF>a WEEDLE.@"
 
 QuestHint_G_AZALEA_10_1:
-	db "Get the parcel:<LF>fishing guru,<LF>AZALEA CENTER.@"
+	db "Get the parcel<LF>from the<LF>fishing guru.@"
 QuestSay_G_AZALEA_10_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -12469,7 +12526,7 @@ QuestSay_G_AZALEA_10_1:
 	cont "GAME CORNER."
 	prompt
 QuestHint_G_AZALEA_10_2:
-	db "Take it to the<LF>man, GOLDENROD<LF>GAME CORNER.@"
+	db "Take it to the<LF>man.@"
 QuestSay_G_AZALEA_10_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -12482,42 +12539,43 @@ QuestTeaser_G_AZALEA_10:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_AZALEA_11_1:
-	db "Ask the<LF>gentleman,<LF>AZALEA CENTER.@"
+	db "Ask the fishing<LF>guru in the<LF>AZALEA CENTER.@"
 QuestSay_G_AZALEA_11_1:
-	text "I lost my whistle"
-	line "on ILEX FOREST."
-	cont "Could you look for"
-	cont "it?"
+	text "I lost my"
+	line "sketchbook on ILEX"
+	cont "FOREST. Could you"
+	cont "look for it?"
 	prompt
 QuestHint_G_AZALEA_11_2:
-	db "Search ILEX<LF>FOREST for the<LF>whistle.@"
+	db "Search ILEX<LF>FOREST for the<LF>sketchbook.@"
 QuestSay_G_AZALEA_11_2:
 	text "Found it! A"
-	line "whistle, just like"
-	cont "the note said."
+	line "sketchbook, just"
+	cont "like the note"
+	cont "said."
 	prompt
 QuestHint_G_AZALEA_11_3:
-	db "Return it to<LF>the gentleman,<LF>AZALEA CENTER.@"
+	db "Return it to<LF>the fishing<LF>guru.@"
 QuestSay_G_AZALEA_11_3:
-	text "My whistle! Thank"
-	line "you so much!"
+	text "My sketchbook!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_AZALEA_11:
-	db "LOST: MY<LF>WHISTLE@"
+	db "LOST: MY<LF>SKETCHBOOK@"
 QuestTeaser_G_AZALEA_11:
-	db "Lost: a whistle on<LF>ILEX FOREST.@"
+	db "Lost: a sketchbook<LF>on ILEX FOREST.@"
 
 QuestHint_G_AZALEA_12_1:
-	db "Ask the girl,<LF>ILEX FOREST.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_AZALEA_12_1:
 	text "I would love to"
-	line "raise a METAPOD"
+	line "raise a WEEDLE"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_AZALEA_12_2:
-	db "Bring the girl,<LF>ILEX FOREST a<LF>METAPOD EGG.@"
+	db "Bring the<LF>gentleman a<LF>WEEDLE EGG.@"
 QuestSay_G_AZALEA_12_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -12528,54 +12586,52 @@ QuestSay_G_AZALEA_12_2:
 QuestTitle_G_AZALEA_12:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_AZALEA_12:
-	db "Wanted: a METAPOD<LF>EGG.@"
+	db "Wanted: a WEEDLE<LF>EGG.@"
 
 QuestHint_G_AZALEA_13_1:
-	db "Show a PARAS to<LF>the girl, ILEX<LF>FOREST.@"
+	db "Show the boy in<LF>AZALEA a<LF>METAPOD.@"
 QuestSay_G_AZALEA_13_1:
-	text "A PARAS! I have"
+	text "A METAPOD! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_AZALEA_13:
-	db "SHOW ME A PARAS@"
+	db "SHOW ME A<LF>METAPOD@"
 QuestTeaser_G_AZALEA_13:
-	db "Wanted: a look at<LF>a PARAS.@"
+	db "Wanted: a look at<LF>a METAPOD.@"
 
 QuestHint_G_AZALEA_14_1:
-	db "Ask the woman,<LF>AZALEA CENTER.@"
+	db "Ask the girl in<LF>ILEX FOREST.@"
 QuestSay_G_AZALEA_14_1:
-	text "A tree on ROUTE 33"
-	line "sneezed at me."
-	cont "Trees do not"
-	cont "sneeze! Go and"
-	cont "look."
+	text "There is a rock on"
+	line "ILEX FOREST that"
+	cont "moves a little"
+	cont "every night. Is it"
+	cont "a POKéMON?"
 	prompt
 QuestHint_G_AZALEA_14_2:
-	db "Go look on<LF>ROUTE 33.@"
+	db "Go look on ILEX<LF>FOREST.@"
 QuestSay_G_AZALEA_14_2:
-	text "A POKéMON was"
-	line "hiding in the"
-	cont "leaves and"
-	cont "sneezing. Bless"
-	cont "you!"
+	text "The rock yawns and"
+	line "rolls over."
+	cont "Definitely a"
+	cont "POKéMON napping."
 	prompt
 QuestHint_G_AZALEA_14_3:
-	db "Tell the woman,<LF>AZALEA CENTER.@"
+	db "Tell the girl<LF>in ILEX FOREST.@"
 QuestSay_G_AZALEA_14_3:
-	text "A POKéMON in the"
-	line "tree? That"
-	cont "explains it!"
-	cont "Thanks."
+	text "A napping POKéMON?"
+	line "I will tiptoe past"
+	cont "from now on."
 	prompt
 QuestTitle_G_AZALEA_14:
-	db "A SNEEZING TREE@"
+	db "MOVING BOULDER@"
 QuestTeaser_G_AZALEA_14:
-	db "A tree sneezed at<LF>me!@"
+	db "A rock keeps<LF>moving by itself.@"
 
 QuestHint_G_AZALEA_15_1:
-	db "Ask the boy,<LF>AZALEA.@"
+	db "Ask the fishing<LF>guru in the<LF>AZALEA CENTER.@"
 QuestSay_G_AZALEA_15_1:
 	text "I would love to"
 	line "raise a CASCOON"
@@ -12584,7 +12640,7 @@ QuestSay_G_AZALEA_15_1:
 	cont "you."
 	prompt
 QuestHint_G_AZALEA_15_2:
-	db "Bring the boy,<LF>AZALEA a<LF>CASCOON EGG.@"
+	db "Bring the<LF>fishing guru a<LF>CASCOON EGG.@"
 QuestSay_G_AZALEA_15_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -12598,66 +12654,49 @@ QuestTeaser_G_AZALEA_15:
 	db "Wanted: a CASCOON<LF>EGG.@"
 
 QuestHint_G_AZALEA_16_1:
-	db "Knock out 4<LF>SKITTY on ROUTE<LF>33.@"
+	db "Knock out 4<LF>SHROOMISH on<LF>ILEX FOREST.@"
 QuestSay_G_AZALEA_16_1:
 	text "That is enough"
-	line "SKITTY for now."
+	line "SHROOMISH for now."
 	prompt
 QuestHint_G_AZALEA_16_2:
-	db "Report to the<LF>guy, ILEX<LF>FOREST.@"
+	db "Report to the<LF>gentleman.@"
 QuestSay_G_AZALEA_16_2:
 	text "You calmed the"
-	line "SKITTY down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "SHROOMISH down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_AZALEA_16:
-	db "4 SKITTY<LF>TROUBLE@"
+	db "4 SHROOMISH<LF>TROUBLE@"
 QuestTeaser_G_AZALEA_16:
-	db "Too many SKITTY on<LF>ROUTE 33!@"
+	db "Too many SHROOMISH<LF>on ILEX FOREST!@"
 
 QuestHint_G_AZALEA_17_1:
-	db "Ask the girl,<LF>ROUTE 33.@"
+	db "Show the woman<LF>a CASCOON.@"
 QuestSay_G_AZALEA_17_1:
-	text "My POKéMON SPOT"
-	line "ran off toward"
-	cont "ROUTE 33. It comes"
-	cont "back when it is"
-	cont "ready, but can you"
-	cont "check?"
-	prompt
-QuestHint_G_AZALEA_17_2:
-	db "Go look on<LF>ROUTE 33.@"
-QuestSay_G_AZALEA_17_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
-	prompt
-QuestHint_G_AZALEA_17_3:
-	db "Tell the girl,<LF>ROUTE 33.@"
-QuestSay_G_AZALEA_17_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "A CASCOON! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_AZALEA_17:
-	db "WHERE IS SPOT?@"
+	db "SHOW ME A<LF>CASCOON@"
 QuestTeaser_G_AZALEA_17:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "Wanted: a look at<LF>a CASCOON.@"
 
 QuestHint_G_AZALEA_18_1:
-	db "Get the parcel:<LF>guy, ILEX<LF>FOREST.@"
+	db "Get the parcel<LF>from the boy in<LF>AZALEA.@"
 QuestSay_G_AZALEA_18_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "PICNICKER GINA on"
-	cont "ROUTE 34."
+	cont "this parcel to the"
+	cont "girl in the"
+	cont "GOLDENROD CENTER."
 	prompt
 QuestHint_G_AZALEA_18_2:
-	db "Take it to the<LF>PICNICKER GINA.@"
+	db "Take it to the<LF>girl.@"
 QuestSay_G_AZALEA_18_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -12670,16 +12709,17 @@ QuestTeaser_G_AZALEA_18:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_AZALEA_19_1:
-	db "Ask the old<LF>man, AZALEA.@"
+	db "Ask the girl on<LF>ROUTE 33.@"
 QuestSay_G_AZALEA_19_1:
 	text "I would love to"
-	line "raise a RATTATA"
-	cont "from an EGG. The"
+	line "raise a ZUBAT from"
+	cont "an EGG, one that"
+	cont "knows DEFOG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_AZALEA_19_2:
-	db "Bring the old<LF>man, AZALEA a<LF>RATTATA EGG.@"
+	db "Bring the girl<LF>a ZUBAT EGG<LF>with DEFOG.@"
 QuestSay_G_AZALEA_19_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -12690,19 +12730,19 @@ QuestSay_G_AZALEA_19_2:
 QuestTitle_G_AZALEA_19:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_AZALEA_19:
-	db "Wanted: a RATTATA<LF>EGG.@"
+	db "Wanted: a ZUBAT<LF>EGG.@"
 
 QuestHint_G_AZALEA_20_1:
-	db "Get the parcel:<LF>woman, AZALEA<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>teacher.@"
 QuestSay_G_AZALEA_20_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "kid in GOLDENROD"
-	cont "CENTER."
+	cont "clerk in GOLDENROD"
+	cont "GAME CORNER."
 	prompt
 QuestHint_G_AZALEA_20_2:
-	db "Take it to the<LF>kid, GOLDENROD<LF>CENTER.@"
+	db "Take it to the<LF>clerk.@"
 QuestSay_G_AZALEA_20_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -12715,82 +12755,91 @@ QuestTeaser_G_AZALEA_20:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_AZALEA_21_1:
-	db "Ask the girl,<LF>ROUTE 33.@"
+	db "Ask the woman<LF>in the AZALEA<LF>CENTER.@"
 QuestSay_G_AZALEA_21_1:
-	text "My friend says"
-	line "nobody here has a"
-	cont "cute SILCOON. Show"
-	cont "me one so I can"
-	cont "win the argument!"
-	prompt
-QuestHint_G_AZALEA_21_2:
-	db "Show a SILCOON<LF>to the girl,<LF>ROUTE 33.@"
-QuestSay_G_AZALEA_21_2:
-	text "Ha! That SILCOON"
-	line "is adorable. I"
-	cont "win! Here, a prize"
-	cont "for you."
-	prompt
-QuestTitle_G_AZALEA_21:
-	db "SHOW-OFF<LF>CONTEST@"
-QuestTeaser_G_AZALEA_21:
-	db "Who has a cute<LF>SILCOON?@"
-
-QuestHint_G_AZALEA_22_1:
-	db "Ask the girl,<LF>ILEX FOREST.@"
-QuestSay_G_AZALEA_22_1:
-	text "My friend always"
-	line "wins at"
-	cont "rock-paper-scissors."
-	cont "Maybe a ZUBAT can"
-	cont "teach me. Show me"
-	cont "yours?"
-	prompt
-QuestHint_G_AZALEA_22_2:
-	db "Show a ZUBAT to<LF>the girl, ILEX<LF>FOREST.@"
-QuestSay_G_AZALEA_22_2:
-	text "I see… it always"
-	line "picks rock. Now I"
-	cont "will win! Here!"
-	prompt
-QuestTitle_G_AZALEA_22:
-	db "ROCK PAPER@"
-QuestTeaser_G_AZALEA_22:
-	db "Help me win<LF>rock-paper-scissors.@"
-
-QuestHint_G_AZALEA_23_1:
-	db "Ask the girl,<LF>ROUTE 33.@"
-QuestSay_G_AZALEA_23_1:
 	text "I paint POKéMON,"
 	line "and I need a"
-	cont "HOOTHOOT to sit"
-	cont "for me. Will yours"
+	cont "CASCOON to sit for"
+	cont "me. Will yours"
 	cont "pose?"
 	prompt
-QuestHint_G_AZALEA_23_2:
-	db "Show a HOOTHOOT<LF>to the girl,<LF>ROUTE 33.@"
-QuestSay_G_AZALEA_23_2:
+QuestHint_G_AZALEA_21_2:
+	db "Show the woman<LF>a CASCOON.@"
+QuestSay_G_AZALEA_21_2:
 	text "Hold still…"
 	line "perfect! A"
 	cont "masterpiece. Here"
 	cont "is your model fee."
 	prompt
-QuestTitle_G_AZALEA_23:
+QuestTitle_G_AZALEA_21:
 	db "POKéMON<LF>PORTRAIT@"
+QuestTeaser_G_AZALEA_21:
+	db "Painter wants a<LF>CASCOON model.@"
+
+QuestHint_G_AZALEA_22_1:
+	db "Ask the teacher<LF>in AZALEA.@"
+QuestSay_G_AZALEA_22_1:
+	text "My friend says"
+	line "nobody here has a"
+	cont "cute WEEDLE. Show"
+	cont "me one so I can"
+	cont "win the argument!"
+	prompt
+QuestHint_G_AZALEA_22_2:
+	db "Show the<LF>teacher a<LF>WEEDLE.@"
+QuestSay_G_AZALEA_22_2:
+	text "Ha! That WEEDLE is"
+	line "adorable. I win!"
+	cont "Here, a prize for"
+	cont "you."
+	prompt
+QuestTitle_G_AZALEA_22:
+	db "SHOW-OFF<LF>CONTEST@"
+QuestTeaser_G_AZALEA_22:
+	db "Who has a cute<LF>WEEDLE?@"
+
+QuestHint_G_AZALEA_23_1:
+	db "Ask the woman<LF>in the AZALEA<LF>CENTER.@"
+QuestSay_G_AZALEA_23_1:
+	text "Every morning a"
+	line "BERRY sits on my"
+	cont "doorstep. I bet a"
+	cont "POKéMON from ILEX"
+	cont "FOREST leaves it."
+	cont "Go see?"
+	prompt
+QuestHint_G_AZALEA_23_2:
+	db "Go look on ILEX<LF>FOREST.@"
+QuestSay_G_AZALEA_23_2:
+	text "Little paw prints"
+	line "and BERRY juice. A"
+	cont "shy POKéMON lives"
+	cont "around here!"
+	prompt
+QuestHint_G_AZALEA_23_3:
+	db "Tell the woman<LF>in the AZALEA<LF>CENTER.@"
+QuestSay_G_AZALEA_23_3:
+	text "A shy POKéMON? How"
+	line "sweet! Here, for"
+	cont "your trouble."
+	prompt
+QuestTitle_G_AZALEA_23:
+	db "A BERRY A DAY@"
 QuestTeaser_G_AZALEA_23:
-	db "Painter wants a<LF>HOOTHOOT model.@"
+	db "Someone leaves a<LF>BERRY at my door.@"
 
 QuestHint_G_AZALEA_24_1:
-	db "Get the parcel:<LF>teacher,<LF>AZALEA.@"
+	db "Get the parcel<LF>from the old<LF>man in AZALEA.@"
 QuestSay_G_AZALEA_24_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "PICNICKER GINA on"
-	cont "ROUTE 34."
+	cont "this parcel to the"
+	cont "gentleman in"
+	cont "GOLDENROD GAME"
+	cont "CORNER."
 	prompt
 QuestHint_G_AZALEA_24_2:
-	db "Take it to the<LF>PICNICKER GINA.@"
+	db "Take it to the<LF>gentleman.@"
 QuestSay_G_AZALEA_24_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -12803,70 +12852,73 @@ QuestTeaser_G_AZALEA_24:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_AZALEA_25_1:
-	db "Ask the guy,<LF>ILEX FOREST.@"
+	db "Ask the girl in<LF>ILEX FOREST.@"
 QuestSay_G_AZALEA_25_1:
-	text "Something goes"
-	line "boing, boing on"
-	cont "ROUTE 33 every"
-	cont "night. Please go"
-	cont "find out what!"
+	text "The trees on ROUTE"
+	line "33 dropped so many"
+	cont "BERRIES I cannot"
+	cont "carry them. Go"
+	cont "look, take some"
+	cont "home!"
 	prompt
 QuestHint_G_AZALEA_25_2:
 	db "Go look on<LF>ROUTE 33.@"
 QuestSay_G_AZALEA_25_2:
-	text "A POKéMON bouncing"
-	line "on its tail in the"
-	cont "moonlight. Boing!"
+	text "BERRIES"
+	line "everywhere! Wild"
+	cont "POKéMON are having"
+	cont "a feast."
 	prompt
 QuestHint_G_AZALEA_25_3:
-	db "Tell the guy,<LF>ILEX FOREST.@"
+	db "Tell the girl<LF>in ILEX FOREST.@"
 QuestSay_G_AZALEA_25_3:
-	text "Just a bouncing"
-	line "POKéMON? I can"
-	cont "sleep now. Thanks!"
+	text "The POKéMON ate"
+	line "them all? That is"
+	cont "a happy ending."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_AZALEA_25:
-	db "NIGHT NOISES@"
+	db "TOO MANY<LF>BERRIES@"
 QuestTeaser_G_AZALEA_25:
-	db "Strange noises at<LF>night!@"
+	db "Help! Too many<LF>BERRIES!@"
 
 QuestHint_G_AZALEA_26_1:
-	db "Show a HOOTHOOT<LF>to the guy,<LF>ILEX FOREST.@"
+	db "Show the girl<LF>in AZALEA a<LF>HOPPIP.@"
 QuestSay_G_AZALEA_26_1:
-	text "A HOOTHOOT! I have"
+	text "A HOPPIP! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_AZALEA_26:
-	db "SHOW ME A<LF>HOOTHOOT@"
+	db "SHOW ME A<LF>HOPPIP@"
 QuestTeaser_G_AZALEA_26:
-	db "Wanted: a look at<LF>a HOOTHOOT.@"
+	db "Wanted: a look at<LF>a HOPPIP.@"
 
 QuestHint_G_AZALEA_27_1:
-	db "Show a CASCOON<LF>to the girl,<LF>ILEX FOREST.@"
+	db "Show the girl<LF>on ROUTE 33 a<LF>HOOTHOOT.@"
 QuestSay_G_AZALEA_27_1:
-	text "A CASCOON! I have"
+	text "A HOOTHOOT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_AZALEA_27:
-	db "SHOW ME A<LF>CASCOON@"
+	db "SHOW ME A<LF>HOOTHOOT@"
 QuestTeaser_G_AZALEA_27:
-	db "Wanted: a look at<LF>a CASCOON.@"
+	db "Wanted: a look at<LF>a HOOTHOOT.@"
 
 QuestHint_G_AZALEA_28_1:
-	db "Get the parcel:<LF>fishing guru,<LF>AZALEA CENTER.@"
+	db "Get the parcel<LF>from the girl<LF>in AZALEA.@"
 QuestSay_G_AZALEA_28_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "kid in GOLDENROD"
-	cont "CENTER."
+	cont "boy in RADIO"
+	cont "TOWER."
 	prompt
 QuestHint_G_AZALEA_28_2:
-	db "Take it to the<LF>kid, GOLDENROD<LF>CENTER.@"
+	db "Take it to the<LF>boy in RADIO<LF>TOWER.@"
 QuestSay_G_AZALEA_28_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -12879,13 +12931,13 @@ QuestTeaser_G_AZALEA_28:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_AZALEA_29_1:
-	db "Knock out 8<LF>PARAS on ILEX<LF>FOREST.@"
+	db "Knock out 5<LF>PARAS on ILEX<LF>FOREST.@"
 QuestSay_G_AZALEA_29_1:
 	text "That is enough"
 	line "PARAS for now."
 	prompt
 QuestHint_G_AZALEA_29_2:
-	db "Report to the<LF>boy, AZALEA.@"
+	db "Report to the<LF>boy in AZALEA.@"
 QuestSay_G_AZALEA_29_2:
 	text "You calmed the"
 	line "PARAS down? Thank"
@@ -12893,245 +12945,256 @@ QuestSay_G_AZALEA_29_2:
 	cont "be quiet again."
 	prompt
 QuestTitle_G_AZALEA_29:
-	db "8 PARAS TROUBLE@"
+	db "5 PARAS TROUBLE@"
 QuestTeaser_G_AZALEA_29:
 	db "Too many PARAS on<LF>ILEX FOREST!@"
 
 QuestHint_G_AZALEA_30_1:
-	db "Ask the old<LF>man, AZALEA.@"
+	db "Ask the girl on<LF>ROUTE 33.@"
 QuestSay_G_AZALEA_30_1:
-	text "I paint POKéMON,"
-	line "and I need a PARAS"
-	cont "to sit for me."
-	cont "Will yours pose?"
+	text "I walked out to"
+	line "ROUTE 33 and"
+	cont "forgot why. Could"
+	cont "you go there and"
+	cont "see if it jogs my"
+	cont "memory?"
 	prompt
 QuestHint_G_AZALEA_30_2:
-	db "Show a PARAS to<LF>the old man,<LF>AZALEA.@"
+	db "Go look on<LF>ROUTE 33.@"
 QuestSay_G_AZALEA_30_2:
-	text "Hold still…"
-	line "perfect! A"
-	cont "masterpiece. Here"
-	cont "is your model fee."
+	text "You look around. A"
+	line "lost picnic"
+	cont "blanket! That must"
+	cont "be it."
+	prompt
+QuestHint_G_AZALEA_30_3:
+	db "Tell the girl<LF>on ROUTE 33.@"
+QuestSay_G_AZALEA_30_3:
+	text "My picnic blanket!"
+	line "That is why I"
+	cont "went. Thanks!"
 	prompt
 QuestTitle_G_AZALEA_30:
-	db "POKéMON<LF>PORTRAIT@"
+	db "LOST IN THOUGHT@"
 QuestTeaser_G_AZALEA_30:
-	db "Painter wants a<LF>PARAS model.@"
+	db "I forgot why I<LF>came here.@"
 
 QuestHint_G_AZALEA_31_1:
-	db "Knock out 6<LF>GEODUDE on<LF>ROUTE 33.@"
+	db "Knock out 6<LF>HOOTHOOT on<LF>ILEX FOREST.@"
 QuestSay_G_AZALEA_31_1:
 	text "That is enough"
-	line "GEODUDE for now."
+	line "HOOTHOOT for now."
 	prompt
 QuestHint_G_AZALEA_31_2:
-	db "Report to the<LF>fishing guru,<LF>AZALEA CENTER.@"
+	db "Report to the<LF>gentleman.@"
 QuestSay_G_AZALEA_31_2:
 	text "You calmed the"
-	line "GEODUDE down?"
+	line "HOOTHOOT down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_AZALEA_31:
-	db "6 GEODUDE<LF>TROUBLE@"
+	db "6 HOOTHOOT<LF>TROUBLE@"
 QuestTeaser_G_AZALEA_31:
-	db "Too many GEODUDE<LF>on ROUTE 33!@"
+	db "Too many HOOTHOOT<LF>on ILEX FOREST!@"
 
 QuestHint_G_GOLDENROD_0_1:
-	db "Ask the girl,<LF>GOLDENROD DEPT<LF>STORE 6 F.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_GOLDENROD_0_1:
+	text "My friend says"
+	line "nobody here has a"
+	cont "cute SNUBBULL."
+	cont "Show me one so I"
+	cont "can win the"
+	cont "argument!"
+	prompt
+QuestHint_G_GOLDENROD_0_2:
+	db "Show the<LF>gentleman a<LF>SNUBBULL.@"
+QuestSay_G_GOLDENROD_0_2:
+	text "Ha! That SNUBBULL"
+	line "is adorable. I"
+	cont "win! Here, a prize"
+	cont "for you."
+	prompt
+QuestTitle_G_GOLDENROD_0:
+	db "SHOW-OFF<LF>CONTEST@"
+QuestTeaser_G_GOLDENROD_0:
+	db "Who has a cute<LF>SNUBBULL?@"
+
+QuestHint_G_GOLDENROD_1_1:
+	db "Knock out 5<LF>RALTS on ROUTE<LF>34.@"
+QuestSay_G_GOLDENROD_1_1:
+	text "That is enough"
+	line "RALTS for now."
+	prompt
+QuestHint_G_GOLDENROD_1_2:
+	db "Report to the<LF>clerk in RADIO<LF>TOWER.@"
+QuestSay_G_GOLDENROD_1_2:
+	text "You calmed the"
+	line "RALTS down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
+	prompt
+QuestTitle_G_GOLDENROD_1:
+	db "5 RALTS TROUBLE@"
+QuestTeaser_G_GOLDENROD_1:
+	db "Too many RALTS on<LF>ROUTE 34!@"
+
+
+SECTION "Quest Text 12", ROMX
+
+QuestHint_G_GOLDENROD_2_1:
+	db "Show the man a<LF>VOLBEAT.@"
+QuestSay_G_GOLDENROD_2_1:
+	text "A VOLBEAT! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
+	prompt
+QuestTitle_G_GOLDENROD_2:
+	db "SHOW ME A<LF>VOLBEAT@"
+QuestTeaser_G_GOLDENROD_2:
+	db "Wanted: a look at<LF>a VOLBEAT.@"
+
+QuestHint_G_GOLDENROD_3_1:
+	db "Ask the girl in<LF>RADIO TOWER.@"
+QuestSay_G_GOLDENROD_3_1:
 	text "Every time I shout"
 	line "on NATIONAL PARK,"
 	cont "something shouts"
 	cont "back wrong. Who is"
 	cont "it?"
 	prompt
-QuestHint_G_GOLDENROD_0_2:
+QuestHint_G_GOLDENROD_3_2:
 	db "Go look on<LF>NATIONAL PARK.@"
-QuestSay_G_GOLDENROD_0_2:
+QuestSay_G_GOLDENROD_3_2:
 	text "You shout."
 	line "Something giggles"
 	cont "and runs off. A"
 	cont "prankster POKéMON!"
 	prompt
-QuestHint_G_GOLDENROD_0_3:
-	db "Tell the girl,<LF>GOLDENROD DEPT<LF>STORE 6 F.@"
-QuestSay_G_GOLDENROD_0_3:
+QuestHint_G_GOLDENROD_3_3:
+	db "Tell the girl<LF>in RADIO TOWER.@"
+QuestSay_G_GOLDENROD_3_3:
 	text "A prankster"
 	line "POKéMON! I knew it"
 	cont "was not a ghost."
 	cont "Thanks!"
 	prompt
-QuestTitle_G_GOLDENROD_0:
+QuestTitle_G_GOLDENROD_3:
 	db "THE ECHO@"
-QuestTeaser_G_GOLDENROD_0:
+QuestTeaser_G_GOLDENROD_3:
 	db "Who keeps copying<LF>my voice?@"
 
-QuestHint_G_GOLDENROD_1_1:
-	db "Knock out 8<LF>PIDGEY on ROUTE<LF>34.@"
-QuestSay_G_GOLDENROD_1_1:
-	text "That is enough"
-	line "PIDGEY for now."
+QuestHint_G_GOLDENROD_4_1:
+	db "Ask the woman.@"
+QuestSay_G_GOLDENROD_4_1:
+	text "I lost my bracelet"
+	line "on BURNED TOWER."
+	cont "Could you look for"
+	cont "it?"
 	prompt
-QuestHint_G_GOLDENROD_1_2:
-	db "Report to the<LF>girl, RADIO<LF>TOWER 1 F.@"
-QuestSay_G_GOLDENROD_1_2:
-	text "You calmed the"
-	line "PIDGEY down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+QuestHint_G_GOLDENROD_4_2:
+	db "Search BURNED<LF>TOWER for the<LF>bracelet.@"
+QuestSay_G_GOLDENROD_4_2:
+	text "Found it! A"
+	line "bracelet, just"
+	cont "like the note"
+	cont "said."
 	prompt
-QuestTitle_G_GOLDENROD_1:
-	db "8 PIDGEY<LF>TROUBLE@"
-QuestTeaser_G_GOLDENROD_1:
-	db "Too many PIDGEY on<LF>ROUTE 34!@"
-
-
-SECTION "Quest Text 12", ROMX
-
-QuestHint_G_GOLDENROD_2_1:
-	db "Show a RALTS to<LF>the PICNICKER<LF>GINA.@"
-QuestSay_G_GOLDENROD_2_1:
-	text "A RALTS! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+QuestHint_G_GOLDENROD_4_3:
+	db "Return it to<LF>the woman.@"
+QuestSay_G_GOLDENROD_4_3:
+	text "My bracelet! Thank"
+	line "you so much!"
 	prompt
-QuestTitle_G_GOLDENROD_2:
-	db "SHOW ME A RALTS@"
-QuestTeaser_G_GOLDENROD_2:
-	db "Wanted: a look at<LF>a RALTS.@"
+QuestTitle_G_GOLDENROD_4:
+	db "LOST: MY<LF>BRACELET@"
+QuestTeaser_G_GOLDENROD_4:
+	db "Lost: a bracelet<LF>on BURNED TOWER.@"
 
-QuestHint_G_GOLDENROD_3_1:
-	db "Ask the boy,<LF>RADIO TOWER 1<LF>F.@"
-QuestSay_G_GOLDENROD_3_1:
+QuestHint_G_GOLDENROD_5_1:
+	db "Ask the old man<LF>in GOLDENROD.@"
+QuestSay_G_GOLDENROD_5_1:
 	text "My POKéMON SPOT"
 	line "ran off toward"
-	cont "BURNED TOWER 1 F."
-	cont "It comes back when"
-	cont "it is ready, but"
-	cont "can you check?"
+	cont "ROUTE 34. It comes"
+	cont "back when it is"
+	cont "ready, but can you"
+	cont "check?"
 	prompt
-QuestHint_G_GOLDENROD_3_2:
-	db "Go look on<LF>BURNED TOWER 1<LF>F.@"
-QuestSay_G_GOLDENROD_3_2:
+QuestHint_G_GOLDENROD_5_2:
+	db "Go look on<LF>ROUTE 34.@"
+QuestSay_G_GOLDENROD_5_2:
 	text "SPOT is chasing"
 	line "butterflies. It"
 	cont "looks happy and"
 	cont "heads home."
 	prompt
-QuestHint_G_GOLDENROD_3_3:
-	db "Tell the boy,<LF>RADIO TOWER 1<LF>F.@"
-QuestSay_G_GOLDENROD_3_3:
+QuestHint_G_GOLDENROD_5_3:
+	db "Tell the old<LF>man in<LF>GOLDENROD.@"
+QuestSay_G_GOLDENROD_5_3:
 	text "SPOT came home"
 	line "tired and happy."
 	cont "Thank you for"
 	cont "checking!"
 	prompt
-QuestTitle_G_GOLDENROD_3:
+QuestTitle_G_GOLDENROD_5:
 	db "WHERE IS SPOT?@"
-QuestTeaser_G_GOLDENROD_3:
+QuestTeaser_G_GOLDENROD_5:
 	db "Have you seen my<LF>POKéMON SPOT?@"
 
-QuestHint_G_GOLDENROD_4_1:
-	db "Ask the boy,<LF>RADIO TOWER 1<LF>F.@"
-QuestSay_G_GOLDENROD_4_1:
+QuestHint_G_GOLDENROD_6_1:
+	db "Ask the boy in<LF>RADIO TOWER.@"
+QuestSay_G_GOLDENROD_6_1:
 	text "I lost my lucky"
 	line "hat on NATIONAL"
 	cont "PARK. Could you"
 	cont "look for it?"
 	prompt
-QuestHint_G_GOLDENROD_4_2:
+QuestHint_G_GOLDENROD_6_2:
 	db "Search NATIONAL<LF>PARK for the<LF>lucky hat.@"
-QuestSay_G_GOLDENROD_4_2:
+QuestSay_G_GOLDENROD_6_2:
 	text "Found it! A lucky"
 	line "hat, just like the"
 	cont "note said."
 	prompt
-QuestHint_G_GOLDENROD_4_3:
-	db "Return it to<LF>the boy, RADIO<LF>TOWER 1 F.@"
-QuestSay_G_GOLDENROD_4_3:
+QuestHint_G_GOLDENROD_6_3:
+	db "Return it to<LF>the boy in<LF>RADIO TOWER.@"
+QuestSay_G_GOLDENROD_6_3:
 	text "My lucky hat!"
 	line "Thank you so much!"
 	prompt
-QuestTitle_G_GOLDENROD_4:
+QuestTitle_G_GOLDENROD_6:
 	db "LOST: MY LUCKY<LF>HAT@"
-QuestTeaser_G_GOLDENROD_4:
+QuestTeaser_G_GOLDENROD_6:
 	db "Lost: a lucky hat<LF>on NATIONAL PARK.@"
 
-QuestHint_G_GOLDENROD_5_1:
-	db "Get the parcel:<LF>girl, GOLDENROD<LF>DEPT STORE 6 F.@"
-QuestSay_G_GOLDENROD_5_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to"
-	cont "LASS DANA on ROUTE"
-	cont "38."
-	prompt
-QuestHint_G_GOLDENROD_5_2:
-	db "Take it to the<LF>LASS DANA.@"
-QuestSay_G_GOLDENROD_5_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
-	prompt
-QuestTitle_G_GOLDENROD_5:
-	db "PLEASE DELIVER<LF>A PARCEL@"
-QuestTeaser_G_GOLDENROD_5:
-	db "Wanted: someone to<LF>carry a parcel.@"
-
-QuestHint_G_GOLDENROD_6_1:
-	db "Ask the boy,<LF>RADIO TOWER 1<LF>F.@"
-QuestSay_G_GOLDENROD_6_1:
-	text "I lost my compass"
-	line "on NATIONAL PARK."
-	cont "Could you look for"
-	cont "it?"
-	prompt
-QuestHint_G_GOLDENROD_6_2:
-	db "Search NATIONAL<LF>PARK for the<LF>compass.@"
-QuestSay_G_GOLDENROD_6_2:
-	text "Found it! A"
-	line "compass, just like"
-	cont "the note said."
-	prompt
-QuestHint_G_GOLDENROD_6_3:
-	db "Return it to<LF>the boy, RADIO<LF>TOWER 1 F.@"
-QuestSay_G_GOLDENROD_6_3:
-	text "My compass! Thank"
-	line "you so much!"
-	prompt
-QuestTitle_G_GOLDENROD_6:
-	db "LOST: MY<LF>COMPASS@"
-QuestTeaser_G_GOLDENROD_6:
-	db "Lost: a compass on<LF>NATIONAL PARK.@"
-
 QuestHint_G_GOLDENROD_7_1:
-	db "Show a KOFFING<LF>to the old man,<LF>GOLDENROD.@"
+	db "Show the girl a<LF>JIGGLYPUFF.@"
 QuestSay_G_GOLDENROD_7_1:
-	text "A KOFFING! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A JIGGLYPUFF! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_GOLDENROD_7:
-	db "SHOW ME A<LF>KOFFING@"
+	db "SHOW ME A<LF>JIGGLYPUFF@"
 QuestTeaser_G_GOLDENROD_7:
-	db "Wanted: a look at<LF>a KOFFING.@"
+	db "Wanted: a look at<LF>a JIGGLYPUFF.@"
 
 QuestHint_G_GOLDENROD_8_1:
-	db "Get the parcel:<LF>girl, GOLDENROD<LF>CENTER.@"
+	db "Get the parcel<LF>from the girl<LF>in RADIO TOWER.@"
 QuestSay_G_GOLDENROD_8_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "sage in BURNED"
-	cont "TOWER 1 F."
+	cont "trainer in the"
+	cont "ECRUTEAK CENTER."
 	prompt
 QuestHint_G_GOLDENROD_8_2:
-	db "Take it to the<LF>sage, BURNED<LF>TOWER 1 F.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_GOLDENROD_8_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -13144,16 +13207,16 @@ QuestTeaser_G_GOLDENROD_8:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_GOLDENROD_9_1:
-	db "Get the parcel:<LF>PICNICKER GINA.@"
+	db "Get the parcel<LF>from the kid.@"
 QuestSay_G_GOLDENROD_9_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "fisher in ROUTE"
-	cont "36."
+	cont "trainer in the"
+	cont "ECRUTEAK CENTER."
 	prompt
 QuestHint_G_GOLDENROD_9_2:
-	db "Take it to the<LF>fisher, ROUTE<LF>36.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_GOLDENROD_9_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -13166,50 +13229,52 @@ QuestTeaser_G_GOLDENROD_9:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_GOLDENROD_10_1:
-	db "Show a RALTS to<LF>the boy, RADIO<LF>TOWER 1 F.@"
+	db "Show the girl<LF>in RADIO TOWER<LF>an ILLUMISE.@"
 QuestSay_G_GOLDENROD_10_1:
-	text "A RALTS! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "An ILLUMISE! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_GOLDENROD_10:
-	db "SHOW ME A RALTS@"
+	db "SHOW ME AN<LF>ILLUMISE@"
 QuestTeaser_G_GOLDENROD_10:
-	db "Wanted: a look at<LF>a RALTS.@"
+	db "Wanted: a look at<LF>an ILLUMISE.@"
 
 QuestHint_G_GOLDENROD_11_1:
-	db "Ask the<LF>PICNICKER GINA.@"
+	db "Ask the girl in<LF>GOLDENROD DEPT<LF>STORE.@"
 QuestSay_G_GOLDENROD_11_1:
-	text "I packed a picnic"
-	line "but forgot the"
-	cont "best part: a"
-	cont "REPEL. Could you"
-	cont "bring one?"
+	text "I have read all"
+	line "about RATICATE but"
+	cont "never met one."
+	cont "Could you show me"
+	cont "yours?"
 	prompt
 QuestHint_G_GOLDENROD_11_2:
-	db "Bring a REPEL<LF>to the<LF>PICNICKER GINA.@"
+	db "Show the girl a<LF>RATICATE.@"
 QuestSay_G_GOLDENROD_11_2:
-	text "Now it is a real"
-	line "picnic! Share this"
-	cont "with your POKéMON."
+	text "Wow, a real"
+	line "RATICATE! It is"
+	cont "even better than"
+	cont "in books. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_GOLDENROD_11:
-	db "PICNIC FOR ONE@"
+	db "A POKéMON PEN<LF>PAL@"
 QuestTeaser_G_GOLDENROD_11:
-	db "My picnic needs<LF>one more thing.@"
+	db "I want to meet a<LF>RATICATE.@"
 
 QuestHint_G_GOLDENROD_12_1:
-	db "Get the parcel:<LF>girl, RADIO<LF>TOWER 1 F.@"
+	db "Get the parcel<LF>from the clerk.@"
 QuestSay_G_GOLDENROD_12_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "LASS DANA on ROUTE"
-	cont "38."
+	cont "this parcel to the"
+	cont "fisher on ROUTE"
+	cont "36."
 	prompt
 QuestHint_G_GOLDENROD_12_2:
-	db "Take it to the<LF>LASS DANA.@"
+	db "Take it to the<LF>fisher on ROUTE<LF>36.@"
 QuestSay_G_GOLDENROD_12_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -13222,29 +13287,38 @@ QuestTeaser_G_GOLDENROD_12:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_GOLDENROD_13_1:
-	db "Show a NUMEL to<LF>the old man,<LF>GOLDENROD.@"
+	db "Get the parcel<LF>from the kid.@"
 QuestSay_G_GOLDENROD_13_1:
-	text "A NUMEL! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to"
+	cont "BEAUTY OLIVIA on"
+	cont "ROUTE 38."
+	prompt
+QuestHint_G_GOLDENROD_13_2:
+	db "Take it to<LF>BEAUTY OLIVIA.@"
+QuestSay_G_GOLDENROD_13_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_GOLDENROD_13:
-	db "SHOW ME A NUMEL@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_GOLDENROD_13:
-	db "Wanted: a look at<LF>a NUMEL.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_GOLDENROD_14_1:
-	db "Get the parcel:<LF>PICNICKER GINA.@"
+	db "Get the parcel<LF>from the old<LF>man.@"
 QuestSay_G_GOLDENROD_14_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "old man in"
-	cont "ECRUTEAK."
+	cont "fisher on ROUTE"
+	cont "36."
 	prompt
 QuestHint_G_GOLDENROD_14_2:
-	db "Take it to the<LF>old man,<LF>ECRUTEAK.@"
+	db "Take it to the<LF>fisher on ROUTE<LF>36.@"
 QuestSay_G_GOLDENROD_14_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -13257,16 +13331,16 @@ QuestTeaser_G_GOLDENROD_14:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_GOLDENROD_15_1:
-	db "Ask the old<LF>man, GOLDENROD.@"
+	db "Ask PICNICKER<LF>GINA.@"
 QuestSay_G_GOLDENROD_15_1:
 	text "I would love to"
-	line "raise a LEDYBA"
+	line "raise a SUNKERN"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_GOLDENROD_15_2:
-	db "Bring the old<LF>man, GOLDENROD<LF>a LEDYBA EGG.@"
+	db "Bring PICNICKER<LF>GINA a SUNKERN<LF>EGG.@"
 QuestSay_G_GOLDENROD_15_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -13277,138 +13351,133 @@ QuestSay_G_GOLDENROD_15_2:
 QuestTitle_G_GOLDENROD_15:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_GOLDENROD_15:
-	db "Wanted: a LEDYBA<LF>EGG.@"
+	db "Wanted: a SUNKERN<LF>EGG.@"
 
 QuestHint_G_GOLDENROD_16_1:
-	db "Ask the kid,<LF>GOLDENROD<LF>CENTER.@"
+	db "Ask PICNICKER<LF>GINA.@"
 QuestSay_G_GOLDENROD_16_1:
-	text "Every morning a"
-	line "BERRY sits on my"
-	cont "doorstep. I bet a"
-	cont "POKéMON from ROUTE"
-	cont "34 leaves it. Go"
-	cont "see?"
+	text "I walked out to"
+	line "ROUTE 34 and"
+	cont "forgot why. Could"
+	cont "you go there and"
+	cont "see if it jogs my"
+	cont "memory?"
 	prompt
 QuestHint_G_GOLDENROD_16_2:
 	db "Go look on<LF>ROUTE 34.@"
 QuestSay_G_GOLDENROD_16_2:
-	text "Little paw prints"
-	line "and BERRY juice. A"
-	cont "shy POKéMON lives"
-	cont "around here!"
+	text "You look around. A"
+	line "lost picnic"
+	cont "blanket! That must"
+	cont "be it."
 	prompt
 QuestHint_G_GOLDENROD_16_3:
-	db "Tell the kid,<LF>GOLDENROD<LF>CENTER.@"
+	db "Tell PICNICKER<LF>GINA.@"
 QuestSay_G_GOLDENROD_16_3:
-	text "A shy POKéMON? How"
-	line "sweet! Here, for"
-	cont "your trouble."
+	text "My picnic blanket!"
+	line "That is why I"
+	cont "went. Thanks!"
 	prompt
 QuestTitle_G_GOLDENROD_16:
-	db "A BERRY A DAY@"
+	db "LOST IN THOUGHT@"
 QuestTeaser_G_GOLDENROD_16:
-	db "Someone leaves a<LF>BERRY at my door.@"
+	db "I forgot why I<LF>came here.@"
 
 QuestHint_G_GOLDENROD_17_1:
-	db "Ask the girl,<LF>RADIO TOWER 1<LF>F.@"
+	db "Ask the boy in<LF>RADIO TOWER.@"
 QuestSay_G_GOLDENROD_17_1:
-	text "I lost my lucky"
-	line "hat on NATIONAL"
-	cont "PARK. Could you"
-	cont "look for it?"
+	text "I lost my compass"
+	line "on NATIONAL PARK."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_GOLDENROD_17_2:
-	db "Search NATIONAL<LF>PARK for the<LF>lucky hat.@"
+	db "Search NATIONAL<LF>PARK for the<LF>compass.@"
 QuestSay_G_GOLDENROD_17_2:
-	text "Found it! A lucky"
-	line "hat, just like the"
-	cont "note said."
+	text "Found it! A"
+	line "compass, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_GOLDENROD_17_3:
-	db "Return it to<LF>the girl, RADIO<LF>TOWER 1 F.@"
+	db "Return it to<LF>the boy in<LF>RADIO TOWER.@"
 QuestSay_G_GOLDENROD_17_3:
-	text "My lucky hat!"
-	line "Thank you so much!"
+	text "My compass! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_GOLDENROD_17:
-	db "LOST: MY LUCKY<LF>HAT@"
+	db "LOST: MY<LF>COMPASS@"
 QuestTeaser_G_GOLDENROD_17:
-	db "Lost: a lucky hat<LF>on NATIONAL PARK.@"
+	db "Lost: a compass on<LF>NATIONAL PARK.@"
 
 QuestHint_G_GOLDENROD_18_1:
-	db "Knock out 8<LF>NUMEL on BURNED<LF>TOWER 1 F.@"
+	db "Knock out 5<LF>HOOTHOOT on<LF>NATIONAL PARK.@"
 QuestSay_G_GOLDENROD_18_1:
 	text "That is enough"
-	line "NUMEL for now."
+	line "HOOTHOOT for now."
 	prompt
 QuestHint_G_GOLDENROD_18_2:
-	db "Report to the<LF>kid, GOLDENROD<LF>CENTER.@"
+	db "Report to the<LF>clerk.@"
 QuestSay_G_GOLDENROD_18_2:
 	text "You calmed the"
-	line "NUMEL down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "HOOTHOOT down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_GOLDENROD_18:
-	db "8 NUMEL TROUBLE@"
+	db "5 HOOTHOOT<LF>TROUBLE@"
 QuestTeaser_G_GOLDENROD_18:
-	db "Too many NUMEL on<LF>BURNED TOWER 1 F!@"
+	db "Too many HOOTHOOT<LF>on NATIONAL PARK!@"
 
 QuestHint_G_GOLDENROD_19_1:
-	db "Show a WEEDLE<LF>to the old man,<LF>GOLDENROD.@"
+	db "Show the<LF>gentleman a<LF>RALTS.@"
 QuestSay_G_GOLDENROD_19_1:
-	text "A WEEDLE! I have"
+	text "A RALTS! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_GOLDENROD_19:
-	db "SHOW ME A<LF>WEEDLE@"
+	db "SHOW ME A RALTS@"
 QuestTeaser_G_GOLDENROD_19:
-	db "Wanted: a look at<LF>a WEEDLE.@"
+	db "Wanted: a look at<LF>a RALTS.@"
 
 QuestHint_G_GOLDENROD_20_1:
-	db "Ask the kid,<LF>GOLDENROD<LF>CENTER.@"
+	db "Ask the woman.@"
 QuestSay_G_GOLDENROD_20_1:
-	text "My POKéMON SPOT"
-	line "ran off toward"
-	cont "BURNED TOWER 1 F."
-	cont "It comes back when"
-	cont "it is ready, but"
-	cont "can you check?"
+	text "My friend says"
+	line "nobody here has a"
+	cont "cute RATICATE."
+	cont "Show me one so I"
+	cont "can win the"
+	cont "argument!"
 	prompt
 QuestHint_G_GOLDENROD_20_2:
-	db "Go look on<LF>BURNED TOWER 1<LF>F.@"
+	db "Show the woman<LF>a RATICATE.@"
 QuestSay_G_GOLDENROD_20_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
-	prompt
-QuestHint_G_GOLDENROD_20_3:
-	db "Tell the kid,<LF>GOLDENROD<LF>CENTER.@"
-QuestSay_G_GOLDENROD_20_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "Ha! That RATICATE"
+	line "is adorable. I"
+	cont "win! Here, a prize"
+	cont "for you."
 	prompt
 QuestTitle_G_GOLDENROD_20:
-	db "WHERE IS SPOT?@"
+	db "SHOW-OFF<LF>CONTEST@"
 QuestTeaser_G_GOLDENROD_20:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "Who has a cute<LF>RATICATE?@"
 
 QuestHint_G_GOLDENROD_21_1:
-	db "Ask the girl,<LF>RADIO TOWER 1<LF>F.@"
+	db "Ask the girl in<LF>RADIO TOWER.@"
 QuestSay_G_GOLDENROD_21_1:
 	text "I would love to"
 	line "raise a RATTATA"
-	cont "from an EGG. The"
+	cont "from an EGG, one"
+	cont "that knows"
+	cont "SCREECH. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_GOLDENROD_21_2:
-	db "Bring the girl,<LF>RADIO TOWER 1 F<LF>a RATTATA EGG.@"
+	db "Bring the girl<LF>a RATTATA EGG<LF>with SCREECH.@"
 QuestSay_G_GOLDENROD_21_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -13422,35 +13491,35 @@ QuestTeaser_G_GOLDENROD_21:
 	db "Wanted: a RATTATA<LF>EGG.@"
 
 QuestHint_G_GOLDENROD_22_1:
-	db "Knock out 8<LF>WEEDLE on<LF>NATIONAL PARK.@"
+	db "Knock out 5<LF>PIDGEY on<LF>NATIONAL PARK.@"
 QuestSay_G_GOLDENROD_22_1:
 	text "That is enough"
-	line "WEEDLE for now."
+	line "PIDGEY for now."
 	prompt
 QuestHint_G_GOLDENROD_22_2:
-	db "Report to the<LF>girl, GOLDENROD<LF>DEPT STORE 6 F.@"
+	db "Report to the<LF>clerk in RADIO<LF>TOWER.@"
 QuestSay_G_GOLDENROD_22_2:
 	text "You calmed the"
-	line "WEEDLE down? Thank"
+	line "PIDGEY down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_GOLDENROD_22:
-	db "8 WEEDLE<LF>TROUBLE@"
+	db "5 PIDGEY<LF>TROUBLE@"
 QuestTeaser_G_GOLDENROD_22:
-	db "Too many WEEDLE on<LF>NATIONAL PARK!@"
+	db "Too many PIDGEY on<LF>NATIONAL PARK!@"
 
 QuestHint_G_GOLDENROD_23_1:
-	db "Get the parcel:<LF>PICNICKER GINA.@"
+	db "Get the parcel<LF>from the girl<LF>in RADIO TOWER.@"
 QuestSay_G_GOLDENROD_23_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "fisher in"
-	cont "ECRUTEAK."
+	cont "fisher on ROUTE"
+	cont "36."
 	prompt
 QuestHint_G_GOLDENROD_23_2:
-	db "Take it to the<LF>fisher,<LF>ECRUTEAK.@"
+	db "Take it to the<LF>fisher on ROUTE<LF>36.@"
 QuestSay_G_GOLDENROD_23_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -13463,61 +13532,60 @@ QuestTeaser_G_GOLDENROD_23:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_GOLDENROD_24_1:
-	db "Knock out 4<LF>HOOTHOOT on<LF>ROUTE 34.@"
+	db "Knock out 6<LF>RATTATA on<LF>BURNED TOWER.@"
 QuestSay_G_GOLDENROD_24_1:
 	text "That is enough"
-	line "HOOTHOOT for now."
+	line "RATTATA for now."
 	prompt
 QuestHint_G_GOLDENROD_24_2:
-	db "Report to the<LF>kid, GOLDENROD<LF>CENTER.@"
+	db "Report to the<LF>old man in<LF>GOLDENROD.@"
 QuestSay_G_GOLDENROD_24_2:
 	text "You calmed the"
-	line "HOOTHOOT down?"
+	line "RATTATA down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_GOLDENROD_24:
-	db "4 HOOTHOOT<LF>TROUBLE@"
+	db "6 RATTATA<LF>TROUBLE@"
 QuestTeaser_G_GOLDENROD_24:
-	db "Too many HOOTHOOT<LF>on ROUTE 34!@"
+	db "Too many RATTATA<LF>on BURNED TOWER!@"
 
 QuestHint_G_GOLDENROD_25_1:
-	db "Ask the<LF>PICNICKER GINA.@"
+	db "Ask the kid in<LF>the GOLDENROD<LF>CENTER.@"
 QuestSay_G_GOLDENROD_25_1:
-	text "I have read all"
-	line "about LEDYBA but"
-	cont "never met one."
-	cont "Could you show me"
-	cont "yours?"
+	text "I want a POKéMON"
+	line "friend. Is a NUMEL"
+	cont "nice? Show me"
+	cont "yours, please!"
 	prompt
 QuestHint_G_GOLDENROD_25_2:
-	db "Show a LEDYBA<LF>to the<LF>PICNICKER GINA.@"
+	db "Show the kid in<LF>the GOLDENROD<LF>CENTER a NUMEL.@"
 QuestSay_G_GOLDENROD_25_2:
-	text "Wow, a real"
-	line "LEDYBA! It is even"
-	cont "better than in"
-	cont "books. Thank you!"
+	text "It is so friendly!"
+	line "I want one now."
+	cont "Thanks for showing"
+	cont "me!"
 	prompt
 QuestTitle_G_GOLDENROD_25:
-	db "A POKéMON PEN<LF>PAL@"
+	db "BEST FRIENDS@"
 QuestTeaser_G_GOLDENROD_25:
-	db "I want to meet a<LF>LEDYBA.@"
+	db "Is a NUMEL a good<LF>friend?@"
 
 
 SECTION "Quest Text 13", ROMX
 
 QuestHint_G_GOLDENROD_26_1:
-	db "Ask the<LF>PICNICKER GINA.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_GOLDENROD_26_1:
 	text "I would love to"
-	line "raise a RATICATE"
+	line "raise a LEDYBA"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_GOLDENROD_26_2:
-	db "Bring the<LF>PICNICKER GINA<LF>a RATICATE EGG.@"
+	db "Bring the<LF>gentleman a<LF>LEDYBA EGG.@"
 QuestSay_G_GOLDENROD_26_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -13528,51 +13596,52 @@ QuestSay_G_GOLDENROD_26_2:
 QuestTitle_G_GOLDENROD_26:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_GOLDENROD_26:
-	db "Wanted: a RATICATE<LF>EGG.@"
+	db "Wanted: a LEDYBA<LF>EGG.@"
 
 QuestHint_G_GOLDENROD_27_1:
-	db "Show a SPINARAK<LF>to the old man,<LF>GOLDENROD.@"
+	db "Show the girl a<LF>RALTS.@"
 QuestSay_G_GOLDENROD_27_1:
-	text "A SPINARAK! I have"
+	text "A RALTS! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_GOLDENROD_27:
-	db "SHOW ME A<LF>SPINARAK@"
+	db "SHOW ME A RALTS@"
 QuestTeaser_G_GOLDENROD_27:
-	db "Wanted: a look at<LF>a SPINARAK.@"
+	db "Wanted: a look at<LF>a RALTS.@"
 
 QuestHint_G_GOLDENROD_28_1:
-	db "Knock out 4<LF>ABRA on ROUTE<LF>34.@"
+	db "Knock out 5<LF>HOOTHOOT on<LF>NATIONAL PARK.@"
 QuestSay_G_GOLDENROD_28_1:
 	text "That is enough"
-	line "ABRA for now."
+	line "HOOTHOOT for now."
 	prompt
 QuestHint_G_GOLDENROD_28_2:
-	db "Report to the<LF>girl, GOLDENROD<LF>DEPT STORE 6 F.@"
+	db "Report to the<LF>man.@"
 QuestSay_G_GOLDENROD_28_2:
 	text "You calmed the"
-	line "ABRA down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "HOOTHOOT down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_GOLDENROD_28:
-	db "4 ABRA TROUBLE@"
+	db "5 HOOTHOOT<LF>TROUBLE@"
 QuestTeaser_G_GOLDENROD_28:
-	db "Too many ABRA on<LF>ROUTE 34!@"
+	db "Too many HOOTHOOT<LF>on NATIONAL PARK!@"
 
 QuestHint_G_GOLDENROD_29_1:
-	db "Get the parcel:<LF>man, GOLDENROD<LF>GAME CORNER.@"
+	db "Get the parcel<LF>from the old<LF>man.@"
 QuestSay_G_GOLDENROD_29_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to the"
-	cont "fisher in ROUTE"
-	cont "36."
+	cont "this parcel to"
+	cont "BEAUTY OLIVIA on"
+	cont "ROUTE 38."
 	prompt
 QuestHint_G_GOLDENROD_29_2:
-	db "Take it to the<LF>fisher, ROUTE<LF>36.@"
+	db "Take it to<LF>BEAUTY OLIVIA.@"
 QuestSay_G_GOLDENROD_29_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -13585,55 +13654,55 @@ QuestTeaser_G_GOLDENROD_29:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_GOLDENROD_30_1:
-	db "Show a LEDYBA<LF>to the<LF>PICNICKER GINA.@"
+	db "Show the old<LF>man a NUMEL.@"
 QuestSay_G_GOLDENROD_30_1:
-	text "A LEDYBA! I have"
+	text "A NUMEL! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_GOLDENROD_30:
-	db "SHOW ME A<LF>LEDYBA@"
+	db "SHOW ME A NUMEL@"
 QuestTeaser_G_GOLDENROD_30:
-	db "Wanted: a look at<LF>a LEDYBA.@"
+	db "Wanted: a look at<LF>a NUMEL.@"
 
 QuestHint_G_GOLDENROD_31_1:
-	db "Ask the old<LF>man, GOLDENROD.@"
+	db "Ask PICNICKER<LF>GINA.@"
 QuestSay_G_GOLDENROD_31_1:
-	text "I lost my whistle"
-	line "on BURNED TOWER 1"
-	cont "F. Could you look"
-	cont "for it?"
+	text "I lost my house"
+	line "key on BURNED"
+	cont "TOWER. Could you"
+	cont "look for it?"
 	prompt
 QuestHint_G_GOLDENROD_31_2:
-	db "Search BURNED<LF>TOWER 1 F for<LF>the whistle.@"
+	db "Search BURNED<LF>TOWER for the<LF>house key.@"
 QuestSay_G_GOLDENROD_31_2:
-	text "Found it! A"
-	line "whistle, just like"
-	cont "the note said."
+	text "Found it! A house"
+	line "key, just like the"
+	cont "note said."
 	prompt
 QuestHint_G_GOLDENROD_31_3:
-	db "Return it to<LF>the old man,<LF>GOLDENROD.@"
+	db "Return it to<LF>PICNICKER GINA.@"
 QuestSay_G_GOLDENROD_31_3:
-	text "My whistle! Thank"
-	line "you so much!"
+	text "My house key!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_GOLDENROD_31:
-	db "LOST: MY<LF>WHISTLE@"
+	db "LOST: MY HOUSE<LF>KEY@"
 QuestTeaser_G_GOLDENROD_31:
-	db "Lost: a whistle on<LF>BURNED TOWER 1 F.@"
+	db "Lost: a house key<LF>on BURNED TOWER.@"
 
 QuestHint_G_ECRUTEAK_0_1:
-	db "Get the parcel:<LF>LASS DANA.@"
+	db "Get the parcel<LF>from LASS DANA.@"
 QuestSay_G_ECRUTEAK_0_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "fisher in OLIVINE"
-	cont "CENTER."
+	cont "fisher in the"
+	cont "OLIVINE CENTER."
 	prompt
 QuestHint_G_ECRUTEAK_0_2:
-	db "Take it to the<LF>fisher, OLIVINE<LF>CENTER.@"
+	db "Take it to the<LF>fisher in the<LF>OLIVINE CENTER.@"
 QuestSay_G_ECRUTEAK_0_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -13646,16 +13715,16 @@ QuestTeaser_G_ECRUTEAK_0:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ECRUTEAK_1_1:
-	db "Get the parcel:<LF>fisher, ROUTE<LF>36.@"
+	db "Get the parcel<LF>from the fisher<LF>on ROUTE 36.@"
 QuestSay_G_ECRUTEAK_1_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "fisher in OLIVINE"
-	cont "CENTER."
+	cont "fisher in the"
+	cont "OLIVINE CENTER."
 	prompt
 QuestHint_G_ECRUTEAK_1_2:
-	db "Take it to the<LF>fisher, OLIVINE<LF>CENTER.@"
+	db "Take it to the<LF>fisher in the<LF>OLIVINE CENTER.@"
 QuestSay_G_ECRUTEAK_1_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -13668,17 +13737,17 @@ QuestTeaser_G_ECRUTEAK_1:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ECRUTEAK_2_1:
-	db "Ask the man,<LF>ECRUTEAK<LF>CENTER.@"
+	db "Ask the man in<LF>the ECRUTEAK<LF>CENTER.@"
 QuestSay_G_ECRUTEAK_2_1:
 	text "It is way too"
 	line "quiet on TIN TOWER"
-	cont "2 F lately. Could"
-	cont "you check that"
-	cont "nothing strange is"
-	cont "going on?"
+	cont "lately. Could you"
+	cont "check that nothing"
+	cont "strange is going"
+	cont "on?"
 	prompt
 QuestHint_G_ECRUTEAK_2_2:
-	db "Go look on TIN<LF>TOWER 2 F.@"
+	db "Go look on TIN<LF>TOWER.@"
 QuestSay_G_ECRUTEAK_2_2:
 	text "Birds singing,"
 	line "POKéMON playing."
@@ -13686,7 +13755,7 @@ QuestSay_G_ECRUTEAK_2_2:
 	cont "day."
 	prompt
 QuestHint_G_ECRUTEAK_2_3:
-	db "Tell the man,<LF>ECRUTEAK<LF>CENTER.@"
+	db "Tell the man in<LF>the ECRUTEAK<LF>CENTER.@"
 QuestSay_G_ECRUTEAK_2_3:
 	text "Just a calm day?"
 	line "Phew. I worry too"
@@ -13698,7 +13767,7 @@ QuestTeaser_G_ECRUTEAK_2:
 	db "It is too quiet<LF>out there.@"
 
 QuestHint_G_ECRUTEAK_3_1:
-	db "Ask the<LF>SCHOOLBOY ALAN.@"
+	db "Ask SCHOOLBOY<LF>ALAN.@"
 QuestSay_G_ECRUTEAK_3_1:
 	text "I would love to"
 	line "raise a DUSKULL"
@@ -13707,7 +13776,7 @@ QuestSay_G_ECRUTEAK_3_1:
 	cont "you."
 	prompt
 QuestHint_G_ECRUTEAK_3_2:
-	db "Bring the<LF>SCHOOLBOY ALAN<LF>a DUSKULL EGG.@"
+	db "Bring SCHOOLBOY<LF>ALAN a DUSKULL<LF>EGG.@"
 QuestSay_G_ECRUTEAK_3_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -13721,37 +13790,29 @@ QuestTeaser_G_ECRUTEAK_3:
 	db "Wanted: a DUSKULL<LF>EGG.@"
 
 QuestHint_G_ECRUTEAK_4_1:
-	db "Ask the man,<LF>ECRUTEAK<LF>CENTER.@"
+	db "Ask the sage in<LF>BURNED TOWER.@"
 QuestSay_G_ECRUTEAK_4_1:
-	text "I walked out to"
-	line "ROUTE 36 and"
-	cont "forgot why. Could"
-	cont "you go there and"
-	cont "see if it jogs my"
-	cont "memory?"
+	text "My friend always"
+	line "wins at"
+	cont "rock-paper-scissors."
+	cont "Maybe a NOCTOWL"
+	cont "can teach me. Show"
+	cont "me yours?"
 	prompt
 QuestHint_G_ECRUTEAK_4_2:
-	db "Go look on<LF>ROUTE 36.@"
+	db "Show the sage<LF>in BURNED TOWER<LF>a NOCTOWL.@"
 QuestSay_G_ECRUTEAK_4_2:
-	text "You look around. A"
-	line "lost picnic"
-	cont "blanket! That must"
-	cont "be it."
-	prompt
-QuestHint_G_ECRUTEAK_4_3:
-	db "Tell the man,<LF>ECRUTEAK<LF>CENTER.@"
-QuestSay_G_ECRUTEAK_4_3:
-	text "My picnic blanket!"
-	line "That is why I"
-	cont "went. Thanks!"
+	text "I see… it always"
+	line "picks rock. Now I"
+	cont "will win! Here!"
 	prompt
 QuestTitle_G_ECRUTEAK_4:
-	db "LOST IN THOUGHT@"
+	db "ROCK PAPER@"
 QuestTeaser_G_ECRUTEAK_4:
-	db "I forgot why I<LF>came here.@"
+	db "Help me win<LF>rock-paper-scissors.@"
 
 QuestHint_G_ECRUTEAK_5_1:
-	db "Get the parcel:<LF>old man,<LF>ECRUTEAK.@"
+	db "Get the parcel<LF>from the man.@"
 QuestSay_G_ECRUTEAK_5_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -13759,7 +13820,7 @@ QuestSay_G_ECRUTEAK_5_1:
 	cont "sailor in OLIVINE."
 	prompt
 QuestHint_G_ECRUTEAK_5_2:
-	db "Take it to the<LF>sailor,<LF>OLIVINE.@"
+	db "Take it to the<LF>sailor in<LF>OLIVINE.@"
 QuestSay_G_ECRUTEAK_5_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -13772,106 +13833,116 @@ QuestTeaser_G_ECRUTEAK_5:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ECRUTEAK_6_1:
-	db "Show a KOFFING<LF>to the BEAUTY<LF>VALERIE.@"
+	db "Show the guide<LF>a MEOWTH.@"
 QuestSay_G_ECRUTEAK_6_1:
-	text "A KOFFING! I have"
+	text "A MEOWTH! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ECRUTEAK_6:
-	db "SHOW ME A<LF>KOFFING@"
+	db "SHOW ME A<LF>MEOWTH@"
 QuestTeaser_G_ECRUTEAK_6:
-	db "Wanted: a look at<LF>a KOFFING.@"
+	db "Wanted: a look at<LF>a MEOWTH.@"
 
 QuestHint_G_ECRUTEAK_7_1:
-	db "Show a KOFFING<LF>to the BEAUTY<LF>OLIVIA.@"
+	db "Show SCHOOLBOY<LF>ALAN a<LF>SPINARAK.@"
 QuestSay_G_ECRUTEAK_7_1:
-	text "A KOFFING! I have"
+	text "A SPINARAK! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ECRUTEAK_7:
-	db "SHOW ME A<LF>KOFFING@"
+	db "SHOW ME A<LF>SPINARAK@"
 QuestTeaser_G_ECRUTEAK_7:
-	db "Wanted: a look at<LF>a KOFFING.@"
+	db "Wanted: a look at<LF>a SPINARAK.@"
 
 QuestHint_G_ECRUTEAK_8_1:
-	db "Show a DUSKULL<LF>to the BIRD<LF>KEEPER TOBY.@"
+	db "Show BEAUTY<LF>OLIVIA a<LF>SPINARAK.@"
 QuestSay_G_ECRUTEAK_8_1:
-	text "A DUSKULL! I have"
+	text "A SPINARAK! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ECRUTEAK_8:
-	db "SHOW ME A<LF>DUSKULL@"
+	db "SHOW ME A<LF>SPINARAK@"
 QuestTeaser_G_ECRUTEAK_8:
-	db "Wanted: a look at<LF>a DUSKULL.@"
+	db "Wanted: a look at<LF>a SPINARAK.@"
 
 QuestHint_G_ECRUTEAK_9_1:
-	db "Ask the<LF>SCHOOLBOY ALAN.@"
+	db "Ask the fisher<LF>in ECRUTEAK.@"
 QuestSay_G_ECRUTEAK_9_1:
-	text "My POKéMON SPOT"
-	line "ran off toward"
-	cont "ROUTE 36. It comes"
-	cont "back when it is"
-	cont "ready, but can you"
-	cont "check?"
+	text "A tree on TIN"
+	line "TOWER sneezed at"
+	cont "me. Trees do not"
+	cont "sneeze! Go and"
+	cont "look."
 	prompt
 QuestHint_G_ECRUTEAK_9_2:
-	db "Go look on<LF>ROUTE 36.@"
+	db "Go look on TIN<LF>TOWER.@"
 QuestSay_G_ECRUTEAK_9_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
+	text "A POKéMON was"
+	line "hiding in the"
+	cont "leaves and"
+	cont "sneezing. Bless"
+	cont "you!"
 	prompt
 QuestHint_G_ECRUTEAK_9_3:
-	db "Tell the<LF>SCHOOLBOY ALAN.@"
+	db "Tell the fisher<LF>in ECRUTEAK.@"
 QuestSay_G_ECRUTEAK_9_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "A POKéMON in the"
+	line "tree? That"
+	cont "explains it!"
+	cont "Thanks."
 	prompt
 QuestTitle_G_ECRUTEAK_9:
-	db "WHERE IS SPOT?@"
+	db "A SNEEZING TREE@"
 QuestTeaser_G_ECRUTEAK_9:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "A tree sneezed at<LF>me!@"
 
 QuestHint_G_ECRUTEAK_10_1:
-	db "Ask the BEAUTY<LF>OLIVIA.@"
+	db "Ask the girl in<LF>ECRUTEAK.@"
 QuestSay_G_ECRUTEAK_10_1:
-	text "I packed a picnic"
-	line "but forgot the"
-	cont "best part: a FRESH"
-	cont "WATER. Could you"
-	cont "bring one?"
+	text "Every morning a"
+	line "BERRY sits on my"
+	cont "doorstep. I bet a"
+	cont "POKéMON from ROUTE"
+	cont "38 leaves it. Go"
+	cont "see?"
 	prompt
 QuestHint_G_ECRUTEAK_10_2:
-	db "Bring a FRESH<LF>WATER to the<LF>BEAUTY OLIVIA.@"
+	db "Go look on<LF>ROUTE 38.@"
 QuestSay_G_ECRUTEAK_10_2:
-	text "Now it is a real"
-	line "picnic! Share this"
-	cont "with your POKéMON."
+	text "Little paw prints"
+	line "and BERRY juice. A"
+	cont "shy POKéMON lives"
+	cont "around here!"
+	prompt
+QuestHint_G_ECRUTEAK_10_3:
+	db "Tell the girl<LF>in ECRUTEAK.@"
+QuestSay_G_ECRUTEAK_10_3:
+	text "A shy POKéMON? How"
+	line "sweet! Here, for"
+	cont "your trouble."
 	prompt
 QuestTitle_G_ECRUTEAK_10:
-	db "PICNIC FOR ONE@"
+	db "A BERRY A DAY@"
 QuestTeaser_G_ECRUTEAK_10:
-	db "My picnic needs<LF>one more thing.@"
+	db "Someone leaves a<LF>BERRY at my door.@"
 
 QuestHint_G_ECRUTEAK_11_1:
-	db "Get the parcel:<LF>BEAUTY OLIVIA.@"
+	db "Get the parcel<LF>from the man.@"
 QuestSay_G_ECRUTEAK_11_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "sailor in OLIVINE."
+	cont "trainer on ROUTE"
+	cont "39."
 	prompt
 QuestHint_G_ECRUTEAK_11_2:
-	db "Take it to the<LF>sailor,<LF>OLIVINE.@"
+	db "Take it to the<LF>trainer on<LF>ROUTE 39.@"
 QuestSay_G_ECRUTEAK_11_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -13884,40 +13955,57 @@ QuestTeaser_G_ECRUTEAK_11:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ECRUTEAK_12_1:
-	db "Knock out 4<LF>GROWLITHE on<LF>ROUTE 36.@"
+	db "Knock out 4<LF>SPINARAK on<LF>ROUTE 36.@"
 QuestSay_G_ECRUTEAK_12_1:
 	text "That is enough"
-	line "GROWLITHE for now."
+	line "SPINARAK for now."
 	prompt
 QuestHint_G_ECRUTEAK_12_2:
-	db "Report to the<LF>SCHOOLBOY ALAN.@"
+	db "Report to<LF>SCHOOLBOY ALAN.@"
 QuestSay_G_ECRUTEAK_12_2:
 	text "You calmed the"
-	line "GROWLITHE down?"
+	line "SPINARAK down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_ECRUTEAK_12:
-	db "4 GROWLITHE<LF>TROUBLE@"
+	db "4 SPINARAK<LF>TROUBLE@"
 QuestTeaser_G_ECRUTEAK_12:
-	db "Too many GROWLITHE<LF>on ROUTE 36!@"
+	db "Too many SPINARAK<LF>on ROUTE 36!@"
 
 QuestHint_G_ECRUTEAK_13_1:
-	db "Show a DUSKULL<LF>to the fisher,<LF>ECRUTEAK.@"
+	db "Ask the girl in<LF>ECRUTEAK.@"
 QuestSay_G_ECRUTEAK_13_1:
-	text "A DUSKULL! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "It is way too"
+	line "quiet on ROUTE 38"
+	cont "lately. Could you"
+	cont "check that nothing"
+	cont "strange is going"
+	cont "on?"
+	prompt
+QuestHint_G_ECRUTEAK_13_2:
+	db "Go look on<LF>ROUTE 38.@"
+QuestSay_G_ECRUTEAK_13_2:
+	text "Birds singing,"
+	line "POKéMON playing."
+	cont "It is just a calm"
+	cont "day."
+	prompt
+QuestHint_G_ECRUTEAK_13_3:
+	db "Tell the girl<LF>in ECRUTEAK.@"
+QuestSay_G_ECRUTEAK_13_3:
+	text "Just a calm day?"
+	line "Phew. I worry too"
+	cont "much. Thanks!"
 	prompt
 QuestTitle_G_ECRUTEAK_13:
-	db "SHOW ME A<LF>DUSKULL@"
+	db "TOO QUIET@"
 QuestTeaser_G_ECRUTEAK_13:
-	db "Wanted: a look at<LF>a DUSKULL.@"
+	db "It is too quiet<LF>out there.@"
 
 QuestHint_G_ECRUTEAK_14_1:
-	db "Ask the old<LF>man, ECRUTEAK.@"
+	db "Ask the sage in<LF>BURNED TOWER.@"
 QuestSay_G_ECRUTEAK_14_1:
 	text "I lost my notebook"
 	line "on ROUTE 36. Could"
@@ -13932,7 +14020,7 @@ QuestSay_G_ECRUTEAK_14_2:
 	cont "said."
 	prompt
 QuestHint_G_ECRUTEAK_14_3:
-	db "Return it to<LF>the old man,<LF>ECRUTEAK.@"
+	db "Return it to<LF>the sage in<LF>BURNED TOWER.@"
 QuestSay_G_ECRUTEAK_14_3:
 	text "My notebook! Thank"
 	line "you so much!"
@@ -13943,193 +14031,186 @@ QuestTeaser_G_ECRUTEAK_14:
 	db "Lost: a notebook<LF>on ROUTE 36.@"
 
 QuestHint_G_ECRUTEAK_15_1:
-	db "Ask the guide,<LF>ECRUTEAK<LF>CENTER.@"
+	db "Ask the trainer<LF>in the ECRUTEAK<LF>CENTER.@"
 QuestSay_G_ECRUTEAK_15_1:
-	text "There is a rock on"
-	line "BURNED TOWER 1 F"
-	cont "that moves a"
-	cont "little every"
-	cont "night. Is it a"
-	cont "POKéMON?"
+	text "I named my"
+	line "MAGIKARP KING. A"
+	cont "king needs a"
+	cont "crown! Bring me a"
+	cont "REPEL, it is shiny"
+	cont "enough."
 	prompt
 QuestHint_G_ECRUTEAK_15_2:
-	db "Go look on<LF>BURNED TOWER 1<LF>F.@"
+	db "Bring the<LF>trainer a<LF>REPEL.@"
 QuestSay_G_ECRUTEAK_15_2:
-	text "The rock yawns and"
-	line "rolls over."
-	cont "Definitely a"
-	cont "POKéMON napping."
-	prompt
-QuestHint_G_ECRUTEAK_15_3:
-	db "Tell the guide,<LF>ECRUTEAK<LF>CENTER.@"
-QuestSay_G_ECRUTEAK_15_3:
-	text "A napping POKéMON?"
-	line "I will tiptoe past"
-	cont "from now on."
+	text "Perfect! KING"
+	line "looks so royal"
+	cont "now. Splash! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_ECRUTEAK_15:
-	db "MOVING BOULDER@"
+	db "KING NEEDS A<LF>CROWN@"
 QuestTeaser_G_ECRUTEAK_15:
-	db "A rock keeps<LF>moving by itself.@"
+	db "My MAGIKARP KING<LF>needs a crown.@"
 
 QuestHint_G_ECRUTEAK_16_1:
-	db "Knock out 8<LF>NUMEL on BURNED<LF>TOWER 1 F.@"
+	db "Knock out 4<LF>RATICATE on<LF>BURNED TOWER.@"
 QuestSay_G_ECRUTEAK_16_1:
 	text "That is enough"
-	line "NUMEL for now."
+	line "RATICATE for now."
 	prompt
 QuestHint_G_ECRUTEAK_16_2:
-	db "Report to the<LF>BIRD KEEPER<LF>TOBY.@"
+	db "Report to the<LF>sage in BURNED<LF>TOWER.@"
 QuestSay_G_ECRUTEAK_16_2:
 	text "You calmed the"
-	line "NUMEL down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "RATICATE down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_ECRUTEAK_16:
-	db "8 NUMEL TROUBLE@"
+	db "4 RATICATE<LF>TROUBLE@"
 QuestTeaser_G_ECRUTEAK_16:
-	db "Too many NUMEL on<LF>BURNED TOWER 1 F!@"
+	db "Too many RATICATE<LF>on BURNED TOWER!@"
 
 QuestHint_G_ECRUTEAK_17_1:
-	db "Knock out 8<LF>MILTANK on<LF>ROUTE 38.@"
+	db "Knock out 5<LF>RATTATA on<LF>BURNED TOWER.@"
 QuestSay_G_ECRUTEAK_17_1:
 	text "That is enough"
-	line "MILTANK for now."
+	line "RATTATA for now."
 	prompt
 QuestHint_G_ECRUTEAK_17_2:
-	db "Report to the<LF>BIRD KEEPER<LF>TOBY.@"
+	db "Report to<LF>BEAUTY VALERIE.@"
 QuestSay_G_ECRUTEAK_17_2:
 	text "You calmed the"
-	line "MILTANK down?"
+	line "RATTATA down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_ECRUTEAK_17:
-	db "8 MILTANK<LF>TROUBLE@"
+	db "5 RATTATA<LF>TROUBLE@"
 QuestTeaser_G_ECRUTEAK_17:
-	db "Too many MILTANK<LF>on ROUTE 38!@"
-
-QuestHint_G_ECRUTEAK_18_1:
-	db "Ask the old<LF>man, ECRUTEAK.@"
-QuestSay_G_ECRUTEAK_18_1:
-	text "I trained all day"
-	line "and forgot to"
-	cont "bring a drink!"
-	cont "Please, a BERRY,"
-	cont "quick!"
-	prompt
-QuestHint_G_ECRUTEAK_18_2:
-	db "Bring a BERRY<LF>to the old man,<LF>ECRUTEAK.@"
-QuestSay_G_ECRUTEAK_18_2:
-	text "Gulp gulp… Ahh!"
-	line "You saved me! Take"
-	cont "this!"
-	prompt
-QuestTitle_G_ECRUTEAK_18:
-	db "SODA EMERGENCY@"
-QuestTeaser_G_ECRUTEAK_18:
-	db "Urgent: I need a<LF>drink!@"
+	db "Too many RATTATA<LF>on BURNED TOWER!@"
 
 
 SECTION "Quest Text 14", ROMX
 
+QuestHint_G_ECRUTEAK_18_1:
+	db "Ask the guide<LF>in the ECRUTEAK<LF>CENTER.@"
+QuestSay_G_ECRUTEAK_18_1:
+	text "There is a rock on"
+	line "BURNED TOWER that"
+	cont "moves a little"
+	cont "every night. Is it"
+	cont "a POKéMON?"
+	prompt
+QuestHint_G_ECRUTEAK_18_2:
+	db "Go look on<LF>BURNED TOWER.@"
+QuestSay_G_ECRUTEAK_18_2:
+	text "The rock yawns and"
+	line "rolls over."
+	cont "Definitely a"
+	cont "POKéMON napping."
+	prompt
+QuestHint_G_ECRUTEAK_18_3:
+	db "Tell the guide<LF>in the ECRUTEAK<LF>CENTER.@"
+QuestSay_G_ECRUTEAK_18_3:
+	text "A napping POKéMON?"
+	line "I will tiptoe past"
+	cont "from now on."
+	prompt
+QuestTitle_G_ECRUTEAK_18:
+	db "MOVING BOULDER@"
+QuestTeaser_G_ECRUTEAK_18:
+	db "A rock keeps<LF>moving by itself.@"
+
 QuestHint_G_ECRUTEAK_19_1:
-	db "Ask the sage,<LF>BURNED TOWER 1<LF>F.@"
+	db "Ask the man in<LF>the ECRUTEAK<LF>CENTER.@"
 QuestSay_G_ECRUTEAK_19_1:
-	text "The trees on ROUTE"
-	line "36 dropped so many"
-	cont "BERRIES I cannot"
-	cont "carry them. Go"
-	cont "look, take some"
-	cont "home!"
+	text "I have read all"
+	line "about LEDYBA but"
+	cont "never met one."
+	cont "Could you show me"
+	cont "yours?"
 	prompt
 QuestHint_G_ECRUTEAK_19_2:
-	db "Go look on<LF>ROUTE 36.@"
+	db "Show the man a<LF>LEDYBA.@"
 QuestSay_G_ECRUTEAK_19_2:
-	text "BERRIES"
-	line "everywhere! Wild"
-	cont "POKéMON are having"
-	cont "a feast."
-	prompt
-QuestHint_G_ECRUTEAK_19_3:
-	db "Tell the sage,<LF>BURNED TOWER 1<LF>F.@"
-QuestSay_G_ECRUTEAK_19_3:
-	text "The POKéMON ate"
-	line "them all? That is"
-	cont "a happy ending."
-	cont "Thanks!"
+	text "Wow, a real"
+	line "LEDYBA! It is even"
+	cont "better than in"
+	cont "books. Thank you!"
 	prompt
 QuestTitle_G_ECRUTEAK_19:
-	db "TOO MANY<LF>BERRIES@"
+	db "A POKéMON PEN<LF>PAL@"
 QuestTeaser_G_ECRUTEAK_19:
-	db "Help! Too many<LF>BERRIES!@"
+	db "I want to meet a<LF>LEDYBA.@"
 
 QuestHint_G_ECRUTEAK_20_1:
-	db "Show a NOCTOWL<LF>to the LASS<LF>DANA.@"
+	db "Show BEAUTY<LF>VALERIE a<LF>RATICATE.@"
 QuestSay_G_ECRUTEAK_20_1:
-	text "A NOCTOWL! I have"
+	text "A RATICATE! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ECRUTEAK_20:
-	db "SHOW ME A<LF>NOCTOWL@"
+	db "SHOW ME A<LF>RATICATE@"
 QuestTeaser_G_ECRUTEAK_20:
-	db "Wanted: a look at<LF>a NOCTOWL.@"
+	db "Wanted: a look at<LF>a RATICATE.@"
 
 QuestHint_G_ECRUTEAK_21_1:
-	db "Ask the BIRD<LF>KEEPER TOBY.@"
+	db "Ask the girl in<LF>ECRUTEAK.@"
 QuestSay_G_ECRUTEAK_21_1:
-	text "I lost my"
-	line "sketchbook on"
-	cont "ROUTE 36. Could"
-	cont "you look for it?"
+	text "I lost my lunchbox"
+	line "on TIN TOWER."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_ECRUTEAK_21_2:
-	db "Search ROUTE 36<LF>for the<LF>sketchbook.@"
+	db "Search TIN<LF>TOWER for the<LF>lunchbox.@"
 QuestSay_G_ECRUTEAK_21_2:
 	text "Found it! A"
-	line "sketchbook, just"
+	line "lunchbox, just"
 	cont "like the note"
 	cont "said."
 	prompt
 QuestHint_G_ECRUTEAK_21_3:
-	db "Return it to<LF>the BIRD KEEPER<LF>TOBY.@"
+	db "Return it to<LF>the girl in<LF>ECRUTEAK.@"
 QuestSay_G_ECRUTEAK_21_3:
-	text "My sketchbook!"
-	line "Thank you so much!"
+	text "My lunchbox! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_ECRUTEAK_21:
-	db "LOST: MY<LF>SKETCHBOOK@"
+	db "LOST: MY<LF>LUNCHBOX@"
 QuestTeaser_G_ECRUTEAK_21:
-	db "Lost: a sketchbook<LF>on ROUTE 36.@"
+	db "Lost: a lunchbox<LF>on TIN TOWER.@"
 
 QuestHint_G_ECRUTEAK_22_1:
-	db "Show a MILTANK<LF>to the<LF>SCHOOLBOY ALAN.@"
+	db "Show BEAUTY<LF>VALERIE a<LF>MEOWTH.@"
 QuestSay_G_ECRUTEAK_22_1:
-	text "A MILTANK! I have"
+	text "A MEOWTH! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ECRUTEAK_22:
-	db "SHOW ME A<LF>MILTANK@"
+	db "SHOW ME A<LF>MEOWTH@"
 QuestTeaser_G_ECRUTEAK_22:
-	db "Wanted: a look at<LF>a MILTANK.@"
+	db "Wanted: a look at<LF>a MEOWTH.@"
 
 QuestHint_G_ECRUTEAK_23_1:
-	db "Ask the BEAUTY<LF>VALERIE.@"
+	db "Ask the girl in<LF>ECRUTEAK.@"
 QuestSay_G_ECRUTEAK_23_1:
 	text "I would love to"
-	line "raise a MILTANK"
+	line "raise a GROWLITHE"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_ECRUTEAK_23_2:
-	db "Bring the<LF>BEAUTY VALERIE<LF>a MILTANK EGG.@"
+	db "Bring the girl<LF>in ECRUTEAK a<LF>GROWLITHE EGG.@"
 QuestSay_G_ECRUTEAK_23_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -14140,25 +14221,24 @@ QuestSay_G_ECRUTEAK_23_2:
 QuestTitle_G_ECRUTEAK_23:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_ECRUTEAK_23:
-	db "Wanted: a MILTANK<LF>EGG.@"
+	db "Wanted: a<LF>GROWLITHE EGG.@"
 
 QuestHint_G_ECRUTEAK_24_1:
-	db "Ask the BEAUTY<LF>OLIVIA.@"
+	db "Ask the guide<LF>in the ECRUTEAK<LF>CENTER.@"
 QuestSay_G_ECRUTEAK_24_1:
 	text "I lost my glasses"
-	line "on BURNED TOWER 1"
-	cont "F. Could you look"
-	cont "for it?"
+	line "on ROUTE 36. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_ECRUTEAK_24_2:
-	db "Search BURNED<LF>TOWER 1 F for<LF>the glasses.@"
+	db "Search ROUTE 36<LF>for the<LF>glasses.@"
 QuestSay_G_ECRUTEAK_24_2:
 	text "Found it! A"
 	line "glasses, just like"
 	cont "the note said."
 	prompt
 QuestHint_G_ECRUTEAK_24_3:
-	db "Return it to<LF>the BEAUTY<LF>OLIVIA.@"
+	db "Return it to<LF>the guide.@"
 QuestSay_G_ECRUTEAK_24_3:
 	text "My glasses! Thank"
 	line "you so much!"
@@ -14166,16 +14246,16 @@ QuestSay_G_ECRUTEAK_24_3:
 QuestTitle_G_ECRUTEAK_24:
 	db "LOST: MY<LF>GLASSES@"
 QuestTeaser_G_ECRUTEAK_24:
-	db "Lost: a glasses on<LF>BURNED TOWER 1 F.@"
+	db "Lost: a glasses on<LF>ROUTE 36.@"
 
 QuestHint_G_ECRUTEAK_25_1:
-	db "Knock out 5<LF>MEOWTH on ROUTE<LF>38.@"
+	db "Knock out 8<LF>MEOWTH on ROUTE<LF>38.@"
 QuestSay_G_ECRUTEAK_25_1:
 	text "That is enough"
 	line "MEOWTH for now."
 	prompt
 QuestHint_G_ECRUTEAK_25_2:
-	db "Report to the<LF>guide, ECRUTEAK<LF>CENTER.@"
+	db "Report to LASS<LF>DANA.@"
 QuestSay_G_ECRUTEAK_25_2:
 	text "You calmed the"
 	line "MEOWTH down? Thank"
@@ -14183,21 +14263,20 @@ QuestSay_G_ECRUTEAK_25_2:
 	cont "be quiet again."
 	prompt
 QuestTitle_G_ECRUTEAK_25:
-	db "5 MEOWTH<LF>TROUBLE@"
+	db "8 MEOWTH<LF>TROUBLE@"
 QuestTeaser_G_ECRUTEAK_25:
 	db "Too many MEOWTH on<LF>ROUTE 38!@"
 
 QuestHint_G_ECRUTEAK_26_1:
-	db "Get the parcel:<LF>BIRD KEEPER<LF>TOBY.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_ECRUTEAK_26_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "girl in ROUTE 39"
-	cont "FARMHOUSE."
+	cont "sailor in OLIVINE."
 	prompt
 QuestHint_G_ECRUTEAK_26_2:
-	db "Take it to the<LF>girl, ROUTE 39<LF>FARMHOUSE.@"
+	db "Take it to the<LF>sailor in<LF>OLIVINE.@"
 QuestSay_G_ECRUTEAK_26_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -14210,16 +14289,16 @@ QuestTeaser_G_ECRUTEAK_26:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ECRUTEAK_27_1:
-	db "Ask the girl,<LF>ECRUTEAK.@"
+	db "Ask the old man<LF>in ECRUTEAK TIN<LF>TOWER ENTRANCE.@"
 QuestSay_G_ECRUTEAK_27_1:
 	text "I would love to"
-	line "raise a GASTLY"
+	line "raise a NOCTOWL"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_ECRUTEAK_27_2:
-	db "Bring the girl,<LF>ECRUTEAK a<LF>GASTLY EGG.@"
+	db "Bring the old<LF>man a NOCTOWL<LF>EGG.@"
 QuestSay_G_ECRUTEAK_27_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -14230,89 +14309,81 @@ QuestSay_G_ECRUTEAK_27_2:
 QuestTitle_G_ECRUTEAK_27:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_ECRUTEAK_27:
-	db "Wanted: a GASTLY<LF>EGG.@"
+	db "Wanted: a NOCTOWL<LF>EGG.@"
 
 QuestHint_G_ECRUTEAK_28_1:
-	db "Ask the fisher,<LF>ECRUTEAK.@"
+	db "Ask the girl in<LF>ECRUTEAK.@"
 QuestSay_G_ECRUTEAK_28_1:
-	text "I lost my glasses"
-	line "on ROUTE 36. Could"
-	cont "you look for it?"
+	text "I lost my scarf on"
+	line "BURNED TOWER."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_ECRUTEAK_28_2:
-	db "Search ROUTE 36<LF>for the<LF>glasses.@"
+	db "Search BURNED<LF>TOWER for the<LF>scarf.@"
 QuestSay_G_ECRUTEAK_28_2:
-	text "Found it! A"
-	line "glasses, just like"
-	cont "the note said."
+	text "Found it! A scarf,"
+	line "just like the note"
+	cont "said."
 	prompt
 QuestHint_G_ECRUTEAK_28_3:
-	db "Return it to<LF>the fisher,<LF>ECRUTEAK.@"
+	db "Return it to<LF>the girl in<LF>ECRUTEAK.@"
 QuestSay_G_ECRUTEAK_28_3:
-	text "My glasses! Thank"
+	text "My scarf! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_ECRUTEAK_28:
-	db "LOST: MY<LF>GLASSES@"
+	db "LOST: MY SCARF@"
 QuestTeaser_G_ECRUTEAK_28:
-	db "Lost: a glasses on<LF>ROUTE 36.@"
+	db "Lost: a scarf on<LF>BURNED TOWER.@"
 
 QuestHint_G_ECRUTEAK_29_1:
-	db "Knock out 6<LF>NOCTOWL on<LF>ROUTE 38.@"
+	db "Knock out 8<LF>GASTLY on ROUTE<LF>36.@"
 QuestSay_G_ECRUTEAK_29_1:
 	text "That is enough"
-	line "NOCTOWL for now."
+	line "GASTLY for now."
 	prompt
 QuestHint_G_ECRUTEAK_29_2:
-	db "Report to the<LF>SCHOOLBOY ALAN.@"
+	db "Report to the<LF>guide.@"
 QuestSay_G_ECRUTEAK_29_2:
 	text "You calmed the"
-	line "NOCTOWL down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "GASTLY down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_ECRUTEAK_29:
-	db "6 NOCTOWL<LF>TROUBLE@"
+	db "8 GASTLY<LF>TROUBLE@"
 QuestTeaser_G_ECRUTEAK_29:
-	db "Too many NOCTOWL<LF>on ROUTE 38!@"
+	db "Too many GASTLY on<LF>ROUTE 36!@"
 
 QuestHint_G_ECRUTEAK_30_1:
-	db "Ask the BEAUTY<LF>OLIVIA.@"
+	db "Show the guide<LF>in the ECRUTEAK<LF>CENTER a NUMEL.@"
 QuestSay_G_ECRUTEAK_30_1:
-	text "It is my mom's"
-	line "birthday and I"
-	cont "have no gift! A"
-	cont "SODA POP would"
-	cont "make her smile."
-	prompt
-QuestHint_G_ECRUTEAK_30_2:
-	db "Bring a SODA<LF>POP to the<LF>BEAUTY OLIVIA.@"
-QuestSay_G_ECRUTEAK_30_2:
-	text "She will love it!"
-	line "Thank you so much."
-	cont "Here, take this."
+	text "A NUMEL! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_ECRUTEAK_30:
-	db "A GIFT FOR MOM@"
+	db "SHOW ME A NUMEL@"
 QuestTeaser_G_ECRUTEAK_30:
-	db "I need a gift for<LF>my mom.@"
+	db "Wanted: a look at<LF>a NUMEL.@"
 
 QuestHint_G_ECRUTEAK_31_1:
-	db "Show a GASTLY<LF>to the BEAUTY<LF>VALERIE.@"
+	db "Show the sage<LF>in BURNED TOWER<LF>a DUSKULL.@"
 QuestSay_G_ECRUTEAK_31_1:
-	text "A GASTLY! I have"
+	text "A DUSKULL! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ECRUTEAK_31:
-	db "SHOW ME A<LF>GASTLY@"
+	db "SHOW ME A<LF>DUSKULL@"
 QuestTeaser_G_ECRUTEAK_31:
-	db "Wanted: a look at<LF>a GASTLY.@"
+	db "Wanted: a look at<LF>a DUSKULL.@"
 
 QuestHint_G_OLIVINE_0_1:
-	db "Ask the sailor,<LF>OLIVINE.@"
+	db "Ask the sailor<LF>in OLIVINE.@"
 QuestSay_G_OLIVINE_0_1:
 	text "I have read all"
 	line "about RATICATE but"
@@ -14321,7 +14392,7 @@ QuestSay_G_OLIVINE_0_1:
 	cont "yours?"
 	prompt
 QuestHint_G_OLIVINE_0_2:
-	db "Show a RATICATE<LF>to the sailor,<LF>OLIVINE.@"
+	db "Show the sailor<LF>in OLIVINE a<LF>RATICATE.@"
 QuestSay_G_OLIVINE_0_2:
 	text "Wow, a real"
 	line "RATICATE! It is"
@@ -14335,7 +14406,7 @@ QuestTeaser_G_OLIVINE_0:
 	db "I want to meet a<LF>RATICATE.@"
 
 QuestHint_G_OLIVINE_1_1:
-	db "Ask the<LF>trainer, ROUTE<LF>39.@"
+	db "Ask the trainer<LF>on ROUTE 39.@"
 QuestSay_G_OLIVINE_1_1:
 	text "I lost my house"
 	line "key on ROUTE 39."
@@ -14350,7 +14421,7 @@ QuestSay_G_OLIVINE_1_2:
 	cont "note said."
 	prompt
 QuestHint_G_OLIVINE_1_3:
-	db "Return it to<LF>the trainer,<LF>ROUTE 39.@"
+	db "Return it to<LF>the trainer on<LF>ROUTE 39.@"
 QuestSay_G_OLIVINE_1_3:
 	text "My house key!"
 	line "Thank you so much!"
@@ -14361,89 +14432,100 @@ QuestTeaser_G_OLIVINE_1:
 	db "Lost: a house key<LF>on ROUTE 39.@"
 
 QuestHint_G_OLIVINE_2_1:
-	db "Ask the<LF>teacher,<LF>OLIVINE CENTER.@"
+	db "Ask the sailor<LF>in OLIVINE.@"
 QuestSay_G_OLIVINE_2_1:
-	text "My friend always"
-	line "wins at"
-	cont "rock-paper-scissors."
-	cont "Maybe a TAUROS can"
-	cont "teach me. Show me"
-	cont "yours?"
+	text "My friend says"
+	line "nobody here has a"
+	cont "cute ELECTRIKE."
+	cont "Show me one so I"
+	cont "can win the"
+	cont "argument!"
 	prompt
 QuestHint_G_OLIVINE_2_2:
-	db "Show a TAUROS<LF>to the teacher,<LF>OLIVINE CENTER.@"
+	db "Show the sailor<LF>in OLIVINE an<LF>ELECTRIKE.@"
 QuestSay_G_OLIVINE_2_2:
-	text "I see… it always"
-	line "picks rock. Now I"
-	cont "will win! Here!"
+	text "Ha! That ELECTRIKE"
+	line "is adorable. I"
+	cont "win! Here, a prize"
+	cont "for you."
 	prompt
 QuestTitle_G_OLIVINE_2:
-	db "ROCK PAPER@"
+	db "SHOW-OFF<LF>CONTEST@"
 QuestTeaser_G_OLIVINE_2:
-	db "Help me win<LF>rock-paper-scissors.@"
+	db "Who has a cute<LF>ELECTRIKE?@"
 
 QuestHint_G_OLIVINE_3_1:
-	db "Show a RATICATE<LF>to the fisher,<LF>OLIVINE CENTER.@"
+	db "Get the parcel<LF>from the<LF>fisher.@"
 QuestSay_G_OLIVINE_3_1:
-	text "A RATICATE! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "old man in a"
+	cont "CIANWOOD house."
+	prompt
+QuestHint_G_OLIVINE_3_2:
+	db "Take it to the<LF>old man in a<LF>CIANWOOD house.@"
+QuestSay_G_OLIVINE_3_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_OLIVINE_3:
-	db "SHOW ME A<LF>RATICATE@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_OLIVINE_3:
-	db "Wanted: a look at<LF>a RATICATE.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_OLIVINE_4_1:
-	db "Show a NOCTOWL<LF>to the trainer,<LF>ROUTE 39.@"
+	db "Show the girl a<LF>MILTANK.@"
 QuestSay_G_OLIVINE_4_1:
-	text "A NOCTOWL! I have"
+	text "A MILTANK! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_OLIVINE_4:
-	db "SHOW ME A<LF>NOCTOWL@"
+	db "SHOW ME A<LF>MILTANK@"
 QuestTeaser_G_OLIVINE_4:
-	db "Wanted: a look at<LF>a NOCTOWL.@"
+	db "Wanted: a look at<LF>a MILTANK.@"
 
 QuestHint_G_OLIVINE_5_1:
-	db "Ask the<LF>teacher,<LF>OLIVINE CENTER.@"
+	db "Ask the trainer<LF>on ROUTE 39.@"
 QuestSay_G_OLIVINE_5_1:
-	text "I lost my scarf on"
-	line "ROUTE 39. Could"
+	text "I lost my lunchbox"
+	line "on ROUTE 39. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_OLIVINE_5_2:
-	db "Search ROUTE 39<LF>for the scarf.@"
+	db "Search ROUTE 39<LF>for the<LF>lunchbox.@"
 QuestSay_G_OLIVINE_5_2:
-	text "Found it! A scarf,"
-	line "just like the note"
+	text "Found it! A"
+	line "lunchbox, just"
+	cont "like the note"
 	cont "said."
 	prompt
 QuestHint_G_OLIVINE_5_3:
-	db "Return it to<LF>the teacher,<LF>OLIVINE CENTER.@"
+	db "Return it to<LF>the trainer on<LF>ROUTE 39.@"
 QuestSay_G_OLIVINE_5_3:
-	text "My scarf! Thank"
+	text "My lunchbox! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_OLIVINE_5:
-	db "LOST: MY SCARF@"
+	db "LOST: MY<LF>LUNCHBOX@"
 QuestTeaser_G_OLIVINE_5:
-	db "Lost: a scarf on<LF>ROUTE 39.@"
+	db "Lost: a lunchbox<LF>on ROUTE 39.@"
 
 QuestHint_G_OLIVINE_6_1:
-	db "Get the parcel:<LF>fisher, OLIVINE<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>fishing guru.@"
 QuestSay_G_OLIVINE_6_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "guide in CIANWOOD"
-	cont "CENTER."
+	cont "old man in a"
+	cont "CIANWOOD house."
 	prompt
 QuestHint_G_OLIVINE_6_2:
-	db "Take it to the<LF>guide, CIANWOOD<LF>CENTER.@"
+	db "Take it to the<LF>old man in a<LF>CIANWOOD house.@"
 QuestSay_G_OLIVINE_6_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -14456,47 +14538,40 @@ QuestTeaser_G_OLIVINE_6:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_OLIVINE_7_1:
-	db "Knock out 8<LF>TAUROS on ROUTE<LF>39.@"
+	db "Knock out 8<LF>ELECTRIKE on<LF>ROUTE 39.@"
 QuestSay_G_OLIVINE_7_1:
 	text "That is enough"
-	line "TAUROS for now."
+	line "ELECTRIKE for now."
 	prompt
 QuestHint_G_OLIVINE_7_2:
-	db "Report to the<LF>sailor,<LF>OLIVINE.@"
+	db "Report to the<LF>teacher in the<LF>OLIVINE CENTER.@"
 QuestSay_G_OLIVINE_7_2:
 	text "You calmed the"
-	line "TAUROS down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "ELECTRIKE down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_OLIVINE_7:
-	db "8 TAUROS<LF>TROUBLE@"
+	db "8 ELECTRIKE<LF>TROUBLE@"
 QuestTeaser_G_OLIVINE_7:
-	db "Too many TAUROS on<LF>ROUTE 39!@"
+	db "Too many ELECTRIKE<LF>on ROUTE 39!@"
 
 QuestHint_G_OLIVINE_8_1:
-	db "Ask the sailor,<LF>OLIVINE.@"
+	db "Show the fisher<LF>a MILTANK.@"
 QuestSay_G_OLIVINE_8_1:
-	text "I want a POKéMON"
-	line "friend. Is a"
-	cont "MILTANK nice? Show"
-	cont "me yours, please!"
-	prompt
-QuestHint_G_OLIVINE_8_2:
-	db "Show a MILTANK<LF>to the sailor,<LF>OLIVINE.@"
-QuestSay_G_OLIVINE_8_2:
-	text "It is so friendly!"
-	line "I want one now."
-	cont "Thanks for showing"
-	cont "me!"
+	text "A MILTANK! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_OLIVINE_8:
-	db "BEST FRIENDS@"
+	db "SHOW ME A<LF>MILTANK@"
 QuestTeaser_G_OLIVINE_8:
-	db "Is a MILTANK a<LF>good friend?@"
+	db "Wanted: a look at<LF>a MILTANK.@"
 
 QuestHint_G_OLIVINE_9_1:
-	db "Ask the girl,<LF>ROUTE 39<LF>FARMHOUSE.@"
+	db "Ask the sailor<LF>in OLIVINE.@"
 QuestSay_G_OLIVINE_9_1:
 	text "The trees on ROUTE"
 	line "39 dropped so many"
@@ -14514,7 +14589,7 @@ QuestSay_G_OLIVINE_9_2:
 	cont "a feast."
 	prompt
 QuestHint_G_OLIVINE_9_3:
-	db "Tell the girl,<LF>ROUTE 39<LF>FARMHOUSE.@"
+	db "Tell the sailor<LF>in OLIVINE.@"
 QuestSay_G_OLIVINE_9_3:
 	text "The POKéMON ate"
 	line "them all? That is"
@@ -14527,129 +14602,119 @@ QuestTeaser_G_OLIVINE_9:
 	db "Help! Too many<LF>BERRIES!@"
 
 QuestHint_G_OLIVINE_10_1:
-	db "Ask the<LF>teacher,<LF>OLIVINE CENTER.@"
+	db "Ask the sailor<LF>in OLIVINE.@"
 QuestSay_G_OLIVINE_10_1:
-	text "I lost my notebook"
+	text "I lost my whistle"
 	line "on ROUTE 39. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_OLIVINE_10_2:
-	db "Search ROUTE 39<LF>for the<LF>notebook.@"
+	db "Search ROUTE 39<LF>for the<LF>whistle.@"
 QuestSay_G_OLIVINE_10_2:
 	text "Found it! A"
-	line "notebook, just"
-	cont "like the note"
-	cont "said."
+	line "whistle, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_OLIVINE_10_3:
-	db "Return it to<LF>the teacher,<LF>OLIVINE CENTER.@"
+	db "Return it to<LF>the sailor in<LF>OLIVINE.@"
 QuestSay_G_OLIVINE_10_3:
-	text "My notebook! Thank"
+	text "My whistle! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_OLIVINE_10:
-	db "LOST: MY<LF>NOTEBOOK@"
+	db "LOST: MY<LF>WHISTLE@"
 QuestTeaser_G_OLIVINE_10:
-	db "Lost: a notebook<LF>on ROUTE 39.@"
+	db "Lost: a whistle on<LF>ROUTE 39.@"
 
 
 SECTION "Quest Text 15", ROMX
 
 QuestHint_G_OLIVINE_11_1:
-	db "Ask the sailor,<LF>OLIVINE.@"
+	db "Ask the fishing<LF>guru in the<LF>OLIVINE CENTER.@"
 QuestSay_G_OLIVINE_11_1:
-	text "There are huge"
-	line "footprints on"
-	cont "ROUTE 39! Could"
-	cont "you see what made"
-	cont "them?"
+	text "I have a big"
+	line "battle soon and"
+	cont "need a lucky"
+	cont "charm. Any SODA"
+	cont "POP will do!"
 	prompt
 QuestHint_G_OLIVINE_11_2:
-	db "Go look on<LF>ROUTE 39.@"
+	db "Bring the<LF>fishing guru a<LF>SODA POP.@"
 QuestSay_G_OLIVINE_11_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
-	prompt
-QuestHint_G_OLIVINE_11_3:
-	db "Tell the<LF>sailor,<LF>OLIVINE.@"
-QuestSay_G_OLIVINE_11_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
+	text "I feel luckier"
+	line "already! If I win,"
+	cont "it is thanks to"
+	cont "you."
 	prompt
 QuestTitle_G_OLIVINE_11:
-	db "FOOTPRINT<LF>MYSTERY@"
+	db "LUCKY CHARM@"
 QuestTeaser_G_OLIVINE_11:
-	db "Giant footprints?!@"
+	db "I need a lucky<LF>charm.@"
 
 QuestHint_G_OLIVINE_12_1:
-	db "Show a MILTANK<LF>to the fisher,<LF>OLIVINE CENTER.@"
+	db "Show the<LF>fishing guru a<LF>TAUROS.@"
 QuestSay_G_OLIVINE_12_1:
-	text "A MILTANK! I have"
+	text "A TAUROS! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_OLIVINE_12:
-	db "SHOW ME A<LF>MILTANK@"
+	db "SHOW ME A<LF>TAUROS@"
 QuestTeaser_G_OLIVINE_12:
-	db "Wanted: a look at<LF>a MILTANK.@"
+	db "Wanted: a look at<LF>a TAUROS.@"
 
 QuestHint_G_OLIVINE_13_1:
-	db "Knock out 4<LF>RATICATE on<LF>ROUTE 39.@"
+	db "Knock out 4<LF>MAGNEMITE on<LF>ROUTE 39.@"
 QuestSay_G_OLIVINE_13_1:
 	text "That is enough"
-	line "RATICATE for now."
+	line "MAGNEMITE for now."
 	prompt
 QuestHint_G_OLIVINE_13_2:
-	db "Report to the<LF>trainer, ROUTE<LF>39.@"
+	db "Report to the<LF>girl on ROUTE<LF>39 FARMHOUSE.@"
 QuestSay_G_OLIVINE_13_2:
 	text "You calmed the"
-	line "RATICATE down?"
+	line "MAGNEMITE down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_OLIVINE_13:
-	db "4 RATICATE<LF>TROUBLE@"
+	db "4 MAGNEMITE<LF>TROUBLE@"
 QuestTeaser_G_OLIVINE_13:
-	db "Too many RATICATE<LF>on ROUTE 39!@"
+	db "Too many MAGNEMITE<LF>on ROUTE 39!@"
 
 QuestHint_G_OLIVINE_14_1:
-	db "Knock out 4<LF>MILTANK on<LF>ROUTE 39.@"
+	db "Knock out 4<LF>NOCTOWL on<LF>ROUTE 39.@"
 QuestSay_G_OLIVINE_14_1:
 	text "That is enough"
-	line "MILTANK for now."
+	line "NOCTOWL for now."
 	prompt
 QuestHint_G_OLIVINE_14_2:
-	db "Report to the<LF>trainer, ROUTE<LF>39.@"
+	db "Report to the<LF>fishing guru.@"
 QuestSay_G_OLIVINE_14_2:
 	text "You calmed the"
-	line "MILTANK down?"
+	line "NOCTOWL down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_OLIVINE_14:
-	db "4 MILTANK<LF>TROUBLE@"
+	db "4 NOCTOWL<LF>TROUBLE@"
 QuestTeaser_G_OLIVINE_14:
-	db "Too many MILTANK<LF>on ROUTE 39!@"
+	db "Too many NOCTOWL<LF>on ROUTE 39!@"
 
 QuestHint_G_OLIVINE_15_1:
-	db "Get the parcel:<LF>sailor,<LF>OLIVINE.@"
+	db "Get the parcel<LF>from the<LF>teacher.@"
 QuestSay_G_OLIVINE_15_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "guide in CIANWOOD"
-	cont "CENTER."
+	cont "girl in a CIANWOOD"
+	cont "house."
 	prompt
 QuestHint_G_OLIVINE_15_2:
-	db "Take it to the<LF>guide, CIANWOOD<LF>CENTER.@"
+	db "Take it to the<LF>girl in a<LF>CIANWOOD house.@"
 QuestSay_G_OLIVINE_15_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -14662,71 +14727,62 @@ QuestTeaser_G_OLIVINE_15:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_OLIVINE_16_1:
-	db "Knock out 8<LF>NOCTOWL on<LF>ROUTE 39.@"
+	db "Knock out 4<LF>ELECTRIKE on<LF>ROUTE 39.@"
 QuestSay_G_OLIVINE_16_1:
 	text "That is enough"
-	line "NOCTOWL for now."
+	line "ELECTRIKE for now."
 	prompt
 QuestHint_G_OLIVINE_16_2:
-	db "Report to the<LF>fisher, OLIVINE<LF>CENTER.@"
+	db "Report to the<LF>teacher in the<LF>OLIVINE CENTER.@"
 QuestSay_G_OLIVINE_16_2:
 	text "You calmed the"
-	line "NOCTOWL down?"
+	line "ELECTRIKE down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_OLIVINE_16:
-	db "8 NOCTOWL<LF>TROUBLE@"
+	db "4 ELECTRIKE<LF>TROUBLE@"
 QuestTeaser_G_OLIVINE_16:
-	db "Too many NOCTOWL<LF>on ROUTE 39!@"
+	db "Too many ELECTRIKE<LF>on ROUTE 39!@"
 
 QuestHint_G_OLIVINE_17_1:
-	db "Show a RATICATE<LF>to the teacher,<LF>OLIVINE CENTER.@"
+	db "Show the<LF>trainer a<LF>RATTATA.@"
 QuestSay_G_OLIVINE_17_1:
-	text "A RATICATE! I have"
+	text "A RATTATA! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_OLIVINE_17:
-	db "SHOW ME A<LF>RATICATE@"
+	db "SHOW ME A<LF>RATTATA@"
 QuestTeaser_G_OLIVINE_17:
-	db "Wanted: a look at<LF>a RATICATE.@"
+	db "Wanted: a look at<LF>a RATTATA.@"
 
 QuestHint_G_OLIVINE_18_1:
-	db "Get the parcel:<LF>trainer, ROUTE<LF>39.@"
+	db "Show the sailor<LF>in OLIVINE a<LF>MEOWTH.@"
 QuestSay_G_OLIVINE_18_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "girl in CIANWOOD"
-	cont "CENTER."
-	prompt
-QuestHint_G_OLIVINE_18_2:
-	db "Take it to the<LF>girl, CIANWOOD<LF>CENTER.@"
-QuestSay_G_OLIVINE_18_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "A MEOWTH! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_OLIVINE_18:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "SHOW ME A<LF>MEOWTH@"
 QuestTeaser_G_OLIVINE_18:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Wanted: a look at<LF>a MEOWTH.@"
 
 QuestHint_G_OLIVINE_19_1:
-	db "Get the parcel:<LF>fishing guru,<LF>OLIVINE CENTER.@"
+	db "Get the parcel<LF>from the sailor<LF>in OLIVINE.@"
 QuestSay_G_OLIVINE_19_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "girl in CIANWOOD"
-	cont "CENTER."
+	cont "guide in the"
+	cont "CIANWOOD CENTER."
 	prompt
 QuestHint_G_OLIVINE_19_2:
-	db "Take it to the<LF>girl, CIANWOOD<LF>CENTER.@"
+	db "Take it to the<LF>guide.@"
 QuestSay_G_OLIVINE_19_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -14739,160 +14795,171 @@ QuestTeaser_G_OLIVINE_19:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_OLIVINE_20_1:
-	db "Ask the<LF>teacher,<LF>OLIVINE CENTER.@"
+	db "Ask the fisher<LF>in the OLIVINE<LF>CENTER.@"
 QuestSay_G_OLIVINE_20_1:
-	text "There are huge"
-	line "footprints on"
-	cont "ROUTE 39! Could"
-	cont "you see what made"
-	cont "them?"
+	text "It is way too"
+	line "quiet on ROUTE 39"
+	cont "lately. Could you"
+	cont "check that nothing"
+	cont "strange is going"
+	cont "on?"
 	prompt
 QuestHint_G_OLIVINE_20_2:
 	db "Go look on<LF>ROUTE 39.@"
 QuestSay_G_OLIVINE_20_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
+	text "Birds singing,"
+	line "POKéMON playing."
+	cont "It is just a calm"
+	cont "day."
 	prompt
 QuestHint_G_OLIVINE_20_3:
-	db "Tell the<LF>teacher,<LF>OLIVINE CENTER.@"
+	db "Tell the fisher<LF>in the OLIVINE<LF>CENTER.@"
 QuestSay_G_OLIVINE_20_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
+	text "Just a calm day?"
+	line "Phew. I worry too"
+	cont "much. Thanks!"
 	prompt
 QuestTitle_G_OLIVINE_20:
-	db "FOOTPRINT<LF>MYSTERY@"
+	db "TOO QUIET@"
 QuestTeaser_G_OLIVINE_20:
-	db "Giant footprints?!@"
+	db "It is too quiet<LF>out there.@"
 
 QuestHint_G_OLIVINE_21_1:
-	db "Ask the fisher,<LF>OLIVINE CENTER.@"
+	db "Ask the girl on<LF>ROUTE 39<LF>FARMHOUSE.@"
 QuestSay_G_OLIVINE_21_1:
-	text "I lost my glasses"
+	text "I lost my whistle"
 	line "on ROUTE 39. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_OLIVINE_21_2:
-	db "Search ROUTE 39<LF>for the<LF>glasses.@"
+	db "Search ROUTE 39<LF>for the<LF>whistle.@"
 QuestSay_G_OLIVINE_21_2:
 	text "Found it! A"
-	line "glasses, just like"
+	line "whistle, just like"
 	cont "the note said."
 	prompt
 QuestHint_G_OLIVINE_21_3:
-	db "Return it to<LF>the fisher,<LF>OLIVINE CENTER.@"
+	db "Return it to<LF>the girl.@"
 QuestSay_G_OLIVINE_21_3:
-	text "My glasses! Thank"
+	text "My whistle! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_OLIVINE_21:
-	db "LOST: MY<LF>GLASSES@"
+	db "LOST: MY<LF>WHISTLE@"
 QuestTeaser_G_OLIVINE_21:
-	db "Lost: a glasses on<LF>ROUTE 39.@"
+	db "Lost: a whistle on<LF>ROUTE 39.@"
 
 QuestHint_G_OLIVINE_22_1:
-	db "Knock out 5<LF>MEOWTH on ROUTE<LF>39.@"
+	db "Knock out 6<LF>NOCTOWL on<LF>ROUTE 39.@"
 QuestSay_G_OLIVINE_22_1:
 	text "That is enough"
-	line "MEOWTH for now."
+	line "NOCTOWL for now."
 	prompt
 QuestHint_G_OLIVINE_22_2:
-	db "Report to the<LF>teacher,<LF>OLIVINE CENTER.@"
+	db "Report to the<LF>teacher in the<LF>OLIVINE CENTER.@"
 QuestSay_G_OLIVINE_22_2:
 	text "You calmed the"
-	line "MEOWTH down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "NOCTOWL down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_OLIVINE_22:
-	db "5 MEOWTH<LF>TROUBLE@"
+	db "6 NOCTOWL<LF>TROUBLE@"
 QuestTeaser_G_OLIVINE_22:
-	db "Too many MEOWTH on<LF>ROUTE 39!@"
+	db "Too many NOCTOWL<LF>on ROUTE 39!@"
 
 QuestHint_G_OLIVINE_23_1:
-	db "Show a NOCTOWL<LF>to the trainer,<LF>ROUTE 39.@"
+	db "Show the<LF>trainer a<LF>MEOWTH.@"
 QuestSay_G_OLIVINE_23_1:
-	text "A NOCTOWL! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_OLIVINE_23:
-	db "SHOW ME A<LF>NOCTOWL@"
-QuestTeaser_G_OLIVINE_23:
-	db "Wanted: a look at<LF>a NOCTOWL.@"
-
-QuestHint_G_OLIVINE_24_1:
-	db "Ask the fisher,<LF>OLIVINE CENTER.@"
-QuestSay_G_OLIVINE_24_1:
-	text "The trees on ROUTE"
-	line "39 dropped so many"
-	cont "BERRIES I cannot"
-	cont "carry them. Go"
-	cont "look, take some"
-	cont "home!"
-	prompt
-QuestHint_G_OLIVINE_24_2:
-	db "Go look on<LF>ROUTE 39.@"
-QuestSay_G_OLIVINE_24_2:
-	text "BERRIES"
-	line "everywhere! Wild"
-	cont "POKéMON are having"
-	cont "a feast."
-	prompt
-QuestHint_G_OLIVINE_24_3:
-	db "Tell the<LF>fisher, OLIVINE<LF>CENTER.@"
-QuestSay_G_OLIVINE_24_3:
-	text "The POKéMON ate"
-	line "them all? That is"
-	cont "a happy ending."
-	cont "Thanks!"
-	prompt
-QuestTitle_G_OLIVINE_24:
-	db "TOO MANY<LF>BERRIES@"
-QuestTeaser_G_OLIVINE_24:
-	db "Help! Too many<LF>BERRIES!@"
-
-QuestHint_G_OLIVINE_25_1:
-	db "Show a RATICATE<LF>to the fisher,<LF>OLIVINE CENTER.@"
-QuestSay_G_OLIVINE_25_1:
-	text "A RATICATE! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_OLIVINE_25:
-	db "SHOW ME A<LF>RATICATE@"
-QuestTeaser_G_OLIVINE_25:
-	db "Wanted: a look at<LF>a RATICATE.@"
-
-QuestHint_G_OLIVINE_26_1:
-	db "Show a MEOWTH<LF>to the sailor,<LF>OLIVINE.@"
-QuestSay_G_OLIVINE_26_1:
 	text "A MEOWTH! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
-QuestTitle_G_OLIVINE_26:
+QuestTitle_G_OLIVINE_23:
 	db "SHOW ME A<LF>MEOWTH@"
-QuestTeaser_G_OLIVINE_26:
+QuestTeaser_G_OLIVINE_23:
 	db "Wanted: a look at<LF>a MEOWTH.@"
 
+QuestHint_G_OLIVINE_24_1:
+	db "Ask the fisher<LF>in the OLIVINE<LF>CENTER.@"
+QuestSay_G_OLIVINE_24_1:
+	text "A tree on ROUTE 39"
+	line "sneezed at me."
+	cont "Trees do not"
+	cont "sneeze! Go and"
+	cont "look."
+	prompt
+QuestHint_G_OLIVINE_24_2:
+	db "Go look on<LF>ROUTE 39.@"
+QuestSay_G_OLIVINE_24_2:
+	text "A POKéMON was"
+	line "hiding in the"
+	cont "leaves and"
+	cont "sneezing. Bless"
+	cont "you!"
+	prompt
+QuestHint_G_OLIVINE_24_3:
+	db "Tell the fisher<LF>in the OLIVINE<LF>CENTER.@"
+QuestSay_G_OLIVINE_24_3:
+	text "A POKéMON in the"
+	line "tree? That"
+	cont "explains it!"
+	cont "Thanks."
+	prompt
+QuestTitle_G_OLIVINE_24:
+	db "A SNEEZING TREE@"
+QuestTeaser_G_OLIVINE_24:
+	db "A tree sneezed at<LF>me!@"
+
+QuestHint_G_OLIVINE_25_1:
+	db "Ask the teacher<LF>in the OLIVINE<LF>CENTER.@"
+QuestSay_G_OLIVINE_25_1:
+	text "I would love to"
+	line "raise a RATICATE"
+	cont "from an EGG. The"
+	cont "DAY-CARE can help"
+	cont "you."
+	prompt
+QuestHint_G_OLIVINE_25_2:
+	db "Bring the<LF>teacher a<LF>RATICATE EGG.@"
+QuestSay_G_OLIVINE_25_2:
+	text "This EGG is just"
+	line "right! I will"
+	cont "raise it with"
+	cont "love. Please take"
+	cont "this."
+	prompt
+QuestTitle_G_OLIVINE_25:
+	db "WANTED: AN EGG@"
+QuestTeaser_G_OLIVINE_25:
+	db "Wanted: a RATICATE<LF>EGG.@"
+
+QuestHint_G_OLIVINE_26_1:
+	db "Show the girl a<LF>RATTATA.@"
+QuestSay_G_OLIVINE_26_1:
+	text "A RATTATA! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
+	prompt
+QuestTitle_G_OLIVINE_26:
+	db "SHOW ME A<LF>RATTATA@"
+QuestTeaser_G_OLIVINE_26:
+	db "Wanted: a look at<LF>a RATTATA.@"
+
 QuestHint_G_OLIVINE_27_1:
-	db "Get the parcel:<LF>fisher, OLIVINE<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>fishing guru.@"
 QuestSay_G_OLIVINE_27_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "man in CIANWOOD."
+	cont "girl in a CIANWOOD"
+	cont "house."
 	prompt
 QuestHint_G_OLIVINE_27_2:
-	db "Take it to the<LF>man, CIANWOOD.@"
+	db "Take it to the<LF>girl in a<LF>CIANWOOD house.@"
 QuestSay_G_OLIVINE_27_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -14905,37 +14972,39 @@ QuestTeaser_G_OLIVINE_27:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_OLIVINE_28_1:
-	db "Get the parcel:<LF>girl, ROUTE 39<LF>FARMHOUSE.@"
+	db "Ask the girl on<LF>ROUTE 39<LF>FARMHOUSE.@"
 QuestSay_G_OLIVINE_28_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "man in CIANWOOD."
+	text "I would love to"
+	line "raise a NOCTOWL"
+	cont "from an EGG. The"
+	cont "DAY-CARE can help"
+	cont "you."
 	prompt
 QuestHint_G_OLIVINE_28_2:
-	db "Take it to the<LF>man, CIANWOOD.@"
+	db "Bring the girl<LF>a NOCTOWL EGG.@"
 QuestSay_G_OLIVINE_28_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "This EGG is just"
+	line "right! I will"
+	cont "raise it with"
+	cont "love. Please take"
+	cont "this."
 	prompt
 QuestTitle_G_OLIVINE_28:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "WANTED: AN EGG@"
 QuestTeaser_G_OLIVINE_28:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Wanted: a NOCTOWL<LF>EGG.@"
 
 QuestHint_G_OLIVINE_29_1:
-	db "Get the parcel:<LF>girl, ROUTE 39<LF>FARMHOUSE.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_OLIVINE_29_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "guide in CIANWOOD"
-	cont "CENTER."
+	cont "girl in a CIANWOOD"
+	cont "house."
 	prompt
 QuestHint_G_OLIVINE_29_2:
-	db "Take it to the<LF>guide, CIANWOOD<LF>CENTER.@"
+	db "Take it to the<LF>girl in a<LF>CIANWOOD house.@"
 QuestSay_G_OLIVINE_29_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -14948,16 +15017,16 @@ QuestTeaser_G_OLIVINE_29:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_OLIVINE_30_1:
-	db "Ask the sailor,<LF>OLIVINE.@"
+	db "Ask the teacher<LF>in the OLIVINE<LF>CENTER.@"
 QuestSay_G_OLIVINE_30_1:
 	text "I would love to"
-	line "raise a NOCTOWL"
+	line "raise an ELECTRIKE"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_OLIVINE_30_2:
-	db "Bring the<LF>sailor, OLIVINE<LF>a NOCTOWL EGG.@"
+	db "Bring the<LF>teacher an<LF>ELECTRIKE EGG.@"
 QuestSay_G_OLIVINE_30_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -14968,21 +15037,22 @@ QuestSay_G_OLIVINE_30_2:
 QuestTitle_G_OLIVINE_30:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_OLIVINE_30:
-	db "Wanted: a NOCTOWL<LF>EGG.@"
+	db "Wanted: an<LF>ELECTRIKE EGG.@"
 
 QuestHint_G_OLIVINE_31_1:
-	db "Ask the<LF>teacher,<LF>OLIVINE CENTER.@"
+	db "Ask the trainer<LF>on ROUTE 39.@"
 QuestSay_G_OLIVINE_31_1:
 	text "My friend says"
 	line "nobody here has a"
-	cont "cute RATTATA. Show"
-	cont "me one so I can"
-	cont "win the argument!"
+	cont "cute MAGNEMITE."
+	cont "Show me one so I"
+	cont "can win the"
+	cont "argument!"
 	prompt
 QuestHint_G_OLIVINE_31_2:
-	db "Show a RATTATA<LF>to the teacher,<LF>OLIVINE CENTER.@"
+	db "Show the<LF>trainer a<LF>MAGNEMITE.@"
 QuestSay_G_OLIVINE_31_2:
-	text "Ha! That RATTATA"
+	text "Ha! That MAGNEMITE"
 	line "is adorable. I"
 	cont "win! Here, a prize"
 	cont "for you."
@@ -14990,18 +15060,19 @@ QuestSay_G_OLIVINE_31_2:
 QuestTitle_G_OLIVINE_31:
 	db "SHOW-OFF<LF>CONTEST@"
 QuestTeaser_G_OLIVINE_31:
-	db "Who has a cute<LF>RATTATA?@"
+	db "Who has a cute<LF>MAGNEMITE?@"
 
 QuestHint_G_CIANWOOD_0_1:
-	db "Get the parcel:<LF>man, CIANWOOD.@"
+	db "Get the parcel<LF>from the girl.@"
 QuestSay_G_CIANWOOD_0_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "girl in MAHOGANY."
+	cont "old man in"
+	cont "MAHOGANY."
 	prompt
 QuestHint_G_CIANWOOD_0_2:
-	db "Take it to the<LF>girl, MAHOGANY.@"
+	db "Take it to the<LF>old man in<LF>MAHOGANY.@"
 QuestSay_G_CIANWOOD_0_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -15014,38 +15085,47 @@ QuestTeaser_G_CIANWOOD_0:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CIANWOOD_1_1:
-	db "Ask the man,<LF>CIANWOOD.@"
+	db "Ask the girl in<LF>a CIANWOOD<LF>house.@"
 QuestSay_G_CIANWOOD_1_1:
-	text "My friend has been"
-	line "napping for hours."
-	cont "A ESCAPE ROPE"
-	cont "might wake them."
-	cont "Got one?"
+	text "The trees on WHIRL"
+	line "ISLAND SW dropped"
+	cont "so many BERRIES I"
+	cont "cannot carry them."
+	cont "Go look, take some"
+	cont "home!"
 	prompt
 QuestHint_G_CIANWOOD_1_2:
-	db "Bring a ESCAPE<LF>ROPE to the<LF>man, CIANWOOD.@"
+	db "Go look on<LF>WHIRL ISLAND<LF>SW.@"
 QuestSay_G_CIANWOOD_1_2:
-	text "Ah! They are"
-	line "awake! Thanks, we"
-	cont "were going to be"
-	cont "late."
+	text "BERRIES"
+	line "everywhere! Wild"
+	cont "POKéMON are having"
+	cont "a feast."
+	prompt
+QuestHint_G_CIANWOOD_1_3:
+	db "Tell the girl<LF>in a CIANWOOD<LF>house.@"
+QuestSay_G_CIANWOOD_1_3:
+	text "The POKéMON ate"
+	line "them all? That is"
+	cont "a happy ending."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_CIANWOOD_1:
-	db "THE BIG NAP@"
+	db "TOO MANY<LF>BERRIES@"
 QuestTeaser_G_CIANWOOD_1:
-	db "My SNORLAX friend<LF>will not wake up.@"
+	db "Help! Too many<LF>BERRIES!@"
 
 QuestHint_G_CIANWOOD_2_1:
-	db "Ask the girl,<LF>CIANWOOD<LF>CENTER.@"
+	db "Ask the old man<LF>in a CIANWOOD<LF>house.@"
 QuestSay_G_CIANWOOD_2_1:
 	text "I would love to"
-	line "raise a GOLBAT"
-	cont "from an EGG. The"
+	line "raise a SEEL from"
+	cont "an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_CIANWOOD_2_2:
-	db "Bring the girl,<LF>CIANWOOD CENTER<LF>a GOLBAT EGG.@"
+	db "Bring the old<LF>man a SEEL EGG.@"
 QuestSay_G_CIANWOOD_2_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -15056,85 +15136,85 @@ QuestSay_G_CIANWOOD_2_2:
 QuestTitle_G_CIANWOOD_2:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_CIANWOOD_2:
-	db "Wanted: a GOLBAT<LF>EGG.@"
+	db "Wanted: a SEEL<LF>EGG.@"
 
 QuestHint_G_CIANWOOD_3_1:
-	db "Knock out 6<LF>GOLBAT on WHIRL<LF>ISLAND B1 F.@"
+	db "Knock out 6<LF>ZUBAT on WHIRL<LF>ISLAND NW.@"
 QuestSay_G_CIANWOOD_3_1:
 	text "That is enough"
-	line "GOLBAT for now."
+	line "ZUBAT for now."
 	prompt
 QuestHint_G_CIANWOOD_3_2:
-	db "Report to the<LF>man, CIANWOOD.@"
+	db "Report to the<LF>guide.@"
 QuestSay_G_CIANWOOD_3_2:
 	text "You calmed the"
-	line "GOLBAT down? Thank"
+	line "ZUBAT down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_CIANWOOD_3:
-	db "6 GOLBAT<LF>TROUBLE@"
+	db "6 ZUBAT TROUBLE@"
 QuestTeaser_G_CIANWOOD_3:
-	db "Too many GOLBAT on<LF>WHIRL ISLAND B1 F!@"
+	db "Too many ZUBAT on<LF>WHIRL ISLAND NW!@"
 
 
 SECTION "Quest Text 16", ROMX
 
 QuestHint_G_CIANWOOD_4_1:
-	db "Get the parcel:<LF>guide, CIANWOOD<LF>CENTER.@"
+	db "Ask the guide<LF>in the CIANWOOD<LF>CENTER.@"
 QuestSay_G_CIANWOOD_4_1:
+	text "The trees on WHIRL"
+	line "dropped so many"
+	cont "BERRIES I cannot"
+	cont "carry them. Go"
+	cont "look, take some"
+	cont "home!"
+	prompt
+QuestHint_G_CIANWOOD_4_2:
+	db "Go look on<LF>WHIRL.@"
+QuestSay_G_CIANWOOD_4_2:
+	text "BERRIES"
+	line "everywhere! Wild"
+	cont "POKéMON are having"
+	cont "a feast."
+	prompt
+QuestHint_G_CIANWOOD_4_3:
+	db "Tell the guide<LF>in the CIANWOOD<LF>CENTER.@"
+QuestSay_G_CIANWOOD_4_3:
+	text "The POKéMON ate"
+	line "them all? That is"
+	cont "a happy ending."
+	cont "Thanks!"
+	prompt
+QuestTitle_G_CIANWOOD_4:
+	db "TOO MANY<LF>BERRIES@"
+QuestTeaser_G_CIANWOOD_4:
+	db "Help! Too many<LF>BERRIES!@"
+
+QuestHint_G_CIANWOOD_5_1:
+	db "Show the girl a<LF>GOLBAT.@"
+QuestSay_G_CIANWOOD_5_1:
+	text "A GOLBAT! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
+	prompt
+QuestTitle_G_CIANWOOD_5:
+	db "SHOW ME A<LF>GOLBAT@"
+QuestTeaser_G_CIANWOOD_5:
+	db "Wanted: a look at<LF>a GOLBAT.@"
+
+QuestHint_G_CIANWOOD_6_1:
+	db "Get the parcel<LF>from the girl.@"
+QuestSay_G_CIANWOOD_6_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
 	cont "collector in LAKE"
 	cont "OF RAGE."
 	prompt
-QuestHint_G_CIANWOOD_4_2:
-	db "Take it to the<LF>collector, LAKE<LF>OF RAGE.@"
-QuestSay_G_CIANWOOD_4_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
-	prompt
-QuestTitle_G_CIANWOOD_4:
-	db "PLEASE DELIVER<LF>A PARCEL@"
-QuestTeaser_G_CIANWOOD_4:
-	db "Wanted: someone to<LF>carry a parcel.@"
-
-QuestHint_G_CIANWOOD_5_1:
-	db "Get the parcel:<LF>girl, CIANWOOD<LF>CENTER.@"
-QuestSay_G_CIANWOOD_5_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "man in MAHOGANY"
-	cont "CENTER."
-	prompt
-QuestHint_G_CIANWOOD_5_2:
-	db "Take it to the<LF>man, MAHOGANY<LF>CENTER.@"
-QuestSay_G_CIANWOOD_5_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
-	prompt
-QuestTitle_G_CIANWOOD_5:
-	db "PLEASE DELIVER<LF>A PARCEL@"
-QuestTeaser_G_CIANWOOD_5:
-	db "Wanted: someone to<LF>carry a parcel.@"
-
-QuestHint_G_CIANWOOD_6_1:
-	db "Get the parcel:<LF>guide, CIANWOOD<LF>CENTER.@"
-QuestSay_G_CIANWOOD_6_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "old man in"
-	cont "MAHOGANY."
-	prompt
 QuestHint_G_CIANWOOD_6_2:
-	db "Take it to the<LF>old man,<LF>MAHOGANY.@"
+	db "Take it to the<LF>collector in<LF>LAKE OF RAGE.@"
 QuestSay_G_CIANWOOD_6_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -15147,79 +15227,77 @@ QuestTeaser_G_CIANWOOD_6:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CIANWOOD_7_1:
-	db "Show a GOLBAT<LF>to the man,<LF>CIANWOOD.@"
+	db "Show the guide<LF>a SPHEAL.@"
 QuestSay_G_CIANWOOD_7_1:
-	text "A GOLBAT! I have"
+	text "A SPHEAL! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CIANWOOD_7:
-	db "SHOW ME A<LF>GOLBAT@"
+	db "SHOW ME A<LF>SPHEAL@"
 QuestTeaser_G_CIANWOOD_7:
-	db "Wanted: a look at<LF>a GOLBAT.@"
+	db "Wanted: a look at<LF>a SPHEAL.@"
 
 QuestHint_G_CIANWOOD_8_1:
-	db "Knock out 4<LF>SEEL on WHIRL<LF>ISLAND NW.@"
+	db "Knock out 5<LF>ZUBAT on WHIRL<LF>ISLAND NW.@"
 QuestSay_G_CIANWOOD_8_1:
 	text "That is enough"
-	line "SEEL for now."
+	line "ZUBAT for now."
 	prompt
 QuestHint_G_CIANWOOD_8_2:
-	db "Report to the<LF>girl, CIANWOOD<LF>CENTER.@"
+	db "Report to the<LF>girl.@"
 QuestSay_G_CIANWOOD_8_2:
 	text "You calmed the"
-	line "SEEL down? Thank"
+	line "ZUBAT down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_CIANWOOD_8:
-	db "4 SEEL TROUBLE@"
+	db "5 ZUBAT TROUBLE@"
 QuestTeaser_G_CIANWOOD_8:
-	db "Too many SEEL on<LF>WHIRL ISLAND NW!@"
+	db "Too many ZUBAT on<LF>WHIRL ISLAND NW!@"
 
 QuestHint_G_CIANWOOD_9_1:
-	db "Ask the man,<LF>CIANWOOD.@"
+	db "Ask the old man<LF>in a CIANWOOD<LF>house.@"
 QuestSay_G_CIANWOOD_9_1:
-	text "My POKéMON SPOT"
-	line "ran off toward"
-	cont "WHIRL ISLAND NW."
-	cont "It comes back when"
-	cont "it is ready, but"
-	cont "can you check?"
+	text "Something goes"
+	line "boing, boing on"
+	cont "WHIRL ISLAND SW"
+	cont "every night."
+	cont "Please go find out"
+	cont "what!"
 	prompt
 QuestHint_G_CIANWOOD_9_2:
-	db "Go look on<LF>WHIRL ISLAND<LF>NW.@"
+	db "Go look on<LF>WHIRL ISLAND<LF>SW.@"
 QuestSay_G_CIANWOOD_9_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
+	text "A POKéMON bouncing"
+	line "on its tail in the"
+	cont "moonlight. Boing!"
 	prompt
 QuestHint_G_CIANWOOD_9_3:
-	db "Tell the man,<LF>CIANWOOD.@"
+	db "Tell the old<LF>man in a<LF>CIANWOOD house.@"
 QuestSay_G_CIANWOOD_9_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "Just a bouncing"
+	line "POKéMON? I can"
+	cont "sleep now. Thanks!"
 	prompt
 QuestTitle_G_CIANWOOD_9:
-	db "WHERE IS SPOT?@"
+	db "NIGHT NOISES@"
 QuestTeaser_G_CIANWOOD_9:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "Strange noises at<LF>night!@"
 
 QuestHint_G_CIANWOOD_10_1:
-	db "Ask the man,<LF>CIANWOOD.@"
+	db "Ask the old man<LF>in a CIANWOOD<LF>house.@"
 QuestSay_G_CIANWOOD_10_1:
 	text "I would love to"
-	line "raise a SEEL from"
-	cont "an EGG. The"
+	line "raise a GOLBAT"
+	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_CIANWOOD_10_2:
-	db "Bring the man,<LF>CIANWOOD a SEEL<LF>EGG.@"
+	db "Bring the old<LF>man a GOLBAT<LF>EGG.@"
 QuestSay_G_CIANWOOD_10_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -15230,10 +15308,10 @@ QuestSay_G_CIANWOOD_10_2:
 QuestTitle_G_CIANWOOD_10:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_CIANWOOD_10:
-	db "Wanted: a SEEL<LF>EGG.@"
+	db "Wanted: a GOLBAT<LF>EGG.@"
 
 QuestHint_G_CIANWOOD_11_1:
-	db "Show a GOLBAT<LF>to the man,<LF>CIANWOOD.@"
+	db "Show the<LF>collector a<LF>GOLBAT.@"
 QuestSay_G_CIANWOOD_11_1:
 	text "A GOLBAT! I have"
 	line "wanted to see one"
@@ -15246,16 +15324,16 @@ QuestTeaser_G_CIANWOOD_11:
 	db "Wanted: a look at<LF>a GOLBAT.@"
 
 QuestHint_G_CIANWOOD_12_1:
-	db "Get the parcel:<LF>man, CIANWOOD.@"
+	db "Get the parcel<LF>from the guide.@"
 QuestSay_G_CIANWOOD_12_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "FISHER RAYMOND on"
-	cont "LAKE OF RAGE."
+	cont "this parcel to the"
+	cont "old man in"
+	cont "MAHOGANY."
 	prompt
 QuestHint_G_CIANWOOD_12_2:
-	db "Take it to the<LF>FISHER RAYMOND.@"
+	db "Take it to the<LF>old man in<LF>MAHOGANY.@"
 QuestSay_G_CIANWOOD_12_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -15268,87 +15346,87 @@ QuestTeaser_G_CIANWOOD_12:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CIANWOOD_13_1:
-	db "Show a SPHEAL<LF>to the man,<LF>CIANWOOD.@"
+	db "Show the guide<LF>in the CIANWOOD<LF>CENTER a ZUBAT.@"
 QuestSay_G_CIANWOOD_13_1:
-	text "A SPHEAL! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_CIANWOOD_13:
-	db "SHOW ME A<LF>SPHEAL@"
-QuestTeaser_G_CIANWOOD_13:
-	db "Wanted: a look at<LF>a SPHEAL.@"
-
-QuestHint_G_CIANWOOD_14_1:
-	db "Ask the girl,<LF>CIANWOOD LUGIA<LF>SPEECH HOUSE.@"
-QuestSay_G_CIANWOOD_14_1:
-	text "The trees on WHIRL"
-	line "ISLAND SW dropped"
-	cont "so many BERRIES I"
-	cont "cannot carry them."
-	cont "Go look, take some"
-	cont "home!"
-	prompt
-QuestHint_G_CIANWOOD_14_2:
-	db "Go look on<LF>WHIRL ISLAND<LF>SW.@"
-QuestSay_G_CIANWOOD_14_2:
-	text "BERRIES"
-	line "everywhere! Wild"
-	cont "POKéMON are having"
-	cont "a feast."
-	prompt
-QuestHint_G_CIANWOOD_14_3:
-	db "Tell the girl,<LF>CIANWOOD LUGIA<LF>SPEECH HOUSE.@"
-QuestSay_G_CIANWOOD_14_3:
-	text "The POKéMON ate"
-	line "them all? That is"
-	cont "a happy ending."
-	cont "Thanks!"
-	prompt
-QuestTitle_G_CIANWOOD_14:
-	db "TOO MANY<LF>BERRIES@"
-QuestTeaser_G_CIANWOOD_14:
-	db "Help! Too many<LF>BERRIES!@"
-
-QuestHint_G_CIANWOOD_15_1:
-	db "Ask the man,<LF>CIANWOOD.@"
-QuestSay_G_CIANWOOD_15_1:
-	text "I lost my glasses"
-	line "on WHIRL ISLAND"
-	cont "SE. Could you look"
-	cont "for it?"
-	prompt
-QuestHint_G_CIANWOOD_15_2:
-	db "Search WHIRL<LF>ISLAND SE for<LF>the glasses.@"
-QuestSay_G_CIANWOOD_15_2:
-	text "Found it! A"
-	line "glasses, just like"
-	cont "the note said."
-	prompt
-QuestHint_G_CIANWOOD_15_3:
-	db "Return it to<LF>the man,<LF>CIANWOOD.@"
-QuestSay_G_CIANWOOD_15_3:
-	text "My glasses! Thank"
-	line "you so much!"
-	prompt
-QuestTitle_G_CIANWOOD_15:
-	db "LOST: MY<LF>GLASSES@"
-QuestTeaser_G_CIANWOOD_15:
-	db "Lost: a glasses on<LF>WHIRL ISLAND SE.@"
-
-QuestHint_G_CIANWOOD_16_1:
-	db "Show a ZUBAT to<LF>the man,<LF>CIANWOOD.@"
-QuestSay_G_CIANWOOD_16_1:
 	text "A ZUBAT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
-QuestTitle_G_CIANWOOD_16:
+QuestTitle_G_CIANWOOD_13:
 	db "SHOW ME A ZUBAT@"
-QuestTeaser_G_CIANWOOD_16:
+QuestTeaser_G_CIANWOOD_13:
 	db "Wanted: a look at<LF>a ZUBAT.@"
+
+QuestHint_G_CIANWOOD_14_1:
+	db "Ask the girl in<LF>a CIANWOOD<LF>house.@"
+QuestSay_G_CIANWOOD_14_1:
+	text "My PSYDUCK has a"
+	line "headache, and now"
+	cont "so do I. Bring a"
+	cont "BERRY, it helps us"
+	cont "both."
+	prompt
+QuestHint_G_CIANWOOD_14_2:
+	db "Bring the girl<LF>in a CIANWOOD<LF>house a BERRY.@"
+QuestSay_G_CIANWOOD_14_2:
+	text "Ahh, much better."
+	line "PSYDUCK says"
+	cont "thanks too."
+	cont "Probably."
+	prompt
+QuestTitle_G_CIANWOOD_14:
+	db "HEADACHE HELP@"
+QuestTeaser_G_CIANWOOD_14:
+	db "My PSYDUCK has a<LF>headache. Me too.@"
+
+QuestHint_G_CIANWOOD_15_1:
+	db "Ask the teacher<LF>in a CIANWOOD<LF>house.@"
+QuestSay_G_CIANWOOD_15_1:
+	text "I lost my whistle"
+	line "on WHIRL ISLAND"
+	cont "SW. Could you look"
+	cont "for it?"
+	prompt
+QuestHint_G_CIANWOOD_15_2:
+	db "Search WHIRL<LF>ISLAND SW for<LF>the whistle.@"
+QuestSay_G_CIANWOOD_15_2:
+	text "Found it! A"
+	line "whistle, just like"
+	cont "the note said."
+	prompt
+QuestHint_G_CIANWOOD_15_3:
+	db "Return it to<LF>the teacher.@"
+QuestSay_G_CIANWOOD_15_3:
+	text "My whistle! Thank"
+	line "you so much!"
+	prompt
+QuestTitle_G_CIANWOOD_15:
+	db "LOST: MY<LF>WHISTLE@"
+QuestTeaser_G_CIANWOOD_15:
+	db "Lost: a whistle on<LF>WHIRL ISLAND SW.@"
+
+QuestHint_G_CIANWOOD_16_1:
+	db "Get the parcel<LF>from the<LF>teacher.@"
+QuestSay_G_CIANWOOD_16_1:
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "boy in the"
+	cont "MAHOGANY CENTER."
+	prompt
+QuestHint_G_CIANWOOD_16_2:
+	db "Take it to the<LF>boy.@"
+QuestSay_G_CIANWOOD_16_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
+	prompt
+QuestTitle_G_CIANWOOD_16:
+	db "PLEASE DELIVER<LF>A PARCEL@"
+QuestTeaser_G_CIANWOOD_16:
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CIANWOOD_17_1:
 	db "Knock out 6<LF>KRABBY on WHIRL<LF>ISLAND SW.@"
@@ -15357,7 +15435,7 @@ QuestSay_G_CIANWOOD_17_1:
 	line "KRABBY for now."
 	prompt
 QuestHint_G_CIANWOOD_17_2:
-	db "Report to the<LF>girl, CIANWOOD<LF>CENTER.@"
+	db "Report to the<LF>collector.@"
 QuestSay_G_CIANWOOD_17_2:
 	text "You calmed the"
 	line "KRABBY down? Thank"
@@ -15370,69 +15448,74 @@ QuestTeaser_G_CIANWOOD_17:
 	db "Too many KRABBY on<LF>WHIRL ISLAND SW!@"
 
 QuestHint_G_CIANWOOD_18_1:
-	db "Ask the guide,<LF>CIANWOOD<LF>CENTER.@"
+	db "Ask the guide<LF>in the CIANWOOD<LF>CENTER.@"
 QuestSay_G_CIANWOOD_18_1:
-	text "The trees on WHIRL"
-	line "ISLAND SE dropped"
-	cont "so many BERRIES I"
-	cont "cannot carry them."
-	cont "Go look, take some"
-	cont "home!"
+	text "A tree on WHIRL"
+	line "sneezed at me."
+	cont "Trees do not"
+	cont "sneeze! Go and"
+	cont "look."
 	prompt
 QuestHint_G_CIANWOOD_18_2:
-	db "Go look on<LF>WHIRL ISLAND<LF>SE.@"
+	db "Go look on<LF>WHIRL.@"
 QuestSay_G_CIANWOOD_18_2:
-	text "BERRIES"
-	line "everywhere! Wild"
-	cont "POKéMON are having"
-	cont "a feast."
+	text "A POKéMON was"
+	line "hiding in the"
+	cont "leaves and"
+	cont "sneezing. Bless"
+	cont "you!"
 	prompt
 QuestHint_G_CIANWOOD_18_3:
-	db "Tell the guide,<LF>CIANWOOD<LF>CENTER.@"
+	db "Tell the guide<LF>in the CIANWOOD<LF>CENTER.@"
 QuestSay_G_CIANWOOD_18_3:
-	text "The POKéMON ate"
-	line "them all? That is"
-	cont "a happy ending."
-	cont "Thanks!"
+	text "A POKéMON in the"
+	line "tree? That"
+	cont "explains it!"
+	cont "Thanks."
 	prompt
 QuestTitle_G_CIANWOOD_18:
-	db "TOO MANY<LF>BERRIES@"
+	db "A SNEEZING TREE@"
 QuestTeaser_G_CIANWOOD_18:
-	db "Help! Too many<LF>BERRIES!@"
+	db "A tree sneezed at<LF>me!@"
 
 QuestHint_G_CIANWOOD_19_1:
-	db "Get the parcel:<LF>guide, CIANWOOD<LF>CENTER.@"
+	db "Ask the girl in<LF>the CIANWOOD<LF>CENTER.@"
 QuestSay_G_CIANWOOD_19_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "man in MAHOGANY"
-	cont "CENTER."
+	text "I lost my"
+	line "sketchbook on"
+	cont "WHIRL. Could you"
+	cont "look for it?"
 	prompt
 QuestHint_G_CIANWOOD_19_2:
-	db "Take it to the<LF>man, MAHOGANY<LF>CENTER.@"
+	db "Search WHIRL<LF>for the<LF>sketchbook.@"
 QuestSay_G_CIANWOOD_19_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "Found it! A"
+	line "sketchbook, just"
+	cont "like the note"
+	cont "said."
+	prompt
+QuestHint_G_CIANWOOD_19_3:
+	db "Return it to<LF>the girl.@"
+QuestSay_G_CIANWOOD_19_3:
+	text "My sketchbook!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_CIANWOOD_19:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "LOST: MY<LF>SKETCHBOOK@"
 QuestTeaser_G_CIANWOOD_19:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Lost: a sketchbook<LF>on WHIRL.@"
 
 QuestHint_G_CIANWOOD_20_1:
-	db "Ask the man,<LF>CIANWOOD.@"
+	db "Ask the man in<LF>CIANWOOD.@"
 QuestSay_G_CIANWOOD_20_1:
 	text "I would love to"
-	line "raise a SPHEAL"
+	line "raise a GOLBAT"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_CIANWOOD_20_2:
-	db "Bring the man,<LF>CIANWOOD a<LF>SPHEAL EGG.@"
+	db "Bring the man<LF>in CIANWOOD a<LF>GOLBAT EGG.@"
 QuestSay_G_CIANWOOD_20_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -15443,68 +15526,69 @@ QuestSay_G_CIANWOOD_20_2:
 QuestTitle_G_CIANWOOD_20:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_CIANWOOD_20:
-	db "Wanted: a SPHEAL<LF>EGG.@"
+	db "Wanted: a GOLBAT<LF>EGG.@"
 
 QuestHint_G_CIANWOOD_21_1:
-	db "Ask the girl,<LF>CIANWOOD<LF>CENTER.@"
+	db "Ask the<LF>collector.@"
 QuestSay_G_CIANWOOD_21_1:
-	text "Every morning a"
-	line "BERRY sits on my"
-	cont "doorstep. I bet a"
-	cont "POKéMON from WHIRL"
-	cont "ISLAND NW leaves"
-	cont "it. Go see?"
+	text "My POKéMON SPOT"
+	line "ran off toward"
+	cont "WHIRL ISLAND NW."
+	cont "It comes back when"
+	cont "it is ready, but"
+	cont "can you check?"
 	prompt
 QuestHint_G_CIANWOOD_21_2:
 	db "Go look on<LF>WHIRL ISLAND<LF>NW.@"
 QuestSay_G_CIANWOOD_21_2:
-	text "Little paw prints"
-	line "and BERRY juice. A"
-	cont "shy POKéMON lives"
-	cont "around here!"
+	text "SPOT is chasing"
+	line "butterflies. It"
+	cont "looks happy and"
+	cont "heads home."
 	prompt
 QuestHint_G_CIANWOOD_21_3:
-	db "Tell the girl,<LF>CIANWOOD<LF>CENTER.@"
+	db "Tell the<LF>collector.@"
 QuestSay_G_CIANWOOD_21_3:
-	text "A shy POKéMON? How"
-	line "sweet! Here, for"
-	cont "your trouble."
+	text "SPOT came home"
+	line "tired and happy."
+	cont "Thank you for"
+	cont "checking!"
 	prompt
 QuestTitle_G_CIANWOOD_21:
-	db "A BERRY A DAY@"
+	db "WHERE IS SPOT?@"
 QuestTeaser_G_CIANWOOD_21:
-	db "Someone leaves a<LF>BERRY at my door.@"
+	db "Have you seen my<LF>POKéMON SPOT?@"
 
 QuestHint_G_CIANWOOD_22_1:
-	db "Knock out 8<LF>SEEL on WHIRL<LF>ISLAND B2 F.@"
+	db "Knock out 4<LF>GOLBAT on WHIRL<LF>ISLAND SE.@"
 QuestSay_G_CIANWOOD_22_1:
 	text "That is enough"
-	line "SEEL for now."
+	line "GOLBAT for now."
 	prompt
 QuestHint_G_CIANWOOD_22_2:
-	db "Report to the<LF>guide, CIANWOOD<LF>CENTER.@"
+	db "Report to the<LF>girl in a<LF>CIANWOOD house.@"
 QuestSay_G_CIANWOOD_22_2:
 	text "You calmed the"
-	line "SEEL down? Thank"
+	line "GOLBAT down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_CIANWOOD_22:
-	db "8 SEEL TROUBLE@"
+	db "4 GOLBAT<LF>TROUBLE@"
 QuestTeaser_G_CIANWOOD_22:
-	db "Too many SEEL on<LF>WHIRL ISLAND B2 F!@"
+	db "Too many GOLBAT on<LF>WHIRL ISLAND SE!@"
 
 QuestHint_G_CIANWOOD_23_1:
-	db "Get the parcel:<LF>man, CIANWOOD.@"
+	db "Get the parcel<LF>from the guide.@"
 QuestSay_G_CIANWOOD_23_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "collector in LAKE"
-	cont "OF RAGE."
+	cont "old man in"
+	cont "MAHOGANY."
 	prompt
 QuestHint_G_CIANWOOD_23_2:
-	db "Take it to the<LF>collector, LAKE<LF>OF RAGE.@"
+	db "Take it to the<LF>old man in<LF>MAHOGANY.@"
 QuestSay_G_CIANWOOD_23_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -15517,94 +15601,86 @@ QuestTeaser_G_CIANWOOD_23:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CIANWOOD_24_1:
-	db "Show a GOLBAT<LF>to the man,<LF>CIANWOOD.@"
+	db "Show the girl a<LF>SPHEAL.@"
 QuestSay_G_CIANWOOD_24_1:
-	text "A GOLBAT! I have"
+	text "A SPHEAL! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CIANWOOD_24:
-	db "SHOW ME A<LF>GOLBAT@"
+	db "SHOW ME A<LF>SPHEAL@"
 QuestTeaser_G_CIANWOOD_24:
-	db "Wanted: a look at<LF>a GOLBAT.@"
+	db "Wanted: a look at<LF>a SPHEAL.@"
 
 QuestHint_G_CIANWOOD_25_1:
-	db "Show a GOLBAT<LF>to the man,<LF>CIANWOOD.@"
+	db "Show the old<LF>man a ZUBAT.@"
 QuestSay_G_CIANWOOD_25_1:
-	text "A GOLBAT! I have"
+	text "A ZUBAT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CIANWOOD_25:
-	db "SHOW ME A<LF>GOLBAT@"
+	db "SHOW ME A ZUBAT@"
 QuestTeaser_G_CIANWOOD_25:
-	db "Wanted: a look at<LF>a GOLBAT.@"
+	db "Wanted: a look at<LF>a ZUBAT.@"
 
 QuestHint_G_CIANWOOD_26_1:
-	db "Ask the girl,<LF>CIANWOOD LUGIA<LF>SPEECH HOUSE.@"
+	db "Ask the teacher<LF>in a CIANWOOD<LF>house.@"
 QuestSay_G_CIANWOOD_26_1:
-	text "There is a rock on"
-	line "WHIRL ISLAND B2 F"
-	cont "that moves a"
-	cont "little every"
-	cont "night. Is it a"
-	cont "POKéMON?"
+	text "I lost my lunchbox"
+	line "on WHIRL. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_CIANWOOD_26_2:
-	db "Go look on<LF>WHIRL ISLAND B2<LF>F.@"
+	db "Search WHIRL<LF>for the<LF>lunchbox.@"
 QuestSay_G_CIANWOOD_26_2:
-	text "The rock yawns and"
-	line "rolls over."
-	cont "Definitely a"
-	cont "POKéMON napping."
+	text "Found it! A"
+	line "lunchbox, just"
+	cont "like the note"
+	cont "said."
 	prompt
 QuestHint_G_CIANWOOD_26_3:
-	db "Tell the girl,<LF>CIANWOOD LUGIA<LF>SPEECH HOUSE.@"
+	db "Return it to<LF>the teacher.@"
 QuestSay_G_CIANWOOD_26_3:
-	text "A napping POKéMON?"
-	line "I will tiptoe past"
-	cont "from now on."
+	text "My lunchbox! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_CIANWOOD_26:
-	db "MOVING BOULDER@"
+	db "LOST: MY<LF>LUNCHBOX@"
 QuestTeaser_G_CIANWOOD_26:
-	db "A rock keeps<LF>moving by itself.@"
+	db "Lost: a lunchbox<LF>on WHIRL.@"
 
 QuestHint_G_CIANWOOD_27_1:
-	db "Get the parcel:<LF>man, CIANWOOD.@"
+	db "Ask the teacher<LF>in a CIANWOOD<LF>house.@"
 QuestSay_G_CIANWOOD_27_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to"
-	cont "CAMPER SPENCER on"
-	cont "ROUTE 43."
+	text "It is my mom's"
+	line "birthday and I"
+	cont "have no gift! A"
+	cont "REPEL would make"
+	cont "her smile."
 	prompt
 QuestHint_G_CIANWOOD_27_2:
-	db "Take it to the<LF>CAMPER SPENCER.@"
+	db "Bring the<LF>teacher a<LF>REPEL.@"
 QuestSay_G_CIANWOOD_27_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "She will love it!"
+	line "Thank you so much."
+	cont "Here, take this."
 	prompt
 QuestTitle_G_CIANWOOD_27:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "A GIFT FOR MOM@"
 QuestTeaser_G_CIANWOOD_27:
-	db "Wanted: someone to<LF>carry a parcel.@"
-
-
-SECTION "Quest Text 17", ROMX
+	db "I need a gift for<LF>my mom.@"
 
 QuestHint_G_CIANWOOD_28_1:
-	db "Knock out 8<LF>GOLBAT on WHIRL<LF>ISLAND SW.@"
+	db "Knock out 4<LF>GOLBAT on WHIRL<LF>ISLAND SE.@"
 QuestSay_G_CIANWOOD_28_1:
 	text "That is enough"
 	line "GOLBAT for now."
 	prompt
 QuestHint_G_CIANWOOD_28_2:
-	db "Report to the<LF>man, CIANWOOD.@"
+	db "Report to the<LF>man in<LF>CIANWOOD.@"
 QuestSay_G_CIANWOOD_28_2:
 	text "You calmed the"
 	line "GOLBAT down? Thank"
@@ -15612,21 +15688,23 @@ QuestSay_G_CIANWOOD_28_2:
 	cont "be quiet again."
 	prompt
 QuestTitle_G_CIANWOOD_28:
-	db "8 GOLBAT<LF>TROUBLE@"
+	db "4 GOLBAT<LF>TROUBLE@"
 QuestTeaser_G_CIANWOOD_28:
-	db "Too many GOLBAT on<LF>WHIRL ISLAND SW!@"
+	db "Too many GOLBAT on<LF>WHIRL ISLAND SE!@"
+
+
+SECTION "Quest Text 17", ROMX
 
 QuestHint_G_CIANWOOD_29_1:
-	db "Get the parcel:<LF>guide, CIANWOOD<LF>CENTER.@"
+	db "Get the parcel<LF>from the girl.@"
 QuestSay_G_CIANWOOD_29_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in LAKE OF"
-	cont "RAGE."
+	cont "girl in MAHOGANY."
 	prompt
 QuestHint_G_CIANWOOD_29_2:
-	db "Take it to the<LF>trainer, LAKE<LF>OF RAGE.@"
+	db "Take it to the<LF>girl in<LF>MAHOGANY.@"
 QuestSay_G_CIANWOOD_29_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -15639,96 +15717,92 @@ QuestTeaser_G_CIANWOOD_29:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CIANWOOD_30_1:
-	db "Ask the man,<LF>CIANWOOD.@"
+	db "Ask the girl in<LF>a CIANWOOD<LF>house.@"
 QuestSay_G_CIANWOOD_30_1:
-	text "There is a rock on"
-	line "WHIRL ISLAND NW"
-	cont "that moves a"
-	cont "little every"
-	cont "night. Is it a"
-	cont "POKéMON?"
+	text "I lost my glasses"
+	line "on WHIRL ISLAND"
+	cont "SW. Could you look"
+	cont "for it?"
 	prompt
 QuestHint_G_CIANWOOD_30_2:
-	db "Go look on<LF>WHIRL ISLAND<LF>NW.@"
+	db "Search WHIRL<LF>ISLAND SW for<LF>the glasses.@"
 QuestSay_G_CIANWOOD_30_2:
-	text "The rock yawns and"
-	line "rolls over."
-	cont "Definitely a"
-	cont "POKéMON napping."
+	text "Found it! A"
+	line "glasses, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_CIANWOOD_30_3:
-	db "Tell the man,<LF>CIANWOOD.@"
+	db "Return it to<LF>the girl in a<LF>CIANWOOD house.@"
 QuestSay_G_CIANWOOD_30_3:
-	text "A napping POKéMON?"
-	line "I will tiptoe past"
-	cont "from now on."
+	text "My glasses! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_CIANWOOD_30:
-	db "MOVING BOULDER@"
+	db "LOST: MY<LF>GLASSES@"
 QuestTeaser_G_CIANWOOD_30:
-	db "A rock keeps<LF>moving by itself.@"
+	db "Lost: a glasses on<LF>WHIRL ISLAND SW.@"
 
 QuestHint_G_CIANWOOD_31_1:
-	db "Ask the girl,<LF>CIANWOOD LUGIA<LF>SPEECH HOUSE.@"
+	db "Ask the girl in<LF>a CIANWOOD<LF>house.@"
 QuestSay_G_CIANWOOD_31_1:
-	text "Every morning a"
-	line "BERRY sits on my"
-	cont "doorstep. I bet a"
-	cont "POKéMON from WHIRL"
-	cont "ISLAND SE leaves"
-	cont "it. Go see?"
+	text "I walked out to"
+	line "WHIRL ISLAND SE"
+	cont "and forgot why."
+	cont "Could you go there"
+	cont "and see if it jogs"
+	cont "my memory?"
 	prompt
 QuestHint_G_CIANWOOD_31_2:
 	db "Go look on<LF>WHIRL ISLAND<LF>SE.@"
 QuestSay_G_CIANWOOD_31_2:
-	text "Little paw prints"
-	line "and BERRY juice. A"
-	cont "shy POKéMON lives"
-	cont "around here!"
+	text "You look around. A"
+	line "lost picnic"
+	cont "blanket! That must"
+	cont "be it."
 	prompt
 QuestHint_G_CIANWOOD_31_3:
-	db "Tell the girl,<LF>CIANWOOD LUGIA<LF>SPEECH HOUSE.@"
+	db "Tell the girl<LF>in a CIANWOOD<LF>house.@"
 QuestSay_G_CIANWOOD_31_3:
-	text "A shy POKéMON? How"
-	line "sweet! Here, for"
-	cont "your trouble."
+	text "My picnic blanket!"
+	line "That is why I"
+	cont "went. Thanks!"
 	prompt
 QuestTitle_G_CIANWOOD_31:
-	db "A BERRY A DAY@"
+	db "LOST IN THOUGHT@"
 QuestTeaser_G_CIANWOOD_31:
-	db "Someone leaves a<LF>BERRY at my door.@"
+	db "I forgot why I<LF>came here.@"
 
 QuestHint_G_MAHOGANY_0_1:
-	db "Knock out 4<LF>SENTRET on<LF>ROUTE 43.@"
+	db "Knock out 8<LF>FURRET on ROUTE<LF>43.@"
 QuestSay_G_MAHOGANY_0_1:
 	text "That is enough"
-	line "SENTRET for now."
+	line "FURRET for now."
 	prompt
 QuestHint_G_MAHOGANY_0_2:
-	db "Report to the<LF>boy, MAHOGANY<LF>CENTER.@"
+	db "Report to the<LF>trainer.@"
 QuestSay_G_MAHOGANY_0_2:
 	text "You calmed the"
-	line "SENTRET down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "FURRET down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_MAHOGANY_0:
-	db "4 SENTRET<LF>TROUBLE@"
+	db "8 FURRET<LF>TROUBLE@"
 QuestTeaser_G_MAHOGANY_0:
-	db "Too many SENTRET<LF>on ROUTE 43!@"
+	db "Too many FURRET on<LF>ROUTE 43!@"
 
 QuestHint_G_MAHOGANY_1_1:
-	db "Ask the FISHER<LF>ANDRE.@"
+	db "Ask the boy in<LF>the MAHOGANY<LF>CENTER.@"
 QuestSay_G_MAHOGANY_1_1:
 	text "I would love to"
-	line "raise a FARFETCH'D"
-	cont "from an EGG. The"
-	cont "DAY-CARE can help"
-	cont "you."
+	line "raise a MARILL"
+	cont "from an EGG, one"
+	cont "that knows SING."
+	cont "The DAY-CARE can"
+	cont "help you."
 	prompt
 QuestHint_G_MAHOGANY_1_2:
-	db "Bring the<LF>FISHER ANDRE a<LF>FARFETCH'D EGG.@"
+	db "Bring the boy a<LF>MARILL EGG with<LF>SING.@"
 QuestSay_G_MAHOGANY_1_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -15739,102 +15813,94 @@ QuestSay_G_MAHOGANY_1_2:
 QuestTitle_G_MAHOGANY_1:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_MAHOGANY_1:
-	db "Wanted: a<LF>FARFETCH'D EGG.@"
+	db "Wanted: a MARILL<LF>EGG.@"
 
 QuestHint_G_MAHOGANY_2_1:
-	db "Show a VENOMOTH<LF>to the trainer,<LF>LAKE OF RAGE.@"
+	db "Show CAMPER<LF>SPENCER a<LF>FARFETCH'D.@"
 QuestSay_G_MAHOGANY_2_1:
-	text "A VENOMOTH! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A FARFETCH'D! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_MAHOGANY_2:
-	db "SHOW ME A<LF>VENOMOTH@"
+	db "SHOW ME A<LF>FARFETCH'D@"
 QuestTeaser_G_MAHOGANY_2:
-	db "Wanted: a look at<LF>a VENOMOTH.@"
+	db "Wanted: a look at<LF>a FARFETCH'D.@"
 
 QuestHint_G_MAHOGANY_3_1:
-	db "Show a SPEAROW<LF>to the old man,<LF>MAHOGANY.@"
+	db "Show the<LF>collector a<LF>GOLBAT.@"
 QuestSay_G_MAHOGANY_3_1:
-	text "A SPEAROW! I have"
+	text "A GOLBAT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_MAHOGANY_3:
-	db "SHOW ME A<LF>SPEAROW@"
+	db "SHOW ME A<LF>GOLBAT@"
 QuestTeaser_G_MAHOGANY_3:
-	db "Wanted: a look at<LF>a SPEAROW.@"
+	db "Wanted: a look at<LF>a GOLBAT.@"
 
 QuestHint_G_MAHOGANY_4_1:
-	db "Ask the<LF>collector, LAKE<LF>OF RAGE.@"
+	db "Ask the trainer<LF>in LAKE OF<LF>RAGE.@"
 QuestSay_G_MAHOGANY_4_1:
-	text "Every time I shout"
-	line "on ROUTE 42,"
-	cont "something shouts"
-	cont "back wrong. Who is"
-	cont "it?"
+	text "I paint POKéMON,"
+	line "and I need a"
+	cont "GOLBAT to sit for"
+	cont "me. Will yours"
+	cont "pose?"
 	prompt
 QuestHint_G_MAHOGANY_4_2:
-	db "Go look on<LF>ROUTE 42.@"
+	db "Show the<LF>trainer a<LF>GOLBAT.@"
 QuestSay_G_MAHOGANY_4_2:
-	text "You shout."
-	line "Something giggles"
-	cont "and runs off. A"
-	cont "prankster POKéMON!"
-	prompt
-QuestHint_G_MAHOGANY_4_3:
-	db "Tell the<LF>collector, LAKE<LF>OF RAGE.@"
-QuestSay_G_MAHOGANY_4_3:
-	text "A prankster"
-	line "POKéMON! I knew it"
-	cont "was not a ghost."
-	cont "Thanks!"
+	text "Hold still…"
+	line "perfect! A"
+	cont "masterpiece. Here"
+	cont "is your model fee."
 	prompt
 QuestTitle_G_MAHOGANY_4:
-	db "THE ECHO@"
+	db "POKéMON<LF>PORTRAIT@"
 QuestTeaser_G_MAHOGANY_4:
-	db "Who keeps copying<LF>my voice?@"
+	db "Painter wants a<LF>GOLBAT model.@"
 
 QuestHint_G_MAHOGANY_5_1:
-	db "Ask the FISHER<LF>RAYMOND.@"
+	db "Ask the boy in<LF>the MAHOGANY<LF>CENTER.@"
 QuestSay_G_MAHOGANY_5_1:
-	text "I lost my notebook"
-	line "on ICE PATH B1 F."
+	text "I lost my fishing"
+	line "lure on ROUTE 42."
 	cont "Could you look for"
 	cont "it?"
 	prompt
 QuestHint_G_MAHOGANY_5_2:
-	db "Search ICE PATH<LF>B1 F for the<LF>notebook.@"
+	db "Search ROUTE 42<LF>for the fishing<LF>lure.@"
 QuestSay_G_MAHOGANY_5_2:
 	text "Found it! A"
-	line "notebook, just"
+	line "fishing lure, just"
 	cont "like the note"
 	cont "said."
 	prompt
 QuestHint_G_MAHOGANY_5_3:
-	db "Return it to<LF>the FISHER<LF>RAYMOND.@"
+	db "Return it to<LF>the boy.@"
 QuestSay_G_MAHOGANY_5_3:
-	text "My notebook! Thank"
-	line "you so much!"
+	text "My fishing lure!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_MAHOGANY_5:
-	db "LOST: MY<LF>NOTEBOOK@"
+	db "LOST: MY<LF>FISHING LURE@"
 QuestTeaser_G_MAHOGANY_5:
-	db "Lost: a notebook<LF>on ICE PATH B1 F.@"
+	db "Lost: a fishing<LF>lure on ROUTE 42.@"
 
 QuestHint_G_MAHOGANY_6_1:
-	db "Get the parcel:<LF>collector, LAKE<LF>OF RAGE.@"
+	db "Get the parcel<LF>from CAMPER<LF>SPENCER.@"
 QuestSay_G_MAHOGANY_6_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "HIKER ERIK on"
-	cont "ROUTE 45."
+	cont "this parcel to the"
+	cont "trainer in"
+	cont "BLACKTHORN."
 	prompt
 QuestHint_G_MAHOGANY_6_2:
-	db "Take it to the<LF>HIKER ERIK.@"
+	db "Take it to the<LF>trainer in<LF>BLACKTHORN.@"
 QuestSay_G_MAHOGANY_6_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -15847,16 +15913,16 @@ QuestTeaser_G_MAHOGANY_6:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_MAHOGANY_7_1:
-	db "Get the parcel:<LF>boy, MAHOGANY<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_MAHOGANY_7_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "black belt in"
+	cont "trainer in"
 	cont "BLACKTHORN."
 	prompt
 QuestHint_G_MAHOGANY_7_2:
-	db "Take it to the<LF>black belt,<LF>BLACKTHORN.@"
+	db "Take it to the<LF>trainer in<LF>BLACKTHORN.@"
 QuestSay_G_MAHOGANY_7_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -15869,16 +15935,16 @@ QuestTeaser_G_MAHOGANY_7:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_MAHOGANY_8_1:
-	db "Get the parcel:<LF>boy, MAHOGANY<LF>CENTER.@"
+	db "Get the parcel<LF>from CAMPER<LF>SPENCER.@"
 QuestSay_G_MAHOGANY_8_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "HIKER ERIK on"
-	cont "ROUTE 45."
+	cont "this parcel to the"
+	cont "trainer in the"
+	cont "BLACKTHORN CENTER."
 	prompt
 QuestHint_G_MAHOGANY_8_2:
-	db "Take it to the<LF>HIKER ERIK.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_MAHOGANY_8_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -15891,89 +15957,81 @@ QuestTeaser_G_MAHOGANY_8:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_MAHOGANY_9_1:
-	db "Ask the girl,<LF>MAHOGANY.@"
+	db "Ask the trainer<LF>in the MAHOGANY<LF>CENTER.@"
 QuestSay_G_MAHOGANY_9_1:
-	text "There are huge"
-	line "footprints on ICE"
-	cont "PATH B1 F! Could"
-	cont "you see what made"
-	cont "them?"
+	text "I paint POKéMON,"
+	line "and I need a"
+	cont "RATTATA to sit for"
+	cont "me. Will yours"
+	cont "pose?"
 	prompt
 QuestHint_G_MAHOGANY_9_2:
-	db "Go look on ICE<LF>PATH B1 F.@"
+	db "Show the<LF>trainer a<LF>RATTATA.@"
 QuestSay_G_MAHOGANY_9_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
-	prompt
-QuestHint_G_MAHOGANY_9_3:
-	db "Tell the girl,<LF>MAHOGANY.@"
-QuestSay_G_MAHOGANY_9_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
+	text "Hold still…"
+	line "perfect! A"
+	cont "masterpiece. Here"
+	cont "is your model fee."
 	prompt
 QuestTitle_G_MAHOGANY_9:
-	db "FOOTPRINT<LF>MYSTERY@"
+	db "POKéMON<LF>PORTRAIT@"
 QuestTeaser_G_MAHOGANY_9:
-	db "Giant footprints?!@"
+	db "Painter wants a<LF>RATTATA model.@"
 
 QuestHint_G_MAHOGANY_10_1:
-	db "Ask the old<LF>man, MAHOGANY.@"
+	db "Ask CAMPER<LF>SPENCER.@"
 QuestSay_G_MAHOGANY_10_1:
-	text "My friend says"
-	line "nobody here has a"
-	cont "cute SEVIPER. Show"
-	cont "me one so I can"
-	cont "win the argument!"
+	text "I walked out to"
+	line "ROUTE 43 and"
+	cont "forgot why. Could"
+	cont "you go there and"
+	cont "see if it jogs my"
+	cont "memory?"
 	prompt
 QuestHint_G_MAHOGANY_10_2:
-	db "Show a SEVIPER<LF>to the old man,<LF>MAHOGANY.@"
+	db "Go look on<LF>ROUTE 43.@"
 QuestSay_G_MAHOGANY_10_2:
-	text "Ha! That SEVIPER"
-	line "is adorable. I"
-	cont "win! Here, a prize"
-	cont "for you."
+	text "You look around. A"
+	line "lost picnic"
+	cont "blanket! That must"
+	cont "be it."
+	prompt
+QuestHint_G_MAHOGANY_10_3:
+	db "Tell CAMPER<LF>SPENCER.@"
+QuestSay_G_MAHOGANY_10_3:
+	text "My picnic blanket!"
+	line "That is why I"
+	cont "went. Thanks!"
 	prompt
 QuestTitle_G_MAHOGANY_10:
-	db "SHOW-OFF<LF>CONTEST@"
+	db "LOST IN THOUGHT@"
 QuestTeaser_G_MAHOGANY_10:
-	db "Who has a cute<LF>SEVIPER?@"
+	db "I forgot why I<LF>came here.@"
 
 QuestHint_G_MAHOGANY_11_1:
-	db "Ask the old<LF>man, MAHOGANY.@"
+	db "Ask FISHER<LF>RAYMOND.@"
 QuestSay_G_MAHOGANY_11_1:
-	text "Something goes"
-	line "boing, boing on"
-	cont "ICE PATH B3 F"
-	cont "every night."
-	cont "Please go find out"
-	cont "what!"
+	text "I want a POKéMON"
+	line "friend. Is a"
+	cont "DELIBIRD nice?"
+	cont "Show me yours,"
+	cont "please!"
 	prompt
 QuestHint_G_MAHOGANY_11_2:
-	db "Go look on ICE<LF>PATH B3 F.@"
+	db "Show FISHER<LF>RAYMOND a<LF>DELIBIRD.@"
 QuestSay_G_MAHOGANY_11_2:
-	text "A POKéMON bouncing"
-	line "on its tail in the"
-	cont "moonlight. Boing!"
-	prompt
-QuestHint_G_MAHOGANY_11_3:
-	db "Tell the old<LF>man, MAHOGANY.@"
-QuestSay_G_MAHOGANY_11_3:
-	text "Just a bouncing"
-	line "POKéMON? I can"
-	cont "sleep now. Thanks!"
+	text "It is so friendly!"
+	line "I want one now."
+	cont "Thanks for showing"
+	cont "me!"
 	prompt
 QuestTitle_G_MAHOGANY_11:
-	db "NIGHT NOISES@"
+	db "BEST FRIENDS@"
 QuestTeaser_G_MAHOGANY_11:
-	db "Strange noises at<LF>night!@"
+	db "Is a DELIBIRD a<LF>good friend?@"
 
 QuestHint_G_MAHOGANY_12_1:
-	db "Get the parcel:<LF>boy, MAHOGANY<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_MAHOGANY_12_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -15982,7 +16040,7 @@ QuestSay_G_MAHOGANY_12_1:
 	cont "BLACKTHORN."
 	prompt
 QuestHint_G_MAHOGANY_12_2:
-	db "Take it to the<LF>trainer,<LF>BLACKTHORN.@"
+	db "Take it to the<LF>trainer in<LF>BLACKTHORN.@"
 QuestSay_G_MAHOGANY_12_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -15995,63 +16053,60 @@ QuestTeaser_G_MAHOGANY_12:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_MAHOGANY_13_1:
-	db "Knock out 6<LF>SNORUNT on ICE<LF>PATH B3 F.@"
+	db "Knock out 6<LF>SPHEAL on ICE<LF>PATH.@"
 QuestSay_G_MAHOGANY_13_1:
 	text "That is enough"
-	line "SNORUNT for now."
+	line "SPHEAL for now."
 	prompt
 QuestHint_G_MAHOGANY_13_2:
-	db "Report to the<LF>FISHER RAYMOND.@"
+	db "Report to the<LF>boy.@"
 QuestSay_G_MAHOGANY_13_2:
 	text "You calmed the"
-	line "SNORUNT down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "SPHEAL down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_MAHOGANY_13:
-	db "6 SNORUNT<LF>TROUBLE@"
+	db "6 SPHEAL<LF>TROUBLE@"
 QuestTeaser_G_MAHOGANY_13:
-	db "Too many SNORUNT<LF>on ICE PATH B3 F!@"
+	db "Too many SPHEAL on<LF>ICE PATH!@"
 
 QuestHint_G_MAHOGANY_14_1:
-	db "Ask the FISHER<LF>RAYMOND.@"
+	db "Ask FISHER<LF>RAYMOND.@"
 QuestSay_G_MAHOGANY_14_1:
-	text "I lost my"
-	line "sketchbook on"
-	cont "ROUTE 42. Could"
+	text "I lost my compass"
+	line "on ROUTE 42. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_MAHOGANY_14_2:
-	db "Search ROUTE 42<LF>for the<LF>sketchbook.@"
+	db "Search ROUTE 42<LF>for the<LF>compass.@"
 QuestSay_G_MAHOGANY_14_2:
 	text "Found it! A"
-	line "sketchbook, just"
-	cont "like the note"
-	cont "said."
+	line "compass, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_MAHOGANY_14_3:
-	db "Return it to<LF>the FISHER<LF>RAYMOND.@"
+	db "Return it to<LF>FISHER RAYMOND.@"
 QuestSay_G_MAHOGANY_14_3:
-	text "My sketchbook!"
-	line "Thank you so much!"
+	text "My compass! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_MAHOGANY_14:
-	db "LOST: MY<LF>SKETCHBOOK@"
+	db "LOST: MY<LF>COMPASS@"
 QuestTeaser_G_MAHOGANY_14:
-	db "Lost: a sketchbook<LF>on ROUTE 42.@"
+	db "Lost: a compass on<LF>ROUTE 42.@"
 
 QuestHint_G_MAHOGANY_15_1:
-	db "Ask the girl,<LF>MAHOGANY.@"
+	db "Ask the old man<LF>in MAHOGANY.@"
 QuestSay_G_MAHOGANY_15_1:
 	text "I would love to"
-	line "raise a NOCTOWL"
-	cont "from an EGG. The"
+	line "raise a JYNX from"
+	cont "an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_MAHOGANY_15_2:
-	db "Bring the girl,<LF>MAHOGANY a<LF>NOCTOWL EGG.@"
+	db "Bring the old<LF>man in MAHOGANY<LF>a JYNX EGG.@"
 QuestSay_G_MAHOGANY_15_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -16062,120 +16117,91 @@ QuestSay_G_MAHOGANY_15_2:
 QuestTitle_G_MAHOGANY_15:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_MAHOGANY_15:
-	db "Wanted: a NOCTOWL<LF>EGG.@"
+	db "Wanted: a JYNX<LF>EGG.@"
 
 QuestHint_G_MAHOGANY_16_1:
-	db "Ask the<LF>collector, LAKE<LF>OF RAGE.@"
+	db "Show FISHER<LF>RAYMOND a<LF>ZUBAT.@"
 QuestSay_G_MAHOGANY_16_1:
-	text "My POKéMON SPOT"
-	line "ran off toward ICE"
-	cont "PATH B1 F. It"
-	cont "comes back when it"
-	cont "is ready, but can"
-	cont "you check?"
-	prompt
-QuestHint_G_MAHOGANY_16_2:
-	db "Go look on ICE<LF>PATH B1 F.@"
-QuestSay_G_MAHOGANY_16_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
-	prompt
-QuestHint_G_MAHOGANY_16_3:
-	db "Tell the<LF>collector, LAKE<LF>OF RAGE.@"
-QuestSay_G_MAHOGANY_16_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "A ZUBAT! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_MAHOGANY_16:
-	db "WHERE IS SPOT?@"
+	db "SHOW ME A ZUBAT@"
 QuestTeaser_G_MAHOGANY_16:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "Wanted: a look at<LF>a ZUBAT.@"
 
 QuestHint_G_MAHOGANY_17_1:
-	db "Ask the FISHER<LF>ANDRE.@"
+	db "Ask FISHER<LF>ANDRE.@"
 QuestSay_G_MAHOGANY_17_1:
-	text "I lost my lucky"
-	line "hat on ICE PATH B1"
-	cont "F. Could you look"
-	cont "for it?"
+	text "I lost my scarf on"
+	line "ROUTE 43. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_MAHOGANY_17_2:
-	db "Search ICE PATH<LF>B1 F for the<LF>lucky hat.@"
+	db "Search ROUTE 43<LF>for the scarf.@"
 QuestSay_G_MAHOGANY_17_2:
-	text "Found it! A lucky"
-	line "hat, just like the"
-	cont "note said."
+	text "Found it! A scarf,"
+	line "just like the note"
+	cont "said."
 	prompt
 QuestHint_G_MAHOGANY_17_3:
-	db "Return it to<LF>the FISHER<LF>ANDRE.@"
+	db "Return it to<LF>FISHER ANDRE.@"
 QuestSay_G_MAHOGANY_17_3:
-	text "My lucky hat!"
-	line "Thank you so much!"
+	text "My scarf! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_MAHOGANY_17:
-	db "LOST: MY LUCKY<LF>HAT@"
+	db "LOST: MY SCARF@"
 QuestTeaser_G_MAHOGANY_17:
-	db "Lost: a lucky hat<LF>on ICE PATH B1 F.@"
-
-
-SECTION "Quest Text 18", ROMX
+	db "Lost: a scarf on<LF>ROUTE 43.@"
 
 QuestHint_G_MAHOGANY_18_1:
-	db "Ask the boy,<LF>MAHOGANY<LF>CENTER.@"
+	db "Ask FISHER<LF>RAYMOND.@"
 QuestSay_G_MAHOGANY_18_1:
-	text "Something goes"
-	line "boing, boing on"
-	cont "ROUTE 42 every"
-	cont "night. Please go"
-	cont "find out what!"
+	text "I have a big"
+	line "battle soon and"
+	cont "need a lucky"
+	cont "charm. Any ESCAPE"
+	cont "ROPE will do!"
 	prompt
 QuestHint_G_MAHOGANY_18_2:
-	db "Go look on<LF>ROUTE 42.@"
+	db "Bring FISHER<LF>RAYMOND an<LF>ESCAPE ROPE.@"
 QuestSay_G_MAHOGANY_18_2:
-	text "A POKéMON bouncing"
-	line "on its tail in the"
-	cont "moonlight. Boing!"
-	prompt
-QuestHint_G_MAHOGANY_18_3:
-	db "Tell the boy,<LF>MAHOGANY<LF>CENTER.@"
-QuestSay_G_MAHOGANY_18_3:
-	text "Just a bouncing"
-	line "POKéMON? I can"
-	cont "sleep now. Thanks!"
+	text "I feel luckier"
+	line "already! If I win,"
+	cont "it is thanks to"
+	cont "you."
 	prompt
 QuestTitle_G_MAHOGANY_18:
-	db "NIGHT NOISES@"
+	db "LUCKY CHARM@"
 QuestTeaser_G_MAHOGANY_18:
-	db "Strange noises at<LF>night!@"
+	db "I need a lucky<LF>charm.@"
 
 QuestHint_G_MAHOGANY_19_1:
-	db "Show a VENOMOTH<LF>to the FISHER<LF>ANDRE.@"
+	db "Show the<LF>trainer a<LF>ZUBAT.@"
 QuestSay_G_MAHOGANY_19_1:
-	text "A VENOMOTH! I have"
+	text "A ZUBAT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_MAHOGANY_19:
-	db "SHOW ME A<LF>VENOMOTH@"
+	db "SHOW ME A ZUBAT@"
 QuestTeaser_G_MAHOGANY_19:
-	db "Wanted: a look at<LF>a VENOMOTH.@"
+	db "Wanted: a look at<LF>a ZUBAT.@"
 
 QuestHint_G_MAHOGANY_20_1:
-	db "Get the parcel:<LF>boy, MAHOGANY<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_MAHOGANY_20_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "HIKER ERIK on"
-	cont "ROUTE 45."
+	cont "this parcel to the"
+	cont "boy in BLACKTHORN."
 	prompt
 QuestHint_G_MAHOGANY_20_2:
-	db "Take it to the<LF>HIKER ERIK.@"
+	db "Take it to the<LF>boy in<LF>BLACKTHORN.@"
 QuestSay_G_MAHOGANY_20_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -16187,17 +16213,20 @@ QuestTitle_G_MAHOGANY_20:
 QuestTeaser_G_MAHOGANY_20:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
+
+SECTION "Quest Text 18", ROMX
+
 QuestHint_G_MAHOGANY_21_1:
-	db "Ask the old<LF>man, MAHOGANY.@"
+	db "Ask the boy in<LF>the MAHOGANY<LF>CENTER.@"
 QuestSay_G_MAHOGANY_21_1:
 	text "I would love to"
-	line "raise a GOLBAT"
+	line "raise a SPHEAL"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_MAHOGANY_21_2:
-	db "Bring the old<LF>man, MAHOGANY a<LF>GOLBAT EGG.@"
+	db "Bring the boy a<LF>SPHEAL EGG.@"
 QuestSay_G_MAHOGANY_21_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -16208,114 +16237,125 @@ QuestSay_G_MAHOGANY_21_2:
 QuestTitle_G_MAHOGANY_21:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_MAHOGANY_21:
-	db "Wanted: a GOLBAT<LF>EGG.@"
+	db "Wanted: a SPHEAL<LF>EGG.@"
 
 QuestHint_G_MAHOGANY_22_1:
-	db "Ask the old<LF>man, MAHOGANY.@"
+	db "Get the parcel<LF>from the old<LF>man.@"
 QuestSay_G_MAHOGANY_22_1:
-	text "I want a POKéMON"
-	line "friend. Is a"
-	cont "VENOMOTH nice?"
-	cont "Show me yours,"
-	cont "please!"
-	prompt
-QuestHint_G_MAHOGANY_22_2:
-	db "Show a VENOMOTH<LF>to the old man,<LF>MAHOGANY.@"
-QuestSay_G_MAHOGANY_22_2:
-	text "It is so friendly!"
-	line "I want one now."
-	cont "Thanks for showing"
-	cont "me!"
-	prompt
-QuestTitle_G_MAHOGANY_22:
-	db "BEST FRIENDS@"
-QuestTeaser_G_MAHOGANY_22:
-	db "Is a VENOMOTH a<LF>good friend?@"
-
-QuestHint_G_MAHOGANY_23_1:
-	db "Knock out 8<LF>GOLBAT on ROUTE<LF>42.@"
-QuestSay_G_MAHOGANY_23_1:
-	text "That is enough"
-	line "GOLBAT for now."
-	prompt
-QuestHint_G_MAHOGANY_23_2:
-	db "Report to the<LF>collector, LAKE<LF>OF RAGE.@"
-QuestSay_G_MAHOGANY_23_2:
-	text "You calmed the"
-	line "GOLBAT down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
-	prompt
-QuestTitle_G_MAHOGANY_23:
-	db "8 GOLBAT<LF>TROUBLE@"
-QuestTeaser_G_MAHOGANY_23:
-	db "Too many GOLBAT on<LF>ROUTE 42!@"
-
-QuestHint_G_MAHOGANY_24_1:
-	db "Knock out 8<LF>JYNX on ICE<LF>PATH B3 F.@"
-QuestSay_G_MAHOGANY_24_1:
-	text "That is enough"
-	line "JYNX for now."
-	prompt
-QuestHint_G_MAHOGANY_24_2:
-	db "Report to the<LF>CAMPER SPENCER.@"
-QuestSay_G_MAHOGANY_24_2:
-	text "You calmed the"
-	line "JYNX down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
-	prompt
-QuestTitle_G_MAHOGANY_24:
-	db "8 JYNX TROUBLE@"
-QuestTeaser_G_MAHOGANY_24:
-	db "Too many JYNX on<LF>ICE PATH B3 F!@"
-
-QuestHint_G_MAHOGANY_25_1:
-	db "Get the parcel:<LF>boy, MAHOGANY<LF>CENTER.@"
-QuestSay_G_MAHOGANY_25_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to"
-	cont "BIRD KEEPER VANCE"
-	cont "on ROUTE 44."
-	prompt
-QuestHint_G_MAHOGANY_25_2:
-	db "Take it to the<LF>BIRD KEEPER<LF>VANCE.@"
-QuestSay_G_MAHOGANY_25_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
-	prompt
-QuestTitle_G_MAHOGANY_25:
-	db "PLEASE DELIVER<LF>A PARCEL@"
-QuestTeaser_G_MAHOGANY_25:
-	db "Wanted: someone to<LF>carry a parcel.@"
-
-QuestHint_G_MAHOGANY_26_1:
-	db "Show a RATICATE<LF>to the trainer,<LF>LAKE OF RAGE.@"
-QuestSay_G_MAHOGANY_26_1:
-	text "A RATICATE! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_MAHOGANY_26:
-	db "SHOW ME A<LF>RATICATE@"
-QuestTeaser_G_MAHOGANY_26:
-	db "Wanted: a look at<LF>a RATICATE.@"
-
-QuestHint_G_MAHOGANY_27_1:
-	db "Get the parcel:<LF>CAMPER SPENCER.@"
-QuestSay_G_MAHOGANY_27_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to"
 	cont "HIKER ERIK on"
 	cont "ROUTE 45."
 	prompt
+QuestHint_G_MAHOGANY_22_2:
+	db "Take it to<LF>HIKER ERIK.@"
+QuestSay_G_MAHOGANY_22_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
+	prompt
+QuestTitle_G_MAHOGANY_22:
+	db "PLEASE DELIVER<LF>A PARCEL@"
+QuestTeaser_G_MAHOGANY_22:
+	db "Wanted: someone to<LF>carry a parcel.@"
+
+QuestHint_G_MAHOGANY_23_1:
+	db "Knock out 4<LF>SENTRET on<LF>ROUTE 43.@"
+QuestSay_G_MAHOGANY_23_1:
+	text "That is enough"
+	line "SENTRET for now."
+	prompt
+QuestHint_G_MAHOGANY_23_2:
+	db "Report to the<LF>boy.@"
+QuestSay_G_MAHOGANY_23_2:
+	text "You calmed the"
+	line "SENTRET down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
+	prompt
+QuestTitle_G_MAHOGANY_23:
+	db "4 SENTRET<LF>TROUBLE@"
+QuestTeaser_G_MAHOGANY_23:
+	db "Too many SENTRET<LF>on ROUTE 43!@"
+
+QuestHint_G_MAHOGANY_24_1:
+	db "Knock out 6<LF>RATICATE on<LF>ROUTE 42.@"
+QuestSay_G_MAHOGANY_24_1:
+	text "That is enough"
+	line "RATICATE for now."
+	prompt
+QuestHint_G_MAHOGANY_24_2:
+	db "Report to<LF>FISHER ANDRE.@"
+QuestSay_G_MAHOGANY_24_2:
+	text "You calmed the"
+	line "RATICATE down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
+	prompt
+QuestTitle_G_MAHOGANY_24:
+	db "6 RATICATE<LF>TROUBLE@"
+QuestTeaser_G_MAHOGANY_24:
+	db "Too many RATICATE<LF>on ROUTE 42!@"
+
+QuestHint_G_MAHOGANY_25_1:
+	db "Ask CAMPER<LF>SPENCER.@"
+QuestSay_G_MAHOGANY_25_1:
+	text "A tree on ROUTE 42"
+	line "sneezed at me."
+	cont "Trees do not"
+	cont "sneeze! Go and"
+	cont "look."
+	prompt
+QuestHint_G_MAHOGANY_25_2:
+	db "Go look on<LF>ROUTE 42.@"
+QuestSay_G_MAHOGANY_25_2:
+	text "A POKéMON was"
+	line "hiding in the"
+	cont "leaves and"
+	cont "sneezing. Bless"
+	cont "you!"
+	prompt
+QuestHint_G_MAHOGANY_25_3:
+	db "Tell CAMPER<LF>SPENCER.@"
+QuestSay_G_MAHOGANY_25_3:
+	text "A POKéMON in the"
+	line "tree? That"
+	cont "explains it!"
+	cont "Thanks."
+	prompt
+QuestTitle_G_MAHOGANY_25:
+	db "A SNEEZING TREE@"
+QuestTeaser_G_MAHOGANY_25:
+	db "A tree sneezed at<LF>me!@"
+
+QuestHint_G_MAHOGANY_26_1:
+	db "Show the<LF>trainer a JYNX.@"
+QuestSay_G_MAHOGANY_26_1:
+	text "A JYNX! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
+	prompt
+QuestTitle_G_MAHOGANY_26:
+	db "SHOW ME A JYNX@"
+QuestTeaser_G_MAHOGANY_26:
+	db "Wanted: a look at<LF>a JYNX.@"
+
+QuestHint_G_MAHOGANY_27_1:
+	db "Get the parcel<LF>from CAMPER<LF>SPENCER.@"
+QuestSay_G_MAHOGANY_27_1:
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "trainer in"
+	cont "BLACKTHORN."
+	prompt
 QuestHint_G_MAHOGANY_27_2:
-	db "Take it to the<LF>HIKER ERIK.@"
+	db "Take it to the<LF>trainer in<LF>BLACKTHORN.@"
 QuestSay_G_MAHOGANY_27_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -16328,97 +16368,96 @@ QuestTeaser_G_MAHOGANY_27:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_MAHOGANY_28_1:
-	db "Ask the old<LF>man, MAHOGANY.@"
+	db "Ask the girl in<LF>MAHOGANY.@"
 QuestSay_G_MAHOGANY_28_1:
-	text "I lost my house"
-	line "key on ROUTE 43."
+	text "I lost my lucky"
+	line "hat on ICE PATH."
 	cont "Could you look for"
 	cont "it?"
 	prompt
 QuestHint_G_MAHOGANY_28_2:
-	db "Search ROUTE 43<LF>for the house<LF>key.@"
+	db "Search ICE PATH<LF>for the lucky<LF>hat.@"
 QuestSay_G_MAHOGANY_28_2:
-	text "Found it! A house"
-	line "key, just like the"
+	text "Found it! A lucky"
+	line "hat, just like the"
 	cont "note said."
 	prompt
 QuestHint_G_MAHOGANY_28_3:
-	db "Return it to<LF>the old man,<LF>MAHOGANY.@"
+	db "Return it to<LF>the girl in<LF>MAHOGANY.@"
 QuestSay_G_MAHOGANY_28_3:
-	text "My house key!"
+	text "My lucky hat!"
 	line "Thank you so much!"
 	prompt
 QuestTitle_G_MAHOGANY_28:
-	db "LOST: MY HOUSE<LF>KEY@"
+	db "LOST: MY LUCKY<LF>HAT@"
 QuestTeaser_G_MAHOGANY_28:
-	db "Lost: a house key<LF>on ROUTE 43.@"
+	db "Lost: a lucky hat<LF>on ICE PATH.@"
 
 QuestHint_G_MAHOGANY_29_1:
-	db "Ask the FISHER<LF>ANDRE.@"
+	db "Ask the old man<LF>in MAHOGANY.@"
 QuestSay_G_MAHOGANY_29_1:
-	text "The trees on ICE"
-	line "PATH B3 F dropped"
-	cont "so many BERRIES I"
-	cont "cannot carry them."
-	cont "Go look, take some"
-	cont "home!"
+	text "Every time I shout"
+	line "on ROUTE 42,"
+	cont "something shouts"
+	cont "back wrong. Who is"
+	cont "it?"
 	prompt
 QuestHint_G_MAHOGANY_29_2:
-	db "Go look on ICE<LF>PATH B3 F.@"
+	db "Go look on<LF>ROUTE 42.@"
 QuestSay_G_MAHOGANY_29_2:
-	text "BERRIES"
-	line "everywhere! Wild"
-	cont "POKéMON are having"
-	cont "a feast."
+	text "You shout."
+	line "Something giggles"
+	cont "and runs off. A"
+	cont "prankster POKéMON!"
 	prompt
 QuestHint_G_MAHOGANY_29_3:
-	db "Tell the FISHER<LF>ANDRE.@"
+	db "Tell the old<LF>man in<LF>MAHOGANY.@"
 QuestSay_G_MAHOGANY_29_3:
-	text "The POKéMON ate"
-	line "them all? That is"
-	cont "a happy ending."
+	text "A prankster"
+	line "POKéMON! I knew it"
+	cont "was not a ghost."
 	cont "Thanks!"
 	prompt
 QuestTitle_G_MAHOGANY_29:
-	db "TOO MANY<LF>BERRIES@"
+	db "THE ECHO@"
 QuestTeaser_G_MAHOGANY_29:
-	db "Help! Too many<LF>BERRIES!@"
+	db "Who keeps copying<LF>my voice?@"
 
 QuestHint_G_MAHOGANY_30_1:
-	db "Knock out 4<LF>SNEASEL on ICE<LF>PATH B3 F.@"
+	db "Knock out 6<LF>DELIBIRD on ICE<LF>PATH.@"
 QuestSay_G_MAHOGANY_30_1:
 	text "That is enough"
-	line "SNEASEL for now."
+	line "DELIBIRD for now."
 	prompt
 QuestHint_G_MAHOGANY_30_2:
-	db "Report to the<LF>girl, MAHOGANY.@"
+	db "Report to the<LF>trainer in LAKE<LF>OF RAGE.@"
 QuestSay_G_MAHOGANY_30_2:
 	text "You calmed the"
-	line "SNEASEL down?"
+	line "DELIBIRD down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_MAHOGANY_30:
-	db "4 SNEASEL<LF>TROUBLE@"
+	db "6 DELIBIRD<LF>TROUBLE@"
 QuestTeaser_G_MAHOGANY_30:
-	db "Too many SNEASEL<LF>on ICE PATH B3 F!@"
+	db "Too many DELIBIRD<LF>on ICE PATH!@"
 
 QuestHint_G_MAHOGANY_31_1:
-	db "Show a SEVIPER<LF>to the FISHER<LF>ANDRE.@"
+	db "Show the<LF>trainer a<LF>FEAROW.@"
 QuestSay_G_MAHOGANY_31_1:
-	text "A SEVIPER! I have"
+	text "A FEAROW! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_MAHOGANY_31:
-	db "SHOW ME A<LF>SEVIPER@"
+	db "SHOW ME A<LF>FEAROW@"
 QuestTeaser_G_MAHOGANY_31:
-	db "Wanted: a look at<LF>a SEVIPER.@"
+	db "Wanted: a look at<LF>a FEAROW.@"
 
 QuestHint_G_BLACKTHORN_0_1:
-	db "Get the parcel:<LF>boy,<LF>BLACKTHORN.@"
+	db "Get the parcel<LF>from the boy in<LF>BLACKTHORN.@"
 QuestSay_G_BLACKTHORN_0_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -16427,7 +16466,7 @@ QuestSay_G_BLACKTHORN_0_1:
 	cont "ROUTE 26."
 	prompt
 QuestHint_G_BLACKTHORN_0_2:
-	db "Take it to the<LF>FISHER SCOTT.@"
+	db "Take it to<LF>FISHER SCOTT.@"
 QuestSay_G_BLACKTHORN_0_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -16440,78 +16479,67 @@ QuestTeaser_G_BLACKTHORN_0:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_BLACKTHORN_1_1:
-	db "Ask the<LF>trainer,<LF>BLACKTHORN.@"
+	db "Ask the<LF>trainer.@"
 QuestSay_G_BLACKTHORN_1_1:
-	text "I lost my"
-	line "sketchbook on"
-	cont "ROUTE 45. Could"
+	text "I lost my whistle"
+	line "on ROUTE 45. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_BLACKTHORN_1_2:
-	db "Search ROUTE 45<LF>for the<LF>sketchbook.@"
+	db "Search ROUTE 45<LF>for the<LF>whistle.@"
 QuestSay_G_BLACKTHORN_1_2:
 	text "Found it! A"
-	line "sketchbook, just"
-	cont "like the note"
-	cont "said."
+	line "whistle, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_BLACKTHORN_1_3:
-	db "Return it to<LF>the trainer,<LF>BLACKTHORN.@"
+	db "Return it to<LF>the trainer.@"
 QuestSay_G_BLACKTHORN_1_3:
-	text "My sketchbook!"
-	line "Thank you so much!"
+	text "My whistle! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_BLACKTHORN_1:
-	db "LOST: MY<LF>SKETCHBOOK@"
+	db "LOST: MY<LF>WHISTLE@"
 QuestTeaser_G_BLACKTHORN_1:
-	db "Lost: a sketchbook<LF>on ROUTE 45.@"
+	db "Lost: a whistle on<LF>ROUTE 45.@"
 
 QuestHint_G_BLACKTHORN_2_1:
-	db "Get the parcel:<LF>boy,<LF>BLACKTHORN.@"
+	db "Show HIKER ERIK<LF>a BELLSPROUT.@"
 QuestSay_G_BLACKTHORN_2_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "old man in INDIGO"
-	cont "PLATEAU CENTER."
-	prompt
-QuestHint_G_BLACKTHORN_2_2:
-	db "Take it to the<LF>old man, INDIGO<LF>PLATEAU CENTER.@"
-QuestSay_G_BLACKTHORN_2_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "A BELLSPROUT! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_BLACKTHORN_2:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "SHOW ME A<LF>BELLSPROUT@"
 QuestTeaser_G_BLACKTHORN_2:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Wanted: a look at<LF>a BELLSPROUT.@"
 
 QuestHint_G_BLACKTHORN_3_1:
-	db "Show a DELIBIRD<LF>to the trainer,<LF>BLACKTHORN.@"
+	db "Show the girl a<LF>WOBBUFFET.@"
 QuestSay_G_BLACKTHORN_3_1:
-	text "A DELIBIRD! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A WOBBUFFET! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_BLACKTHORN_3:
-	db "SHOW ME A<LF>DELIBIRD@"
+	db "SHOW ME A<LF>WOBBUFFET@"
 QuestTeaser_G_BLACKTHORN_3:
-	db "Wanted: a look at<LF>a DELIBIRD.@"
+	db "Wanted: a look at<LF>a WOBBUFFET.@"
 
 QuestHint_G_BLACKTHORN_4_1:
-	db "Get the parcel:<LF>trainer,<LF>BLACKTHORN.@"
+	db "Get the parcel<LF>from the black<LF>belt.@"
 QuestSay_G_BLACKTHORN_4_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to"
-	cont "COOLTRAINER JAKE"
-	cont "on ROUTE 26."
+	cont "FISHER SCOTT on"
+	cont "ROUTE 26."
 	prompt
 QuestHint_G_BLACKTHORN_4_2:
-	db "Take it to the<LF>COOLTRAINER<LF>JAKE.@"
+	db "Take it to<LF>FISHER SCOTT.@"
 QuestSay_G_BLACKTHORN_4_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -16524,64 +16552,65 @@ QuestTeaser_G_BLACKTHORN_4:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_BLACKTHORN_5_1:
-	db "Ask the HIKER<LF>ERIK.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_BLACKTHORN_5_1:
-	text "My friend says"
-	line "nobody here has a"
-	cont "cute SWINUB. Show"
-	cont "me one so I can"
-	cont "win the argument!"
+	text "I have a big"
+	line "battle soon and"
+	cont "need a lucky"
+	cont "charm. Any REPEL"
+	cont "will do!"
 	prompt
 QuestHint_G_BLACKTHORN_5_2:
-	db "Show a SWINUB<LF>to the HIKER<LF>ERIK.@"
+	db "Bring the<LF>gentleman a<LF>REPEL.@"
 QuestSay_G_BLACKTHORN_5_2:
-	text "Ha! That SWINUB is"
-	line "adorable. I win!"
-	cont "Here, a prize for"
+	text "I feel luckier"
+	line "already! If I win,"
+	cont "it is thanks to"
 	cont "you."
 	prompt
 QuestTitle_G_BLACKTHORN_5:
-	db "SHOW-OFF<LF>CONTEST@"
+	db "LUCKY CHARM@"
 QuestTeaser_G_BLACKTHORN_5:
-	db "Who has a cute<LF>SWINUB?@"
+	db "I need a lucky<LF>charm.@"
 
 QuestHint_G_BLACKTHORN_6_1:
-	db "Ask the boy,<LF>BLACKTHORN.@"
+	db "Ask HIKER ERIK.@"
 QuestSay_G_BLACKTHORN_6_1:
-	text "I lost my house"
-	line "key on ROUTE 44."
-	cont "Could you look for"
-	cont "it?"
+	text "I lost my"
+	line "sketchbook on"
+	cont "ROUTE 44. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_BLACKTHORN_6_2:
-	db "Search ROUTE 44<LF>for the house<LF>key.@"
+	db "Search ROUTE 44<LF>for the<LF>sketchbook.@"
 QuestSay_G_BLACKTHORN_6_2:
-	text "Found it! A house"
-	line "key, just like the"
-	cont "note said."
+	text "Found it! A"
+	line "sketchbook, just"
+	cont "like the note"
+	cont "said."
 	prompt
 QuestHint_G_BLACKTHORN_6_3:
-	db "Return it to<LF>the boy,<LF>BLACKTHORN.@"
+	db "Return it to<LF>HIKER ERIK.@"
 QuestSay_G_BLACKTHORN_6_3:
-	text "My house key!"
+	text "My sketchbook!"
 	line "Thank you so much!"
 	prompt
 QuestTitle_G_BLACKTHORN_6:
-	db "LOST: MY HOUSE<LF>KEY@"
+	db "LOST: MY<LF>SKETCHBOOK@"
 QuestTeaser_G_BLACKTHORN_6:
-	db "Lost: a house key<LF>on ROUTE 44.@"
+	db "Lost: a sketchbook<LF>on ROUTE 44.@"
 
 QuestHint_G_BLACKTHORN_7_1:
-	db "Get the parcel:<LF>HIKER ERIK.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_BLACKTHORN_7_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "clerk in INDIGO"
-	cont "PLATEAU CENTER."
+	cont "fisher on ROUTE"
+	cont "27."
 	prompt
 QuestHint_G_BLACKTHORN_7_2:
-	db "Take it to the<LF>clerk, INDIGO<LF>PLATEAU CENTER.@"
+	db "Take it to the<LF>fisher on ROUTE<LF>27.@"
 QuestSay_G_BLACKTHORN_7_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -16594,16 +16623,16 @@ QuestTeaser_G_BLACKTHORN_7:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_BLACKTHORN_8_1:
-	db "Ask the BIRD<LF>KEEPER VANCE.@"
+	db "Ask the boy in<LF>BLACKTHORN.@"
 QuestSay_G_BLACKTHORN_8_1:
 	text "I would love to"
-	line "raise a GOLBAT"
+	line "raise a DONPHAN"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_BLACKTHORN_8_2:
-	db "Bring the BIRD<LF>KEEPER VANCE a<LF>GOLBAT EGG.@"
+	db "Bring the boy<LF>in BLACKTHORN a<LF>DONPHAN EGG.@"
 QuestSay_G_BLACKTHORN_8_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -16614,86 +16643,72 @@ QuestSay_G_BLACKTHORN_8_2:
 QuestTitle_G_BLACKTHORN_8:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_BLACKTHORN_8:
-	db "Wanted: a GOLBAT<LF>EGG.@"
+	db "Wanted: a DONPHAN<LF>EGG.@"
 
 QuestHint_G_BLACKTHORN_9_1:
-	db "Knock out 5<LF>GLIGAR on ROUTE<LF>45.@"
+	db "Knock out 5<LF>PHANPY on ROUTE<LF>45.@"
 QuestSay_G_BLACKTHORN_9_1:
 	text "That is enough"
-	line "GLIGAR for now."
+	line "PHANPY for now."
 	prompt
 QuestHint_G_BLACKTHORN_9_2:
-	db "Report to the<LF>trainer,<LF>BLACKTHORN.@"
+	db "Report to the<LF>trainer.@"
 QuestSay_G_BLACKTHORN_9_2:
 	text "You calmed the"
-	line "GLIGAR down? Thank"
+	line "PHANPY down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_BLACKTHORN_9:
-	db "5 GLIGAR<LF>TROUBLE@"
+	db "5 PHANPY<LF>TROUBLE@"
 QuestTeaser_G_BLACKTHORN_9:
-	db "Too many GLIGAR on<LF>ROUTE 45!@"
-
-
-SECTION "Quest Text 19", ROMX
+	db "Too many PHANPY on<LF>ROUTE 45!@"
 
 QuestHint_G_BLACKTHORN_10_1:
-	db "Show a POLIWAG<LF>to the BIRD<LF>KEEPER VANCE.@"
+	db "Show the black<LF>belt a<LF>WOBBUFFET.@"
 QuestSay_G_BLACKTHORN_10_1:
-	text "A POLIWAG! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A WOBBUFFET! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_BLACKTHORN_10:
-	db "SHOW ME A<LF>POLIWAG@"
+	db "SHOW ME A<LF>WOBBUFFET@"
 QuestTeaser_G_BLACKTHORN_10:
-	db "Wanted: a look at<LF>a POLIWAG.@"
+	db "Wanted: a look at<LF>a WOBBUFFET.@"
 
 QuestHint_G_BLACKTHORN_11_1:
-	db "Ask the BIRD<LF>KEEPER VANCE.@"
+	db "Ask the black<LF>belt in<LF>BLACKTHORN.@"
 QuestSay_G_BLACKTHORN_11_1:
-	text "It is way too"
-	line "quiet on DARK CAVE"
-	cont "BLACKTHORN"
-	cont "ENTRANCE lately."
-	cont "Could you check"
-	cont "that nothing"
-	cont "strange is going"
-	cont "on?"
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: a"
+	cont "BERRY. Could you"
+	cont "bring one?"
 	prompt
 QuestHint_G_BLACKTHORN_11_2:
-	db "Go look on DARK<LF>CAVE BLACKTHORN<LF>ENTRANCE.@"
+	db "Bring the black<LF>belt a BERRY.@"
 QuestSay_G_BLACKTHORN_11_2:
-	text "Birds singing,"
-	line "POKéMON playing."
-	cont "It is just a calm"
-	cont "day."
-	prompt
-QuestHint_G_BLACKTHORN_11_3:
-	db "Tell the BIRD<LF>KEEPER VANCE.@"
-QuestSay_G_BLACKTHORN_11_3:
-	text "Just a calm day?"
-	line "Phew. I worry too"
-	cont "much. Thanks!"
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
 	prompt
 QuestTitle_G_BLACKTHORN_11:
-	db "TOO QUIET@"
+	db "PICNIC FOR ONE@"
 QuestTeaser_G_BLACKTHORN_11:
-	db "It is too quiet<LF>out there.@"
+	db "My picnic needs<LF>one more thing.@"
 
 QuestHint_G_BLACKTHORN_12_1:
-	db "Get the parcel:<LF>trainer,<LF>BLACKTHORN.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_BLACKTHORN_12_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to"
-	cont "FISHER SCOTT on"
-	cont "ROUTE 26."
+	cont "COOLTRAINER JOYCE"
+	cont "on ROUTE 26."
 	prompt
 QuestHint_G_BLACKTHORN_12_2:
-	db "Take it to the<LF>FISHER SCOTT.@"
+	db "Take it to<LF>COOLTRAINER<LF>JOYCE.@"
 QuestSay_G_BLACKTHORN_12_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -16706,82 +16721,88 @@ QuestTeaser_G_BLACKTHORN_12:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_BLACKTHORN_13_1:
-	db "Ask the<LF>trainer,<LF>BLACKTHORN.@"
+	db "Ask BIRD KEEPER<LF>VANCE.@"
 QuestSay_G_BLACKTHORN_13_1:
-	text "My POKéMON SPOT"
-	line "ran off toward"
-	cont "ROUTE 45. It comes"
-	cont "back when it is"
-	cont "ready, but can you"
-	cont "check?"
+	text "It is way too"
+	line "quiet on DARK CAVE"
+	cont "BLACKTHORN"
+	cont "ENTRANCE lately."
+	cont "Could you check"
+	cont "that nothing"
+	cont "strange is going"
+	cont "on?"
 	prompt
 QuestHint_G_BLACKTHORN_13_2:
-	db "Go look on<LF>ROUTE 45.@"
+	db "Go look on DARK<LF>CAVE BLACKTHORN<LF>ENTRANCE.@"
 QuestSay_G_BLACKTHORN_13_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
+	text "Birds singing,"
+	line "POKéMON playing."
+	cont "It is just a calm"
+	cont "day."
 	prompt
 QuestHint_G_BLACKTHORN_13_3:
-	db "Tell the<LF>trainer,<LF>BLACKTHORN.@"
+	db "Tell BIRD<LF>KEEPER VANCE.@"
 QuestSay_G_BLACKTHORN_13_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "Just a calm day?"
+	line "Phew. I worry too"
+	cont "much. Thanks!"
 	prompt
 QuestTitle_G_BLACKTHORN_13:
-	db "WHERE IS SPOT?@"
+	db "TOO QUIET@"
 QuestTeaser_G_BLACKTHORN_13:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "It is too quiet<LF>out there.@"
+
+
+SECTION "Quest Text 19", ROMX
 
 QuestHint_G_BLACKTHORN_14_1:
-	db "Get the parcel:<LF>boy,<LF>BLACKTHORN.@"
+	db "Ask the trainer<LF>in BLACKTHORN.@"
 QuestSay_G_BLACKTHORN_14_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to"
-	cont "COOLTRAINER JAKE"
-	cont "on ROUTE 26."
+	text "I would love to"
+	line "raise a ZUBAT from"
+	cont "an EGG, one that"
+	cont "knows CURSE. The"
+	cont "DAY-CARE can help"
+	cont "you."
 	prompt
 QuestHint_G_BLACKTHORN_14_2:
-	db "Take it to the<LF>COOLTRAINER<LF>JAKE.@"
+	db "Bring the<LF>trainer a ZUBAT<LF>EGG with CURSE.@"
 QuestSay_G_BLACKTHORN_14_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "This EGG is just"
+	line "right! I will"
+	cont "raise it with"
+	cont "love. Please take"
+	cont "this."
 	prompt
 QuestTitle_G_BLACKTHORN_14:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "WANTED: AN EGG@"
 QuestTeaser_G_BLACKTHORN_14:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Wanted: a ZUBAT<LF>EGG.@"
 
 QuestHint_G_BLACKTHORN_15_1:
-	db "Show a GRAVELER<LF>to the trainer,<LF>BLACKTHORN.@"
+	db "Show the<LF>trainer a<LF>PHANPY.@"
 QuestSay_G_BLACKTHORN_15_1:
-	text "A GRAVELER! I have"
+	text "A PHANPY! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_BLACKTHORN_15:
-	db "SHOW ME A<LF>GRAVELER@"
+	db "SHOW ME A<LF>PHANPY@"
 QuestTeaser_G_BLACKTHORN_15:
-	db "Wanted: a look at<LF>a GRAVELER.@"
+	db "Wanted: a look at<LF>a PHANPY.@"
 
 QuestHint_G_BLACKTHORN_16_1:
-	db "Ask the<LF>trainer,<LF>BLACKTHORN.@"
+	db "Ask the girl in<LF>the BLACKTHORN<LF>CENTER.@"
 QuestSay_G_BLACKTHORN_16_1:
 	text "I paint POKéMON,"
 	line "and I need a"
-	cont "DONPHAN to sit for"
+	cont "TANGELA to sit for"
 	cont "me. Will yours"
 	cont "pose?"
 	prompt
 QuestHint_G_BLACKTHORN_16_2:
-	db "Show a DONPHAN<LF>to the trainer,<LF>BLACKTHORN.@"
+	db "Show the girl a<LF>TANGELA.@"
 QuestSay_G_BLACKTHORN_16_2:
 	text "Hold still…"
 	line "perfect! A"
@@ -16791,67 +16812,69 @@ QuestSay_G_BLACKTHORN_16_2:
 QuestTitle_G_BLACKTHORN_16:
 	db "POKéMON<LF>PORTRAIT@"
 QuestTeaser_G_BLACKTHORN_16:
-	db "Painter wants a<LF>DONPHAN model.@"
+	db "Painter wants a<LF>TANGELA model.@"
 
 QuestHint_G_BLACKTHORN_17_1:
-	db "Ask the<LF>trainer,<LF>BLACKTHORN.@"
+	db "Ask the<LF>trainer.@"
 QuestSay_G_BLACKTHORN_17_1:
-	text "Every morning a"
-	line "BERRY sits on my"
-	cont "doorstep. I bet a"
-	cont "POKéMON from ROUTE"
-	cont "45 leaves it. Go"
-	cont "see?"
+	text "It is way too"
+	line "quiet on DARK CAVE"
+	cont "BLACKTHORN"
+	cont "ENTRANCE lately."
+	cont "Could you check"
+	cont "that nothing"
+	cont "strange is going"
+	cont "on?"
 	prompt
 QuestHint_G_BLACKTHORN_17_2:
-	db "Go look on<LF>ROUTE 45.@"
+	db "Go look on DARK<LF>CAVE BLACKTHORN<LF>ENTRANCE.@"
 QuestSay_G_BLACKTHORN_17_2:
-	text "Little paw prints"
-	line "and BERRY juice. A"
-	cont "shy POKéMON lives"
-	cont "around here!"
+	text "Birds singing,"
+	line "POKéMON playing."
+	cont "It is just a calm"
+	cont "day."
 	prompt
 QuestHint_G_BLACKTHORN_17_3:
-	db "Tell the<LF>trainer,<LF>BLACKTHORN.@"
+	db "Tell the<LF>trainer.@"
 QuestSay_G_BLACKTHORN_17_3:
-	text "A shy POKéMON? How"
-	line "sweet! Here, for"
-	cont "your trouble."
+	text "Just a calm day?"
+	line "Phew. I worry too"
+	cont "much. Thanks!"
 	prompt
 QuestTitle_G_BLACKTHORN_17:
-	db "A BERRY A DAY@"
+	db "TOO QUIET@"
 QuestTeaser_G_BLACKTHORN_17:
-	db "Someone leaves a<LF>BERRY at my door.@"
+	db "It is too quiet<LF>out there.@"
 
 QuestHint_G_BLACKTHORN_18_1:
-	db "Ask the HIKER<LF>ERIK.@"
+	db "Ask the trainer<LF>in BLACKTHORN.@"
 QuestSay_G_BLACKTHORN_18_1:
-	text "I lost my"
-	line "sketchbook on"
-	cont "ROUTE 45. Could"
-	cont "you look for it?"
+	text "I lost my fishing"
+	line "lure on ROUTE 45."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_BLACKTHORN_18_2:
-	db "Search ROUTE 45<LF>for the<LF>sketchbook.@"
+	db "Search ROUTE 45<LF>for the fishing<LF>lure.@"
 QuestSay_G_BLACKTHORN_18_2:
 	text "Found it! A"
-	line "sketchbook, just"
+	line "fishing lure, just"
 	cont "like the note"
 	cont "said."
 	prompt
 QuestHint_G_BLACKTHORN_18_3:
-	db "Return it to<LF>the HIKER ERIK.@"
+	db "Return it to<LF>the trainer in<LF>BLACKTHORN.@"
 QuestSay_G_BLACKTHORN_18_3:
-	text "My sketchbook!"
+	text "My fishing lure!"
 	line "Thank you so much!"
 	prompt
 QuestTitle_G_BLACKTHORN_18:
-	db "LOST: MY<LF>SKETCHBOOK@"
+	db "LOST: MY<LF>FISHING LURE@"
 QuestTeaser_G_BLACKTHORN_18:
-	db "Lost: a sketchbook<LF>on ROUTE 45.@"
+	db "Lost: a fishing<LF>lure on ROUTE 45.@"
 
 QuestHint_G_BLACKTHORN_19_1:
-	db "Show a SKARMORY<LF>to the BIRD<LF>KEEPER VANCE.@"
+	db "Show the<LF>trainer a<LF>SKARMORY.@"
 QuestSay_G_BLACKTHORN_19_1:
 	text "A SKARMORY! I have"
 	line "wanted to see one"
@@ -16864,20 +16887,29 @@ QuestTeaser_G_BLACKTHORN_19:
 	db "Wanted: a look at<LF>a SKARMORY.@"
 
 QuestHint_G_BLACKTHORN_20_1:
-	db "Show a GOLBAT<LF>to the HIKER<LF>ERIK.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_BLACKTHORN_20_1:
-	text "A GOLBAT! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to"
+	cont "COOLTRAINER JAKE"
+	cont "on ROUTE 26."
+	prompt
+QuestHint_G_BLACKTHORN_20_2:
+	db "Take it to<LF>COOLTRAINER<LF>JAKE.@"
+QuestSay_G_BLACKTHORN_20_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_BLACKTHORN_20:
-	db "SHOW ME A<LF>GOLBAT@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_BLACKTHORN_20:
-	db "Wanted: a look at<LF>a GOLBAT.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_BLACKTHORN_21_1:
-	db "Get the parcel:<LF>boy,<LF>BLACKTHORN.@"
+	db "Get the parcel<LF>from the<LF>gentleman.@"
 QuestSay_G_BLACKTHORN_21_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -16886,7 +16918,7 @@ QuestSay_G_BLACKTHORN_21_1:
 	cont "on ROUTE 26."
 	prompt
 QuestHint_G_BLACKTHORN_21_2:
-	db "Take it to the<LF>COOLTRAINER<LF>JAKE.@"
+	db "Take it to<LF>COOLTRAINER<LF>JAKE.@"
 QuestSay_G_BLACKTHORN_21_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -16899,7 +16931,7 @@ QuestTeaser_G_BLACKTHORN_21:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_BLACKTHORN_22_1:
-	db "Ask the<LF>trainer,<LF>BLACKTHORN.@"
+	db "Ask the girl in<LF>the BLACKTHORN<LF>CENTER.@"
 QuestSay_G_BLACKTHORN_22_1:
 	text "I lost my whistle"
 	line "on ROUTE 44. Could"
@@ -16913,7 +16945,7 @@ QuestSay_G_BLACKTHORN_22_2:
 	cont "the note said."
 	prompt
 QuestHint_G_BLACKTHORN_22_3:
-	db "Return it to<LF>the trainer,<LF>BLACKTHORN.@"
+	db "Return it to<LF>the girl.@"
 QuestSay_G_BLACKTHORN_22_3:
 	text "My whistle! Thank"
 	line "you so much!"
@@ -16924,36 +16956,36 @@ QuestTeaser_G_BLACKTHORN_22:
 	db "Lost: a whistle on<LF>ROUTE 44.@"
 
 QuestHint_G_BLACKTHORN_23_1:
-	db "Knock out 5<LF>GEODUDE on<LF>ROUTE 45.@"
+	db "Knock out 8<LF>KECLEON on<LF>ROUTE 44.@"
 QuestSay_G_BLACKTHORN_23_1:
 	text "That is enough"
-	line "GEODUDE for now."
+	line "KECLEON for now."
 	prompt
 QuestHint_G_BLACKTHORN_23_2:
-	db "Report to the<LF>black belt,<LF>BLACKTHORN.@"
+	db "Report to the<LF>boy in<LF>BLACKTHORN.@"
 QuestSay_G_BLACKTHORN_23_2:
 	text "You calmed the"
-	line "GEODUDE down?"
+	line "KECLEON down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_BLACKTHORN_23:
-	db "5 GEODUDE<LF>TROUBLE@"
+	db "8 KECLEON<LF>TROUBLE@"
 QuestTeaser_G_BLACKTHORN_23:
-	db "Too many GEODUDE<LF>on ROUTE 45!@"
+	db "Too many KECLEON<LF>on ROUTE 44!@"
 
 QuestHint_G_BLACKTHORN_24_1:
-	db "Get the parcel:<LF>trainer,<LF>BLACKTHORN.@"
+	db "Get the parcel<LF>from the girl.@"
 QuestSay_G_BLACKTHORN_24_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to"
-	cont "COOLTRAINER JOYCE"
-	cont "on ROUTE 26."
+	cont "FISHER SCOTT on"
+	cont "ROUTE 26."
 	prompt
 QuestHint_G_BLACKTHORN_24_2:
-	db "Take it to the<LF>COOLTRAINER<LF>JOYCE.@"
+	db "Take it to<LF>FISHER SCOTT.@"
 QuestSay_G_BLACKTHORN_24_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -16966,122 +16998,124 @@ QuestTeaser_G_BLACKTHORN_24:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_BLACKTHORN_25_1:
-	db "Knock out 8<LF>GRAVELER on<LF>ROUTE 45.@"
+	db "Knock out 5<LF>PHANPY on ROUTE<LF>45.@"
 QuestSay_G_BLACKTHORN_25_1:
-	text "That is enough"
-	line "GRAVELER for now."
-	prompt
-QuestHint_G_BLACKTHORN_25_2:
-	db "Report to the<LF>trainer,<LF>BLACKTHORN.@"
-QuestSay_G_BLACKTHORN_25_2:
-	text "You calmed the"
-	line "GRAVELER down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
-	prompt
-QuestTitle_G_BLACKTHORN_25:
-	db "8 GRAVELER<LF>TROUBLE@"
-QuestTeaser_G_BLACKTHORN_25:
-	db "Too many GRAVELER<LF>on ROUTE 45!@"
-
-QuestHint_G_BLACKTHORN_26_1:
-	db "Knock out 6<LF>PHANPY on ROUTE<LF>45.@"
-QuestSay_G_BLACKTHORN_26_1:
 	text "That is enough"
 	line "PHANPY for now."
 	prompt
-QuestHint_G_BLACKTHORN_26_2:
-	db "Report to the<LF>BIRD KEEPER<LF>VANCE.@"
-QuestSay_G_BLACKTHORN_26_2:
+QuestHint_G_BLACKTHORN_25_2:
+	db "Report to the<LF>girl.@"
+QuestSay_G_BLACKTHORN_25_2:
 	text "You calmed the"
 	line "PHANPY down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
-QuestTitle_G_BLACKTHORN_26:
-	db "6 PHANPY<LF>TROUBLE@"
-QuestTeaser_G_BLACKTHORN_26:
+QuestTitle_G_BLACKTHORN_25:
+	db "5 PHANPY<LF>TROUBLE@"
+QuestTeaser_G_BLACKTHORN_25:
 	db "Too many PHANPY on<LF>ROUTE 45!@"
 
-QuestHint_G_BLACKTHORN_27_1:
-	db "Show a DELIBIRD<LF>to the trainer,<LF>BLACKTHORN.@"
-QuestSay_G_BLACKTHORN_27_1:
-	text "A DELIBIRD! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_BLACKTHORN_27:
-	db "SHOW ME A<LF>DELIBIRD@"
-QuestTeaser_G_BLACKTHORN_27:
-	db "Wanted: a look at<LF>a DELIBIRD.@"
-
-QuestHint_G_BLACKTHORN_28_1:
-	db "Show a DELIBIRD<LF>to the trainer,<LF>BLACKTHORN.@"
-QuestSay_G_BLACKTHORN_28_1:
-	text "A DELIBIRD! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_BLACKTHORN_28:
-	db "SHOW ME A<LF>DELIBIRD@"
-QuestTeaser_G_BLACKTHORN_28:
-	db "Wanted: a look at<LF>a DELIBIRD.@"
-
-QuestHint_G_BLACKTHORN_29_1:
-	db "Knock out 6<LF>KECLEON on<LF>ROUTE 44.@"
-QuestSay_G_BLACKTHORN_29_1:
+QuestHint_G_BLACKTHORN_26_1:
+	db "Knock out 5<LF>KECLEON on<LF>ROUTE 44.@"
+QuestSay_G_BLACKTHORN_26_1:
 	text "That is enough"
 	line "KECLEON for now."
 	prompt
-QuestHint_G_BLACKTHORN_29_2:
-	db "Report to the<LF>BIRD KEEPER<LF>VANCE.@"
-QuestSay_G_BLACKTHORN_29_2:
+QuestHint_G_BLACKTHORN_26_2:
+	db "Report to BIRD<LF>KEEPER VANCE.@"
+QuestSay_G_BLACKTHORN_26_2:
 	text "You calmed the"
 	line "KECLEON down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
-QuestTitle_G_BLACKTHORN_29:
-	db "6 KECLEON<LF>TROUBLE@"
-QuestTeaser_G_BLACKTHORN_29:
+QuestTitle_G_BLACKTHORN_26:
+	db "5 KECLEON<LF>TROUBLE@"
+QuestTeaser_G_BLACKTHORN_26:
 	db "Too many KECLEON<LF>on ROUTE 44!@"
 
+QuestHint_G_BLACKTHORN_27_1:
+	db "Show the girl a<LF>POLIWHIRL.@"
+QuestSay_G_BLACKTHORN_27_1:
+	text "A POLIWHIRL! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
+	prompt
+QuestTitle_G_BLACKTHORN_27:
+	db "SHOW ME A<LF>POLIWHIRL@"
+QuestTeaser_G_BLACKTHORN_27:
+	db "Wanted: a look at<LF>a POLIWHIRL.@"
+
+QuestHint_G_BLACKTHORN_28_1:
+	db "Show the black<LF>belt a<LF>GRAVELER.@"
+QuestSay_G_BLACKTHORN_28_1:
+	text "A GRAVELER! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
+	prompt
+QuestTitle_G_BLACKTHORN_28:
+	db "SHOW ME A<LF>GRAVELER@"
+QuestTeaser_G_BLACKTHORN_28:
+	db "Wanted: a look at<LF>a GRAVELER.@"
+
+QuestHint_G_BLACKTHORN_29_1:
+	db "Knock out 5<LF>SKARMORY on<LF>ROUTE 45.@"
+QuestSay_G_BLACKTHORN_29_1:
+	text "That is enough"
+	line "SKARMORY for now."
+	prompt
+QuestHint_G_BLACKTHORN_29_2:
+	db "Report to the<LF>trainer in<LF>BLACKTHORN.@"
+QuestSay_G_BLACKTHORN_29_2:
+	text "You calmed the"
+	line "SKARMORY down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
+	prompt
+QuestTitle_G_BLACKTHORN_29:
+	db "5 SKARMORY<LF>TROUBLE@"
+QuestTeaser_G_BLACKTHORN_29:
+	db "Too many SKARMORY<LF>on ROUTE 45!@"
+
 QuestHint_G_BLACKTHORN_30_1:
-	db "Ask the<LF>trainer,<LF>BLACKTHORN.@"
+	db "Ask the girl in<LF>the BLACKTHORN<LF>CENTER.@"
 QuestSay_G_BLACKTHORN_30_1:
-	text "I trained all day"
-	line "and forgot to"
-	cont "bring a drink!"
-	cont "Please, a POTION,"
-	cont "quick!"
+	text "I have read all"
+	line "about SNEASEL but"
+	cont "never met one."
+	cont "Could you show me"
+	cont "yours?"
 	prompt
 QuestHint_G_BLACKTHORN_30_2:
-	db "Bring a POTION<LF>to the trainer,<LF>BLACKTHORN.@"
+	db "Show the girl a<LF>SNEASEL.@"
 QuestSay_G_BLACKTHORN_30_2:
-	text "Gulp gulp… Ahh!"
-	line "You saved me! Take"
-	cont "this!"
+	text "Wow, a real"
+	line "SNEASEL! It is"
+	cont "even better than"
+	cont "in books. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_BLACKTHORN_30:
-	db "SODA EMERGENCY@"
+	db "A POKéMON PEN<LF>PAL@"
 QuestTeaser_G_BLACKTHORN_30:
-	db "Urgent: I need a<LF>drink!@"
+	db "I want to meet a<LF>SNEASEL.@"
 
 QuestHint_G_BLACKTHORN_31_1:
-	db "Ask the HIKER<LF>ERIK.@"
+	db "Ask the black<LF>belt in<LF>BLACKTHORN.@"
 QuestSay_G_BLACKTHORN_31_1:
 	text "I would love to"
-	line "raise a DELIBIRD"
+	line "raise a KECLEON"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_BLACKTHORN_31_2:
-	db "Bring the HIKER<LF>ERIK a DELIBIRD<LF>EGG.@"
+	db "Bring the black<LF>belt a KECLEON<LF>EGG.@"
 QuestSay_G_BLACKTHORN_31_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -17092,19 +17126,20 @@ QuestSay_G_BLACKTHORN_31_2:
 QuestTitle_G_BLACKTHORN_31:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_BLACKTHORN_31:
-	db "Wanted: a DELIBIRD<LF>EGG.@"
+	db "Wanted: a KECLEON<LF>EGG.@"
 
 QuestHint_G_INDIGO_0_1:
-	db "Get the parcel:<LF>clerk, INDIGO<LF>PLATEAU CENTER.@"
+	db "Get the parcel<LF>from FISHER<LF>SCOTT.@"
 QuestSay_G_INDIGO_0_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "BIRD KEEPER JOSE"
-	cont "on ROUTE 27."
+	cont "this parcel to the"
+	cont "old woman in the"
+	cont "SILVER CAVE"
+	cont "CENTER."
 	prompt
 QuestHint_G_INDIGO_0_2:
-	db "Take it to the<LF>BIRD KEEPER<LF>JOSE.@"
+	db "Take it to the<LF>old woman.@"
 QuestSay_G_INDIGO_0_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -17117,41 +17152,47 @@ QuestTeaser_G_INDIGO_0:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_INDIGO_1_1:
-	db "Ask the fisher,<LF>ROUTE 27.@"
+	db "Ask the clerk<LF>in the INDIGO<LF>PLATEAU CENTER.@"
 QuestSay_G_INDIGO_1_1:
-	text "I have read all"
-	line "about DODRIO but"
-	cont "never met one."
-	cont "Could you show me"
-	cont "yours?"
+	text "A tree on ROUTE 27"
+	line "sneezed at me."
+	cont "Trees do not"
+	cont "sneeze! Go and"
+	cont "look."
 	prompt
 QuestHint_G_INDIGO_1_2:
-	db "Show a DODRIO<LF>to the fisher,<LF>ROUTE 27.@"
+	db "Go look on<LF>ROUTE 27.@"
 QuestSay_G_INDIGO_1_2:
-	text "Wow, a real"
-	line "DODRIO! It is even"
-	cont "better than in"
-	cont "books. Thank you!"
+	text "A POKéMON was"
+	line "hiding in the"
+	cont "leaves and"
+	cont "sneezing. Bless"
+	cont "you!"
+	prompt
+QuestHint_G_INDIGO_1_3:
+	db "Tell the clerk<LF>in the INDIGO<LF>PLATEAU CENTER.@"
+QuestSay_G_INDIGO_1_3:
+	text "A POKéMON in the"
+	line "tree? That"
+	cont "explains it!"
+	cont "Thanks."
 	prompt
 QuestTitle_G_INDIGO_1:
-	db "A POKéMON PEN<LF>PAL@"
+	db "A SNEEZING TREE@"
 QuestTeaser_G_INDIGO_1:
-	db "I want to meet a<LF>DODRIO.@"
-
-
-SECTION "Quest Text 20", ROMX
+	db "A tree sneezed at<LF>me!@"
 
 QuestHint_G_INDIGO_2_1:
-	db "Get the parcel:<LF>clerk, INDIGO<LF>PLATEAU CENTER.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_INDIGO_2_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to"
-	cont "COOLTRAINER REENA"
+	cont "COOLTRAINER MEGAN"
 	cont "on ROUTE 27."
 	prompt
 QuestHint_G_INDIGO_2_2:
-	db "Take it to the<LF>COOLTRAINER<LF>REENA.@"
+	db "Take it to<LF>COOLTRAINER<LF>MEGAN.@"
 QuestSay_G_INDIGO_2_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -17164,16 +17205,17 @@ QuestTeaser_G_INDIGO_2:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_INDIGO_3_1:
-	db "Get the parcel:<LF>FISHER SCOTT.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_INDIGO_3_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "COOLTRAINER REENA"
-	cont "on ROUTE 27."
+	cont "this parcel to the"
+	cont "old woman in the"
+	cont "SILVER CAVE"
+	cont "CENTER."
 	prompt
 QuestHint_G_INDIGO_3_2:
-	db "Take it to the<LF>COOLTRAINER<LF>REENA.@"
+	db "Take it to the<LF>old woman.@"
 QuestSay_G_INDIGO_3_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -17186,266 +17228,248 @@ QuestTeaser_G_INDIGO_3:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_INDIGO_4_1:
-	db "Ask the old<LF>man, INDIGO<LF>PLATEAU CENTER.@"
+	db "Ask the clerk<LF>in the INDIGO<LF>PLATEAU CENTER.@"
 QuestSay_G_INDIGO_4_1:
-	text "A tree on ROUTE 26"
-	line "sneezed at me."
-	cont "Trees do not"
-	cont "sneeze! Go and"
-	cont "look."
+	text "I paint POKéMON,"
+	line "and I need a"
+	cont "QUAGSIRE to sit"
+	cont "for me. Will yours"
+	cont "pose?"
 	prompt
 QuestHint_G_INDIGO_4_2:
-	db "Go look on<LF>ROUTE 26.@"
+	db "Show the clerk<LF>a QUAGSIRE.@"
 QuestSay_G_INDIGO_4_2:
-	text "A POKéMON was"
-	line "hiding in the"
-	cont "leaves and"
-	cont "sneezing. Bless"
-	cont "you!"
-	prompt
-QuestHint_G_INDIGO_4_3:
-	db "Tell the old<LF>man, INDIGO<LF>PLATEAU CENTER.@"
-QuestSay_G_INDIGO_4_3:
-	text "A POKéMON in the"
-	line "tree? That"
-	cont "explains it!"
-	cont "Thanks."
+	text "Hold still…"
+	line "perfect! A"
+	cont "masterpiece. Here"
+	cont "is your model fee."
 	prompt
 QuestTitle_G_INDIGO_4:
-	db "A SNEEZING TREE@"
+	db "POKéMON<LF>PORTRAIT@"
 QuestTeaser_G_INDIGO_4:
-	db "A tree sneezed at<LF>me!@"
+	db "Painter wants a<LF>QUAGSIRE model.@"
 
 QuestHint_G_INDIGO_5_1:
-	db "Ask the<LF>COOLTRAINER<LF>JOYCE.@"
+	db "Get the parcel<LF>from FISHER<LF>SCOTT.@"
 QuestSay_G_INDIGO_5_1:
-	text "Something goes"
-	line "boing, boing on"
-	cont "VICTORY ROAD every"
-	cont "night. Please go"
-	cont "find out what!"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "old woman in the"
+	cont "SILVER CAVE"
+	cont "CENTER."
 	prompt
 QuestHint_G_INDIGO_5_2:
-	db "Go look on<LF>VICTORY ROAD.@"
+	db "Take it to the<LF>old woman.@"
 QuestSay_G_INDIGO_5_2:
-	text "A POKéMON bouncing"
-	line "on its tail in the"
-	cont "moonlight. Boing!"
-	prompt
-QuestHint_G_INDIGO_5_3:
-	db "Tell the<LF>COOLTRAINER<LF>JOYCE.@"
-QuestSay_G_INDIGO_5_3:
-	text "Just a bouncing"
-	line "POKéMON? I can"
-	cont "sleep now. Thanks!"
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_INDIGO_5:
-	db "NIGHT NOISES@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_INDIGO_5:
-	db "Strange noises at<LF>night!@"
+	db "Wanted: someone to<LF>carry a parcel.@"
+
+
+SECTION "Quest Text 20", ROMX
 
 QuestHint_G_INDIGO_6_1:
-	db "Ask the fisher,<LF>ROUTE 27.@"
+	db "Ask the clerk<LF>in the INDIGO<LF>PLATEAU CENTER.@"
 QuestSay_G_INDIGO_6_1:
-	text "My friend has been"
-	line "napping for hours."
-	cont "A POTION might"
-	cont "wake them. Got"
-	cont "one?"
+	text "I named my"
+	line "MAGIKARP KING. A"
+	cont "king needs a"
+	cont "crown! Bring me an"
+	cont "ESCAPE ROPE, it is"
+	cont "shiny enough."
 	prompt
 QuestHint_G_INDIGO_6_2:
-	db "Bring a POTION<LF>to the fisher,<LF>ROUTE 27.@"
+	db "Bring the clerk<LF>an ESCAPE ROPE.@"
 QuestSay_G_INDIGO_6_2:
-	text "Ah! They are"
-	line "awake! Thanks, we"
-	cont "were going to be"
-	cont "late."
+	text "Perfect! KING"
+	line "looks so royal"
+	cont "now. Splash! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_INDIGO_6:
-	db "THE BIG NAP@"
+	db "KING NEEDS A<LF>CROWN@"
 QuestTeaser_G_INDIGO_6:
-	db "My SNORLAX friend<LF>will not wake up.@"
+	db "My MAGIKARP KING<LF>needs a crown.@"
 
 QuestHint_G_INDIGO_7_1:
-	db "Ask the clerk,<LF>INDIGO PLATEAU<LF>CENTER.@"
+	db "Get the parcel<LF>from FISHER<LF>SCOTT.@"
 QuestSay_G_INDIGO_7_1:
-	text "I walked out to"
-	line "ROUTE 27 and"
-	cont "forgot why. Could"
-	cont "you go there and"
-	cont "see if it jogs my"
-	cont "memory?"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to"
+	cont "COOLTRAINER MEGAN"
+	cont "on ROUTE 27."
 	prompt
 QuestHint_G_INDIGO_7_2:
-	db "Go look on<LF>ROUTE 27.@"
+	db "Take it to<LF>COOLTRAINER<LF>MEGAN.@"
 QuestSay_G_INDIGO_7_2:
-	text "You look around. A"
-	line "lost picnic"
-	cont "blanket! That must"
-	cont "be it."
-	prompt
-QuestHint_G_INDIGO_7_3:
-	db "Tell the clerk,<LF>INDIGO PLATEAU<LF>CENTER.@"
-QuestSay_G_INDIGO_7_3:
-	text "My picnic blanket!"
-	line "That is why I"
-	cont "went. Thanks!"
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_INDIGO_7:
-	db "LOST IN THOUGHT@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_INDIGO_7:
-	db "I forgot why I<LF>came here.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_INDIGO_8_1:
-	db "Ask the FISHER<LF>SCOTT.@"
+	db "Ask the old man<LF>in the INDIGO<LF>PLATEAU CENTER.@"
 QuestSay_G_INDIGO_8_1:
-	text "Every time I shout"
-	line "on VICTORY ROAD,"
-	cont "something shouts"
-	cont "back wrong. Who is"
-	cont "it?"
+	text "I want a POKéMON"
+	line "friend. Is a"
+	cont "DODRIO nice? Show"
+	cont "me yours, please!"
 	prompt
 QuestHint_G_INDIGO_8_2:
-	db "Go look on<LF>VICTORY ROAD.@"
+	db "Show the old<LF>man a DODRIO.@"
 QuestSay_G_INDIGO_8_2:
-	text "You shout."
-	line "Something giggles"
-	cont "and runs off. A"
-	cont "prankster POKéMON!"
-	prompt
-QuestHint_G_INDIGO_8_3:
-	db "Tell the FISHER<LF>SCOTT.@"
-QuestSay_G_INDIGO_8_3:
-	text "A prankster"
-	line "POKéMON! I knew it"
-	cont "was not a ghost."
-	cont "Thanks!"
+	text "It is so friendly!"
+	line "I want one now."
+	cont "Thanks for showing"
+	cont "me!"
 	prompt
 QuestTitle_G_INDIGO_8:
-	db "THE ECHO@"
+	db "BEST FRIENDS@"
 QuestTeaser_G_INDIGO_8:
-	db "Who keeps copying<LF>my voice?@"
+	db "Is a DODRIO a good<LF>friend?@"
 
 QuestHint_G_INDIGO_9_1:
-	db "Knock out 6<LF>ONIX on VICTORY<LF>ROAD.@"
+	db "Knock out 4<LF>DODUO on ROUTE<LF>27.@"
 QuestSay_G_INDIGO_9_1:
 	text "That is enough"
-	line "ONIX for now."
+	line "DODUO for now."
 	prompt
 QuestHint_G_INDIGO_9_2:
-	db "Report to the<LF>COOLTRAINER<LF>JAKE.@"
+	db "Report to<LF>FISHER SCOTT.@"
 QuestSay_G_INDIGO_9_2:
 	text "You calmed the"
-	line "ONIX down? Thank"
+	line "DODUO down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_INDIGO_9:
-	db "6 ONIX TROUBLE@"
+	db "4 DODUO TROUBLE@"
 QuestTeaser_G_INDIGO_9:
-	db "Too many ONIX on<LF>VICTORY ROAD!@"
+	db "Too many DODUO on<LF>ROUTE 27!@"
 
 QuestHint_G_INDIGO_10_1:
-	db "Knock out 4<LF>SANDSLASH on<LF>VICTORY ROAD.@"
+	db "Knock out 6<LF>ARBOK on ROUTE<LF>27.@"
 QuestSay_G_INDIGO_10_1:
 	text "That is enough"
-	line "SANDSLASH for now."
+	line "ARBOK for now."
 	prompt
 QuestHint_G_INDIGO_10_2:
-	db "Report to the<LF>old man, INDIGO<LF>PLATEAU CENTER.@"
+	db "Report to<LF>COOLTRAINER<LF>JOYCE.@"
 QuestSay_G_INDIGO_10_2:
 	text "You calmed the"
-	line "SANDSLASH down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "ARBOK down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_INDIGO_10:
-	db "4 SANDSLASH<LF>TROUBLE@"
+	db "6 ARBOK TROUBLE@"
 QuestTeaser_G_INDIGO_10:
-	db "Too many SANDSLASH<LF>on VICTORY ROAD!@"
+	db "Too many ARBOK on<LF>ROUTE 27!@"
 
 QuestHint_G_INDIGO_11_1:
-	db "Show a DODRIO<LF>to the fisher,<LF>ROUTE 27.@"
+	db "Ask the fisher<LF>on ROUTE 27.@"
 QuestSay_G_INDIGO_11_1:
-	text "A DODRIO! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "My friend says"
+	line "nobody here has a"
+	cont "cute LAIRON. Show"
+	cont "me one so I can"
+	cont "win the argument!"
+	prompt
+QuestHint_G_INDIGO_11_2:
+	db "Show the fisher<LF>on ROUTE 27 a<LF>LAIRON.@"
+QuestSay_G_INDIGO_11_2:
+	text "Ha! That LAIRON is"
+	line "adorable. I win!"
+	cont "Here, a prize for"
+	cont "you."
 	prompt
 QuestTitle_G_INDIGO_11:
-	db "SHOW ME A<LF>DODRIO@"
+	db "SHOW-OFF<LF>CONTEST@"
 QuestTeaser_G_INDIGO_11:
-	db "Wanted: a look at<LF>a DODRIO.@"
+	db "Who has a cute<LF>LAIRON?@"
 
 QuestHint_G_INDIGO_12_1:
-	db "Knock out 8<LF>PONYTA on ROUTE<LF>26.@"
+	db "Knock out 4<LF>LAIRON on<LF>VICTORY ROAD.@"
 QuestSay_G_INDIGO_12_1:
 	text "That is enough"
-	line "PONYTA for now."
+	line "LAIRON for now."
 	prompt
 QuestHint_G_INDIGO_12_2:
-	db "Report to the<LF>COOLTRAINER<LF>JOYCE.@"
+	db "Report to<LF>COOLTRAINER<LF>JOYCE.@"
 QuestSay_G_INDIGO_12_2:
 	text "You calmed the"
-	line "PONYTA down? Thank"
+	line "LAIRON down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_INDIGO_12:
-	db "8 PONYTA<LF>TROUBLE@"
+	db "4 LAIRON<LF>TROUBLE@"
 QuestTeaser_G_INDIGO_12:
-	db "Too many PONYTA on<LF>ROUTE 26!@"
+	db "Too many LAIRON on<LF>VICTORY ROAD!@"
 
 QuestHint_G_INDIGO_13_1:
-	db "Ask the FISHER<LF>SCOTT.@"
+	db "Ask FISHER<LF>SCOTT.@"
 QuestSay_G_INDIGO_13_1:
-	text "I lost my scarf on"
-	line "ROUTE 27. Could"
-	cont "you look for it?"
+	text "I lost my house"
+	line "key on VICTORY"
+	cont "ROAD. Could you"
+	cont "look for it?"
 	prompt
 QuestHint_G_INDIGO_13_2:
-	db "Search ROUTE 27<LF>for the scarf.@"
+	db "Search VICTORY<LF>ROAD for the<LF>house key.@"
 QuestSay_G_INDIGO_13_2:
-	text "Found it! A scarf,"
-	line "just like the note"
-	cont "said."
+	text "Found it! A house"
+	line "key, just like the"
+	cont "note said."
 	prompt
 QuestHint_G_INDIGO_13_3:
-	db "Return it to<LF>the FISHER<LF>SCOTT.@"
+	db "Return it to<LF>FISHER SCOTT.@"
 QuestSay_G_INDIGO_13_3:
-	text "My scarf! Thank"
-	line "you so much!"
+	text "My house key!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_INDIGO_13:
-	db "LOST: MY SCARF@"
+	db "LOST: MY HOUSE<LF>KEY@"
 QuestTeaser_G_INDIGO_13:
-	db "Lost: a scarf on<LF>ROUTE 27.@"
+	db "Lost: a house key<LF>on VICTORY ROAD.@"
 
 QuestHint_G_INDIGO_14_1:
-	db "Show a ARBOK to<LF>the COOLTRAINER<LF>JOYCE.@"
+	db "Show FISHER<LF>SCOTT a<LF>GRAVELER.@"
 QuestSay_G_INDIGO_14_1:
-	text "A ARBOK! I have"
+	text "A GRAVELER! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_INDIGO_14:
-	db "SHOW ME A ARBOK@"
+	db "SHOW ME A<LF>GRAVELER@"
 QuestTeaser_G_INDIGO_14:
-	db "Wanted: a look at<LF>a ARBOK.@"
+	db "Wanted: a look at<LF>a GRAVELER.@"
 
 QuestHint_G_INDIGO_15_1:
-	db "Ask the FISHER<LF>SCOTT.@"
+	db "Ask the fisher<LF>on ROUTE 27.@"
 QuestSay_G_INDIGO_15_1:
 	text "I would love to"
-	line "raise a ARBOK from"
-	cont "an EGG. The"
+	line "raise a DODRIO"
+	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_INDIGO_15_2:
-	db "Bring the<LF>FISHER SCOTT a<LF>ARBOK EGG.@"
+	db "Bring the<LF>fisher a DODRIO<LF>EGG.@"
 QuestSay_G_INDIGO_15_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -17456,63 +17480,63 @@ QuestSay_G_INDIGO_15_2:
 QuestTitle_G_INDIGO_15:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_INDIGO_15:
-	db "Wanted: a ARBOK<LF>EGG.@"
+	db "Wanted: a DODRIO<LF>EGG.@"
 
 QuestHint_G_INDIGO_16_1:
-	db "Show a ONIX to<LF>the COOLTRAINER<LF>JOYCE.@"
+	db "Show the<LF>trainer a<LF>PONYTA.@"
 QuestSay_G_INDIGO_16_1:
-	text "A ONIX! I have"
+	text "A PONYTA! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_INDIGO_16:
-	db "SHOW ME A ONIX@"
+	db "SHOW ME A<LF>PONYTA@"
 QuestTeaser_G_INDIGO_16:
-	db "Wanted: a look at<LF>a ONIX.@"
+	db "Wanted: a look at<LF>a PONYTA.@"
 
 QuestHint_G_INDIGO_17_1:
-	db "Ask the<LF>COOLTRAINER<LF>JOYCE.@"
+	db "Ask FISHER<LF>SCOTT.@"
 QuestSay_G_INDIGO_17_1:
-	text "A tree on ROUTE 27"
-	line "sneezed at me."
-	cont "Trees do not"
-	cont "sneeze! Go and"
-	cont "look."
+	text "Every morning a"
+	line "BERRY sits on my"
+	cont "doorstep. I bet a"
+	cont "POKéMON from"
+	cont "VICTORY ROAD"
+	cont "leaves it. Go see?"
 	prompt
 QuestHint_G_INDIGO_17_2:
-	db "Go look on<LF>ROUTE 27.@"
+	db "Go look on<LF>VICTORY ROAD.@"
 QuestSay_G_INDIGO_17_2:
-	text "A POKéMON was"
-	line "hiding in the"
-	cont "leaves and"
-	cont "sneezing. Bless"
-	cont "you!"
+	text "Little paw prints"
+	line "and BERRY juice. A"
+	cont "shy POKéMON lives"
+	cont "around here!"
 	prompt
 QuestHint_G_INDIGO_17_3:
-	db "Tell the<LF>COOLTRAINER<LF>JOYCE.@"
+	db "Tell FISHER<LF>SCOTT.@"
 QuestSay_G_INDIGO_17_3:
-	text "A POKéMON in the"
-	line "tree? That"
-	cont "explains it!"
-	cont "Thanks."
+	text "A shy POKéMON? How"
+	line "sweet! Here, for"
+	cont "your trouble."
 	prompt
 QuestTitle_G_INDIGO_17:
-	db "A SNEEZING TREE@"
+	db "A BERRY A DAY@"
 QuestTeaser_G_INDIGO_17:
-	db "A tree sneezed at<LF>me!@"
+	db "Someone leaves a<LF>BERRY at my door.@"
 
 QuestHint_G_INDIGO_18_1:
-	db "Get the parcel:<LF>old man, INDIGO<LF>PLATEAU CENTER.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_INDIGO_18_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "COOLTRAINER REENA"
-	cont "on ROUTE 27."
+	cont "this parcel to the"
+	cont "old woman in the"
+	cont "SILVER CAVE"
+	cont "CENTER."
 	prompt
 QuestHint_G_INDIGO_18_2:
-	db "Take it to the<LF>COOLTRAINER<LF>REENA.@"
+	db "Take it to the<LF>old woman.@"
 QuestSay_G_INDIGO_18_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -17525,160 +17549,154 @@ QuestTeaser_G_INDIGO_18:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_INDIGO_19_1:
-	db "Show a QUAGSIRE<LF>to the FISHER<LF>SCOTT.@"
+	db "Show the fisher<LF>on ROUTE 27 a<LF>GOLBAT.@"
 QuestSay_G_INDIGO_19_1:
-	text "A QUAGSIRE! I have"
+	text "A GOLBAT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_INDIGO_19:
-	db "SHOW ME A<LF>QUAGSIRE@"
+	db "SHOW ME A<LF>GOLBAT@"
 QuestTeaser_G_INDIGO_19:
-	db "Wanted: a look at<LF>a QUAGSIRE.@"
+	db "Wanted: a look at<LF>a GOLBAT.@"
 
 QuestHint_G_INDIGO_20_1:
-	db "Get the parcel:<LF>clerk, INDIGO<LF>PLATEAU CENTER.@"
+	db "Ask the trainer<LF>in the INDIGO<LF>PLATEAU CENTER.@"
 QuestSay_G_INDIGO_20_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to"
-	cont "BIRD KEEPER JOSE"
-	cont "on ROUTE 27."
-	prompt
-QuestHint_G_INDIGO_20_2:
-	db "Take it to the<LF>BIRD KEEPER<LF>JOSE.@"
-QuestSay_G_INDIGO_20_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
-	prompt
-QuestTitle_G_INDIGO_20:
-	db "PLEASE DELIVER<LF>A PARCEL@"
-QuestTeaser_G_INDIGO_20:
-	db "Wanted: someone to<LF>carry a parcel.@"
-
-QuestHint_G_INDIGO_21_1:
-	db "Ask the fisher,<LF>ROUTE 27.@"
-QuestSay_G_INDIGO_21_1:
-	text "I have a big"
-	line "battle soon and"
-	cont "need a lucky"
-	cont "charm. Any REPEL"
-	cont "will do!"
-	prompt
-QuestHint_G_INDIGO_21_2:
-	db "Bring a REPEL<LF>to the fisher,<LF>ROUTE 27.@"
-QuestSay_G_INDIGO_21_2:
-	text "I feel luckier"
-	line "already! If I win,"
-	cont "it is thanks to"
+	text "I would love to"
+	line "raise a RHYDON"
+	cont "from an EGG. The"
+	cont "DAY-CARE can help"
 	cont "you."
 	prompt
+QuestHint_G_INDIGO_20_2:
+	db "Bring the<LF>trainer a<LF>RHYDON EGG.@"
+QuestSay_G_INDIGO_20_2:
+	text "This EGG is just"
+	line "right! I will"
+	cont "raise it with"
+	cont "love. Please take"
+	cont "this."
+	prompt
+QuestTitle_G_INDIGO_20:
+	db "WANTED: AN EGG@"
+QuestTeaser_G_INDIGO_20:
+	db "Wanted: a RHYDON<LF>EGG.@"
+
+QuestHint_G_INDIGO_21_1:
+	db "Ask the old man<LF>in the INDIGO<LF>PLATEAU CENTER.@"
+QuestSay_G_INDIGO_21_1:
+	text "I have read all"
+	line "about DODRIO but"
+	cont "never met one."
+	cont "Could you show me"
+	cont "yours?"
+	prompt
+QuestHint_G_INDIGO_21_2:
+	db "Show the old<LF>man a DODRIO.@"
+QuestSay_G_INDIGO_21_2:
+	text "Wow, a real"
+	line "DODRIO! It is even"
+	cont "better than in"
+	cont "books. Thank you!"
+	prompt
 QuestTitle_G_INDIGO_21:
-	db "LUCKY CHARM@"
+	db "A POKéMON PEN<LF>PAL@"
 QuestTeaser_G_INDIGO_21:
-	db "I need a lucky<LF>charm.@"
+	db "I want to meet a<LF>DODRIO.@"
 
 QuestHint_G_INDIGO_22_1:
-	db "Ask the FISHER<LF>SCOTT.@"
+	db "Ask COOLTRAINER<LF>JOYCE.@"
 QuestSay_G_INDIGO_22_1:
-	text "Something goes"
-	line "boing, boing on"
-	cont "ROUTE 27 every"
-	cont "night. Please go"
-	cont "find out what!"
+	text "I want a POKéMON"
+	line "friend. Is a"
+	cont "LAIRON nice? Show"
+	cont "me yours, please!"
 	prompt
 QuestHint_G_INDIGO_22_2:
-	db "Go look on<LF>ROUTE 27.@"
+	db "Show<LF>COOLTRAINER<LF>JOYCE a LAIRON.@"
 QuestSay_G_INDIGO_22_2:
-	text "A POKéMON bouncing"
-	line "on its tail in the"
-	cont "moonlight. Boing!"
-	prompt
-QuestHint_G_INDIGO_22_3:
-	db "Tell the FISHER<LF>SCOTT.@"
-QuestSay_G_INDIGO_22_3:
-	text "Just a bouncing"
-	line "POKéMON? I can"
-	cont "sleep now. Thanks!"
+	text "It is so friendly!"
+	line "I want one now."
+	cont "Thanks for showing"
+	cont "me!"
 	prompt
 QuestTitle_G_INDIGO_22:
-	db "NIGHT NOISES@"
+	db "BEST FRIENDS@"
 QuestTeaser_G_INDIGO_22:
-	db "Strange noises at<LF>night!@"
+	db "Is a LAIRON a good<LF>friend?@"
 
 QuestHint_G_INDIGO_23_1:
-	db "Ask the<LF>COOLTRAINER<LF>JOYCE.@"
+	db "Ask COOLTRAINER<LF>JOYCE.@"
 QuestSay_G_INDIGO_23_1:
-	text "I lost my lucky"
-	line "hat on VICTORY"
-	cont "ROAD. Could you"
-	cont "look for it?"
+	text "I lost my fishing"
+	line "lure on ROUTE 26."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_INDIGO_23_2:
-	db "Search VICTORY<LF>ROAD for the<LF>lucky hat.@"
+	db "Search ROUTE 26<LF>for the fishing<LF>lure.@"
 QuestSay_G_INDIGO_23_2:
-	text "Found it! A lucky"
-	line "hat, just like the"
-	cont "note said."
+	text "Found it! A"
+	line "fishing lure, just"
+	cont "like the note"
+	cont "said."
 	prompt
 QuestHint_G_INDIGO_23_3:
-	db "Return it to<LF>the COOLTRAINER<LF>JOYCE.@"
+	db "Return it to<LF>COOLTRAINER<LF>JOYCE.@"
 QuestSay_G_INDIGO_23_3:
-	text "My lucky hat!"
+	text "My fishing lure!"
 	line "Thank you so much!"
 	prompt
 QuestTitle_G_INDIGO_23:
-	db "LOST: MY LUCKY<LF>HAT@"
+	db "LOST: MY<LF>FISHING LURE@"
 QuestTeaser_G_INDIGO_23:
-	db "Lost: a lucky hat<LF>on VICTORY ROAD.@"
+	db "Lost: a fishing<LF>lure on ROUTE 26.@"
 
 QuestHint_G_INDIGO_24_1:
-	db "Show a DODUO to<LF>the COOLTRAINER<LF>JOYCE.@"
+	db "Show FISHER<LF>SCOTT a DODRIO.@"
 QuestSay_G_INDIGO_24_1:
-	text "A DODUO! I have"
+	text "A DODRIO! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_INDIGO_24:
-	db "SHOW ME A DODUO@"
+	db "SHOW ME A<LF>DODRIO@"
 QuestTeaser_G_INDIGO_24:
-	db "Wanted: a look at<LF>a DODUO.@"
+	db "Wanted: a look at<LF>a DODRIO.@"
 
 QuestHint_G_INDIGO_25_1:
-	db "Knock out 8<LF>SANDSLASH on<LF>ROUTE 26.@"
+	db "Knock out 4<LF>DODUO on ROUTE<LF>26.@"
 QuestSay_G_INDIGO_25_1:
 	text "That is enough"
-	line "SANDSLASH for now."
+	line "DODUO for now."
 	prompt
 QuestHint_G_INDIGO_25_2:
-	db "Report to the<LF>old man, INDIGO<LF>PLATEAU CENTER.@"
+	db "Report to<LF>COOLTRAINER<LF>JAKE.@"
 QuestSay_G_INDIGO_25_2:
 	text "You calmed the"
-	line "SANDSLASH down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "DODUO down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_INDIGO_25:
-	db "8 SANDSLASH<LF>TROUBLE@"
+	db "4 DODUO TROUBLE@"
 QuestTeaser_G_INDIGO_25:
-	db "Too many SANDSLASH<LF>on ROUTE 26!@"
+	db "Too many DODUO on<LF>ROUTE 26!@"
 
 QuestHint_G_INDIGO_26_1:
-	db "Get the parcel:<LF>trainer, INDIGO<LF>PLATEAU CENTER.@"
+	db "Get the parcel<LF>from FISHER<LF>SCOTT.@"
 QuestSay_G_INDIGO_26_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to"
-	cont "BIRD KEEPER JOSE"
+	cont "COOLTRAINER REENA"
 	cont "on ROUTE 27."
 	prompt
 QuestHint_G_INDIGO_26_2:
-	db "Take it to the<LF>BIRD KEEPER<LF>JOSE.@"
+	db "Take it to<LF>COOLTRAINER<LF>REENA.@"
 QuestSay_G_INDIGO_26_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -17690,33 +17708,30 @@ QuestTitle_G_INDIGO_26:
 QuestTeaser_G_INDIGO_26:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
-
-SECTION "Quest Text 21", ROMX
-
 QuestHint_G_INDIGO_27_1:
-	db "Show a ARBOK to<LF>the FISHER<LF>SCOTT.@"
+	db "Show the old<LF>man a QUAGSIRE.@"
 QuestSay_G_INDIGO_27_1:
-	text "A ARBOK! I have"
+	text "A QUAGSIRE! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_INDIGO_27:
-	db "SHOW ME A ARBOK@"
+	db "SHOW ME A<LF>QUAGSIRE@"
 QuestTeaser_G_INDIGO_27:
-	db "Wanted: a look at<LF>a ARBOK.@"
+	db "Wanted: a look at<LF>a QUAGSIRE.@"
 
 QuestHint_G_INDIGO_28_1:
-	db "Ask the FISHER<LF>SCOTT.@"
+	db "Ask FISHER<LF>SCOTT.@"
 QuestSay_G_INDIGO_28_1:
 	text "I would love to"
-	line "raise a SANDSLASH"
+	line "raise a RHYHORN"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_INDIGO_28_2:
-	db "Bring the<LF>FISHER SCOTT a<LF>SANDSLASH EGG.@"
+	db "Bring FISHER<LF>SCOTT a RHYHORN<LF>EGG.@"
 QuestSay_G_INDIGO_28_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -17727,82 +17742,84 @@ QuestSay_G_INDIGO_28_2:
 QuestTitle_G_INDIGO_28:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_INDIGO_28:
-	db "Wanted: a<LF>SANDSLASH EGG.@"
+	db "Wanted: a RHYHORN<LF>EGG.@"
 
 QuestHint_G_INDIGO_29_1:
-	db "Knock out 6<LF>ARBOK on ROUTE<LF>26.@"
+	db "Knock out 8<LF>RATICATE on<LF>ROUTE 27.@"
 QuestSay_G_INDIGO_29_1:
 	text "That is enough"
-	line "ARBOK for now."
+	line "RATICATE for now."
 	prompt
 QuestHint_G_INDIGO_29_2:
-	db "Report to the<LF>fisher, ROUTE<LF>27.@"
+	db "Report to<LF>COOLTRAINER<LF>JAKE.@"
 QuestSay_G_INDIGO_29_2:
 	text "You calmed the"
-	line "ARBOK down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "RATICATE down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_INDIGO_29:
-	db "6 ARBOK TROUBLE@"
+	db "8 RATICATE<LF>TROUBLE@"
 QuestTeaser_G_INDIGO_29:
-	db "Too many ARBOK on<LF>ROUTE 26!@"
+	db "Too many RATICATE<LF>on ROUTE 27!@"
 
 QuestHint_G_INDIGO_30_1:
-	db "Ask the<LF>COOLTRAINER<LF>JOYCE.@"
+	db "Ask the clerk<LF>in the INDIGO<LF>PLATEAU CENTER.@"
 QuestSay_G_INDIGO_30_1:
-	text "I lost my notebook"
+	text "I lost my bracelet"
 	line "on ROUTE 26. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_INDIGO_30_2:
-	db "Search ROUTE 26<LF>for the<LF>notebook.@"
+	db "Search ROUTE 26<LF>for the<LF>bracelet.@"
 QuestSay_G_INDIGO_30_2:
 	text "Found it! A"
-	line "notebook, just"
+	line "bracelet, just"
 	cont "like the note"
 	cont "said."
 	prompt
 QuestHint_G_INDIGO_30_3:
-	db "Return it to<LF>the COOLTRAINER<LF>JOYCE.@"
+	db "Return it to<LF>the clerk.@"
 QuestSay_G_INDIGO_30_3:
-	text "My notebook! Thank"
+	text "My bracelet! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_INDIGO_30:
-	db "LOST: MY<LF>NOTEBOOK@"
+	db "LOST: MY<LF>BRACELET@"
 QuestTeaser_G_INDIGO_30:
-	db "Lost: a notebook<LF>on ROUTE 26.@"
+	db "Lost: a bracelet<LF>on ROUTE 26.@"
 
 QuestHint_G_INDIGO_31_1:
-	db "Ask the fisher,<LF>ROUTE 27.@"
+	db "Ask COOLTRAINER<LF>JAKE.@"
 QuestSay_G_INDIGO_31_1:
-	text "I lost my fishing"
-	line "lure on ROUTE 27."
-	cont "Could you look for"
-	cont "it?"
+	text "I lost my glasses"
+	line "on ROUTE 26. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_INDIGO_31_2:
-	db "Search ROUTE 27<LF>for the fishing<LF>lure.@"
+	db "Search ROUTE 26<LF>for the<LF>glasses.@"
 QuestSay_G_INDIGO_31_2:
 	text "Found it! A"
-	line "fishing lure, just"
-	cont "like the note"
-	cont "said."
+	line "glasses, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_INDIGO_31_3:
-	db "Return it to<LF>the fisher,<LF>ROUTE 27.@"
+	db "Return it to<LF>COOLTRAINER<LF>JAKE.@"
 QuestSay_G_INDIGO_31_3:
-	text "My fishing lure!"
-	line "Thank you so much!"
+	text "My glasses! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_INDIGO_31:
-	db "LOST: MY<LF>FISHING LURE@"
+	db "LOST: MY<LF>GLASSES@"
 QuestTeaser_G_INDIGO_31:
-	db "Lost: a fishing<LF>lure on ROUTE 27.@"
+	db "Lost: a glasses on<LF>ROUTE 26.@"
+
+
+SECTION "Quest Text 21", ROMX
 
 QuestHint_G_SILVERCAVE_0_1:
-	db "Show a DODUO to<LF>the COOLTRAINER<LF>REENA.@"
+	db "Show<LF>COOLTRAINER<LF>REENA a DODUO.@"
 QuestSay_G_SILVERCAVE_0_1:
 	text "A DODUO! I have"
 	line "wanted to see one"
@@ -17815,7 +17832,7 @@ QuestTeaser_G_SILVERCAVE_0:
 	db "Wanted: a look at<LF>a DODUO.@"
 
 QuestHint_G_SILVERCAVE_1_1:
-	db "Show a LARVITAR<LF>to the BIRD<LF>KEEPER JOSE.@"
+	db "Show BIRD<LF>KEEPER JOSE a<LF>LARVITAR.@"
 QuestSay_G_SILVERCAVE_1_1:
 	text "A LARVITAR! I have"
 	line "wanted to see one"
@@ -17828,7 +17845,7 @@ QuestTeaser_G_SILVERCAVE_1:
 	db "Wanted: a look at<LF>a LARVITAR.@"
 
 QuestHint_G_SILVERCAVE_2_1:
-	db "Ask the old<LF>woman, SILVER<LF>CAVE CENTER.@"
+	db "Ask the old<LF>woman.@"
 QuestSay_G_SILVERCAVE_2_1:
 	text "I walked out to"
 	line "ROUTE 27 and"
@@ -17846,7 +17863,7 @@ QuestSay_G_SILVERCAVE_2_2:
 	cont "be it."
 	prompt
 QuestHint_G_SILVERCAVE_2_3:
-	db "Tell the old<LF>woman, SILVER<LF>CAVE CENTER.@"
+	db "Tell the old<LF>woman.@"
 QuestSay_G_SILVERCAVE_2_3:
 	text "My picnic blanket!"
 	line "That is why I"
@@ -17858,38 +17875,38 @@ QuestTeaser_G_SILVERCAVE_2:
 	db "I forgot why I<LF>came here.@"
 
 QuestHint_G_SILVERCAVE_3_1:
-	db "Ask the BIRD<LF>KEEPER JOSE.@"
+	db "Ask the old<LF>woman.@"
 QuestSay_G_SILVERCAVE_3_1:
-	text "I paint POKéMON,"
-	line "and I need a"
-	cont "NOCTOWL to sit for"
-	cont "me. Will yours"
-	cont "pose?"
+	text "I have a big"
+	line "battle soon and"
+	cont "need a lucky"
+	cont "charm. Any BERRY"
+	cont "will do!"
 	prompt
 QuestHint_G_SILVERCAVE_3_2:
-	db "Show a NOCTOWL<LF>to the BIRD<LF>KEEPER JOSE.@"
+	db "Bring the old<LF>woman a BERRY.@"
 QuestSay_G_SILVERCAVE_3_2:
-	text "Hold still…"
-	line "perfect! A"
-	cont "masterpiece. Here"
-	cont "is your model fee."
+	text "I feel luckier"
+	line "already! If I win,"
+	cont "it is thanks to"
+	cont "you."
 	prompt
 QuestTitle_G_SILVERCAVE_3:
-	db "POKéMON<LF>PORTRAIT@"
+	db "LUCKY CHARM@"
 QuestTeaser_G_SILVERCAVE_3:
-	db "Painter wants a<LF>NOCTOWL model.@"
+	db "I need a lucky<LF>charm.@"
 
 QuestHint_G_SILVERCAVE_4_1:
-	db "Get the parcel:<LF>COOLTRAINER<LF>MEGAN.@"
+	db "Get the parcel<LF>from BIRD<LF>KEEPER JOSE.@"
 QuestSay_G_SILVERCAVE_4_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to BUG"
-	cont "CATCHER ROB on"
-	cont "ROUTE 2."
+	cont "this parcel to the"
+	cont "teacher in the"
+	cont "PEWTER CENTER."
 	prompt
 QuestHint_G_SILVERCAVE_4_2:
-	db "Take it to the<LF>BUG CATCHER<LF>ROB.@"
+	db "Take it to the<LF>teacher in the<LF>PEWTER CENTER.@"
 QuestSay_G_SILVERCAVE_4_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -17902,183 +17919,200 @@ QuestTeaser_G_SILVERCAVE_4:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_SILVERCAVE_5_1:
-	db "Ask the BIRD<LF>KEEPER JOSE.@"
+	db "Ask BIRD KEEPER<LF>JOSE.@"
 QuestSay_G_SILVERCAVE_5_1:
-	text "I lost my compass"
-	line "on ROUTE 27. Could"
+	text "I lost my"
+	line "sketchbook on"
+	cont "ROUTE 28. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_SILVERCAVE_5_2:
-	db "Search ROUTE 27<LF>for the<LF>compass.@"
+	db "Search ROUTE 28<LF>for the<LF>sketchbook.@"
 QuestSay_G_SILVERCAVE_5_2:
 	text "Found it! A"
-	line "compass, just like"
-	cont "the note said."
+	line "sketchbook, just"
+	cont "like the note"
+	cont "said."
 	prompt
 QuestHint_G_SILVERCAVE_5_3:
-	db "Return it to<LF>the BIRD KEEPER<LF>JOSE.@"
+	db "Return it to<LF>BIRD KEEPER<LF>JOSE.@"
 QuestSay_G_SILVERCAVE_5_3:
-	text "My compass! Thank"
-	line "you so much!"
+	text "My sketchbook!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_SILVERCAVE_5:
-	db "LOST: MY<LF>COMPASS@"
+	db "LOST: MY<LF>SKETCHBOOK@"
 QuestTeaser_G_SILVERCAVE_5:
-	db "Lost: a compass on<LF>ROUTE 27.@"
+	db "Lost: a sketchbook<LF>on ROUTE 28.@"
 
 QuestHint_G_SILVERCAVE_6_1:
-	db "Knock out 8<LF>DODRIO on ROUTE<LF>27.@"
+	db "Knock out 5<LF>PONYTA on ROUTE<LF>28.@"
 QuestSay_G_SILVERCAVE_6_1:
+	text "That is enough"
+	line "PONYTA for now."
+	prompt
+QuestHint_G_SILVERCAVE_6_2:
+	db "Report to<LF>COOLTRAINER<LF>REENA.@"
+QuestSay_G_SILVERCAVE_6_2:
+	text "You calmed the"
+	line "PONYTA down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
+	prompt
+QuestTitle_G_SILVERCAVE_6:
+	db "5 PONYTA<LF>TROUBLE@"
+QuestTeaser_G_SILVERCAVE_6:
+	db "Too many PONYTA on<LF>ROUTE 28!@"
+
+QuestHint_G_SILVERCAVE_7_1:
+	db "Knock out 5<LF>DODRIO on ROUTE<LF>28.@"
+QuestSay_G_SILVERCAVE_7_1:
 	text "That is enough"
 	line "DODRIO for now."
 	prompt
-QuestHint_G_SILVERCAVE_6_2:
-	db "Report to the<LF>COOLTRAINER<LF>MEGAN.@"
-QuestSay_G_SILVERCAVE_6_2:
+QuestHint_G_SILVERCAVE_7_2:
+	db "Report to the<LF>old woman.@"
+QuestSay_G_SILVERCAVE_7_2:
 	text "You calmed the"
 	line "DODRIO down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
-QuestTitle_G_SILVERCAVE_6:
-	db "8 DODRIO<LF>TROUBLE@"
-QuestTeaser_G_SILVERCAVE_6:
-	db "Too many DODRIO on<LF>ROUTE 27!@"
-
-QuestHint_G_SILVERCAVE_7_1:
-	db "Knock out 4<LF>RAPIDASH on<LF>ROUTE 28.@"
-QuestSay_G_SILVERCAVE_7_1:
-	text "That is enough"
-	line "RAPIDASH for now."
-	prompt
-QuestHint_G_SILVERCAVE_7_2:
-	db "Report to the<LF>BIRD KEEPER<LF>JOSE.@"
-QuestSay_G_SILVERCAVE_7_2:
-	text "You calmed the"
-	line "RAPIDASH down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
-	prompt
 QuestTitle_G_SILVERCAVE_7:
-	db "4 RAPIDASH<LF>TROUBLE@"
+	db "5 DODRIO<LF>TROUBLE@"
 QuestTeaser_G_SILVERCAVE_7:
-	db "Too many RAPIDASH<LF>on ROUTE 28!@"
+	db "Too many DODRIO on<LF>ROUTE 28!@"
 
 QuestHint_G_SILVERCAVE_8_1:
-	db "Get the parcel:<LF>BIRD KEEPER<LF>JOSE.@"
+	db "Ask COOLTRAINER<LF>MEGAN.@"
 QuestSay_G_SILVERCAVE_8_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "old man in"
-	cont "VIRIDIAN."
+	text "Something goes"
+	line "boing, boing on"
+	cont "SILVER CAVE ITEM"
+	cont "ROOMS every night."
+	cont "Please go find out"
+	cont "what!"
 	prompt
 QuestHint_G_SILVERCAVE_8_2:
-	db "Take it to the<LF>old man,<LF>VIRIDIAN.@"
+	db "Go look on<LF>SILVER CAVE<LF>ITEM ROOMS.@"
 QuestSay_G_SILVERCAVE_8_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "A POKéMON bouncing"
+	line "on its tail in the"
+	cont "moonlight. Boing!"
+	prompt
+QuestHint_G_SILVERCAVE_8_3:
+	db "Tell<LF>COOLTRAINER<LF>MEGAN.@"
+QuestSay_G_SILVERCAVE_8_3:
+	text "Just a bouncing"
+	line "POKéMON? I can"
+	cont "sleep now. Thanks!"
 	prompt
 QuestTitle_G_SILVERCAVE_8:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "NIGHT NOISES@"
 QuestTeaser_G_SILVERCAVE_8:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Strange noises at<LF>night!@"
 
 QuestHint_G_SILVERCAVE_9_1:
-	db "Get the parcel:<LF>COOLTRAINER<LF>REENA.@"
+	db "Ask BIRD KEEPER<LF>JOSE.@"
 QuestSay_G_SILVERCAVE_9_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "boy in VIRIDIAN."
+	text "Every time I shout"
+	line "on ROUTE 27,"
+	cont "something shouts"
+	cont "back wrong. Who is"
+	cont "it?"
 	prompt
 QuestHint_G_SILVERCAVE_9_2:
-	db "Take it to the<LF>boy, VIRIDIAN.@"
+	db "Go look on<LF>ROUTE 27.@"
 QuestSay_G_SILVERCAVE_9_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "You shout."
+	line "Something giggles"
+	cont "and runs off. A"
+	cont "prankster POKéMON!"
+	prompt
+QuestHint_G_SILVERCAVE_9_3:
+	db "Tell BIRD<LF>KEEPER JOSE.@"
+QuestSay_G_SILVERCAVE_9_3:
+	text "A prankster"
+	line "POKéMON! I knew it"
+	cont "was not a ghost."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_SILVERCAVE_9:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "THE ECHO@"
 QuestTeaser_G_SILVERCAVE_9:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Who keeps copying<LF>my voice?@"
 
 QuestHint_G_SILVERCAVE_10_1:
-	db "Show a NOCTOWL<LF>to the BIRD<LF>KEEPER JOSE.@"
+	db "Show the old<LF>woman a<LF>PARASECT.@"
 QuestSay_G_SILVERCAVE_10_1:
-	text "A NOCTOWL! I have"
+	text "A PARASECT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_SILVERCAVE_10:
-	db "SHOW ME A<LF>NOCTOWL@"
+	db "SHOW ME A<LF>PARASECT@"
 QuestTeaser_G_SILVERCAVE_10:
-	db "Wanted: a look at<LF>a NOCTOWL.@"
+	db "Wanted: a look at<LF>a PARASECT.@"
 
 QuestHint_G_SILVERCAVE_11_1:
-	db "Knock out 6<LF>MANECTRIC on<LF>ROUTE 28.@"
+	db "Knock out 6<LF>QUAGSIRE on<LF>ROUTE 27.@"
 QuestSay_G_SILVERCAVE_11_1:
 	text "That is enough"
-	line "MANECTRIC for now."
+	line "QUAGSIRE for now."
 	prompt
 QuestHint_G_SILVERCAVE_11_2:
-	db "Report to the<LF>COOLTRAINER<LF>REENA.@"
+	db "Report to<LF>COOLTRAINER<LF>REENA.@"
 QuestSay_G_SILVERCAVE_11_2:
 	text "You calmed the"
-	line "MANECTRIC down?"
+	line "QUAGSIRE down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_SILVERCAVE_11:
-	db "6 MANECTRIC<LF>TROUBLE@"
+	db "6 QUAGSIRE<LF>TROUBLE@"
 QuestTeaser_G_SILVERCAVE_11:
-	db "Too many MANECTRIC<LF>on ROUTE 28!@"
+	db "Too many QUAGSIRE<LF>on ROUTE 27!@"
 
 QuestHint_G_SILVERCAVE_12_1:
-	db "Ask the<LF>COOLTRAINER<LF>REENA.@"
+	db "Ask the old<LF>woman.@"
 QuestSay_G_SILVERCAVE_12_1:
-	text "I lost my fishing"
-	line "lure on ROUTE 27."
-	cont "Could you look for"
-	cont "it?"
+	text "I lost my"
+	line "sketchbook on"
+	cont "ROUTE 27. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_SILVERCAVE_12_2:
-	db "Search ROUTE 27<LF>for the fishing<LF>lure.@"
+	db "Search ROUTE 27<LF>for the<LF>sketchbook.@"
 QuestSay_G_SILVERCAVE_12_2:
 	text "Found it! A"
-	line "fishing lure, just"
+	line "sketchbook, just"
 	cont "like the note"
 	cont "said."
 	prompt
 QuestHint_G_SILVERCAVE_12_3:
-	db "Return it to<LF>the COOLTRAINER<LF>REENA.@"
+	db "Return it to<LF>the old woman.@"
 QuestSay_G_SILVERCAVE_12_3:
-	text "My fishing lure!"
+	text "My sketchbook!"
 	line "Thank you so much!"
 	prompt
 QuestTitle_G_SILVERCAVE_12:
-	db "LOST: MY<LF>FISHING LURE@"
+	db "LOST: MY<LF>SKETCHBOOK@"
 QuestTeaser_G_SILVERCAVE_12:
-	db "Lost: a fishing<LF>lure on ROUTE 27.@"
+	db "Lost: a sketchbook<LF>on ROUTE 27.@"
 
 QuestHint_G_SILVERCAVE_13_1:
-	db "Get the parcel:<LF>COOLTRAINER<LF>REENA.@"
+	db "Get the parcel<LF>from BIRD<LF>KEEPER JOSE.@"
 QuestSay_G_SILVERCAVE_13_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to BUG"
-	cont "CATCHER ROB on"
-	cont "ROUTE 2."
+	cont "this parcel to the"
+	cont "trainer in the"
+	cont "VIRIDIAN CENTER."
 	prompt
 QuestHint_G_SILVERCAVE_13_2:
-	db "Take it to the<LF>BUG CATCHER<LF>ROB.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_SILVERCAVE_13_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -18091,17 +18125,17 @@ QuestTeaser_G_SILVERCAVE_13:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_SILVERCAVE_14_1:
-	db "Show a QUAGSIRE<LF>to the BIRD<LF>KEEPER JOSE.@"
+	db "Show<LF>COOLTRAINER<LF>REENA an ARBOK.@"
 QuestSay_G_SILVERCAVE_14_1:
-	text "A QUAGSIRE! I have"
+	text "An ARBOK! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_SILVERCAVE_14:
-	db "SHOW ME A<LF>QUAGSIRE@"
+	db "SHOW ME AN<LF>ARBOK@"
 QuestTeaser_G_SILVERCAVE_14:
-	db "Wanted: a look at<LF>a QUAGSIRE.@"
+	db "Wanted: a look at<LF>an ARBOK.@"
 
 QuestHint_G_SILVERCAVE_15_1:
 	db "Knock out 8<LF>PONYTA on ROUTE<LF>28.@"
@@ -18110,7 +18144,7 @@ QuestSay_G_SILVERCAVE_15_1:
 	line "PONYTA for now."
 	prompt
 QuestHint_G_SILVERCAVE_15_2:
-	db "Report to the<LF>BIRD KEEPER<LF>JOSE.@"
+	db "Report to the<LF>old woman.@"
 QuestSay_G_SILVERCAVE_15_2:
 	text "You calmed the"
 	line "PONYTA down? Thank"
@@ -18123,29 +18157,29 @@ QuestTeaser_G_SILVERCAVE_15:
 	db "Too many PONYTA on<LF>ROUTE 28!@"
 
 QuestHint_G_SILVERCAVE_16_1:
-	db "Show a ARBOK to<LF>the BIRD KEEPER<LF>JOSE.@"
+	db "Show<LF>COOLTRAINER<LF>MEGAN a MAGMAR.@"
 QuestSay_G_SILVERCAVE_16_1:
-	text "A ARBOK! I have"
+	text "A MAGMAR! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_SILVERCAVE_16:
-	db "SHOW ME A ARBOK@"
+	db "SHOW ME A<LF>MAGMAR@"
 QuestTeaser_G_SILVERCAVE_16:
-	db "Wanted: a look at<LF>a ARBOK.@"
+	db "Wanted: a look at<LF>a MAGMAR.@"
 
 QuestHint_G_SILVERCAVE_17_1:
-	db "Ask the BIRD<LF>KEEPER JOSE.@"
+	db "Ask the old<LF>woman.@"
 QuestSay_G_SILVERCAVE_17_1:
 	text "I would love to"
-	line "raise a GRAVELER"
+	line "raise a TANGELA"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_SILVERCAVE_17_2:
-	db "Bring the BIRD<LF>KEEPER JOSE a<LF>GRAVELER EGG.@"
+	db "Bring the old<LF>woman a TANGELA<LF>EGG.@"
 QuestSay_G_SILVERCAVE_17_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -18156,19 +18190,19 @@ QuestSay_G_SILVERCAVE_17_2:
 QuestTitle_G_SILVERCAVE_17:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_SILVERCAVE_17:
-	db "Wanted: a GRAVELER<LF>EGG.@"
+	db "Wanted: a TANGELA<LF>EGG.@"
 
 QuestHint_G_SILVERCAVE_18_1:
-	db "Ask the BIRD<LF>KEEPER JOSE.@"
+	db "Ask BIRD KEEPER<LF>JOSE.@"
 QuestSay_G_SILVERCAVE_18_1:
 	text "I would love to"
-	line "raise a NOCTOWL"
+	line "raise an ARBOK"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_SILVERCAVE_18_2:
-	db "Bring the BIRD<LF>KEEPER JOSE a<LF>NOCTOWL EGG.@"
+	db "Bring BIRD<LF>KEEPER JOSE an<LF>ARBOK EGG.@"
 QuestSay_G_SILVERCAVE_18_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -18179,96 +18213,75 @@ QuestSay_G_SILVERCAVE_18_2:
 QuestTitle_G_SILVERCAVE_18:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_SILVERCAVE_18:
-	db "Wanted: a NOCTOWL<LF>EGG.@"
+	db "Wanted: an ARBOK<LF>EGG.@"
 
 QuestHint_G_SILVERCAVE_19_1:
-	db "Show a PONYTA<LF>to the BIRD<LF>KEEPER JOSE.@"
+	db "Show<LF>COOLTRAINER<LF>MEGAN a DODRIO.@"
 QuestSay_G_SILVERCAVE_19_1:
-	text "A PONYTA! I have"
+	text "A DODRIO! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_SILVERCAVE_19:
-	db "SHOW ME A<LF>PONYTA@"
+	db "SHOW ME A<LF>DODRIO@"
 QuestTeaser_G_SILVERCAVE_19:
-	db "Wanted: a look at<LF>a PONYTA.@"
+	db "Wanted: a look at<LF>a DODRIO.@"
 
 QuestHint_G_SILVERCAVE_20_1:
-	db "Ask the old<LF>woman, SILVER<LF>CAVE CENTER.@"
+	db "Show<LF>COOLTRAINER<LF>REENA a PONYTA.@"
 QuestSay_G_SILVERCAVE_20_1:
-	text "Every time I shout"
-	line "on ROUTE 27,"
-	cont "something shouts"
-	cont "back wrong. Who is"
-	cont "it?"
-	prompt
-QuestHint_G_SILVERCAVE_20_2:
-	db "Go look on<LF>ROUTE 27.@"
-QuestSay_G_SILVERCAVE_20_2:
-	text "You shout."
-	line "Something giggles"
-	cont "and runs off. A"
-	cont "prankster POKéMON!"
-	prompt
-QuestHint_G_SILVERCAVE_20_3:
-	db "Tell the old<LF>woman, SILVER<LF>CAVE CENTER.@"
-QuestSay_G_SILVERCAVE_20_3:
-	text "A prankster"
-	line "POKéMON! I knew it"
-	cont "was not a ghost."
-	cont "Thanks!"
+	text "A PONYTA! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_SILVERCAVE_20:
-	db "THE ECHO@"
+	db "SHOW ME A<LF>PONYTA@"
 QuestTeaser_G_SILVERCAVE_20:
-	db "Who keeps copying<LF>my voice?@"
-
-
-SECTION "Quest Text 22", ROMX
+	db "Wanted: a look at<LF>a PONYTA.@"
 
 QuestHint_G_SILVERCAVE_21_1:
-	db "Ask the<LF>COOLTRAINER<LF>MEGAN.@"
+	db "Ask BIRD KEEPER<LF>JOSE.@"
 QuestSay_G_SILVERCAVE_21_1:
-	text "My POKéMON SPOT"
-	line "ran off toward"
-	cont "ROUTE 27. It comes"
-	cont "back when it is"
-	cont "ready, but can you"
-	cont "check?"
+	text "Every morning a"
+	line "BERRY sits on my"
+	cont "doorstep. I bet a"
+	cont "POKéMON from"
+	cont "SILVER CAVE ROOM 1"
+	cont "leaves it. Go see?"
 	prompt
 QuestHint_G_SILVERCAVE_21_2:
-	db "Go look on<LF>ROUTE 27.@"
+	db "Go look on<LF>SILVER CAVE<LF>ROOM 1.@"
 QuestSay_G_SILVERCAVE_21_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
+	text "Little paw prints"
+	line "and BERRY juice. A"
+	cont "shy POKéMON lives"
+	cont "around here!"
 	prompt
 QuestHint_G_SILVERCAVE_21_3:
-	db "Tell the<LF>COOLTRAINER<LF>MEGAN.@"
+	db "Tell BIRD<LF>KEEPER JOSE.@"
 QuestSay_G_SILVERCAVE_21_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "A shy POKéMON? How"
+	line "sweet! Here, for"
+	cont "your trouble."
 	prompt
 QuestTitle_G_SILVERCAVE_21:
-	db "WHERE IS SPOT?@"
+	db "A BERRY A DAY@"
 QuestTeaser_G_SILVERCAVE_21:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "Someone leaves a<LF>BERRY at my door.@"
 
 QuestHint_G_SILVERCAVE_22_1:
-	db "Ask the BIRD<LF>KEEPER JOSE.@"
+	db "Ask BIRD KEEPER<LF>JOSE.@"
 QuestSay_G_SILVERCAVE_22_1:
 	text "I would love to"
-	line "raise a GOLDUCK"
+	line "raise a NOCTOWL"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_SILVERCAVE_22_2:
-	db "Bring the BIRD<LF>KEEPER JOSE a<LF>GOLDUCK EGG.@"
+	db "Bring BIRD<LF>KEEPER JOSE a<LF>NOCTOWL EGG.@"
 QuestSay_G_SILVERCAVE_22_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -18279,18 +18292,19 @@ QuestSay_G_SILVERCAVE_22_2:
 QuestTitle_G_SILVERCAVE_22:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_SILVERCAVE_22:
-	db "Wanted: a GOLDUCK<LF>EGG.@"
+	db "Wanted: a NOCTOWL<LF>EGG.@"
 
 QuestHint_G_SILVERCAVE_23_1:
-	db "Get the parcel:<LF>COOLTRAINER<LF>MEGAN.@"
+	db "Get the parcel<LF>from the old<LF>woman.@"
 QuestSay_G_SILVERCAVE_23_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "boy in VIRIDIAN."
+	cont "old man in"
+	cont "VIRIDIAN."
 	prompt
 QuestHint_G_SILVERCAVE_23_2:
-	db "Take it to the<LF>boy, VIRIDIAN.@"
+	db "Take it to the<LF>old man in<LF>VIRIDIAN.@"
 QuestSay_G_SILVERCAVE_23_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -18303,96 +18317,92 @@ QuestTeaser_G_SILVERCAVE_23:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_SILVERCAVE_24_1:
-	db "Ask the<LF>COOLTRAINER<LF>MEGAN.@"
+	db "Ask COOLTRAINER<LF>REENA.@"
 QuestSay_G_SILVERCAVE_24_1:
-	text "Something goes"
-	line "boing, boing on"
-	cont "SILVER CAVE"
-	cont "OUTSIDE every"
-	cont "night. Please go"
-	cont "find out what!"
+	text "I walked out to"
+	line "SILVER CAVE ROOM 1"
+	cont "and forgot why."
+	cont "Could you go there"
+	cont "and see if it jogs"
+	cont "my memory?"
 	prompt
 QuestHint_G_SILVERCAVE_24_2:
-	db "Go look on<LF>SILVER CAVE<LF>OUTSIDE.@"
+	db "Go look on<LF>SILVER CAVE<LF>ROOM 1.@"
 QuestSay_G_SILVERCAVE_24_2:
-	text "A POKéMON bouncing"
-	line "on its tail in the"
-	cont "moonlight. Boing!"
+	text "You look around. A"
+	line "lost picnic"
+	cont "blanket! That must"
+	cont "be it."
 	prompt
 QuestHint_G_SILVERCAVE_24_3:
-	db "Tell the<LF>COOLTRAINER<LF>MEGAN.@"
+	db "Tell<LF>COOLTRAINER<LF>REENA.@"
 QuestSay_G_SILVERCAVE_24_3:
-	text "Just a bouncing"
-	line "POKéMON? I can"
-	cont "sleep now. Thanks!"
+	text "My picnic blanket!"
+	line "That is why I"
+	cont "went. Thanks!"
 	prompt
 QuestTitle_G_SILVERCAVE_24:
-	db "NIGHT NOISES@"
+	db "LOST IN THOUGHT@"
 QuestTeaser_G_SILVERCAVE_24:
-	db "Strange noises at<LF>night!@"
+	db "I forgot why I<LF>came here.@"
+
+
+SECTION "Quest Text 22", ROMX
 
 QuestHint_G_SILVERCAVE_25_1:
-	db "Knock out 5<LF>PONYTA on ROUTE<LF>28.@"
+	db "Knock out 6<LF>TANGELA on<LF>ROUTE 28.@"
 QuestSay_G_SILVERCAVE_25_1:
 	text "That is enough"
-	line "PONYTA for now."
+	line "TANGELA for now."
 	prompt
 QuestHint_G_SILVERCAVE_25_2:
-	db "Report to the<LF>COOLTRAINER<LF>REENA.@"
+	db "Report to<LF>COOLTRAINER<LF>MEGAN.@"
 QuestSay_G_SILVERCAVE_25_2:
 	text "You calmed the"
-	line "PONYTA down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "TANGELA down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_SILVERCAVE_25:
-	db "5 PONYTA<LF>TROUBLE@"
+	db "6 TANGELA<LF>TROUBLE@"
 QuestTeaser_G_SILVERCAVE_25:
-	db "Too many PONYTA on<LF>ROUTE 28!@"
+	db "Too many TANGELA<LF>on ROUTE 28!@"
 
 QuestHint_G_SILVERCAVE_26_1:
-	db "Ask the BIRD<LF>KEEPER JOSE.@"
+	db "Ask BIRD KEEPER<LF>JOSE.@"
 QuestSay_G_SILVERCAVE_26_1:
-	text "A tree on SILVER"
-	line "CAVE ITEM ROOMS"
-	cont "sneezed at me."
-	cont "Trees do not"
-	cont "sneeze! Go and"
-	cont "look."
+	text "I named my"
+	line "MAGIKARP KING. A"
+	cont "king needs a"
+	cont "crown! Bring me an"
+	cont "AWAKENING, it is"
+	cont "shiny enough."
 	prompt
 QuestHint_G_SILVERCAVE_26_2:
-	db "Go look on<LF>SILVER CAVE<LF>ITEM ROOMS.@"
+	db "Bring BIRD<LF>KEEPER JOSE an<LF>AWAKENING.@"
 QuestSay_G_SILVERCAVE_26_2:
-	text "A POKéMON was"
-	line "hiding in the"
-	cont "leaves and"
-	cont "sneezing. Bless"
-	cont "you!"
-	prompt
-QuestHint_G_SILVERCAVE_26_3:
-	db "Tell the BIRD<LF>KEEPER JOSE.@"
-QuestSay_G_SILVERCAVE_26_3:
-	text "A POKéMON in the"
-	line "tree? That"
-	cont "explains it!"
-	cont "Thanks."
+	text "Perfect! KING"
+	line "looks so royal"
+	cont "now. Splash! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_SILVERCAVE_26:
-	db "A SNEEZING TREE@"
+	db "KING NEEDS A<LF>CROWN@"
 QuestTeaser_G_SILVERCAVE_26:
-	db "A tree sneezed at<LF>me!@"
+	db "My MAGIKARP KING<LF>needs a crown.@"
 
 QuestHint_G_SILVERCAVE_27_1:
-	db "Get the parcel:<LF>BIRD KEEPER<LF>JOSE.@"
+	db "Get the parcel<LF>from the old<LF>woman.@"
 QuestSay_G_SILVERCAVE_27_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to BUG"
-	cont "CATCHER ROB on"
-	cont "ROUTE 2."
+	cont "this parcel to the"
+	cont "teacher in the"
+	cont "PEWTER CENTER."
 	prompt
 QuestHint_G_SILVERCAVE_27_2:
-	db "Take it to the<LF>BUG CATCHER<LF>ROB.@"
+	db "Take it to the<LF>teacher in the<LF>PEWTER CENTER.@"
 QuestSay_G_SILVERCAVE_27_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -18405,16 +18415,15 @@ QuestTeaser_G_SILVERCAVE_27:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_SILVERCAVE_28_1:
-	db "Get the parcel:<LF>BIRD KEEPER<LF>JOSE.@"
+	db "Get the parcel<LF>from the old<LF>woman.@"
 QuestSay_G_SILVERCAVE_28_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "teacher in PEWTER"
-	cont "CENTER."
+	cont "boy in VIRIDIAN."
 	prompt
 QuestHint_G_SILVERCAVE_28_2:
-	db "Take it to the<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Take it to the<LF>boy in<LF>VIRIDIAN.@"
 QuestSay_G_SILVERCAVE_28_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -18427,97 +18436,89 @@ QuestTeaser_G_SILVERCAVE_28:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_SILVERCAVE_29_1:
-	db "Show a RATICATE<LF>to the BIRD<LF>KEEPER JOSE.@"
+	db "Show<LF>COOLTRAINER<LF>MEGAN a MAGMAR.@"
 QuestSay_G_SILVERCAVE_29_1:
-	text "A RATICATE! I have"
+	text "A MAGMAR! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_SILVERCAVE_29:
-	db "SHOW ME A<LF>RATICATE@"
+	db "SHOW ME A<LF>MAGMAR@"
 QuestTeaser_G_SILVERCAVE_29:
-	db "Wanted: a look at<LF>a RATICATE.@"
+	db "Wanted: a look at<LF>a MAGMAR.@"
 
 QuestHint_G_SILVERCAVE_30_1:
-	db "Ask the BIRD<LF>KEEPER JOSE.@"
+	db "Ask BIRD KEEPER<LF>JOSE.@"
 QuestSay_G_SILVERCAVE_30_1:
-	text "There is a rock on"
-	line "ROUTE 28 that"
-	cont "moves a little"
-	cont "every night. Is it"
-	cont "a POKéMON?"
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: a"
+	cont "REPEL. Could you"
+	cont "bring one?"
 	prompt
 QuestHint_G_SILVERCAVE_30_2:
-	db "Go look on<LF>ROUTE 28.@"
+	db "Bring BIRD<LF>KEEPER JOSE a<LF>REPEL.@"
 QuestSay_G_SILVERCAVE_30_2:
-	text "The rock yawns and"
-	line "rolls over."
-	cont "Definitely a"
-	cont "POKéMON napping."
-	prompt
-QuestHint_G_SILVERCAVE_30_3:
-	db "Tell the BIRD<LF>KEEPER JOSE.@"
-QuestSay_G_SILVERCAVE_30_3:
-	text "A napping POKéMON?"
-	line "I will tiptoe past"
-	cont "from now on."
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
 	prompt
 QuestTitle_G_SILVERCAVE_30:
-	db "MOVING BOULDER@"
+	db "PICNIC FOR ONE@"
 QuestTeaser_G_SILVERCAVE_30:
-	db "A rock keeps<LF>moving by itself.@"
+	db "My picnic needs<LF>one more thing.@"
 
 QuestHint_G_SILVERCAVE_31_1:
-	db "Ask the<LF>COOLTRAINER<LF>MEGAN.@"
+	db "Ask the old<LF>woman.@"
 QuestSay_G_SILVERCAVE_31_1:
-	text "I lost my notebook"
-	line "on ROUTE 27. Could"
+	text "I lost my"
+	line "sketchbook on"
+	cont "ROUTE 27. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_SILVERCAVE_31_2:
-	db "Search ROUTE 27<LF>for the<LF>notebook.@"
+	db "Search ROUTE 27<LF>for the<LF>sketchbook.@"
 QuestSay_G_SILVERCAVE_31_2:
 	text "Found it! A"
-	line "notebook, just"
+	line "sketchbook, just"
 	cont "like the note"
 	cont "said."
 	prompt
 QuestHint_G_SILVERCAVE_31_3:
-	db "Return it to<LF>the COOLTRAINER<LF>MEGAN.@"
+	db "Return it to<LF>the old woman.@"
 QuestSay_G_SILVERCAVE_31_3:
-	text "My notebook! Thank"
-	line "you so much!"
+	text "My sketchbook!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_SILVERCAVE_31:
-	db "LOST: MY<LF>NOTEBOOK@"
+	db "LOST: MY<LF>SKETCHBOOK@"
 QuestTeaser_G_SILVERCAVE_31:
-	db "Lost: a notebook<LF>on ROUTE 27.@"
+	db "Lost: a sketchbook<LF>on ROUTE 27.@"
 
 QuestHint_G_VIRIDIAN_0_1:
-	db "Show a DODUO to<LF>the boy,<LF>VIRIDIAN.@"
+	db "Show the bug<LF>catcher a<LF>PONYTA.@"
 QuestSay_G_VIRIDIAN_0_1:
-	text "A DODUO! I have"
+	text "A PONYTA! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VIRIDIAN_0:
-	db "SHOW ME A DODUO@"
+	db "SHOW ME A<LF>PONYTA@"
 QuestTeaser_G_VIRIDIAN_0:
-	db "Wanted: a look at<LF>a DODUO.@"
+	db "Wanted: a look at<LF>a PONYTA.@"
 
 QuestHint_G_VIRIDIAN_1_1:
-	db "Get the parcel:<LF>BUG CATCHER<LF>ROB.@"
+	db "Get the parcel<LF>from the boy in<LF>VIRIDIAN.@"
 QuestSay_G_VIRIDIAN_1_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "teacher in PEWTER"
-	cont "CENTER."
+	cont "old man in PEWTER."
 	prompt
 QuestHint_G_VIRIDIAN_1_2:
-	db "Take it to the<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Take it to the<LF>old man in<LF>PEWTER.@"
 QuestSay_G_VIRIDIAN_1_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -18530,130 +18531,120 @@ QuestTeaser_G_VIRIDIAN_1:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIRIDIAN_2_1:
-	db "Knock out 6<LF>PIDGEOTTO on<LF>ROUTE 2.@"
+	db "Knock out 5<LF>PIDGEY on ROUTE<LF>2.@"
 QuestSay_G_VIRIDIAN_2_1:
 	text "That is enough"
-	line "PIDGEOTTO for now."
+	line "PIDGEY for now."
 	prompt
 QuestHint_G_VIRIDIAN_2_2:
-	db "Report to the<LF>BUG CATCHER<LF>ROB.@"
+	db "Report to BUG<LF>CATCHER ROB.@"
 QuestSay_G_VIRIDIAN_2_2:
 	text "You calmed the"
-	line "PIDGEOTTO down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "PIDGEY down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_VIRIDIAN_2:
-	db "6 PIDGEOTTO<LF>TROUBLE@"
+	db "5 PIDGEY<LF>TROUBLE@"
 QuestTeaser_G_VIRIDIAN_2:
-	db "Too many PIDGEOTTO<LF>on ROUTE 2!@"
+	db "Too many PIDGEY on<LF>ROUTE 2!@"
 
 QuestHint_G_VIRIDIAN_3_1:
-	db "Show a SPEAROW<LF>to the BUG<LF>CATCHER ROB.@"
+	db "Show the<LF>teacher a<LF>NOCTOWL.@"
 QuestSay_G_VIRIDIAN_3_1:
-	text "A SPEAROW! I have"
+	text "A NOCTOWL! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VIRIDIAN_3:
-	db "SHOW ME A<LF>SPEAROW@"
+	db "SHOW ME A<LF>NOCTOWL@"
 QuestTeaser_G_VIRIDIAN_3:
-	db "Wanted: a look at<LF>a SPEAROW.@"
+	db "Wanted: a look at<LF>a NOCTOWL.@"
 
 QuestHint_G_VIRIDIAN_4_1:
-	db "Ask the<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Ask BUG CATCHER<LF>ROB.@"
 QuestSay_G_VIRIDIAN_4_1:
-	text "I lost my notebook"
-	line "on ROUTE 22. Could"
+	text "I lost my compass"
+	line "on ROUTE 2. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_VIRIDIAN_4_2:
-	db "Search ROUTE 22<LF>for the<LF>notebook.@"
+	db "Search ROUTE 2<LF>for the<LF>compass.@"
 QuestSay_G_VIRIDIAN_4_2:
 	text "Found it! A"
-	line "notebook, just"
-	cont "like the note"
-	cont "said."
+	line "compass, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_VIRIDIAN_4_3:
-	db "Return it to<LF>the teacher,<LF>PEWTER CENTER.@"
+	db "Return it to<LF>BUG CATCHER<LF>ROB.@"
 QuestSay_G_VIRIDIAN_4_3:
-	text "My notebook! Thank"
+	text "My compass! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_VIRIDIAN_4:
-	db "LOST: MY<LF>NOTEBOOK@"
+	db "LOST: MY<LF>COMPASS@"
 QuestTeaser_G_VIRIDIAN_4:
-	db "Lost: a notebook<LF>on ROUTE 22.@"
+	db "Lost: a compass on<LF>ROUTE 2.@"
 
 QuestHint_G_VIRIDIAN_5_1:
-	db "Ask the BUG<LF>CATCHER ROB.@"
+	db "Ask the trainer<LF>in the VIRIDIAN<LF>CENTER.@"
 QuestSay_G_VIRIDIAN_5_1:
-	text "I lost my scarf on"
-	line "ROUTE 22. Could"
+	text "I lost my whistle"
+	line "on ROUTE 22. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_VIRIDIAN_5_2:
-	db "Search ROUTE 22<LF>for the scarf.@"
+	db "Search ROUTE 22<LF>for the<LF>whistle.@"
 QuestSay_G_VIRIDIAN_5_2:
-	text "Found it! A scarf,"
-	line "just like the note"
-	cont "said."
+	text "Found it! A"
+	line "whistle, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_VIRIDIAN_5_3:
-	db "Return it to<LF>the BUG CATCHER<LF>ROB.@"
+	db "Return it to<LF>the trainer.@"
 QuestSay_G_VIRIDIAN_5_3:
-	text "My scarf! Thank"
+	text "My whistle! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_VIRIDIAN_5:
-	db "LOST: MY SCARF@"
+	db "LOST: MY<LF>WHISTLE@"
 QuestTeaser_G_VIRIDIAN_5:
-	db "Lost: a scarf on<LF>ROUTE 22.@"
+	db "Lost: a whistle on<LF>ROUTE 22.@"
 
 QuestHint_G_VIRIDIAN_6_1:
-	db "Ask the BUG<LF>CATCHER ROB.@"
+	db "Ask the trainer<LF>in the VIRIDIAN<LF>CENTER.@"
 QuestSay_G_VIRIDIAN_6_1:
-	text "Every morning a"
-	line "BERRY sits on my"
-	cont "doorstep. I bet a"
-	cont "POKéMON from ROUTE"
-	cont "22 leaves it. Go"
-	cont "see?"
+	text "My friend always"
+	line "wins at"
+	cont "rock-paper-scissors."
+	cont "Maybe a LEDIAN can"
+	cont "teach me. Show me"
+	cont "yours?"
 	prompt
 QuestHint_G_VIRIDIAN_6_2:
-	db "Go look on<LF>ROUTE 22.@"
+	db "Show the<LF>trainer a<LF>LEDIAN.@"
 QuestSay_G_VIRIDIAN_6_2:
-	text "Little paw prints"
-	line "and BERRY juice. A"
-	cont "shy POKéMON lives"
-	cont "around here!"
-	prompt
-QuestHint_G_VIRIDIAN_6_3:
-	db "Tell the BUG<LF>CATCHER ROB.@"
-QuestSay_G_VIRIDIAN_6_3:
-	text "A shy POKéMON? How"
-	line "sweet! Here, for"
-	cont "your trouble."
+	text "I see… it always"
+	line "picks rock. Now I"
+	cont "will win! Here!"
 	prompt
 QuestTitle_G_VIRIDIAN_6:
-	db "A BERRY A DAY@"
+	db "ROCK PAPER@"
 QuestTeaser_G_VIRIDIAN_6:
-	db "Someone leaves a<LF>BERRY at my door.@"
+	db "Help me win<LF>rock-paper-scissors.@"
 
 QuestHint_G_VIRIDIAN_7_1:
-	db "Get the parcel:<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Get the parcel<LF>from the bug<LF>catcher.@"
 QuestSay_G_VIRIDIAN_7_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "bug catcher in"
+	cont "bug catcher in the"
 	cont "PEWTER CENTER."
 	prompt
 QuestHint_G_VIRIDIAN_7_2:
-	db "Take it to the<LF>bug catcher,<LF>PEWTER CENTER.@"
+	db "Take it to the<LF>bug catcher.@"
 QuestSay_G_VIRIDIAN_7_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -18666,16 +18657,16 @@ QuestTeaser_G_VIRIDIAN_7:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIRIDIAN_8_1:
-	db "Ask the BUG<LF>CATCHER ROB.@"
+	db "Ask BUG CATCHER<LF>ROB.@"
 QuestSay_G_VIRIDIAN_8_1:
 	text "I would love to"
-	line "raise a DODUO from"
-	cont "an EGG. The"
+	line "raise a LEDIAN"
+	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_VIRIDIAN_8_2:
-	db "Bring the BUG<LF>CATCHER ROB a<LF>DODUO EGG.@"
+	db "Bring BUG<LF>CATCHER ROB a<LF>LEDIAN EGG.@"
 QuestSay_G_VIRIDIAN_8_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -18686,19 +18677,19 @@ QuestSay_G_VIRIDIAN_8_2:
 QuestTitle_G_VIRIDIAN_8:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_VIRIDIAN_8:
-	db "Wanted: a DODUO<LF>EGG.@"
+	db "Wanted: a LEDIAN<LF>EGG.@"
 
 QuestHint_G_VIRIDIAN_9_1:
-	db "Get the parcel:<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Get the parcel<LF>from the old<LF>man.@"
 QuestSay_G_VIRIDIAN_9_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "bug catcher in"
-	cont "PEWTER."
+	cont "bug catcher in the"
+	cont "PEWTER CENTER."
 	prompt
 QuestHint_G_VIRIDIAN_9_2:
-	db "Take it to the<LF>bug catcher,<LF>PEWTER.@"
+	db "Take it to the<LF>bug catcher.@"
 QuestSay_G_VIRIDIAN_9_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -18711,72 +18702,70 @@ QuestTeaser_G_VIRIDIAN_9:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIRIDIAN_10_1:
-	db "Ask the<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Ask the old man<LF>in VIRIDIAN.@"
 QuestSay_G_VIRIDIAN_10_1:
-	text "I trained all day"
-	line "and forgot to"
-	cont "bring a drink!"
-	cont "Please, a POTION,"
-	cont "quick!"
+	text "I want a POKéMON"
+	line "friend. Is a DODUO"
+	cont "nice? Show me"
+	cont "yours, please!"
 	prompt
 QuestHint_G_VIRIDIAN_10_2:
-	db "Bring a POTION<LF>to the teacher,<LF>PEWTER CENTER.@"
+	db "Show the old<LF>man in VIRIDIAN<LF>a DODUO.@"
 QuestSay_G_VIRIDIAN_10_2:
-	text "Gulp gulp… Ahh!"
-	line "You saved me! Take"
-	cont "this!"
+	text "It is so friendly!"
+	line "I want one now."
+	cont "Thanks for showing"
+	cont "me!"
 	prompt
 QuestTitle_G_VIRIDIAN_10:
-	db "SODA EMERGENCY@"
+	db "BEST FRIENDS@"
 QuestTeaser_G_VIRIDIAN_10:
-	db "Urgent: I need a<LF>drink!@"
+	db "Is a DODUO a good<LF>friend?@"
 
 QuestHint_G_VIRIDIAN_11_1:
-	db "Show a FEAROW<LF>to the old man,<LF>VIRIDIAN.@"
+	db "Show the bug<LF>catcher a<LF>PIDGEY.@"
 QuestSay_G_VIRIDIAN_11_1:
-	text "A FEAROW! I have"
+	text "A PIDGEY! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VIRIDIAN_11:
-	db "SHOW ME A<LF>FEAROW@"
+	db "SHOW ME A<LF>PIDGEY@"
 QuestTeaser_G_VIRIDIAN_11:
-	db "Wanted: a look at<LF>a FEAROW.@"
-
-
-SECTION "Quest Text 23", ROMX
+	db "Wanted: a look at<LF>a PIDGEY.@"
 
 QuestHint_G_VIRIDIAN_12_1:
-	db "Knock out 4<LF>LEDYBA on ROUTE<LF>2.@"
+	db "Knock out 4<LF>CATERPIE on<LF>ROUTE 2.@"
 QuestSay_G_VIRIDIAN_12_1:
 	text "That is enough"
-	line "LEDYBA for now."
+	line "CATERPIE for now."
 	prompt
 QuestHint_G_VIRIDIAN_12_2:
-	db "Report to the<LF>BUG CATCHER<LF>ROB.@"
+	db "Report to the<LF>trainer.@"
 QuestSay_G_VIRIDIAN_12_2:
 	text "You calmed the"
-	line "LEDYBA down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "CATERPIE down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_VIRIDIAN_12:
-	db "4 LEDYBA<LF>TROUBLE@"
+	db "4 CATERPIE<LF>TROUBLE@"
 QuestTeaser_G_VIRIDIAN_12:
-	db "Too many LEDYBA on<LF>ROUTE 2!@"
+	db "Too many CATERPIE<LF>on ROUTE 2!@"
 
 QuestHint_G_VIRIDIAN_13_1:
-	db "Ask the old<LF>man, VIRIDIAN.@"
+	db "Ask the trainer<LF>in the VIRIDIAN<LF>CENTER.@"
 QuestSay_G_VIRIDIAN_13_1:
 	text "I would love to"
-	line "raise a CATERPIE"
+	line "raise a BUTTERFREE"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_VIRIDIAN_13_2:
-	db "Bring the old<LF>man, VIRIDIAN a<LF>CATERPIE EGG.@"
+	db "Bring the<LF>trainer a<LF>BUTTERFREE EGG.@"
 QuestSay_G_VIRIDIAN_13_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -18787,165 +18776,148 @@ QuestSay_G_VIRIDIAN_13_2:
 QuestTitle_G_VIRIDIAN_13:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_VIRIDIAN_13:
-	db "Wanted: a CATERPIE<LF>EGG.@"
+	db "Wanted: a<LF>BUTTERFREE EGG.@"
 
 QuestHint_G_VIRIDIAN_14_1:
-	db "Show a PIDGEY<LF>to the boy,<LF>VIRIDIAN.@"
+	db "Show the<LF>teacher a<LF>FEAROW.@"
 QuestSay_G_VIRIDIAN_14_1:
-	text "A PIDGEY! I have"
+	text "A FEAROW! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VIRIDIAN_14:
-	db "SHOW ME A<LF>PIDGEY@"
+	db "SHOW ME A<LF>FEAROW@"
 QuestTeaser_G_VIRIDIAN_14:
-	db "Wanted: a look at<LF>a PIDGEY.@"
+	db "Wanted: a look at<LF>a FEAROW.@"
 
 QuestHint_G_VIRIDIAN_15_1:
-	db "Knock out 5<LF>CATERPIE on<LF>ROUTE 2.@"
+	db "Knock out 4<LF>LEDYBA on ROUTE<LF>2.@"
 QuestSay_G_VIRIDIAN_15_1:
 	text "That is enough"
-	line "CATERPIE for now."
+	line "LEDYBA for now."
 	prompt
 QuestHint_G_VIRIDIAN_15_2:
-	db "Report to the<LF>boy, VIRIDIAN.@"
+	db "Report to the<LF>boy in<LF>VIRIDIAN.@"
 QuestSay_G_VIRIDIAN_15_2:
 	text "You calmed the"
-	line "CATERPIE down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "LEDYBA down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_VIRIDIAN_15:
-	db "5 CATERPIE<LF>TROUBLE@"
+	db "4 LEDYBA<LF>TROUBLE@"
 QuestTeaser_G_VIRIDIAN_15:
-	db "Too many CATERPIE<LF>on ROUTE 2!@"
+	db "Too many LEDYBA on<LF>ROUTE 2!@"
 
 QuestHint_G_VIRIDIAN_16_1:
-	db "Ask the old<LF>man, VIRIDIAN.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_VIRIDIAN_16_1:
-	text "Every morning a"
-	line "BERRY sits on my"
-	cont "doorstep. I bet a"
-	cont "POKéMON from ROUTE"
-	cont "22 leaves it. Go"
-	cont "see?"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "old man in PEWTER."
 	prompt
 QuestHint_G_VIRIDIAN_16_2:
-	db "Go look on<LF>ROUTE 22.@"
+	db "Take it to the<LF>old man in<LF>PEWTER.@"
 QuestSay_G_VIRIDIAN_16_2:
-	text "Little paw prints"
-	line "and BERRY juice. A"
-	cont "shy POKéMON lives"
-	cont "around here!"
-	prompt
-QuestHint_G_VIRIDIAN_16_3:
-	db "Tell the old<LF>man, VIRIDIAN.@"
-QuestSay_G_VIRIDIAN_16_3:
-	text "A shy POKéMON? How"
-	line "sweet! Here, for"
-	cont "your trouble."
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_VIRIDIAN_16:
-	db "A BERRY A DAY@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_VIRIDIAN_16:
-	db "Someone leaves a<LF>BERRY at my door.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIRIDIAN_17_1:
-	db "Knock out 5<LF>SPEAROW on<LF>ROUTE 22.@"
+	db "Knock out 5<LF>PIDGEY on ROUTE<LF>2.@"
 QuestSay_G_VIRIDIAN_17_1:
 	text "That is enough"
-	line "SPEAROW for now."
+	line "PIDGEY for now."
 	prompt
 QuestHint_G_VIRIDIAN_17_2:
-	db "Report to the<LF>boy, VIRIDIAN.@"
+	db "Report to the<LF>trainer.@"
 QuestSay_G_VIRIDIAN_17_2:
 	text "You calmed the"
-	line "SPEAROW down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "PIDGEY down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_VIRIDIAN_17:
-	db "5 SPEAROW<LF>TROUBLE@"
+	db "5 PIDGEY<LF>TROUBLE@"
 QuestTeaser_G_VIRIDIAN_17:
-	db "Too many SPEAROW<LF>on ROUTE 22!@"
+	db "Too many PIDGEY on<LF>ROUTE 2!@"
 
 QuestHint_G_VIRIDIAN_18_1:
-	db "Show a ARIADOS<LF>to the teacher,<LF>PEWTER CENTER.@"
+	db "Show the<LF>teacher a<LF>SPEAROW.@"
 QuestSay_G_VIRIDIAN_18_1:
-	text "A ARIADOS! I have"
+	text "A SPEAROW! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VIRIDIAN_18:
-	db "SHOW ME A<LF>ARIADOS@"
+	db "SHOW ME A<LF>SPEAROW@"
 QuestTeaser_G_VIRIDIAN_18:
-	db "Wanted: a look at<LF>a ARIADOS.@"
+	db "Wanted: a look at<LF>a SPEAROW.@"
+
+
+SECTION "Quest Text 23", ROMX
 
 QuestHint_G_VIRIDIAN_19_1:
-	db "Knock out 8<LF>LEDIAN on ROUTE<LF>2.@"
+	db "Knock out 6<LF>ARIADOS on<LF>ROUTE 2.@"
 QuestSay_G_VIRIDIAN_19_1:
 	text "That is enough"
-	line "LEDIAN for now."
+	line "ARIADOS for now."
 	prompt
 QuestHint_G_VIRIDIAN_19_2:
-	db "Report to the<LF>boy, VIRIDIAN.@"
+	db "Report to the<LF>bug catcher.@"
 QuestSay_G_VIRIDIAN_19_2:
 	text "You calmed the"
-	line "LEDIAN down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "ARIADOS down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_VIRIDIAN_19:
-	db "8 LEDIAN<LF>TROUBLE@"
+	db "6 ARIADOS<LF>TROUBLE@"
 QuestTeaser_G_VIRIDIAN_19:
-	db "Too many LEDIAN on<LF>ROUTE 2!@"
+	db "Too many ARIADOS<LF>on ROUTE 2!@"
 
 QuestHint_G_VIRIDIAN_20_1:
-	db "Ask the BUG<LF>CATCHER ROB.@"
+	db "Ask the teacher<LF>in the PEWTER<LF>CENTER.@"
 QuestSay_G_VIRIDIAN_20_1:
-	text "There are huge"
-	line "footprints on"
-	cont "ROUTE 2! Could you"
-	cont "see what made"
-	cont "them?"
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: an"
+	cont "ESCAPE ROPE. Could"
+	cont "you bring one?"
 	prompt
 QuestHint_G_VIRIDIAN_20_2:
-	db "Go look on<LF>ROUTE 2.@"
+	db "Bring the<LF>teacher an<LF>ESCAPE ROPE.@"
 QuestSay_G_VIRIDIAN_20_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
-	prompt
-QuestHint_G_VIRIDIAN_20_3:
-	db "Tell the BUG<LF>CATCHER ROB.@"
-QuestSay_G_VIRIDIAN_20_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
 	prompt
 QuestTitle_G_VIRIDIAN_20:
-	db "FOOTPRINT<LF>MYSTERY@"
+	db "PICNIC FOR ONE@"
 QuestTeaser_G_VIRIDIAN_20:
-	db "Giant footprints?!@"
+	db "My picnic needs<LF>one more thing.@"
 
 QuestHint_G_VIRIDIAN_21_1:
-	db "Ask the boy,<LF>VIRIDIAN.@"
+	db "Ask the trainer<LF>in the VIRIDIAN<LF>CENTER.@"
 QuestSay_G_VIRIDIAN_21_1:
 	text "I would love to"
-	line "raise a NOCTOWL"
+	line "raise an ARIADOS"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_VIRIDIAN_21_2:
-	db "Bring the boy,<LF>VIRIDIAN a<LF>NOCTOWL EGG.@"
+	db "Bring the<LF>trainer an<LF>ARIADOS EGG.@"
 QuestSay_G_VIRIDIAN_21_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -18956,185 +18928,191 @@ QuestSay_G_VIRIDIAN_21_2:
 QuestTitle_G_VIRIDIAN_21:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_VIRIDIAN_21:
-	db "Wanted: a NOCTOWL<LF>EGG.@"
+	db "Wanted: an ARIADOS<LF>EGG.@"
 
 QuestHint_G_VIRIDIAN_22_1:
-	db "Ask the boy,<LF>VIRIDIAN.@"
+	db "Ask the trainer<LF>in the VIRIDIAN<LF>CENTER.@"
 QuestSay_G_VIRIDIAN_22_1:
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: a"
+	cont "LEMONADE. Could"
+	cont "you bring one?"
+	prompt
+QuestHint_G_VIRIDIAN_22_2:
+	db "Bring the<LF>trainer a<LF>LEMONADE.@"
+QuestSay_G_VIRIDIAN_22_2:
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
+	prompt
+QuestTitle_G_VIRIDIAN_22:
+	db "PICNIC FOR ONE@"
+QuestTeaser_G_VIRIDIAN_22:
+	db "My picnic needs<LF>one more thing.@"
+
+QuestHint_G_VIRIDIAN_23_1:
+	db "Ask the old man<LF>in VIRIDIAN.@"
+QuestSay_G_VIRIDIAN_23_1:
 	text "There is a rock on"
 	line "ROUTE 22 that"
 	cont "moves a little"
 	cont "every night. Is it"
 	cont "a POKéMON?"
 	prompt
-QuestHint_G_VIRIDIAN_22_2:
+QuestHint_G_VIRIDIAN_23_2:
 	db "Go look on<LF>ROUTE 22.@"
-QuestSay_G_VIRIDIAN_22_2:
+QuestSay_G_VIRIDIAN_23_2:
 	text "The rock yawns and"
 	line "rolls over."
 	cont "Definitely a"
 	cont "POKéMON napping."
 	prompt
-QuestHint_G_VIRIDIAN_22_3:
-	db "Tell the boy,<LF>VIRIDIAN.@"
-QuestSay_G_VIRIDIAN_22_3:
+QuestHint_G_VIRIDIAN_23_3:
+	db "Tell the old<LF>man in<LF>VIRIDIAN.@"
+QuestSay_G_VIRIDIAN_23_3:
 	text "A napping POKéMON?"
 	line "I will tiptoe past"
 	cont "from now on."
 	prompt
-QuestTitle_G_VIRIDIAN_22:
+QuestTitle_G_VIRIDIAN_23:
 	db "MOVING BOULDER@"
-QuestTeaser_G_VIRIDIAN_22:
+QuestTeaser_G_VIRIDIAN_23:
 	db "A rock keeps<LF>moving by itself.@"
 
-QuestHint_G_VIRIDIAN_23_1:
-	db "Ask the old<LF>man, VIRIDIAN.@"
-QuestSay_G_VIRIDIAN_23_1:
-	text "My friend has been"
-	line "napping for hours."
-	cont "A POTION might"
-	cont "wake them. Got"
-	cont "one?"
-	prompt
-QuestHint_G_VIRIDIAN_23_2:
-	db "Bring a POTION<LF>to the old man,<LF>VIRIDIAN.@"
-QuestSay_G_VIRIDIAN_23_2:
-	text "Ah! They are"
-	line "awake! Thanks, we"
-	cont "were going to be"
-	cont "late."
-	prompt
-QuestTitle_G_VIRIDIAN_23:
-	db "THE BIG NAP@"
-QuestTeaser_G_VIRIDIAN_23:
-	db "My SNORLAX friend<LF>will not wake up.@"
-
 QuestHint_G_VIRIDIAN_24_1:
-	db "Ask the boy,<LF>VIRIDIAN.@"
+	db "Ask the teacher<LF>in the PEWTER<LF>CENTER.@"
 QuestSay_G_VIRIDIAN_24_1:
+	text "I lost my glasses"
+	line "on ROUTE 22. Could"
+	cont "you look for it?"
+	prompt
+QuestHint_G_VIRIDIAN_24_2:
+	db "Search ROUTE 22<LF>for the<LF>glasses.@"
+QuestSay_G_VIRIDIAN_24_2:
+	text "Found it! A"
+	line "glasses, just like"
+	cont "the note said."
+	prompt
+QuestHint_G_VIRIDIAN_24_3:
+	db "Return it to<LF>the teacher.@"
+QuestSay_G_VIRIDIAN_24_3:
+	text "My glasses! Thank"
+	line "you so much!"
+	prompt
+QuestTitle_G_VIRIDIAN_24:
+	db "LOST: MY<LF>GLASSES@"
+QuestTeaser_G_VIRIDIAN_24:
+	db "Lost: a glasses on<LF>ROUTE 22.@"
+
+QuestHint_G_VIRIDIAN_25_1:
+	db "Ask the trainer<LF>in the VIRIDIAN<LF>CENTER.@"
+QuestSay_G_VIRIDIAN_25_1:
+	text "Something goes"
+	line "boing, boing on"
+	cont "ROUTE 2 every"
+	cont "night. Please go"
+	cont "find out what!"
+	prompt
+QuestHint_G_VIRIDIAN_25_2:
+	db "Go look on<LF>ROUTE 2.@"
+QuestSay_G_VIRIDIAN_25_2:
+	text "A POKéMON bouncing"
+	line "on its tail in the"
+	cont "moonlight. Boing!"
+	prompt
+QuestHint_G_VIRIDIAN_25_3:
+	db "Tell the<LF>trainer.@"
+QuestSay_G_VIRIDIAN_25_3:
+	text "Just a bouncing"
+	line "POKéMON? I can"
+	cont "sleep now. Thanks!"
+	prompt
+QuestTitle_G_VIRIDIAN_25:
+	db "NIGHT NOISES@"
+QuestTeaser_G_VIRIDIAN_25:
+	db "Strange noises at<LF>night!@"
+
+QuestHint_G_VIRIDIAN_26_1:
+	db "Ask the boy in<LF>VIRIDIAN.@"
+QuestSay_G_VIRIDIAN_26_1:
+	text "Every morning a"
+	line "BERRY sits on my"
+	cont "doorstep. I bet a"
+	cont "POKéMON from ROUTE"
+	cont "2 leaves it. Go"
+	cont "see?"
+	prompt
+QuestHint_G_VIRIDIAN_26_2:
+	db "Go look on<LF>ROUTE 2.@"
+QuestSay_G_VIRIDIAN_26_2:
+	text "Little paw prints"
+	line "and BERRY juice. A"
+	cont "shy POKéMON lives"
+	cont "around here!"
+	prompt
+QuestHint_G_VIRIDIAN_26_3:
+	db "Tell the boy in<LF>VIRIDIAN.@"
+QuestSay_G_VIRIDIAN_26_3:
+	text "A shy POKéMON? How"
+	line "sweet! Here, for"
+	cont "your trouble."
+	prompt
+QuestTitle_G_VIRIDIAN_26:
+	db "A BERRY A DAY@"
+QuestTeaser_G_VIRIDIAN_26:
+	db "Someone leaves a<LF>BERRY at my door.@"
+
+QuestHint_G_VIRIDIAN_27_1:
+	db "Ask the teacher<LF>in the PEWTER<LF>CENTER.@"
+QuestSay_G_VIRIDIAN_27_1:
 	text "I lost my house"
 	line "key on ROUTE 2."
 	cont "Could you look for"
 	cont "it?"
 	prompt
-QuestHint_G_VIRIDIAN_24_2:
+QuestHint_G_VIRIDIAN_27_2:
 	db "Search ROUTE 2<LF>for the house<LF>key.@"
-QuestSay_G_VIRIDIAN_24_2:
+QuestSay_G_VIRIDIAN_27_2:
 	text "Found it! A house"
 	line "key, just like the"
 	cont "note said."
 	prompt
-QuestHint_G_VIRIDIAN_24_3:
-	db "Return it to<LF>the boy,<LF>VIRIDIAN.@"
-QuestSay_G_VIRIDIAN_24_3:
+QuestHint_G_VIRIDIAN_27_3:
+	db "Return it to<LF>the teacher.@"
+QuestSay_G_VIRIDIAN_27_3:
 	text "My house key!"
 	line "Thank you so much!"
 	prompt
-QuestTitle_G_VIRIDIAN_24:
+QuestTitle_G_VIRIDIAN_27:
 	db "LOST: MY HOUSE<LF>KEY@"
-QuestTeaser_G_VIRIDIAN_24:
+QuestTeaser_G_VIRIDIAN_27:
 	db "Lost: a house key<LF>on ROUTE 2.@"
 
-QuestHint_G_VIRIDIAN_25_1:
-	db "Show a LEDIAN<LF>to the old man,<LF>VIRIDIAN.@"
-QuestSay_G_VIRIDIAN_25_1:
-	text "A LEDIAN! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_VIRIDIAN_25:
-	db "SHOW ME A<LF>LEDIAN@"
-QuestTeaser_G_VIRIDIAN_25:
-	db "Wanted: a look at<LF>a LEDIAN.@"
-
-QuestHint_G_VIRIDIAN_26_1:
-	db "Ask the old<LF>man, VIRIDIAN.@"
-QuestSay_G_VIRIDIAN_26_1:
-	text "There are huge"
-	line "footprints on"
-	cont "ROUTE 2! Could you"
-	cont "see what made"
-	cont "them?"
-	prompt
-QuestHint_G_VIRIDIAN_26_2:
-	db "Go look on<LF>ROUTE 2.@"
-QuestSay_G_VIRIDIAN_26_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
-	prompt
-QuestHint_G_VIRIDIAN_26_3:
-	db "Tell the old<LF>man, VIRIDIAN.@"
-QuestSay_G_VIRIDIAN_26_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
-	prompt
-QuestTitle_G_VIRIDIAN_26:
-	db "FOOTPRINT<LF>MYSTERY@"
-QuestTeaser_G_VIRIDIAN_26:
-	db "Giant footprints?!@"
-
-QuestHint_G_VIRIDIAN_27_1:
-	db "Ask the<LF>teacher, PEWTER<LF>CENTER.@"
-QuestSay_G_VIRIDIAN_27_1:
-	text "I lost my glasses"
-	line "on ROUTE 22. Could"
-	cont "you look for it?"
-	prompt
-QuestHint_G_VIRIDIAN_27_2:
-	db "Search ROUTE 22<LF>for the<LF>glasses.@"
-QuestSay_G_VIRIDIAN_27_2:
-	text "Found it! A"
-	line "glasses, just like"
-	cont "the note said."
-	prompt
-QuestHint_G_VIRIDIAN_27_3:
-	db "Return it to<LF>the teacher,<LF>PEWTER CENTER.@"
-QuestSay_G_VIRIDIAN_27_3:
-	text "My glasses! Thank"
-	line "you so much!"
-	prompt
-QuestTitle_G_VIRIDIAN_27:
-	db "LOST: MY<LF>GLASSES@"
-QuestTeaser_G_VIRIDIAN_27:
-	db "Lost: a glasses on<LF>ROUTE 22.@"
-
 QuestHint_G_VIRIDIAN_28_1:
-	db "Ask the boy,<LF>VIRIDIAN.@"
+	db "Ask the trainer<LF>in the VIRIDIAN<LF>CENTER.@"
 QuestSay_G_VIRIDIAN_28_1:
-	text "There is a rock on"
-	line "ROUTE 22 that"
-	cont "moves a little"
-	cont "every night. Is it"
-	cont "a POKéMON?"
+	text "My friend says"
+	line "nobody here has a"
+	cont "cute ARIADOS. Show"
+	cont "me one so I can"
+	cont "win the argument!"
 	prompt
 QuestHint_G_VIRIDIAN_28_2:
-	db "Go look on<LF>ROUTE 22.@"
+	db "Show the<LF>trainer an<LF>ARIADOS.@"
 QuestSay_G_VIRIDIAN_28_2:
-	text "The rock yawns and"
-	line "rolls over."
-	cont "Definitely a"
-	cont "POKéMON napping."
-	prompt
-QuestHint_G_VIRIDIAN_28_3:
-	db "Tell the boy,<LF>VIRIDIAN.@"
-QuestSay_G_VIRIDIAN_28_3:
-	text "A napping POKéMON?"
-	line "I will tiptoe past"
-	cont "from now on."
+	text "Ha! That ARIADOS"
+	line "is adorable. I"
+	cont "win! Here, a prize"
+	cont "for you."
 	prompt
 QuestTitle_G_VIRIDIAN_28:
-	db "MOVING BOULDER@"
+	db "SHOW-OFF<LF>CONTEST@"
 QuestTeaser_G_VIRIDIAN_28:
-	db "A rock keeps<LF>moving by itself.@"
+	db "Who has a cute<LF>ARIADOS?@"
 
 QuestHint_G_VIRIDIAN_29_1:
-	db "Get the parcel:<LF>BUG CATCHER<LF>ROB.@"
+	db "Get the parcel<LF>from the old<LF>man.@"
 QuestSay_G_VIRIDIAN_29_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -19142,7 +19120,7 @@ QuestSay_G_VIRIDIAN_29_1:
 	cont "old man in PEWTER."
 	prompt
 QuestHint_G_VIRIDIAN_29_2:
-	db "Take it to the<LF>old man,<LF>PEWTER.@"
+	db "Take it to the<LF>old man in<LF>PEWTER.@"
 QuestSay_G_VIRIDIAN_29_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -19155,7 +19133,7 @@ QuestTeaser_G_VIRIDIAN_29:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIRIDIAN_30_1:
-	db "Get the parcel:<LF>BUG CATCHER<LF>ROB.@"
+	db "Get the parcel<LF>from the bug<LF>catcher.@"
 QuestSay_G_VIRIDIAN_30_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -19163,7 +19141,7 @@ QuestSay_G_VIRIDIAN_30_1:
 	cont "old man in PEWTER."
 	prompt
 QuestHint_G_VIRIDIAN_30_2:
-	db "Take it to the<LF>old man,<LF>PEWTER.@"
+	db "Take it to the<LF>old man in<LF>PEWTER.@"
 QuestSay_G_VIRIDIAN_30_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -19176,20 +19154,29 @@ QuestTeaser_G_VIRIDIAN_30:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIRIDIAN_31_1:
-	db "Show a FEAROW<LF>to the teacher,<LF>PEWTER CENTER.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_VIRIDIAN_31_1:
-	text "A FEAROW! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "bug catcher in"
+	cont "PEWTER."
+	prompt
+QuestHint_G_VIRIDIAN_31_2:
+	db "Take it to the<LF>bug catcher in<LF>PEWTER.@"
+QuestSay_G_VIRIDIAN_31_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_VIRIDIAN_31:
-	db "SHOW ME A<LF>FEAROW@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_VIRIDIAN_31:
-	db "Wanted: a look at<LF>a FEAROW.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_PEWTER_0_1:
-	db "Ask the bug<LF>catcher,<LF>PEWTER.@"
+	db "Ask the bug<LF>catcher in<LF>PEWTER.@"
 QuestSay_G_PEWTER_0_1:
 	text "Something goes"
 	line "boing, boing on"
@@ -19205,7 +19192,7 @@ QuestSay_G_PEWTER_0_2:
 	cont "moonlight. Boing!"
 	prompt
 QuestHint_G_PEWTER_0_3:
-	db "Tell the bug<LF>catcher,<LF>PEWTER.@"
+	db "Tell the bug<LF>catcher in<LF>PEWTER.@"
 QuestSay_G_PEWTER_0_3:
 	text "Just a bouncing"
 	line "POKéMON? I can"
@@ -19217,7 +19204,7 @@ QuestTeaser_G_PEWTER_0:
 	db "Strange noises at<LF>night!@"
 
 QuestHint_G_PEWTER_1_1:
-	db "Ask the<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Ask the teacher<LF>in the PEWTER<LF>CENTER.@"
 QuestSay_G_PEWTER_1_1:
 	text "I lost my house"
 	line "key on MOUNT MOON."
@@ -19232,7 +19219,7 @@ QuestSay_G_PEWTER_1_2:
 	cont "note said."
 	prompt
 QuestHint_G_PEWTER_1_3:
-	db "Return it to<LF>the teacher,<LF>PEWTER CENTER.@"
+	db "Return it to<LF>the teacher.@"
 QuestSay_G_PEWTER_1_3:
 	text "My house key!"
 	line "Thank you so much!"
@@ -19243,51 +19230,49 @@ QuestTeaser_G_PEWTER_1:
 	db "Lost: a house key<LF>on MOUNT MOON.@"
 
 QuestHint_G_PEWTER_2_1:
-	db "Show a GEODUDE<LF>to the old man,<LF>PEWTER.@"
+	db "Show the<LF>teacher a<LF>SANDSHREW.@"
 QuestSay_G_PEWTER_2_1:
-	text "A GEODUDE! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A SANDSHREW! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_PEWTER_2:
-	db "SHOW ME A<LF>GEODUDE@"
+	db "SHOW ME A<LF>SANDSHREW@"
 QuestTeaser_G_PEWTER_2:
-	db "Wanted: a look at<LF>a GEODUDE.@"
+	db "Wanted: a look at<LF>a SANDSHREW.@"
 
 QuestHint_G_PEWTER_3_1:
-	db "Knock out 4<LF>ZUBAT on MOUNT<LF>MOON.@"
+	db "Knock out 8<LF>GEODUDE on<LF>MOUNT MOON.@"
 QuestSay_G_PEWTER_3_1:
 	text "That is enough"
-	line "ZUBAT for now."
+	line "GEODUDE for now."
 	prompt
 QuestHint_G_PEWTER_3_2:
-	db "Report to the<LF>bug catcher,<LF>PEWTER CENTER.@"
+	db "Report to the<LF>old man in<LF>PEWTER.@"
 QuestSay_G_PEWTER_3_2:
 	text "You calmed the"
-	line "ZUBAT down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "GEODUDE down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_PEWTER_3:
-	db "4 ZUBAT TROUBLE@"
+	db "8 GEODUDE<LF>TROUBLE@"
 QuestTeaser_G_PEWTER_3:
-	db "Too many ZUBAT on<LF>MOUNT MOON!@"
-
-
-SECTION "Quest Text 24", ROMX
+	db "Too many GEODUDE<LF>on MOUNT MOON!@"
 
 QuestHint_G_PEWTER_4_1:
-	db "Get the parcel:<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_PEWTER_4_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "PICNICKER HOPE on"
-	cont "ROUTE 4."
+	cont "this parcel to the"
+	cont "guide in the"
+	cont "CERULEAN CENTER."
 	prompt
 QuestHint_G_PEWTER_4_2:
-	db "Take it to the<LF>PICNICKER HOPE.@"
+	db "Take it to the<LF>guide.@"
 QuestSay_G_PEWTER_4_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -19300,93 +19285,124 @@ QuestTeaser_G_PEWTER_4:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_PEWTER_5_1:
-	db "Knock out 4<LF>CLEFAIRY on<LF>MOUNT MOON.@"
+	db "Knock out 4<LF>ZUBAT on MOUNT<LF>MOON.@"
 QuestSay_G_PEWTER_5_1:
+	text "That is enough"
+	line "ZUBAT for now."
+	prompt
+QuestHint_G_PEWTER_5_2:
+	db "Report to the<LF>bug catcher in<LF>PEWTER.@"
+QuestSay_G_PEWTER_5_2:
+	text "You calmed the"
+	line "ZUBAT down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
+	prompt
+QuestTitle_G_PEWTER_5:
+	db "4 ZUBAT TROUBLE@"
+QuestTeaser_G_PEWTER_5:
+	db "Too many ZUBAT on<LF>MOUNT MOON!@"
+
+QuestHint_G_PEWTER_6_1:
+	db "Get the parcel<LF>from the<LF>teacher.@"
+QuestSay_G_PEWTER_6_1:
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to"
+	cont "PICNICKER HOPE on"
+	cont "ROUTE 4."
+	prompt
+QuestHint_G_PEWTER_6_2:
+	db "Take it to<LF>PICNICKER HOPE.@"
+QuestSay_G_PEWTER_6_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
+	prompt
+QuestTitle_G_PEWTER_6:
+	db "PLEASE DELIVER<LF>A PARCEL@"
+QuestTeaser_G_PEWTER_6:
+	db "Wanted: someone to<LF>carry a parcel.@"
+
+QuestHint_G_PEWTER_7_1:
+	db "Ask the old man<LF>in PEWTER.@"
+QuestSay_G_PEWTER_7_1:
+	text "I named my"
+	line "MAGIKARP KING. A"
+	cont "king needs a"
+	cont "crown! Bring me a"
+	cont "REPEL, it is shiny"
+	cont "enough."
+	prompt
+QuestHint_G_PEWTER_7_2:
+	db "Bring the old<LF>man in PEWTER a<LF>REPEL.@"
+QuestSay_G_PEWTER_7_2:
+	text "Perfect! KING"
+	line "looks so royal"
+	cont "now. Splash! Take"
+	cont "this!"
+	prompt
+QuestTitle_G_PEWTER_7:
+	db "KING NEEDS A<LF>CROWN@"
+QuestTeaser_G_PEWTER_7:
+	db "My MAGIKARP KING<LF>needs a crown.@"
+
+QuestHint_G_PEWTER_8_1:
+	db "Knock out 8<LF>CLEFAIRY on<LF>MOUNT MOON.@"
+QuestSay_G_PEWTER_8_1:
 	text "That is enough"
 	line "CLEFAIRY for now."
 	prompt
-QuestHint_G_PEWTER_5_2:
-	db "Report to the<LF>old man,<LF>PEWTER.@"
-QuestSay_G_PEWTER_5_2:
+QuestHint_G_PEWTER_8_2:
+	db "Report to the<LF>old man in<LF>PEWTER.@"
+QuestSay_G_PEWTER_8_2:
 	text "You calmed the"
 	line "CLEFAIRY down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
-QuestTitle_G_PEWTER_5:
-	db "4 CLEFAIRY<LF>TROUBLE@"
-QuestTeaser_G_PEWTER_5:
+QuestTitle_G_PEWTER_8:
+	db "8 CLEFAIRY<LF>TROUBLE@"
+QuestTeaser_G_PEWTER_8:
 	db "Too many CLEFAIRY<LF>on MOUNT MOON!@"
 
-QuestHint_G_PEWTER_6_1:
-	db "Show a GEODUDE<LF>to the old man,<LF>PEWTER.@"
-QuestSay_G_PEWTER_6_1:
-	text "A GEODUDE! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_PEWTER_6:
-	db "SHOW ME A<LF>GEODUDE@"
-QuestTeaser_G_PEWTER_6:
-	db "Wanted: a look at<LF>a GEODUDE.@"
-
-QuestHint_G_PEWTER_7_1:
-	db "Show a CLEFAIRY<LF>to the old man,<LF>PEWTER.@"
-QuestSay_G_PEWTER_7_1:
-	text "A CLEFAIRY! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_PEWTER_7:
-	db "SHOW ME A<LF>CLEFAIRY@"
-QuestTeaser_G_PEWTER_7:
-	db "Wanted: a look at<LF>a CLEFAIRY.@"
-
-QuestHint_G_PEWTER_8_1:
-	db "Knock out 8<LF>PARAS on MOUNT<LF>MOON.@"
-QuestSay_G_PEWTER_8_1:
-	text "That is enough"
-	line "PARAS for now."
-	prompt
-QuestHint_G_PEWTER_8_2:
-	db "Report to the<LF>old man,<LF>PEWTER.@"
-QuestSay_G_PEWTER_8_2:
-	text "You calmed the"
-	line "PARAS down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
-	prompt
-QuestTitle_G_PEWTER_8:
-	db "8 PARAS TROUBLE@"
-QuestTeaser_G_PEWTER_8:
-	db "Too many PARAS on<LF>MOUNT MOON!@"
-
 QuestHint_G_PEWTER_9_1:
-	db "Ask the old<LF>man, PEWTER.@"
+	db "Ask the trainer<LF>in PEWTER.@"
 QuestSay_G_PEWTER_9_1:
-	text "It is my mom's"
-	line "birthday and I"
-	cont "have no gift! A"
-	cont "POTION would make"
-	cont "her smile."
+	text "Every morning a"
+	line "BERRY sits on my"
+	cont "doorstep. I bet a"
+	cont "POKéMON from MOUNT"
+	cont "MOON leaves it. Go"
+	cont "see?"
 	prompt
 QuestHint_G_PEWTER_9_2:
-	db "Bring a POTION<LF>to the old man,<LF>PEWTER.@"
+	db "Go look on<LF>MOUNT MOON.@"
 QuestSay_G_PEWTER_9_2:
-	text "She will love it!"
-	line "Thank you so much."
-	cont "Here, take this."
+	text "Little paw prints"
+	line "and BERRY juice. A"
+	cont "shy POKéMON lives"
+	cont "around here!"
+	prompt
+QuestHint_G_PEWTER_9_3:
+	db "Tell the<LF>trainer in<LF>PEWTER.@"
+QuestSay_G_PEWTER_9_3:
+	text "A shy POKéMON? How"
+	line "sweet! Here, for"
+	cont "your trouble."
 	prompt
 QuestTitle_G_PEWTER_9:
-	db "A GIFT FOR MOM@"
+	db "A BERRY A DAY@"
 QuestTeaser_G_PEWTER_9:
-	db "I need a gift for<LF>my mom.@"
+	db "Someone leaves a<LF>BERRY at my door.@"
+
+
+SECTION "Quest Text 24", ROMX
 
 QuestHint_G_PEWTER_10_1:
-	db "Ask the old<LF>man, PEWTER.@"
+	db "Ask the trainer<LF>in PEWTER.@"
 QuestSay_G_PEWTER_10_1:
 	text "The trees on MOUNT"
 	line "MOON dropped so"
@@ -19404,7 +19420,7 @@ QuestSay_G_PEWTER_10_2:
 	cont "a feast."
 	prompt
 QuestHint_G_PEWTER_10_3:
-	db "Tell the old<LF>man, PEWTER.@"
+	db "Tell the<LF>trainer in<LF>PEWTER.@"
 QuestSay_G_PEWTER_10_3:
 	text "The POKéMON ate"
 	line "them all? That is"
@@ -19417,7 +19433,7 @@ QuestTeaser_G_PEWTER_10:
 	db "Help! Too many<LF>BERRIES!@"
 
 QuestHint_G_PEWTER_11_1:
-	db "Get the parcel:<LF>bug catcher,<LF>PEWTER.@"
+	db "Get the parcel<LF>from the bug<LF>catcher.@"
 QuestSay_G_PEWTER_11_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -19426,7 +19442,7 @@ QuestSay_G_PEWTER_11_1:
 	cont "CERULEAN."
 	prompt
 QuestHint_G_PEWTER_11_2:
-	db "Take it to the<LF>collector,<LF>CERULEAN.@"
+	db "Take it to the<LF>collector in<LF>CERULEAN.@"
 QuestSay_G_PEWTER_11_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -19439,7 +19455,7 @@ QuestTeaser_G_PEWTER_11:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_PEWTER_12_1:
-	db "Ask the<LF>trainer,<LF>PEWTER.@"
+	db "Ask the bug<LF>catcher in<LF>PEWTER.@"
 QuestSay_G_PEWTER_12_1:
 	text "I lost my lucky"
 	line "hat on MOUNT MOON."
@@ -19454,7 +19470,7 @@ QuestSay_G_PEWTER_12_2:
 	cont "note said."
 	prompt
 QuestHint_G_PEWTER_12_3:
-	db "Return it to<LF>the trainer,<LF>PEWTER.@"
+	db "Return it to<LF>the bug catcher<LF>in PEWTER.@"
 QuestSay_G_PEWTER_12_3:
 	text "My lucky hat!"
 	line "Thank you so much!"
@@ -19465,80 +19481,80 @@ QuestTeaser_G_PEWTER_12:
 	db "Lost: a lucky hat<LF>on MOUNT MOON.@"
 
 QuestHint_G_PEWTER_13_1:
-	db "Ask the old<LF>man, PEWTER.@"
+	db "Ask the bug<LF>catcher in<LF>PEWTER.@"
 QuestSay_G_PEWTER_13_1:
-	text "My POKéMON SPOT"
-	line "ran off toward"
-	cont "MOUNT MOON. It"
-	cont "comes back when it"
-	cont "is ready, but can"
-	cont "you check?"
+	text "A tree on MOUNT"
+	line "MOON sneezed at"
+	cont "me. Trees do not"
+	cont "sneeze! Go and"
+	cont "look."
 	prompt
 QuestHint_G_PEWTER_13_2:
 	db "Go look on<LF>MOUNT MOON.@"
 QuestSay_G_PEWTER_13_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
+	text "A POKéMON was"
+	line "hiding in the"
+	cont "leaves and"
+	cont "sneezing. Bless"
+	cont "you!"
 	prompt
 QuestHint_G_PEWTER_13_3:
-	db "Tell the old<LF>man, PEWTER.@"
+	db "Tell the bug<LF>catcher in<LF>PEWTER.@"
 QuestSay_G_PEWTER_13_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "A POKéMON in the"
+	line "tree? That"
+	cont "explains it!"
+	cont "Thanks."
 	prompt
 QuestTitle_G_PEWTER_13:
-	db "WHERE IS SPOT?@"
+	db "A SNEEZING TREE@"
 QuestTeaser_G_PEWTER_13:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "A tree sneezed at<LF>me!@"
 
 QuestHint_G_PEWTER_14_1:
-	db "Show a GEODUDE<LF>to the teacher,<LF>PEWTER CENTER.@"
+	db "Show the old<LF>man in PEWTER a<LF>CLEFAIRY.@"
 QuestSay_G_PEWTER_14_1:
-	text "A GEODUDE! I have"
+	text "A CLEFAIRY! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_PEWTER_14:
-	db "SHOW ME A<LF>GEODUDE@"
+	db "SHOW ME A<LF>CLEFAIRY@"
 QuestTeaser_G_PEWTER_14:
-	db "Wanted: a look at<LF>a GEODUDE.@"
+	db "Wanted: a look at<LF>a CLEFAIRY.@"
 
 QuestHint_G_PEWTER_15_1:
-	db "Knock out 8<LF>GEODUDE on<LF>MOUNT MOON.@"
+	db "Knock out 8<LF>SANDSHREW on<LF>MOUNT MOON.@"
 QuestSay_G_PEWTER_15_1:
 	text "That is enough"
-	line "GEODUDE for now."
+	line "SANDSHREW for now."
 	prompt
 QuestHint_G_PEWTER_15_2:
-	db "Report to the<LF>bug catcher,<LF>PEWTER CENTER.@"
+	db "Report to the<LF>teacher in the<LF>PEWTER CENTER.@"
 QuestSay_G_PEWTER_15_2:
 	text "You calmed the"
-	line "GEODUDE down?"
+	line "SANDSHREW down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_PEWTER_15:
-	db "8 GEODUDE<LF>TROUBLE@"
+	db "8 SANDSHREW<LF>TROUBLE@"
 QuestTeaser_G_PEWTER_15:
-	db "Too many GEODUDE<LF>on MOUNT MOON!@"
+	db "Too many SANDSHREW<LF>on MOUNT MOON!@"
 
 QuestHint_G_PEWTER_16_1:
-	db "Get the parcel:<LF>old man,<LF>PEWTER.@"
+	db "Get the parcel<LF>from the bug<LF>catcher.@"
 QuestSay_G_PEWTER_16_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "PICNICKER HOPE on"
-	cont "ROUTE 4."
+	cont "this parcel to the"
+	cont "collector in"
+	cont "CERULEAN."
 	prompt
 QuestHint_G_PEWTER_16_2:
-	db "Take it to the<LF>PICNICKER HOPE.@"
+	db "Take it to the<LF>collector in<LF>CERULEAN.@"
 QuestSay_G_PEWTER_16_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -19551,16 +19567,16 @@ QuestTeaser_G_PEWTER_16:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_PEWTER_17_1:
-	db "Ask the<LF>trainer,<LF>PEWTER.@"
+	db "Ask the teacher<LF>in the PEWTER<LF>CENTER.@"
 QuestSay_G_PEWTER_17_1:
 	text "I would love to"
-	line "raise a PARAS from"
-	cont "an EGG. The"
+	line "raise a SANDSHREW"
+	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_PEWTER_17_2:
-	db "Bring the<LF>trainer, PEWTER<LF>a PARAS EGG.@"
+	db "Bring the<LF>teacher a<LF>SANDSHREW EGG.@"
 QuestSay_G_PEWTER_17_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -19571,40 +19587,38 @@ QuestSay_G_PEWTER_17_2:
 QuestTitle_G_PEWTER_17:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_PEWTER_17:
-	db "Wanted: a PARAS<LF>EGG.@"
+	db "Wanted: a<LF>SANDSHREW EGG.@"
 
 QuestHint_G_PEWTER_18_1:
-	db "Ask the<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Ask the old man<LF>in PEWTER.@"
 QuestSay_G_PEWTER_18_1:
-	text "I walked out to"
-	line "MOUNT MOON and"
-	cont "forgot why. Could"
-	cont "you go there and"
-	cont "see if it jogs my"
-	cont "memory?"
+	text "Something goes"
+	line "boing, boing on"
+	cont "MOUNT MOON every"
+	cont "night. Please go"
+	cont "find out what!"
 	prompt
 QuestHint_G_PEWTER_18_2:
 	db "Go look on<LF>MOUNT MOON.@"
 QuestSay_G_PEWTER_18_2:
-	text "You look around. A"
-	line "lost picnic"
-	cont "blanket! That must"
-	cont "be it."
+	text "A POKéMON bouncing"
+	line "on its tail in the"
+	cont "moonlight. Boing!"
 	prompt
 QuestHint_G_PEWTER_18_3:
-	db "Tell the<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Tell the old<LF>man in PEWTER.@"
 QuestSay_G_PEWTER_18_3:
-	text "My picnic blanket!"
-	line "That is why I"
-	cont "went. Thanks!"
+	text "Just a bouncing"
+	line "POKéMON? I can"
+	cont "sleep now. Thanks!"
 	prompt
 QuestTitle_G_PEWTER_18:
-	db "LOST IN THOUGHT@"
+	db "NIGHT NOISES@"
 QuestTeaser_G_PEWTER_18:
-	db "I forgot why I<LF>came here.@"
+	db "Strange noises at<LF>night!@"
 
 QuestHint_G_PEWTER_19_1:
-	db "Show a CLEFAIRY<LF>to the trainer,<LF>PEWTER.@"
+	db "Show the<LF>trainer a<LF>CLEFAIRY.@"
 QuestSay_G_PEWTER_19_1:
 	text "A CLEFAIRY! I have"
 	line "wanted to see one"
@@ -19617,38 +19631,37 @@ QuestTeaser_G_PEWTER_19:
 	db "Wanted: a look at<LF>a CLEFAIRY.@"
 
 QuestHint_G_PEWTER_20_1:
-	db "Get the parcel:<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Ask the old man<LF>in PEWTER.@"
 QuestSay_G_PEWTER_20_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "guide in CERULEAN"
-	cont "CENTER."
+	text "I trained all day"
+	line "and forgot to"
+	cont "bring a drink!"
+	cont "Please, an"
+	cont "AWAKENING, quick!"
 	prompt
 QuestHint_G_PEWTER_20_2:
-	db "Take it to the<LF>guide, CERULEAN<LF>CENTER.@"
+	db "Bring the old<LF>man in PEWTER<LF>an AWAKENING.@"
 QuestSay_G_PEWTER_20_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "Gulp gulp… Ahh!"
+	line "You saved me! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_PEWTER_20:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "SODA EMERGENCY@"
 QuestTeaser_G_PEWTER_20:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Urgent: I need a<LF>drink!@"
 
 QuestHint_G_PEWTER_21_1:
-	db "Get the parcel:<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Get the parcel<LF>from the bug<LF>catcher.@"
 QuestSay_G_PEWTER_21_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "collector in"
-	cont "CERULEAN."
+	cont "guide in the"
+	cont "CERULEAN CENTER."
 	prompt
 QuestHint_G_PEWTER_21_2:
-	db "Take it to the<LF>collector,<LF>CERULEAN.@"
+	db "Take it to the<LF>guide.@"
 QuestSay_G_PEWTER_21_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -19661,36 +19674,35 @@ QuestTeaser_G_PEWTER_21:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_PEWTER_22_1:
-	db "Knock out 6<LF>CLEFAIRY on<LF>MOUNT MOON.@"
+	db "Knock out 8<LF>PARAS on MOUNT<LF>MOON.@"
 QuestSay_G_PEWTER_22_1:
 	text "That is enough"
-	line "CLEFAIRY for now."
+	line "PARAS for now."
 	prompt
 QuestHint_G_PEWTER_22_2:
-	db "Report to the<LF>bug catcher,<LF>PEWTER.@"
+	db "Report to the<LF>bug catcher in<LF>PEWTER.@"
 QuestSay_G_PEWTER_22_2:
 	text "You calmed the"
-	line "CLEFAIRY down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "PARAS down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_PEWTER_22:
-	db "6 CLEFAIRY<LF>TROUBLE@"
+	db "8 PARAS TROUBLE@"
 QuestTeaser_G_PEWTER_22:
-	db "Too many CLEFAIRY<LF>on MOUNT MOON!@"
+	db "Too many PARAS on<LF>MOUNT MOON!@"
 
 QuestHint_G_PEWTER_23_1:
-	db "Get the parcel:<LF>bug catcher,<LF>PEWTER.@"
+	db "Get the parcel<LF>from the bug<LF>catcher.@"
 QuestSay_G_PEWTER_23_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "collector in"
-	cont "CERULEAN."
+	cont "guide in the"
+	cont "CERULEAN CENTER."
 	prompt
 QuestHint_G_PEWTER_23_2:
-	db "Take it to the<LF>collector,<LF>CERULEAN.@"
+	db "Take it to the<LF>guide.@"
 QuestSay_G_PEWTER_23_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -19703,7 +19715,7 @@ QuestTeaser_G_PEWTER_23:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_PEWTER_24_1:
-	db "Show a PARAS to<LF>the trainer,<LF>PEWTER.@"
+	db "Show the old<LF>man in PEWTER a<LF>PARAS.@"
 QuestSay_G_PEWTER_24_1:
 	text "A PARAS! I have"
 	line "wanted to see one"
@@ -19716,42 +19728,43 @@ QuestTeaser_G_PEWTER_24:
 	db "Wanted: a look at<LF>a PARAS.@"
 
 QuestHint_G_PEWTER_25_1:
-	db "Ask the<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Ask the bug<LF>catcher in<LF>PEWTER.@"
 QuestSay_G_PEWTER_25_1:
-	text "I lost my lucky"
-	line "hat on MOUNT MOON."
+	text "I lost my bracelet"
+	line "on MOUNT MOON."
 	cont "Could you look for"
 	cont "it?"
 	prompt
 QuestHint_G_PEWTER_25_2:
-	db "Search MOUNT<LF>MOON for the<LF>lucky hat.@"
+	db "Search MOUNT<LF>MOON for the<LF>bracelet.@"
 QuestSay_G_PEWTER_25_2:
-	text "Found it! A lucky"
-	line "hat, just like the"
-	cont "note said."
+	text "Found it! A"
+	line "bracelet, just"
+	cont "like the note"
+	cont "said."
 	prompt
 QuestHint_G_PEWTER_25_3:
-	db "Return it to<LF>the teacher,<LF>PEWTER CENTER.@"
+	db "Return it to<LF>the bug catcher<LF>in PEWTER.@"
 QuestSay_G_PEWTER_25_3:
-	text "My lucky hat!"
-	line "Thank you so much!"
+	text "My bracelet! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_PEWTER_25:
-	db "LOST: MY LUCKY<LF>HAT@"
+	db "LOST: MY<LF>BRACELET@"
 QuestTeaser_G_PEWTER_25:
-	db "Lost: a lucky hat<LF>on MOUNT MOON.@"
+	db "Lost: a bracelet<LF>on MOUNT MOON.@"
 
 QuestHint_G_PEWTER_26_1:
-	db "Ask the<LF>trainer,<LF>PEWTER.@"
+	db "Ask the bug<LF>catcher in<LF>PEWTER.@"
 QuestSay_G_PEWTER_26_1:
 	text "I would love to"
-	line "raise a GEODUDE"
+	line "raise a CLEFAIRY"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_PEWTER_26_2:
-	db "Bring the<LF>trainer, PEWTER<LF>a GEODUDE EGG.@"
+	db "Bring the bug<LF>catcher a<LF>CLEFAIRY EGG.@"
 QuestSay_G_PEWTER_26_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -19762,48 +19775,46 @@ QuestSay_G_PEWTER_26_2:
 QuestTitle_G_PEWTER_26:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_PEWTER_26:
-	db "Wanted: a GEODUDE<LF>EGG.@"
+	db "Wanted: a CLEFAIRY<LF>EGG.@"
 
 QuestHint_G_PEWTER_27_1:
-	db "Ask the<LF>trainer,<LF>PEWTER.@"
+	db "Ask the teacher<LF>in the PEWTER<LF>CENTER.@"
 QuestSay_G_PEWTER_27_1:
 	text "I have read all"
-	line "about ZUBAT but"
-	cont "never met one."
+	line "about SANDSHREW"
+	cont "but never met one."
 	cont "Could you show me"
 	cont "yours?"
 	prompt
 QuestHint_G_PEWTER_27_2:
-	db "Show a ZUBAT to<LF>the trainer,<LF>PEWTER.@"
+	db "Show the<LF>teacher a<LF>SANDSHREW.@"
 QuestSay_G_PEWTER_27_2:
-	text "Wow, a real ZUBAT!"
-	line "It is even better"
-	cont "than in books."
-	cont "Thank you!"
+	text "Wow, a real"
+	line "SANDSHREW! It is"
+	cont "even better than"
+	cont "in books. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_PEWTER_27:
 	db "A POKéMON PEN<LF>PAL@"
 QuestTeaser_G_PEWTER_27:
-	db "I want to meet a<LF>ZUBAT.@"
+	db "I want to meet a<LF>SANDSHREW.@"
 
 QuestHint_G_PEWTER_28_1:
-	db "Show a PARAS to<LF>the old man,<LF>PEWTER.@"
+	db "Show the old<LF>man in PEWTER a<LF>SANDSHREW.@"
 QuestSay_G_PEWTER_28_1:
-	text "A PARAS! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A SANDSHREW! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_PEWTER_28:
-	db "SHOW ME A PARAS@"
+	db "SHOW ME A<LF>SANDSHREW@"
 QuestTeaser_G_PEWTER_28:
-	db "Wanted: a look at<LF>a PARAS.@"
-
-
-SECTION "Quest Text 25", ROMX
+	db "Wanted: a look at<LF>a SANDSHREW.@"
 
 QuestHint_G_PEWTER_29_1:
-	db "Ask the<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Ask the old man<LF>in PEWTER.@"
 QuestSay_G_PEWTER_29_1:
 	text "I lost my whistle"
 	line "on MOUNT MOON."
@@ -19818,7 +19829,7 @@ QuestSay_G_PEWTER_29_2:
 	cont "the note said."
 	prompt
 QuestHint_G_PEWTER_29_3:
-	db "Return it to<LF>the teacher,<LF>PEWTER CENTER.@"
+	db "Return it to<LF>the old man in<LF>PEWTER.@"
 QuestSay_G_PEWTER_29_3:
 	text "My whistle! Thank"
 	line "you so much!"
@@ -19829,16 +19840,16 @@ QuestTeaser_G_PEWTER_29:
 	db "Lost: a whistle on<LF>MOUNT MOON.@"
 
 QuestHint_G_PEWTER_30_1:
-	db "Get the parcel:<LF>teacher, PEWTER<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_PEWTER_30_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to the"
-	cont "collector in"
-	cont "CERULEAN."
+	cont "this parcel to"
+	cont "PICNICKER HOPE on"
+	cont "ROUTE 4."
 	prompt
 QuestHint_G_PEWTER_30_2:
-	db "Take it to the<LF>collector,<LF>CERULEAN.@"
+	db "Take it to<LF>PICNICKER HOPE.@"
 QuestSay_G_PEWTER_30_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -19851,16 +19862,16 @@ QuestTeaser_G_PEWTER_30:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_PEWTER_31_1:
-	db "Ask the old<LF>man, PEWTER.@"
+	db "Ask the teacher<LF>in the PEWTER<LF>CENTER.@"
 QuestSay_G_PEWTER_31_1:
 	text "I would love to"
-	line "raise a PARAS from"
-	cont "an EGG. The"
+	line "raise a CLEFAIRY"
+	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_PEWTER_31_2:
-	db "Bring the old<LF>man, PEWTER a<LF>PARAS EGG.@"
+	db "Bring the<LF>teacher a<LF>CLEFAIRY EGG.@"
 QuestSay_G_PEWTER_31_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -19871,10 +19882,10 @@ QuestSay_G_PEWTER_31_2:
 QuestTitle_G_PEWTER_31:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_PEWTER_31:
-	db "Wanted: a PARAS<LF>EGG.@"
+	db "Wanted: a CLEFAIRY<LF>EGG.@"
 
 QuestHint_G_CERULEAN_0_1:
-	db "Get the parcel:<LF>collector,<LF>CERULEAN.@"
+	db "Get the parcel<LF>from the<LF>collector.@"
 QuestSay_G_CERULEAN_0_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -19883,7 +19894,7 @@ QuestSay_G_CERULEAN_0_1:
 	cont "VERMILION."
 	prompt
 QuestHint_G_CERULEAN_0_2:
-	db "Take it to the<LF>swimmer,<LF>VERMILION.@"
+	db "Take it to the<LF>swimmer in<LF>VERMILION.@"
 QuestSay_G_CERULEAN_0_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -19896,16 +19907,16 @@ QuestTeaser_G_CERULEAN_0:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CERULEAN_1_1:
-	db "Ask the<LF>PICNICKER HOPE.@"
+	db "Ask the<LF>collector in<LF>CERULEAN.@"
 QuestSay_G_CERULEAN_1_1:
 	text "I would love to"
-	line "raise a CATERPIE"
+	line "raise a RATICATE"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_CERULEAN_1_2:
-	db "Bring the<LF>PICNICKER HOPE<LF>a CATERPIE EGG.@"
+	db "Bring the<LF>collector a<LF>RATICATE EGG.@"
 QuestSay_G_CERULEAN_1_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -19916,191 +19927,155 @@ QuestSay_G_CERULEAN_1_2:
 QuestTitle_G_CERULEAN_1:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_CERULEAN_1:
-	db "Wanted: a CATERPIE<LF>EGG.@"
+	db "Wanted: a RATICATE<LF>EGG.@"
+
+
+SECTION "Quest Text 25", ROMX
 
 QuestHint_G_CERULEAN_2_1:
-	db "Ask the guide,<LF>CERULEAN<LF>CENTER.@"
+	db "Get the parcel<LF>from PICNICKER<LF>HOPE.@"
 QuestSay_G_CERULEAN_2_1:
-	text "A tree on ROUTE 25"
-	line "sneezed at me."
-	cont "Trees do not"
-	cont "sneeze! Go and"
-	cont "look."
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "fishing guru in"
+	cont "the VERMILION"
+	cont "CENTER."
 	prompt
 QuestHint_G_CERULEAN_2_2:
-	db "Go look on<LF>ROUTE 25.@"
+	db "Take it to the<LF>fishing guru.@"
 QuestSay_G_CERULEAN_2_2:
-	text "A POKéMON was"
-	line "hiding in the"
-	cont "leaves and"
-	cont "sneezing. Bless"
-	cont "you!"
-	prompt
-QuestHint_G_CERULEAN_2_3:
-	db "Tell the guide,<LF>CERULEAN<LF>CENTER.@"
-QuestSay_G_CERULEAN_2_3:
-	text "A POKéMON in the"
-	line "tree? That"
-	cont "explains it!"
-	cont "Thanks."
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_CERULEAN_2:
-	db "A SNEEZING TREE@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_CERULEAN_2:
-	db "A tree sneezed at<LF>me!@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CERULEAN_3_1:
-	db "Ask the<LF>PICNICKER HOPE.@"
+	db "Ask PICNICKER<LF>HOPE.@"
 QuestSay_G_CERULEAN_3_1:
-	text "My POKéMON SPOT"
-	line "ran off toward"
-	cont "ROUTE 25. It comes"
-	cont "back when it is"
-	cont "ready, but can you"
-	cont "check?"
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: a FRESH"
+	cont "WATER. Could you"
+	cont "bring one?"
 	prompt
 QuestHint_G_CERULEAN_3_2:
-	db "Go look on<LF>ROUTE 25.@"
+	db "Bring PICNICKER<LF>HOPE a FRESH<LF>WATER.@"
 QuestSay_G_CERULEAN_3_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
-	prompt
-QuestHint_G_CERULEAN_3_3:
-	db "Tell the<LF>PICNICKER HOPE.@"
-QuestSay_G_CERULEAN_3_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
 	prompt
 QuestTitle_G_CERULEAN_3:
-	db "WHERE IS SPOT?@"
+	db "PICNIC FOR ONE@"
 QuestTeaser_G_CERULEAN_3:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "My picnic needs<LF>one more thing.@"
 
 QuestHint_G_CERULEAN_4_1:
-	db "Show a EKANS to<LF>the PICNICKER<LF>HOPE.@"
+	db "Show the<LF>collector a<LF>BEAUTIFLY.@"
 QuestSay_G_CERULEAN_4_1:
-	text "A EKANS! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A BEAUTIFLY! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_CERULEAN_4:
-	db "SHOW ME A EKANS@"
+	db "SHOW ME A<LF>BEAUTIFLY@"
 QuestTeaser_G_CERULEAN_4:
-	db "Wanted: a look at<LF>a EKANS.@"
+	db "Wanted: a look at<LF>a BEAUTIFLY.@"
 
 QuestHint_G_CERULEAN_5_1:
-	db "Show a CLEFAIRY<LF>to the<LF>PICNICKER HOPE.@"
+	db "Show PICNICKER<LF>HOPE a NOCTOWL.@"
 QuestSay_G_CERULEAN_5_1:
-	text "A CLEFAIRY! I have"
+	text "A NOCTOWL! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CERULEAN_5:
-	db "SHOW ME A<LF>CLEFAIRY@"
+	db "SHOW ME A<LF>NOCTOWL@"
 QuestTeaser_G_CERULEAN_5:
-	db "Wanted: a look at<LF>a CLEFAIRY.@"
+	db "Wanted: a look at<LF>a NOCTOWL.@"
 
 QuestHint_G_CERULEAN_6_1:
-	db "Ask the guide,<LF>CERULEAN<LF>CENTER.@"
+	db "Ask the guide<LF>in the CERULEAN<LF>CENTER.@"
 QuestSay_G_CERULEAN_6_1:
-	text "There is a rock on"
-	line "ROUTE 25 that"
-	cont "moves a little"
-	cont "every night. Is it"
-	cont "a POKéMON?"
+	text "I named my"
+	line "MAGIKARP KING. A"
+	cont "king needs a"
+	cont "crown! Bring me an"
+	cont "AWAKENING, it is"
+	cont "shiny enough."
 	prompt
 QuestHint_G_CERULEAN_6_2:
-	db "Go look on<LF>ROUTE 25.@"
+	db "Bring the guide<LF>an AWAKENING.@"
 QuestSay_G_CERULEAN_6_2:
-	text "The rock yawns and"
-	line "rolls over."
-	cont "Definitely a"
-	cont "POKéMON napping."
-	prompt
-QuestHint_G_CERULEAN_6_3:
-	db "Tell the guide,<LF>CERULEAN<LF>CENTER.@"
-QuestSay_G_CERULEAN_6_3:
-	text "A napping POKéMON?"
-	line "I will tiptoe past"
-	cont "from now on."
+	text "Perfect! KING"
+	line "looks so royal"
+	cont "now. Splash! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_CERULEAN_6:
-	db "MOVING BOULDER@"
+	db "KING NEEDS A<LF>CROWN@"
 QuestTeaser_G_CERULEAN_6:
-	db "A rock keeps<LF>moving by itself.@"
+	db "My MAGIKARP KING<LF>needs a crown.@"
 
 QuestHint_G_CERULEAN_7_1:
-	db "Ask the<LF>PICNICKER HOPE.@"
+	db "Show the guide<LF>a CATERPIE.@"
 QuestSay_G_CERULEAN_7_1:
-	text "I walked out to"
-	line "ROUTE 25 and"
-	cont "forgot why. Could"
-	cont "you go there and"
-	cont "see if it jogs my"
-	cont "memory?"
-	prompt
-QuestHint_G_CERULEAN_7_2:
-	db "Go look on<LF>ROUTE 25.@"
-QuestSay_G_CERULEAN_7_2:
-	text "You look around. A"
-	line "lost picnic"
-	cont "blanket! That must"
-	cont "be it."
-	prompt
-QuestHint_G_CERULEAN_7_3:
-	db "Tell the<LF>PICNICKER HOPE.@"
-QuestSay_G_CERULEAN_7_3:
-	text "My picnic blanket!"
-	line "That is why I"
-	cont "went. Thanks!"
+	text "A CATERPIE! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_CERULEAN_7:
-	db "LOST IN THOUGHT@"
+	db "SHOW ME A<LF>CATERPIE@"
 QuestTeaser_G_CERULEAN_7:
-	db "I forgot why I<LF>came here.@"
+	db "Wanted: a look at<LF>a CATERPIE.@"
 
 QuestHint_G_CERULEAN_8_1:
-	db "Ask the<LF>PICNICKER HOPE.@"
+	db "Ask the<LF>collector.@"
 QuestSay_G_CERULEAN_8_1:
-	text "I lost my scarf on"
-	line "ROUTE 25. Could"
-	cont "you look for it?"
+	text "I lost my fishing"
+	line "lure on ROUTE 25."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_CERULEAN_8_2:
-	db "Search ROUTE 25<LF>for the scarf.@"
+	db "Search ROUTE 25<LF>for the fishing<LF>lure.@"
 QuestSay_G_CERULEAN_8_2:
-	text "Found it! A scarf,"
-	line "just like the note"
+	text "Found it! A"
+	line "fishing lure, just"
+	cont "like the note"
 	cont "said."
 	prompt
 QuestHint_G_CERULEAN_8_3:
-	db "Return it to<LF>the PICNICKER<LF>HOPE.@"
+	db "Return it to<LF>the collector.@"
 QuestSay_G_CERULEAN_8_3:
-	text "My scarf! Thank"
-	line "you so much!"
+	text "My fishing lure!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_CERULEAN_8:
-	db "LOST: MY SCARF@"
+	db "LOST: MY<LF>FISHING LURE@"
 QuestTeaser_G_CERULEAN_8:
-	db "Lost: a scarf on<LF>ROUTE 25.@"
+	db "Lost: a fishing<LF>lure on ROUTE 25.@"
 
 QuestHint_G_CERULEAN_9_1:
-	db "Get the parcel:<LF>PICNICKER HOPE.@"
+	db "Get the parcel<LF>from the<LF>collector.@"
 QuestSay_G_CERULEAN_9_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "man in DIGLETTS"
-	cont "CAVE."
+	cont "bug catcher in the"
+	cont "VERMILION CENTER."
 	prompt
 QuestHint_G_CERULEAN_9_2:
-	db "Take it to the<LF>man, DIGLETTS<LF>CAVE.@"
+	db "Take it to the<LF>bug catcher.@"
 QuestSay_G_CERULEAN_9_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -20113,16 +20088,18 @@ QuestTeaser_G_CERULEAN_9:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CERULEAN_10_1:
-	db "Ask the<LF>PICNICKER HOPE.@"
+	db "Ask the guide<LF>in the CERULEAN<LF>CENTER.@"
 QuestSay_G_CERULEAN_10_1:
 	text "I would love to"
-	line "raise a RATICATE"
-	cont "from an EGG. The"
+	line "raise a PIDGEY"
+	cont "from an EGG, one"
+	cont "that knows AIR"
+	cont "SLASH. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_CERULEAN_10_2:
-	db "Bring the<LF>PICNICKER HOPE<LF>a RATICATE EGG.@"
+	db "Bring the guide<LF>a PIDGEY EGG<LF>with AIR SLASH.@"
 QuestSay_G_CERULEAN_10_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -20133,50 +20110,41 @@ QuestSay_G_CERULEAN_10_2:
 QuestTitle_G_CERULEAN_10:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_CERULEAN_10:
-	db "Wanted: a RATICATE<LF>EGG.@"
+	db "Wanted: a PIDGEY<LF>EGG.@"
 
 QuestHint_G_CERULEAN_11_1:
-	db "Ask the<LF>PICNICKER HOPE.@"
+	db "Ask the<LF>collector in<LF>CERULEAN.@"
 QuestSay_G_CERULEAN_11_1:
-	text "There are huge"
-	line "footprints on"
-	cont "ROUTE 4! Could you"
-	cont "see what made"
-	cont "them?"
+	text "It is my mom's"
+	line "birthday and I"
+	cont "have no gift! A"
+	cont "POTION would make"
+	cont "her smile."
 	prompt
 QuestHint_G_CERULEAN_11_2:
-	db "Go look on<LF>ROUTE 4.@"
+	db "Bring the<LF>collector a<LF>POTION.@"
 QuestSay_G_CERULEAN_11_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
-	prompt
-QuestHint_G_CERULEAN_11_3:
-	db "Tell the<LF>PICNICKER HOPE.@"
-QuestSay_G_CERULEAN_11_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
+	text "She will love it!"
+	line "Thank you so much."
+	cont "Here, take this."
 	prompt
 QuestTitle_G_CERULEAN_11:
-	db "FOOTPRINT<LF>MYSTERY@"
+	db "A GIFT FOR MOM@"
 QuestTeaser_G_CERULEAN_11:
-	db "Giant footprints?!@"
+	db "I need a gift for<LF>my mom.@"
 
 QuestHint_G_CERULEAN_12_1:
-	db "Get the parcel:<LF>guide, CERULEAN<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>collector.@"
 QuestSay_G_CERULEAN_12_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "sailor in"
-	cont "VERMILION PORT."
+	cont "fishing guru in"
+	cont "the VERMILION"
+	cont "CENTER."
 	prompt
 QuestHint_G_CERULEAN_12_2:
-	db "Take it to the<LF>sailor,<LF>VERMILION PORT.@"
+	db "Take it to the<LF>fishing guru.@"
 QuestSay_G_CERULEAN_12_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -20189,89 +20157,89 @@ QuestTeaser_G_CERULEAN_12:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CERULEAN_13_1:
-	db "Knock out 5<LF>BEAUTIFLY on<LF>ROUTE 25.@"
+	db "Knock out 5<LF>CLEFAIRY on<LF>ROUTE 4.@"
 QuestSay_G_CERULEAN_13_1:
 	text "That is enough"
-	line "BEAUTIFLY for now."
+	line "CLEFAIRY for now."
 	prompt
 QuestHint_G_CERULEAN_13_2:
-	db "Report to the<LF>PICNICKER HOPE.@"
+	db "Report to the<LF>collector in<LF>CERULEAN.@"
 QuestSay_G_CERULEAN_13_2:
 	text "You calmed the"
-	line "BEAUTIFLY down?"
+	line "CLEFAIRY down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_CERULEAN_13:
-	db "5 BEAUTIFLY<LF>TROUBLE@"
+	db "5 CLEFAIRY<LF>TROUBLE@"
 QuestTeaser_G_CERULEAN_13:
-	db "Too many BEAUTIFLY<LF>on ROUTE 25!@"
+	db "Too many CLEFAIRY<LF>on ROUTE 4!@"
 
 QuestHint_G_CERULEAN_14_1:
-	db "Show a DUSTOX<LF>to the<LF>PICNICKER HOPE.@"
+	db "Show PICNICKER<LF>HOPE a<LF>CATERPIE.@"
 QuestSay_G_CERULEAN_14_1:
-	text "A DUSTOX! I have"
+	text "A CATERPIE! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CERULEAN_14:
-	db "SHOW ME A<LF>DUSTOX@"
+	db "SHOW ME A<LF>CATERPIE@"
 QuestTeaser_G_CERULEAN_14:
-	db "Wanted: a look at<LF>a DUSTOX.@"
+	db "Wanted: a look at<LF>a CATERPIE.@"
 
 QuestHint_G_CERULEAN_15_1:
-	db "Knock out 6<LF>VENONAT on<LF>ROUTE 25.@"
+	db "Knock out 8<LF>CLEFAIRY on<LF>ROUTE 4.@"
 QuestSay_G_CERULEAN_15_1:
 	text "That is enough"
-	line "VENONAT for now."
+	line "CLEFAIRY for now."
 	prompt
 QuestHint_G_CERULEAN_15_2:
-	db "Report to the<LF>PICNICKER HOPE.@"
+	db "Report to the<LF>collector in<LF>CERULEAN.@"
 QuestSay_G_CERULEAN_15_2:
 	text "You calmed the"
-	line "VENONAT down?"
+	line "CLEFAIRY down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_CERULEAN_15:
-	db "6 VENONAT<LF>TROUBLE@"
+	db "8 CLEFAIRY<LF>TROUBLE@"
 QuestTeaser_G_CERULEAN_15:
-	db "Too many VENONAT<LF>on ROUTE 25!@"
+	db "Too many CLEFAIRY<LF>on ROUTE 4!@"
 
 QuestHint_G_CERULEAN_16_1:
-	db "Knock out 6<LF>HOOTHOOT on<LF>ROUTE 25.@"
+	db "Knock out 8<LF>RATICATE on<LF>ROUTE 4.@"
 QuestSay_G_CERULEAN_16_1:
 	text "That is enough"
-	line "HOOTHOOT for now."
+	line "RATICATE for now."
 	prompt
 QuestHint_G_CERULEAN_16_2:
-	db "Report to the<LF>PICNICKER HOPE.@"
+	db "Report to the<LF>guide.@"
 QuestSay_G_CERULEAN_16_2:
 	text "You calmed the"
-	line "HOOTHOOT down?"
+	line "RATICATE down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_CERULEAN_16:
-	db "6 HOOTHOOT<LF>TROUBLE@"
+	db "8 RATICATE<LF>TROUBLE@"
 QuestTeaser_G_CERULEAN_16:
-	db "Too many HOOTHOOT<LF>on ROUTE 25!@"
+	db "Too many RATICATE<LF>on ROUTE 4!@"
 
 QuestHint_G_CERULEAN_17_1:
-	db "Get the parcel:<LF>guide, CERULEAN<LF>CENTER.@"
+	db "Get the parcel<LF>from PICNICKER<LF>HOPE.@"
 QuestSay_G_CERULEAN_17_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "collector in"
+	cont "sailor in"
 	cont "VERMILION PORT."
 	prompt
 QuestHint_G_CERULEAN_17_2:
-	db "Take it to the<LF>collector,<LF>VERMILION PORT.@"
+	db "Take it to the<LF>sailor in<LF>VERMILION PORT.@"
 QuestSay_G_CERULEAN_17_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -20284,118 +20252,99 @@ QuestTeaser_G_CERULEAN_17:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CERULEAN_18_1:
-	db "Show a METAPOD<LF>to the<LF>PICNICKER HOPE.@"
+	db "Show the<LF>collector a<LF>RATICATE.@"
 QuestSay_G_CERULEAN_18_1:
-	text "A METAPOD! I have"
+	text "A RATICATE! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CERULEAN_18:
-	db "SHOW ME A<LF>METAPOD@"
+	db "SHOW ME A<LF>RATICATE@"
 QuestTeaser_G_CERULEAN_18:
-	db "Wanted: a look at<LF>a METAPOD.@"
+	db "Wanted: a look at<LF>a RATICATE.@"
 
 QuestHint_G_CERULEAN_19_1:
-	db "Ask the<LF>collector,<LF>CERULEAN.@"
+	db "Ask the<LF>collector.@"
 QuestSay_G_CERULEAN_19_1:
-	text "I lost my compass"
-	line "on ROUTE 25. Could"
-	cont "you look for it?"
+	text "I lost my lucky"
+	line "hat on ROUTE 25."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_CERULEAN_19_2:
-	db "Search ROUTE 25<LF>for the<LF>compass.@"
+	db "Search ROUTE 25<LF>for the lucky<LF>hat.@"
 QuestSay_G_CERULEAN_19_2:
-	text "Found it! A"
-	line "compass, just like"
-	cont "the note said."
+	text "Found it! A lucky"
+	line "hat, just like the"
+	cont "note said."
 	prompt
 QuestHint_G_CERULEAN_19_3:
-	db "Return it to<LF>the collector,<LF>CERULEAN.@"
+	db "Return it to<LF>the collector.@"
 QuestSay_G_CERULEAN_19_3:
-	text "My compass! Thank"
-	line "you so much!"
+	text "My lucky hat!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_CERULEAN_19:
-	db "LOST: MY<LF>COMPASS@"
+	db "LOST: MY LUCKY<LF>HAT@"
 QuestTeaser_G_CERULEAN_19:
-	db "Lost: a compass on<LF>ROUTE 25.@"
+	db "Lost: a lucky hat<LF>on ROUTE 25.@"
 
 QuestHint_G_CERULEAN_20_1:
-	db "Ask the<LF>collector,<LF>CERULEAN.@"
+	db "Ask the<LF>collector.@"
 QuestSay_G_CERULEAN_20_1:
-	text "There are huge"
-	line "footprints on"
-	cont "ROUTE 4! Could you"
-	cont "see what made"
-	cont "them?"
+	text "My PSYDUCK has a"
+	line "headache, and now"
+	cont "so do I. Bring a"
+	cont "POTION, it helps"
+	cont "us both."
 	prompt
 QuestHint_G_CERULEAN_20_2:
-	db "Go look on<LF>ROUTE 4.@"
+	db "Bring the<LF>collector a<LF>POTION.@"
 QuestSay_G_CERULEAN_20_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
-	prompt
-QuestHint_G_CERULEAN_20_3:
-	db "Tell the<LF>collector,<LF>CERULEAN.@"
-QuestSay_G_CERULEAN_20_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
+	text "Ahh, much better."
+	line "PSYDUCK says"
+	cont "thanks too."
+	cont "Probably."
 	prompt
 QuestTitle_G_CERULEAN_20:
-	db "FOOTPRINT<LF>MYSTERY@"
+	db "HEADACHE HELP@"
 QuestTeaser_G_CERULEAN_20:
-	db "Giant footprints?!@"
-
-
-SECTION "Quest Text 26", ROMX
+	db "My PSYDUCK has a<LF>headache. Me too.@"
 
 QuestHint_G_CERULEAN_21_1:
-	db "Ask the<LF>PICNICKER HOPE.@"
+	db "Ask PICNICKER<LF>HOPE.@"
 QuestSay_G_CERULEAN_21_1:
-	text "There are huge"
-	line "footprints on"
-	cont "ROUTE 4! Could you"
-	cont "see what made"
-	cont "them?"
+	text "I named my"
+	line "MAGIKARP KING. A"
+	cont "king needs a"
+	cont "crown! Bring me a"
+	cont "POTION, it is"
+	cont "shiny enough."
 	prompt
 QuestHint_G_CERULEAN_21_2:
-	db "Go look on<LF>ROUTE 4.@"
+	db "Bring PICNICKER<LF>HOPE a POTION.@"
 QuestSay_G_CERULEAN_21_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
-	prompt
-QuestHint_G_CERULEAN_21_3:
-	db "Tell the<LF>PICNICKER HOPE.@"
-QuestSay_G_CERULEAN_21_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
+	text "Perfect! KING"
+	line "looks so royal"
+	cont "now. Splash! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_CERULEAN_21:
-	db "FOOTPRINT<LF>MYSTERY@"
+	db "KING NEEDS A<LF>CROWN@"
 QuestTeaser_G_CERULEAN_21:
-	db "Giant footprints?!@"
+	db "My MAGIKARP KING<LF>needs a crown.@"
 
 QuestHint_G_CERULEAN_22_1:
-	db "Ask the<LF>PICNICKER HOPE.@"
+	db "Ask the<LF>collector.@"
 QuestSay_G_CERULEAN_22_1:
 	text "I lost my fishing"
-	line "lure on ROUTE 4."
+	line "lure on ROUTE 25."
 	cont "Could you look for"
 	cont "it?"
 	prompt
 QuestHint_G_CERULEAN_22_2:
-	db "Search ROUTE 4<LF>for the fishing<LF>lure.@"
+	db "Search ROUTE 25<LF>for the fishing<LF>lure.@"
 QuestSay_G_CERULEAN_22_2:
 	text "Found it! A"
 	line "fishing lure, just"
@@ -20403,7 +20352,7 @@ QuestSay_G_CERULEAN_22_2:
 	cont "said."
 	prompt
 QuestHint_G_CERULEAN_22_3:
-	db "Return it to<LF>the PICNICKER<LF>HOPE.@"
+	db "Return it to<LF>the collector.@"
 QuestSay_G_CERULEAN_22_3:
 	text "My fishing lure!"
 	line "Thank you so much!"
@@ -20411,146 +20360,155 @@ QuestSay_G_CERULEAN_22_3:
 QuestTitle_G_CERULEAN_22:
 	db "LOST: MY<LF>FISHING LURE@"
 QuestTeaser_G_CERULEAN_22:
-	db "Lost: a fishing<LF>lure on ROUTE 4.@"
+	db "Lost: a fishing<LF>lure on ROUTE 25.@"
 
 QuestHint_G_CERULEAN_23_1:
-	db "Knock out 6<LF>RATTATA on<LF>ROUTE 4.@"
+	db "Knock out 4<LF>SPEAROW on<LF>ROUTE 4.@"
 QuestSay_G_CERULEAN_23_1:
 	text "That is enough"
-	line "RATTATA for now."
+	line "SPEAROW for now."
 	prompt
 QuestHint_G_CERULEAN_23_2:
-	db "Report to the<LF>collector,<LF>CERULEAN.@"
+	db "Report to the<LF>collector.@"
 QuestSay_G_CERULEAN_23_2:
 	text "You calmed the"
-	line "RATTATA down?"
+	line "SPEAROW down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_CERULEAN_23:
-	db "6 RATTATA<LF>TROUBLE@"
+	db "4 SPEAROW<LF>TROUBLE@"
 QuestTeaser_G_CERULEAN_23:
-	db "Too many RATTATA<LF>on ROUTE 4!@"
+	db "Too many SPEAROW<LF>on ROUTE 4!@"
 
 QuestHint_G_CERULEAN_24_1:
-	db "Ask the<LF>PICNICKER HOPE.@"
+	db "Ask PICNICKER<LF>HOPE.@"
 QuestSay_G_CERULEAN_24_1:
-	text "My friend always"
-	line "wins at"
-	cont "rock-paper-scissors."
-	cont "Maybe a DUSTOX can"
-	cont "teach me. Show me"
+	text "I have read all"
+	line "about ZUBAT but"
+	cont "never met one."
+	cont "Could you show me"
 	cont "yours?"
 	prompt
 QuestHint_G_CERULEAN_24_2:
-	db "Show a DUSTOX<LF>to the<LF>PICNICKER HOPE.@"
+	db "Show PICNICKER<LF>HOPE a ZUBAT.@"
 QuestSay_G_CERULEAN_24_2:
-	text "I see… it always"
-	line "picks rock. Now I"
-	cont "will win! Here!"
+	text "Wow, a real ZUBAT!"
+	line "It is even better"
+	cont "than in books."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_CERULEAN_24:
-	db "ROCK PAPER@"
+	db "A POKéMON PEN<LF>PAL@"
 QuestTeaser_G_CERULEAN_24:
-	db "Help me win<LF>rock-paper-scissors.@"
+	db "I want to meet a<LF>ZUBAT.@"
 
 QuestHint_G_CERULEAN_25_1:
-	db "Ask the<LF>collector,<LF>CERULEAN.@"
+	db "Ask PICNICKER<LF>HOPE.@"
 QuestSay_G_CERULEAN_25_1:
-	text "I lost my compass"
-	line "on ROUTE 25. Could"
+	text "I lost my"
+	line "sketchbook on"
+	cont "ROUTE 25. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_CERULEAN_25_2:
-	db "Search ROUTE 25<LF>for the<LF>compass.@"
+	db "Search ROUTE 25<LF>for the<LF>sketchbook.@"
 QuestSay_G_CERULEAN_25_2:
 	text "Found it! A"
-	line "compass, just like"
-	cont "the note said."
+	line "sketchbook, just"
+	cont "like the note"
+	cont "said."
 	prompt
 QuestHint_G_CERULEAN_25_3:
-	db "Return it to<LF>the collector,<LF>CERULEAN.@"
+	db "Return it to<LF>PICNICKER HOPE.@"
 QuestSay_G_CERULEAN_25_3:
-	text "My compass! Thank"
-	line "you so much!"
+	text "My sketchbook!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_CERULEAN_25:
-	db "LOST: MY<LF>COMPASS@"
+	db "LOST: MY<LF>SKETCHBOOK@"
 QuestTeaser_G_CERULEAN_25:
-	db "Lost: a compass on<LF>ROUTE 25.@"
+	db "Lost: a sketchbook<LF>on ROUTE 25.@"
 
 QuestHint_G_CERULEAN_26_1:
-	db "Knock out 8<LF>DUSTOX on ROUTE<LF>25.@"
+	db "Knock out 6<LF>VENONAT on<LF>ROUTE 25.@"
 QuestSay_G_CERULEAN_26_1:
 	text "That is enough"
-	line "DUSTOX for now."
+	line "VENONAT for now."
 	prompt
 QuestHint_G_CERULEAN_26_2:
-	db "Report to the<LF>PICNICKER HOPE.@"
+	db "Report to the<LF>collector.@"
 QuestSay_G_CERULEAN_26_2:
 	text "You calmed the"
-	line "DUSTOX down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "VENONAT down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_CERULEAN_26:
-	db "8 DUSTOX<LF>TROUBLE@"
+	db "6 VENONAT<LF>TROUBLE@"
 QuestTeaser_G_CERULEAN_26:
-	db "Too many DUSTOX on<LF>ROUTE 25!@"
+	db "Too many VENONAT<LF>on ROUTE 25!@"
+
+
+SECTION "Quest Text 26", ROMX
 
 QuestHint_G_CERULEAN_27_1:
-	db "Ask the<LF>PICNICKER HOPE.@"
+	db "Ask the guide<LF>in the CERULEAN<LF>CENTER.@"
 QuestSay_G_CERULEAN_27_1:
-	text "Something goes"
-	line "boing, boing on"
-	cont "ROUTE 25 every"
-	cont "night. Please go"
-	cont "find out what!"
+	text "The trees on ROUTE"
+	line "4 dropped so many"
+	cont "BERRIES I cannot"
+	cont "carry them. Go"
+	cont "look, take some"
+	cont "home!"
 	prompt
 QuestHint_G_CERULEAN_27_2:
-	db "Go look on<LF>ROUTE 25.@"
+	db "Go look on<LF>ROUTE 4.@"
 QuestSay_G_CERULEAN_27_2:
-	text "A POKéMON bouncing"
-	line "on its tail in the"
-	cont "moonlight. Boing!"
+	text "BERRIES"
+	line "everywhere! Wild"
+	cont "POKéMON are having"
+	cont "a feast."
 	prompt
 QuestHint_G_CERULEAN_27_3:
-	db "Tell the<LF>PICNICKER HOPE.@"
+	db "Tell the guide<LF>in the CERULEAN<LF>CENTER.@"
 QuestSay_G_CERULEAN_27_3:
-	text "Just a bouncing"
-	line "POKéMON? I can"
-	cont "sleep now. Thanks!"
+	text "The POKéMON ate"
+	line "them all? That is"
+	cont "a happy ending."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_CERULEAN_27:
-	db "NIGHT NOISES@"
+	db "TOO MANY<LF>BERRIES@"
 QuestTeaser_G_CERULEAN_27:
-	db "Strange noises at<LF>night!@"
+	db "Help! Too many<LF>BERRIES!@"
 
 QuestHint_G_CERULEAN_28_1:
-	db "Show a CATERPIE<LF>to the<LF>PICNICKER HOPE.@"
+	db "Show the<LF>collector a<LF>METAPOD.@"
 QuestSay_G_CERULEAN_28_1:
-	text "A CATERPIE! I have"
+	text "A METAPOD! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CERULEAN_28:
-	db "SHOW ME A<LF>CATERPIE@"
+	db "SHOW ME A<LF>METAPOD@"
 QuestTeaser_G_CERULEAN_28:
-	db "Wanted: a look at<LF>a CATERPIE.@"
+	db "Wanted: a look at<LF>a METAPOD.@"
 
 QuestHint_G_CERULEAN_29_1:
-	db "Ask the<LF>PICNICKER HOPE.@"
+	db "Ask the<LF>collector in<LF>CERULEAN.@"
 QuestSay_G_CERULEAN_29_1:
 	text "I would love to"
-	line "raise a RATICATE"
+	line "raise a SPEAROW"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_CERULEAN_29_2:
-	db "Bring the<LF>PICNICKER HOPE<LF>a RATICATE EGG.@"
+	db "Bring the<LF>collector a<LF>SPEAROW EGG.@"
 QuestSay_G_CERULEAN_29_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -20561,19 +20519,19 @@ QuestSay_G_CERULEAN_29_2:
 QuestTitle_G_CERULEAN_29:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_CERULEAN_29:
-	db "Wanted: a RATICATE<LF>EGG.@"
+	db "Wanted: a SPEAROW<LF>EGG.@"
 
 QuestHint_G_CERULEAN_30_1:
-	db "Get the parcel:<LF>PICNICKER HOPE.@"
+	db "Get the parcel<LF>from PICNICKER<LF>HOPE.@"
 QuestSay_G_CERULEAN_30_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "swimmer in"
-	cont "VERMILION."
+	cont "collector in"
+	cont "VERMILION PORT."
 	prompt
 QuestHint_G_CERULEAN_30_2:
-	db "Take it to the<LF>swimmer,<LF>VERMILION.@"
+	db "Take it to the<LF>collector in<LF>VERMILION PORT.@"
 QuestSay_G_CERULEAN_30_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -20586,16 +20544,16 @@ QuestTeaser_G_CERULEAN_30:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CERULEAN_31_1:
-	db "Get the parcel:<LF>guide, CERULEAN<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>collector.@"
 QuestSay_G_CERULEAN_31_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to the"
-	cont "man in DIGLETTS"
-	cont "CAVE."
+	cont "this parcel to"
+	cont "SAILOR HARRY on"
+	cont "ROUTE 38."
 	prompt
 QuestHint_G_CERULEAN_31_2:
-	db "Take it to the<LF>man, DIGLETTS<LF>CAVE.@"
+	db "Take it to<LF>SAILOR HARRY.@"
 QuestSay_G_CERULEAN_31_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -20608,44 +20566,42 @@ QuestTeaser_G_CERULEAN_31:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VERMILION_0_1:
-	db "Ask the<LF>swimmer,<LF>VERMILION.@"
+	db "Ask the fishing<LF>guru.@"
 QuestSay_G_VERMILION_0_1:
-	text "I lost my"
-	line "sketchbook on"
-	cont "DIGLETTS CAVE."
+	text "I lost my scarf on"
+	line "DIGLETTS CAVE."
 	cont "Could you look for"
 	cont "it?"
 	prompt
 QuestHint_G_VERMILION_0_2:
-	db "Search DIGLETTS<LF>CAVE for the<LF>sketchbook.@"
+	db "Search DIGLETTS<LF>CAVE for the<LF>scarf.@"
 QuestSay_G_VERMILION_0_2:
-	text "Found it! A"
-	line "sketchbook, just"
-	cont "like the note"
+	text "Found it! A scarf,"
+	line "just like the note"
 	cont "said."
 	prompt
 QuestHint_G_VERMILION_0_3:
-	db "Return it to<LF>the swimmer,<LF>VERMILION.@"
+	db "Return it to<LF>the fishing<LF>guru.@"
 QuestSay_G_VERMILION_0_3:
-	text "My sketchbook!"
-	line "Thank you so much!"
+	text "My scarf! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_VERMILION_0:
-	db "LOST: MY<LF>SKETCHBOOK@"
+	db "LOST: MY SCARF@"
 QuestTeaser_G_VERMILION_0:
-	db "Lost: a sketchbook<LF>on DIGLETTS CAVE.@"
+	db "Lost: a scarf on<LF>DIGLETTS CAVE.@"
 
 QuestHint_G_VERMILION_1_1:
-	db "Ask the man,<LF>DIGLETTS CAVE.@"
+	db "Ask the swimmer<LF>in VERMILION.@"
 QuestSay_G_VERMILION_1_1:
 	text "I would love to"
-	line "raise a RATICATE"
+	line "raise a PIDGEOTTO"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_VERMILION_1_2:
-	db "Bring the man,<LF>DIGLETTS CAVE a<LF>RATICATE EGG.@"
+	db "Bring the<LF>swimmer a<LF>PIDGEOTTO EGG.@"
 QuestSay_G_VERMILION_1_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -20656,93 +20612,74 @@ QuestSay_G_VERMILION_1_2:
 QuestTitle_G_VERMILION_1:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_VERMILION_1:
-	db "Wanted: a RATICATE<LF>EGG.@"
+	db "Wanted: a<LF>PIDGEOTTO EGG.@"
 
 QuestHint_G_VERMILION_2_1:
-	db "Ask the SAILOR<LF>HARRY.@"
+	db "Ask the fishing<LF>guru.@"
 QuestSay_G_VERMILION_2_1:
-	text "Every time I shout"
-	line "on ROUTE 38,"
-	cont "something shouts"
-	cont "back wrong. Who is"
-	cont "it?"
+	text "I trained all day"
+	line "and forgot to"
+	cont "bring a drink!"
+	cont "Please, a REPEL,"
+	cont "quick!"
 	prompt
 QuestHint_G_VERMILION_2_2:
-	db "Go look on<LF>ROUTE 38.@"
+	db "Bring the<LF>fishing guru a<LF>REPEL.@"
 QuestSay_G_VERMILION_2_2:
-	text "You shout."
-	line "Something giggles"
-	cont "and runs off. A"
-	cont "prankster POKéMON!"
-	prompt
-QuestHint_G_VERMILION_2_3:
-	db "Tell the SAILOR<LF>HARRY.@"
-QuestSay_G_VERMILION_2_3:
-	text "A prankster"
-	line "POKéMON! I knew it"
-	cont "was not a ghost."
-	cont "Thanks!"
+	text "Gulp gulp… Ahh!"
+	line "You saved me! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_VERMILION_2:
-	db "THE ECHO@"
+	db "SODA EMERGENCY@"
 QuestTeaser_G_VERMILION_2:
-	db "Who keeps copying<LF>my voice?@"
+	db "Urgent: I need a<LF>drink!@"
 
 QuestHint_G_VERMILION_3_1:
-	db "Ask the sailor,<LF>VERMILION PORT.@"
+	db "Ask SAILOR<LF>HARRY.@"
 QuestSay_G_VERMILION_3_1:
-	text "The trees on ROUTE"
-	line "38 dropped so many"
-	cont "BERRIES I cannot"
-	cont "carry them. Go"
-	cont "look, take some"
-	cont "home!"
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: a"
+	cont "REPEL. Could you"
+	cont "bring one?"
 	prompt
 QuestHint_G_VERMILION_3_2:
-	db "Go look on<LF>ROUTE 38.@"
+	db "Bring SAILOR<LF>HARRY a REPEL.@"
 QuestSay_G_VERMILION_3_2:
-	text "BERRIES"
-	line "everywhere! Wild"
-	cont "POKéMON are having"
-	cont "a feast."
-	prompt
-QuestHint_G_VERMILION_3_3:
-	db "Tell the<LF>sailor,<LF>VERMILION PORT.@"
-QuestSay_G_VERMILION_3_3:
-	text "The POKéMON ate"
-	line "them all? That is"
-	cont "a happy ending."
-	cont "Thanks!"
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
 	prompt
 QuestTitle_G_VERMILION_3:
-	db "TOO MANY<LF>BERRIES@"
+	db "PICNIC FOR ONE@"
 QuestTeaser_G_VERMILION_3:
-	db "Help! Too many<LF>BERRIES!@"
+	db "My picnic needs<LF>one more thing.@"
 
 QuestHint_G_VERMILION_4_1:
-	db "Show a RATICATE<LF>to the swimmer,<LF>VERMILION.@"
+	db "Show the bug<LF>catcher a<LF>RATTATA.@"
 QuestSay_G_VERMILION_4_1:
-	text "A RATICATE! I have"
+	text "A RATTATA! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VERMILION_4:
-	db "SHOW ME A<LF>RATICATE@"
+	db "SHOW ME A<LF>RATTATA@"
 QuestTeaser_G_VERMILION_4:
-	db "Wanted: a look at<LF>a RATICATE.@"
+	db "Wanted: a look at<LF>a RATTATA.@"
 
 QuestHint_G_VERMILION_5_1:
-	db "Get the parcel:<LF>collector,<LF>VERMILION PORT.@"
+	db "Get the parcel<LF>from the<LF>collector.@"
 QuestSay_G_VERMILION_5_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "old woman in SOUL"
-	cont "HOUSE."
+	cont "old woman in a"
+	cont "SOUL house."
 	prompt
 QuestHint_G_VERMILION_5_2:
-	db "Take it to the<LF>old woman, SOUL<LF>HOUSE.@"
+	db "Take it to the<LF>old woman in a<LF>SOUL house.@"
 QuestSay_G_VERMILION_5_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -20755,36 +20692,35 @@ QuestTeaser_G_VERMILION_5:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VERMILION_6_1:
-	db "Ask the<LF>swimmer,<LF>VERMILION.@"
+	db "Get the parcel<LF>from the bug<LF>catcher.@"
 QuestSay_G_VERMILION_6_1:
-	text "I have read all"
-	line "about RATICATE but"
-	cont "never met one."
-	cont "Could you show me"
-	cont "yours?"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "old woman in a"
+	cont "LAVENDER house."
 	prompt
 QuestHint_G_VERMILION_6_2:
-	db "Show a RATICATE<LF>to the swimmer,<LF>VERMILION.@"
+	db "Take it to the<LF>old woman in a<LF>LAVENDER house.@"
 QuestSay_G_VERMILION_6_2:
-	text "Wow, a real"
-	line "RATICATE! It is"
-	cont "even better than"
-	cont "in books. Thank"
-	cont "you!"
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_VERMILION_6:
-	db "A POKéMON PEN<LF>PAL@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_VERMILION_6:
-	db "I want to meet a<LF>RATICATE.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VERMILION_7_1:
-	db "Knock out 8<LF>DUGTRIO on<LF>DIGLETTS CAVE.@"
+	db "Knock out 6<LF>DUGTRIO on<LF>DIGLETTS CAVE.@"
 QuestSay_G_VERMILION_7_1:
 	text "That is enough"
 	line "DUGTRIO for now."
 	prompt
 QuestHint_G_VERMILION_7_2:
-	db "Report to the<LF>sailor,<LF>VERMILION PORT.@"
+	db "Report to the<LF>fishing guru.@"
 QuestSay_G_VERMILION_7_2:
 	text "You calmed the"
 	line "DUGTRIO down?"
@@ -20793,42 +20729,51 @@ QuestSay_G_VERMILION_7_2:
 	cont "again."
 	prompt
 QuestTitle_G_VERMILION_7:
-	db "8 DUGTRIO<LF>TROUBLE@"
+	db "6 DUGTRIO<LF>TROUBLE@"
 QuestTeaser_G_VERMILION_7:
 	db "Too many DUGTRIO<LF>on DIGLETTS CAVE!@"
 
 QuestHint_G_VERMILION_8_1:
-	db "Ask the sailor,<LF>VERMILION PORT.@"
+	db "Ask SAILOR<LF>HARRY.@"
 QuestSay_G_VERMILION_8_1:
-	text "I trained all day"
-	line "and forgot to"
-	cont "bring a drink!"
-	cont "Please, a BERRY,"
-	cont "quick!"
+	text "Every morning a"
+	line "BERRY sits on my"
+	cont "doorstep. I bet a"
+	cont "POKéMON from ROUTE"
+	cont "38 leaves it. Go"
+	cont "see?"
 	prompt
 QuestHint_G_VERMILION_8_2:
-	db "Bring a BERRY<LF>to the sailor,<LF>VERMILION PORT.@"
+	db "Go look on<LF>ROUTE 38.@"
 QuestSay_G_VERMILION_8_2:
-	text "Gulp gulp… Ahh!"
-	line "You saved me! Take"
-	cont "this!"
+	text "Little paw prints"
+	line "and BERRY juice. A"
+	cont "shy POKéMON lives"
+	cont "around here!"
+	prompt
+QuestHint_G_VERMILION_8_3:
+	db "Tell SAILOR<LF>HARRY.@"
+QuestSay_G_VERMILION_8_3:
+	text "A shy POKéMON? How"
+	line "sweet! Here, for"
+	cont "your trouble."
 	prompt
 QuestTitle_G_VERMILION_8:
-	db "SODA EMERGENCY@"
+	db "A BERRY A DAY@"
 QuestTeaser_G_VERMILION_8:
-	db "Urgent: I need a<LF>drink!@"
+	db "Someone leaves a<LF>BERRY at my door.@"
 
 QuestHint_G_VERMILION_9_1:
-	db "Get the parcel:<LF>man, DIGLETTS<LF>CAVE.@"
+	db "Get the parcel<LF>from the<LF>swimmer.@"
 QuestSay_G_VERMILION_9_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "teacher in"
-	cont "LAVENDER."
+	cont "teacher in the"
+	cont "LAVENDER CENTER."
 	prompt
 QuestHint_G_VERMILION_9_2:
-	db "Take it to the<LF>teacher,<LF>LAVENDER.@"
+	db "Take it to the<LF>teacher.@"
 QuestSay_G_VERMILION_9_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -20841,16 +20786,16 @@ QuestTeaser_G_VERMILION_9:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VERMILION_10_1:
-	db "Get the parcel:<LF>sailor,<LF>VERMILION PORT.@"
+	db "Get the parcel<LF>from the<LF>sailor.@"
 QuestSay_G_VERMILION_10_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "teacher in"
-	cont "LAVENDER."
+	cont "old woman in a"
+	cont "LAVENDER house."
 	prompt
 QuestHint_G_VERMILION_10_2:
-	db "Take it to the<LF>teacher,<LF>LAVENDER.@"
+	db "Take it to the<LF>old woman in a<LF>LAVENDER house.@"
 QuestSay_G_VERMILION_10_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -20863,49 +20808,47 @@ QuestTeaser_G_VERMILION_10:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VERMILION_11_1:
-	db "Ask the SAILOR<LF>HARRY.@"
+	db "Ask SAILOR<LF>HARRY.@"
 QuestSay_G_VERMILION_11_1:
-	text "Every morning a"
-	line "BERRY sits on my"
-	cont "doorstep. I bet a"
-	cont "POKéMON from"
-	cont "DIGLETTS CAVE"
-	cont "leaves it. Go see?"
+	text "My POKéMON SPOT"
+	line "ran off toward"
+	cont "ROUTE 38. It comes"
+	cont "back when it is"
+	cont "ready, but can you"
+	cont "check?"
 	prompt
 QuestHint_G_VERMILION_11_2:
-	db "Go look on<LF>DIGLETTS CAVE.@"
+	db "Go look on<LF>ROUTE 38.@"
 QuestSay_G_VERMILION_11_2:
-	text "Little paw prints"
-	line "and BERRY juice. A"
-	cont "shy POKéMON lives"
-	cont "around here!"
+	text "SPOT is chasing"
+	line "butterflies. It"
+	cont "looks happy and"
+	cont "heads home."
 	prompt
 QuestHint_G_VERMILION_11_3:
-	db "Tell the SAILOR<LF>HARRY.@"
+	db "Tell SAILOR<LF>HARRY.@"
 QuestSay_G_VERMILION_11_3:
-	text "A shy POKéMON? How"
-	line "sweet! Here, for"
-	cont "your trouble."
+	text "SPOT came home"
+	line "tired and happy."
+	cont "Thank you for"
+	cont "checking!"
 	prompt
 QuestTitle_G_VERMILION_11:
-	db "A BERRY A DAY@"
+	db "WHERE IS SPOT?@"
 QuestTeaser_G_VERMILION_11:
-	db "Someone leaves a<LF>BERRY at my door.@"
-
-
-SECTION "Quest Text 27", ROMX
+	db "Have you seen my<LF>POKéMON SPOT?@"
 
 QuestHint_G_VERMILION_12_1:
-	db "Get the parcel:<LF>teacher,<LF>VERMILION.@"
+	db "Get the parcel<LF>from the<LF>swimmer.@"
 QuestSay_G_VERMILION_12_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "boy in LAVENDER"
-	cont "CENTER."
+	cont "teacher in"
+	cont "LAVENDER."
 	prompt
 QuestHint_G_VERMILION_12_2:
-	db "Take it to the<LF>boy, LAVENDER<LF>CENTER.@"
+	db "Take it to the<LF>teacher in<LF>LAVENDER.@"
 QuestSay_G_VERMILION_12_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -20918,29 +20861,29 @@ QuestTeaser_G_VERMILION_12:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VERMILION_13_1:
-	db "Show a DIGLETT<LF>to the sailor,<LF>VERMILION PORT.@"
+	db "Show the bug<LF>catcher a<LF>MILTANK.@"
 QuestSay_G_VERMILION_13_1:
-	text "A DIGLETT! I have"
+	text "A MILTANK! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VERMILION_13:
-	db "SHOW ME A<LF>DIGLETT@"
+	db "SHOW ME A<LF>MILTANK@"
 QuestTeaser_G_VERMILION_13:
-	db "Wanted: a look at<LF>a DIGLETT.@"
+	db "Wanted: a look at<LF>a MILTANK.@"
 
 QuestHint_G_VERMILION_14_1:
-	db "Get the parcel:<LF>SAILOR HARRY.@"
+	db "Get the parcel<LF>from the<LF>collector.@"
 QuestSay_G_VERMILION_14_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "old man in"
-	cont "LAVENDER."
+	cont "old woman in a"
+	cont "SOUL house."
 	prompt
 QuestHint_G_VERMILION_14_2:
-	db "Take it to the<LF>old man,<LF>LAVENDER.@"
+	db "Take it to the<LF>old woman in a<LF>SOUL house.@"
 QuestSay_G_VERMILION_14_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -20953,67 +20896,53 @@ QuestTeaser_G_VERMILION_14:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VERMILION_15_1:
-	db "Ask the sailor,<LF>VERMILION PORT.@"
+	db "Ask SAILOR<LF>HARRY.@"
 QuestSay_G_VERMILION_15_1:
-	text "There are huge"
-	line "footprints on"
-	cont "DIGLETTS CAVE!"
-	cont "Could you see what"
-	cont "made them?"
+	text "Something goes"
+	line "boing, boing on"
+	cont "ROUTE 38 every"
+	cont "night. Please go"
+	cont "find out what!"
 	prompt
 QuestHint_G_VERMILION_15_2:
-	db "Go look on<LF>DIGLETTS CAVE.@"
+	db "Go look on<LF>ROUTE 38.@"
 QuestSay_G_VERMILION_15_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
+	text "A POKéMON bouncing"
+	line "on its tail in the"
+	cont "moonlight. Boing!"
 	prompt
 QuestHint_G_VERMILION_15_3:
-	db "Tell the<LF>sailor,<LF>VERMILION PORT.@"
+	db "Tell SAILOR<LF>HARRY.@"
 QuestSay_G_VERMILION_15_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
+	text "Just a bouncing"
+	line "POKéMON? I can"
+	cont "sleep now. Thanks!"
 	prompt
 QuestTitle_G_VERMILION_15:
-	db "FOOTPRINT<LF>MYSTERY@"
+	db "NIGHT NOISES@"
 QuestTeaser_G_VERMILION_15:
-	db "Giant footprints?!@"
+	db "Strange noises at<LF>night!@"
 
 QuestHint_G_VERMILION_16_1:
-	db "Ask the SAILOR<LF>HARRY.@"
+	db "Ask the sailor<LF>in VERMILION<LF>PORT.@"
 QuestSay_G_VERMILION_16_1:
-	text "The trees on"
-	line "DIGLETTS CAVE"
-	cont "dropped so many"
-	cont "BERRIES I cannot"
-	cont "carry them. Go"
-	cont "look, take some"
-	cont "home!"
+	text "I want a POKéMON"
+	line "friend. Is a"
+	cont "RATTATA nice? Show"
+	cont "me yours, please!"
 	prompt
 QuestHint_G_VERMILION_16_2:
-	db "Go look on<LF>DIGLETTS CAVE.@"
+	db "Show the sailor<LF>in VERMILION<LF>PORT a RATTATA.@"
 QuestSay_G_VERMILION_16_2:
-	text "BERRIES"
-	line "everywhere! Wild"
-	cont "POKéMON are having"
-	cont "a feast."
-	prompt
-QuestHint_G_VERMILION_16_3:
-	db "Tell the SAILOR<LF>HARRY.@"
-QuestSay_G_VERMILION_16_3:
-	text "The POKéMON ate"
-	line "them all? That is"
-	cont "a happy ending."
-	cont "Thanks!"
+	text "It is so friendly!"
+	line "I want one now."
+	cont "Thanks for showing"
+	cont "me!"
 	prompt
 QuestTitle_G_VERMILION_16:
-	db "TOO MANY<LF>BERRIES@"
+	db "BEST FRIENDS@"
 QuestTeaser_G_VERMILION_16:
-	db "Help! Too many<LF>BERRIES!@"
+	db "Is a RATTATA a<LF>good friend?@"
 
 QuestHint_G_VERMILION_17_1:
 	db "Knock out 4<LF>MILTANK on<LF>ROUTE 38.@"
@@ -21022,7 +20951,7 @@ QuestSay_G_VERMILION_17_1:
 	line "MILTANK for now."
 	prompt
 QuestHint_G_VERMILION_17_2:
-	db "Report to the<LF>sailor,<LF>VERMILION PORT.@"
+	db "Report to the<LF>collector in<LF>VERMILION PORT.@"
 QuestSay_G_VERMILION_17_2:
 	text "You calmed the"
 	line "MILTANK down?"
@@ -21036,13 +20965,13 @@ QuestTeaser_G_VERMILION_17:
 	db "Too many MILTANK<LF>on ROUTE 38!@"
 
 QuestHint_G_VERMILION_18_1:
-	db "Knock out 8<LF>DIGLETT on<LF>DIGLETTS CAVE.@"
+	db "Knock out 6<LF>DIGLETT on<LF>DIGLETTS CAVE.@"
 QuestSay_G_VERMILION_18_1:
 	text "That is enough"
 	line "DIGLETT for now."
 	prompt
 QuestHint_G_VERMILION_18_2:
-	db "Report to the<LF>sailor,<LF>VERMILION PORT.@"
+	db "Report to the<LF>man in DIGLETTS<LF>CAVE.@"
 QuestSay_G_VERMILION_18_2:
 	text "You calmed the"
 	line "DIGLETT down?"
@@ -21051,18 +20980,21 @@ QuestSay_G_VERMILION_18_2:
 	cont "again."
 	prompt
 QuestTitle_G_VERMILION_18:
-	db "8 DIGLETT<LF>TROUBLE@"
+	db "6 DIGLETT<LF>TROUBLE@"
 QuestTeaser_G_VERMILION_18:
 	db "Too many DIGLETT<LF>on DIGLETTS CAVE!@"
 
+
+SECTION "Quest Text 27", ROMX
+
 QuestHint_G_VERMILION_19_1:
-	db "Knock out 5<LF>PIDGEOTTO on<LF>ROUTE 38.@"
+	db "Knock out 8<LF>PIDGEOTTO on<LF>ROUTE 38.@"
 QuestSay_G_VERMILION_19_1:
 	text "That is enough"
 	line "PIDGEOTTO for now."
 	prompt
 QuestHint_G_VERMILION_19_2:
-	db "Report to the<LF>swimmer,<LF>VERMILION.@"
+	db "Report to the<LF>sailor in<LF>VERMILION PORT.@"
 QuestSay_G_VERMILION_19_2:
 	text "You calmed the"
 	line "PIDGEOTTO down?"
@@ -21071,131 +21003,131 @@ QuestSay_G_VERMILION_19_2:
 	cont "again."
 	prompt
 QuestTitle_G_VERMILION_19:
-	db "5 PIDGEOTTO<LF>TROUBLE@"
+	db "8 PIDGEOTTO<LF>TROUBLE@"
 QuestTeaser_G_VERMILION_19:
 	db "Too many PIDGEOTTO<LF>on ROUTE 38!@"
 
 QuestHint_G_VERMILION_20_1:
-	db "Ask the<LF>swimmer,<LF>VERMILION.@"
+	db "Ask the swimmer<LF>in VERMILION.@"
 QuestSay_G_VERMILION_20_1:
-	text "I lost my lunchbox"
-	line "on ROUTE 38. Could"
-	cont "you look for it?"
+	text "I lost my lucky"
+	line "hat on DIGLETTS"
+	cont "CAVE. Could you"
+	cont "look for it?"
 	prompt
 QuestHint_G_VERMILION_20_2:
-	db "Search ROUTE 38<LF>for the<LF>lunchbox.@"
+	db "Search DIGLETTS<LF>CAVE for the<LF>lucky hat.@"
 QuestSay_G_VERMILION_20_2:
-	text "Found it! A"
-	line "lunchbox, just"
-	cont "like the note"
-	cont "said."
+	text "Found it! A lucky"
+	line "hat, just like the"
+	cont "note said."
 	prompt
 QuestHint_G_VERMILION_20_3:
-	db "Return it to<LF>the swimmer,<LF>VERMILION.@"
+	db "Return it to<LF>the swimmer in<LF>VERMILION.@"
 QuestSay_G_VERMILION_20_3:
-	text "My lunchbox! Thank"
-	line "you so much!"
+	text "My lucky hat!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_VERMILION_20:
-	db "LOST: MY<LF>LUNCHBOX@"
+	db "LOST: MY LUCKY<LF>HAT@"
 QuestTeaser_G_VERMILION_20:
-	db "Lost: a lunchbox<LF>on ROUTE 38.@"
+	db "Lost: a lucky hat<LF>on DIGLETTS CAVE.@"
 
 QuestHint_G_VERMILION_21_1:
-	db "Show a DUGTRIO<LF>to the swimmer,<LF>VERMILION.@"
+	db "Show the<LF>collector a<LF>RATICATE.@"
 QuestSay_G_VERMILION_21_1:
-	text "A DUGTRIO! I have"
+	text "A RATICATE! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VERMILION_21:
-	db "SHOW ME A<LF>DUGTRIO@"
+	db "SHOW ME A<LF>RATICATE@"
 QuestTeaser_G_VERMILION_21:
-	db "Wanted: a look at<LF>a DUGTRIO.@"
+	db "Wanted: a look at<LF>a RATICATE.@"
 
 QuestHint_G_VERMILION_22_1:
-	db "Show a RATTATA<LF>to the SAILOR<LF>HARRY.@"
+	db "Show the sailor<LF>a MAGNEMITE.@"
 QuestSay_G_VERMILION_22_1:
-	text "A RATTATA! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A MAGNEMITE! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_VERMILION_22:
-	db "SHOW ME A<LF>RATTATA@"
+	db "SHOW ME A<LF>MAGNEMITE@"
 QuestTeaser_G_VERMILION_22:
-	db "Wanted: a look at<LF>a RATTATA.@"
+	db "Wanted: a look at<LF>a MAGNEMITE.@"
 
 QuestHint_G_VERMILION_23_1:
-	db "Knock out 4<LF>RATTATA on<LF>ROUTE 38.@"
+	db "Knock out 8<LF>MILTANK on<LF>ROUTE 38.@"
 QuestSay_G_VERMILION_23_1:
 	text "That is enough"
-	line "RATTATA for now."
+	line "MILTANK for now."
 	prompt
 QuestHint_G_VERMILION_23_2:
-	db "Report to the<LF>SAILOR HARRY.@"
+	db "Report to<LF>SAILOR HARRY.@"
 QuestSay_G_VERMILION_23_2:
 	text "You calmed the"
-	line "RATTATA down?"
+	line "MILTANK down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_VERMILION_23:
-	db "4 RATTATA<LF>TROUBLE@"
+	db "8 MILTANK<LF>TROUBLE@"
 QuestTeaser_G_VERMILION_23:
-	db "Too many RATTATA<LF>on ROUTE 38!@"
+	db "Too many MILTANK<LF>on ROUTE 38!@"
 
 QuestHint_G_VERMILION_24_1:
-	db "Show a MILTANK<LF>to the SAILOR<LF>HARRY.@"
+	db "Show the<LF>swimmer a<LF>NOCTOWL.@"
 QuestSay_G_VERMILION_24_1:
-	text "A MILTANK! I have"
+	text "A NOCTOWL! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VERMILION_24:
-	db "SHOW ME A<LF>MILTANK@"
+	db "SHOW ME A<LF>NOCTOWL@"
 QuestTeaser_G_VERMILION_24:
-	db "Wanted: a look at<LF>a MILTANK.@"
+	db "Wanted: a look at<LF>a NOCTOWL.@"
 
 QuestHint_G_VERMILION_25_1:
-	db "Ask the man,<LF>DIGLETTS CAVE.@"
+	db "Ask the sailor.@"
 QuestSay_G_VERMILION_25_1:
-	text "I lost my scarf on"
-	line "ROUTE 38. Could"
+	text "I lost my compass"
+	line "on ROUTE 38. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_VERMILION_25_2:
-	db "Search ROUTE 38<LF>for the scarf.@"
+	db "Search ROUTE 38<LF>for the<LF>compass.@"
 QuestSay_G_VERMILION_25_2:
-	text "Found it! A scarf,"
-	line "just like the note"
-	cont "said."
+	text "Found it! A"
+	line "compass, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_VERMILION_25_3:
-	db "Return it to<LF>the man,<LF>DIGLETTS CAVE.@"
+	db "Return it to<LF>the sailor.@"
 QuestSay_G_VERMILION_25_3:
-	text "My scarf! Thank"
+	text "My compass! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_VERMILION_25:
-	db "LOST: MY SCARF@"
+	db "LOST: MY<LF>COMPASS@"
 QuestTeaser_G_VERMILION_25:
-	db "Lost: a scarf on<LF>ROUTE 38.@"
+	db "Lost: a compass on<LF>ROUTE 38.@"
 
 QuestHint_G_VERMILION_26_1:
-	db "Ask the SAILOR<LF>HARRY.@"
+	db "Ask the bug<LF>catcher.@"
 QuestSay_G_VERMILION_26_1:
 	text "I would love to"
-	line "raise a NOCTOWL"
+	line "raise a MILTANK"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_VERMILION_26_2:
-	db "Bring the<LF>SAILOR HARRY a<LF>NOCTOWL EGG.@"
+	db "Bring the bug<LF>catcher a<LF>MILTANK EGG.@"
 QuestSay_G_VERMILION_26_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -21206,50 +21138,49 @@ QuestSay_G_VERMILION_26_2:
 QuestTitle_G_VERMILION_26:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_VERMILION_26:
-	db "Wanted: a NOCTOWL<LF>EGG.@"
+	db "Wanted: a MILTANK<LF>EGG.@"
 
 QuestHint_G_VERMILION_27_1:
-	db "Ask the<LF>collector,<LF>VERMILION PORT.@"
+	db "Ask the<LF>collector in<LF>VERMILION PORT.@"
 QuestSay_G_VERMILION_27_1:
-	text "I lost my bracelet"
+	text "I lost my glasses"
 	line "on DIGLETTS CAVE."
 	cont "Could you look for"
 	cont "it?"
 	prompt
 QuestHint_G_VERMILION_27_2:
-	db "Search DIGLETTS<LF>CAVE for the<LF>bracelet.@"
+	db "Search DIGLETTS<LF>CAVE for the<LF>glasses.@"
 QuestSay_G_VERMILION_27_2:
 	text "Found it! A"
-	line "bracelet, just"
-	cont "like the note"
-	cont "said."
+	line "glasses, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_VERMILION_27_3:
-	db "Return it to<LF>the collector,<LF>VERMILION PORT.@"
+	db "Return it to<LF>the collector.@"
 QuestSay_G_VERMILION_27_3:
-	text "My bracelet! Thank"
+	text "My glasses! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_VERMILION_27:
-	db "LOST: MY<LF>BRACELET@"
+	db "LOST: MY<LF>GLASSES@"
 QuestTeaser_G_VERMILION_27:
-	db "Lost: a bracelet<LF>on DIGLETTS CAVE.@"
+	db "Lost: a glasses on<LF>DIGLETTS CAVE.@"
 
 QuestHint_G_VERMILION_28_1:
-	db "Show a DUGTRIO<LF>to the teacher,<LF>VERMILION.@"
+	db "Show the<LF>swimmer a<LF>MEOWTH.@"
 QuestSay_G_VERMILION_28_1:
-	text "A DUGTRIO! I have"
+	text "A MEOWTH! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VERMILION_28:
-	db "SHOW ME A<LF>DUGTRIO@"
+	db "SHOW ME A<LF>MEOWTH@"
 QuestTeaser_G_VERMILION_28:
-	db "Wanted: a look at<LF>a DUGTRIO.@"
+	db "Wanted: a look at<LF>a MEOWTH.@"
 
 QuestHint_G_VERMILION_29_1:
-	db "Show a NOCTOWL<LF>to the teacher,<LF>VERMILION.@"
+	db "Show the<LF>fishing guru a<LF>NOCTOWL.@"
 QuestSay_G_VERMILION_29_1:
 	text "A NOCTOWL! I have"
 	line "wanted to see one"
@@ -21262,45 +21193,38 @@ QuestTeaser_G_VERMILION_29:
 	db "Wanted: a look at<LF>a NOCTOWL.@"
 
 QuestHint_G_VERMILION_30_1:
-	db "Ask the man,<LF>DIGLETTS CAVE.@"
+	db "Ask the fishing<LF>guru.@"
 QuestSay_G_VERMILION_30_1:
-	text "Something goes"
-	line "boing, boing on"
-	cont "DIGLETTS CAVE"
-	cont "every night."
-	cont "Please go find out"
-	cont "what!"
+	text "My friend always"
+	line "wins at"
+	cont "rock-paper-scissors."
+	cont "Maybe a NOCTOWL"
+	cont "can teach me. Show"
+	cont "me yours?"
 	prompt
 QuestHint_G_VERMILION_30_2:
-	db "Go look on<LF>DIGLETTS CAVE.@"
+	db "Show the<LF>fishing guru a<LF>NOCTOWL.@"
 QuestSay_G_VERMILION_30_2:
-	text "A POKéMON bouncing"
-	line "on its tail in the"
-	cont "moonlight. Boing!"
-	prompt
-QuestHint_G_VERMILION_30_3:
-	db "Tell the man,<LF>DIGLETTS CAVE.@"
-QuestSay_G_VERMILION_30_3:
-	text "Just a bouncing"
-	line "POKéMON? I can"
-	cont "sleep now. Thanks!"
+	text "I see… it always"
+	line "picks rock. Now I"
+	cont "will win! Here!"
 	prompt
 QuestTitle_G_VERMILION_30:
-	db "NIGHT NOISES@"
+	db "ROCK PAPER@"
 QuestTeaser_G_VERMILION_30:
-	db "Strange noises at<LF>night!@"
+	db "Help me win<LF>rock-paper-scissors.@"
 
 QuestHint_G_VERMILION_31_1:
-	db "Ask the SAILOR<LF>HARRY.@"
+	db "Ask the bug<LF>catcher.@"
 QuestSay_G_VERMILION_31_1:
 	text "I would love to"
-	line "raise a DUGTRIO"
+	line "raise a DIGLETT"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_VERMILION_31_2:
-	db "Bring the<LF>SAILOR HARRY a<LF>DUGTRIO EGG.@"
+	db "Bring the bug<LF>catcher a<LF>DIGLETT EGG.@"
 QuestSay_G_VERMILION_31_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -21311,7 +21235,7 @@ QuestSay_G_VERMILION_31_2:
 QuestTitle_G_VERMILION_31:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_VERMILION_31:
-	db "Wanted: a DUGTRIO<LF>EGG.@"
+	db "Wanted: a DIGLETT<LF>EGG.@"
 
 QuestHint_G_LAVENDER_0_1:
 	db "Knock out 4<LF>HOPPIP on ROUTE<LF>31.@"
@@ -21320,7 +21244,7 @@ QuestSay_G_LAVENDER_0_1:
 	line "HOPPIP for now."
 	prompt
 QuestHint_G_LAVENDER_0_2:
-	db "Report to the<LF>old woman, SOUL<LF>HOUSE.@"
+	db "Report to the<LF>old woman in a<LF>SOUL house.@"
 QuestSay_G_LAVENDER_0_2:
 	text "You calmed the"
 	line "HOPPIP down? Thank"
@@ -21333,7 +21257,7 @@ QuestTeaser_G_LAVENDER_0:
 	db "Too many HOPPIP on<LF>ROUTE 31!@"
 
 QuestHint_G_LAVENDER_1_1:
-	db "Ask the old<LF>man, LAVENDER.@"
+	db "Ask the old man<LF>in LAVENDER.@"
 QuestSay_G_LAVENDER_1_1:
 	text "Something goes"
 	line "boing, boing on"
@@ -21349,7 +21273,7 @@ QuestSay_G_LAVENDER_1_2:
 	cont "moonlight. Boing!"
 	prompt
 QuestHint_G_LAVENDER_1_3:
-	db "Tell the old<LF>man, LAVENDER.@"
+	db "Tell the old<LF>man in<LF>LAVENDER.@"
 QuestSay_G_LAVENDER_1_3:
 	text "Just a bouncing"
 	line "POKéMON? I can"
@@ -21361,16 +21285,17 @@ QuestTeaser_G_LAVENDER_1:
 	db "Strange noises at<LF>night!@"
 
 QuestHint_G_LAVENDER_2_1:
-	db "Get the parcel:<LF>old woman, SOUL<LF>HOUSE.@"
+	db "Get the parcel<LF>from the old<LF>man.@"
 QuestSay_G_LAVENDER_2_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "clerk in CELADON"
-	cont "GAME CORNER."
+	cont "gentleman in"
+	cont "CELADON DEPT"
+	cont "STORE."
 	prompt
 QuestHint_G_LAVENDER_2_2:
-	db "Take it to the<LF>clerk, CELADON<LF>GAME CORNER.@"
+	db "Take it to the<LF>gentleman.@"
 QuestSay_G_LAVENDER_2_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -21383,16 +21308,16 @@ QuestTeaser_G_LAVENDER_2:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_LAVENDER_3_1:
-	db "Get the parcel:<LF>teacher,<LF>LAVENDER.@"
+	db "Get the parcel<LF>from the<LF>gentleman.@"
 QuestSay_G_LAVENDER_3_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "gentleman in"
+	cont "gentleman in the"
 	cont "CELADON CENTER."
 	prompt
 QuestHint_G_LAVENDER_3_2:
-	db "Take it to the<LF>gentleman,<LF>CELADON CENTER.@"
+	db "Take it to the<LF>gentleman.@"
 QuestSay_G_LAVENDER_3_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -21404,63 +21329,43 @@ QuestTitle_G_LAVENDER_3:
 QuestTeaser_G_LAVENDER_3:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
-
-SECTION "Quest Text 28", ROMX
-
 QuestHint_G_LAVENDER_4_1:
-	db "Show a TAILLOW<LF>to the teacher,<LF>LAVENDER.@"
+	db "Show the<LF>teacher a<LF>PIDGEY.@"
 QuestSay_G_LAVENDER_4_1:
-	text "A TAILLOW! I have"
+	text "A PIDGEY! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_LAVENDER_4:
-	db "SHOW ME A<LF>TAILLOW@"
+	db "SHOW ME A<LF>PIDGEY@"
 QuestTeaser_G_LAVENDER_4:
-	db "Wanted: a look at<LF>a TAILLOW.@"
+	db "Wanted: a look at<LF>a PIDGEY.@"
 
 QuestHint_G_LAVENDER_5_1:
-	db "Ask the old<LF>woman, LAVENDER<LF>SPEECH HOUSE.@"
+	db "Show the old<LF>woman a GASTLY.@"
 QuestSay_G_LAVENDER_5_1:
-	text "Every time I shout"
-	line "on ROUTE 30,"
-	cont "something shouts"
-	cont "back wrong. Who is"
-	cont "it?"
-	prompt
-QuestHint_G_LAVENDER_5_2:
-	db "Go look on<LF>ROUTE 30.@"
-QuestSay_G_LAVENDER_5_2:
-	text "You shout."
-	line "Something giggles"
-	cont "and runs off. A"
-	cont "prankster POKéMON!"
-	prompt
-QuestHint_G_LAVENDER_5_3:
-	db "Tell the old<LF>woman, LAVENDER<LF>SPEECH HOUSE.@"
-QuestSay_G_LAVENDER_5_3:
-	text "A prankster"
-	line "POKéMON! I knew it"
-	cont "was not a ghost."
-	cont "Thanks!"
+	text "A GASTLY! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_LAVENDER_5:
-	db "THE ECHO@"
+	db "SHOW ME A<LF>GASTLY@"
 QuestTeaser_G_LAVENDER_5:
-	db "Who keeps copying<LF>my voice?@"
+	db "Wanted: a look at<LF>a GASTLY.@"
 
 QuestHint_G_LAVENDER_6_1:
-	db "Ask the boy,<LF>LAVENDER<LF>CENTER.@"
+	db "Ask the teacher<LF>in the LAVENDER<LF>CENTER.@"
 QuestSay_G_LAVENDER_6_1:
 	text "I would love to"
-	line "raise a WURMPLE"
+	line "raise a WEEDLE"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_LAVENDER_6_2:
-	db "Bring the boy,<LF>LAVENDER CENTER<LF>a WURMPLE EGG.@"
+	db "Bring the<LF>teacher a<LF>WEEDLE EGG.@"
 QuestSay_G_LAVENDER_6_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -21471,38 +21376,39 @@ QuestSay_G_LAVENDER_6_2:
 QuestTitle_G_LAVENDER_6:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_LAVENDER_6:
-	db "Wanted: a WURMPLE<LF>EGG.@"
+	db "Wanted: a WEEDLE<LF>EGG.@"
 
 QuestHint_G_LAVENDER_7_1:
-	db "Knock out 8<LF>LEDYBA on ROUTE<LF>30.@"
+	db "Knock out 6<LF>POLIWAG on<LF>ROUTE 30.@"
 QuestSay_G_LAVENDER_7_1:
 	text "That is enough"
-	line "LEDYBA for now."
+	line "POLIWAG for now."
 	prompt
 QuestHint_G_LAVENDER_7_2:
-	db "Report to the<LF>old man,<LF>LAVENDER.@"
+	db "Report to the<LF>gentleman.@"
 QuestSay_G_LAVENDER_7_2:
 	text "You calmed the"
-	line "LEDYBA down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "POLIWAG down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_LAVENDER_7:
-	db "8 LEDYBA<LF>TROUBLE@"
+	db "6 POLIWAG<LF>TROUBLE@"
 QuestTeaser_G_LAVENDER_7:
-	db "Too many LEDYBA on<LF>ROUTE 30!@"
+	db "Too many POLIWAG<LF>on ROUTE 30!@"
 
 QuestHint_G_LAVENDER_8_1:
-	db "Get the parcel:<LF>teacher,<LF>LAVENDER.@"
+	db "Get the parcel<LF>from the old<LF>woman.@"
 QuestSay_G_LAVENDER_8_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "clerk in CELADON"
-	cont "GAME CORNER."
+	cont "gentleman in the"
+	cont "CELADON CENTER."
 	prompt
 QuestHint_G_LAVENDER_8_2:
-	db "Take it to the<LF>clerk, CELADON<LF>GAME CORNER.@"
+	db "Take it to the<LF>gentleman.@"
 QuestSay_G_LAVENDER_8_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -21515,166 +21421,169 @@ QuestTeaser_G_LAVENDER_8:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_LAVENDER_9_1:
-	db "Ask the old<LF>woman, SOUL<LF>HOUSE.@"
+	db "Ask the teacher<LF>in the LAVENDER<LF>CENTER.@"
 QuestSay_G_LAVENDER_9_1:
-	text "I lost my whistle"
-	line "on ROUTE 30. Could"
+	text "I lost my compass"
+	line "on ROUTE 31. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_LAVENDER_9_2:
-	db "Search ROUTE 30<LF>for the<LF>whistle.@"
+	db "Search ROUTE 31<LF>for the<LF>compass.@"
 QuestSay_G_LAVENDER_9_2:
 	text "Found it! A"
-	line "whistle, just like"
+	line "compass, just like"
 	cont "the note said."
 	prompt
 QuestHint_G_LAVENDER_9_3:
-	db "Return it to<LF>the old woman,<LF>SOUL HOUSE.@"
+	db "Return it to<LF>the teacher.@"
 QuestSay_G_LAVENDER_9_3:
-	text "My whistle! Thank"
+	text "My compass! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_LAVENDER_9:
-	db "LOST: MY<LF>WHISTLE@"
+	db "LOST: MY<LF>COMPASS@"
 QuestTeaser_G_LAVENDER_9:
-	db "Lost: a whistle on<LF>ROUTE 30.@"
+	db "Lost: a compass on<LF>ROUTE 31.@"
 
 QuestHint_G_LAVENDER_10_1:
-	db "Ask the old<LF>man, LAVENDER.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_LAVENDER_10_1:
-	text "I lost my house"
-	line "key on ROUTE 31."
-	cont "Could you look for"
-	cont "it?"
+	text "I lost my"
+	line "sketchbook on"
+	cont "ROUTE 29. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_LAVENDER_10_2:
-	db "Search ROUTE 31<LF>for the house<LF>key.@"
+	db "Search ROUTE 29<LF>for the<LF>sketchbook.@"
 QuestSay_G_LAVENDER_10_2:
-	text "Found it! A house"
-	line "key, just like the"
-	cont "note said."
+	text "Found it! A"
+	line "sketchbook, just"
+	cont "like the note"
+	cont "said."
 	prompt
 QuestHint_G_LAVENDER_10_3:
-	db "Return it to<LF>the old man,<LF>LAVENDER.@"
+	db "Return it to<LF>the gentleman.@"
 QuestSay_G_LAVENDER_10_3:
-	text "My house key!"
+	text "My sketchbook!"
 	line "Thank you so much!"
 	prompt
 QuestTitle_G_LAVENDER_10:
-	db "LOST: MY HOUSE<LF>KEY@"
+	db "LOST: MY<LF>SKETCHBOOK@"
 QuestTeaser_G_LAVENDER_10:
-	db "Lost: a house key<LF>on ROUTE 31.@"
+	db "Lost: a sketchbook<LF>on ROUTE 29.@"
 
 QuestHint_G_LAVENDER_11_1:
-	db "Knock out 4<LF>RATTATA on<LF>ROUTE 29.@"
+	db "Knock out 5<LF>PIDGEY on ROUTE<LF>30.@"
 QuestSay_G_LAVENDER_11_1:
 	text "That is enough"
-	line "RATTATA for now."
+	line "PIDGEY for now."
 	prompt
 QuestHint_G_LAVENDER_11_2:
-	db "Report to the<LF>teacher,<LF>LAVENDER.@"
+	db "Report to the<LF>boy.@"
 QuestSay_G_LAVENDER_11_2:
 	text "You calmed the"
-	line "RATTATA down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "PIDGEY down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_LAVENDER_11:
-	db "4 RATTATA<LF>TROUBLE@"
+	db "5 PIDGEY<LF>TROUBLE@"
 QuestTeaser_G_LAVENDER_11:
-	db "Too many RATTATA<LF>on ROUTE 29!@"
+	db "Too many PIDGEY on<LF>ROUTE 30!@"
 
 QuestHint_G_LAVENDER_12_1:
-	db "Show a LEDYBA<LF>to the teacher,<LF>LAVENDER.@"
+	db "Show the<LF>gentleman a<LF>HOOTHOOT.@"
 QuestSay_G_LAVENDER_12_1:
-	text "A LEDYBA! I have"
+	text "A HOOTHOOT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_LAVENDER_12:
-	db "SHOW ME A<LF>LEDYBA@"
+	db "SHOW ME A<LF>HOOTHOOT@"
 QuestTeaser_G_LAVENDER_12:
-	db "Wanted: a look at<LF>a LEDYBA.@"
+	db "Wanted: a look at<LF>a HOOTHOOT.@"
+
+
+SECTION "Quest Text 28", ROMX
 
 QuestHint_G_LAVENDER_13_1:
-	db "Ask the old<LF>woman, SOUL<LF>HOUSE.@"
+	db "Ask the teacher<LF>in LAVENDER.@"
 QuestSay_G_LAVENDER_13_1:
-	text "I lost my compass"
-	line "on ROUTE 29. Could"
-	cont "you look for it?"
-	prompt
-QuestHint_G_LAVENDER_13_2:
-	db "Search ROUTE 29<LF>for the<LF>compass.@"
-QuestSay_G_LAVENDER_13_2:
-	text "Found it! A"
-	line "compass, just like"
-	cont "the note said."
-	prompt
-QuestHint_G_LAVENDER_13_3:
-	db "Return it to<LF>the old woman,<LF>SOUL HOUSE.@"
-QuestSay_G_LAVENDER_13_3:
-	text "My compass! Thank"
-	line "you so much!"
-	prompt
-QuestTitle_G_LAVENDER_13:
-	db "LOST: MY<LF>COMPASS@"
-QuestTeaser_G_LAVENDER_13:
-	db "Lost: a compass on<LF>ROUTE 29.@"
-
-QuestHint_G_LAVENDER_14_1:
-	db "Ask the<LF>teacher,<LF>LAVENDER.@"
-QuestSay_G_LAVENDER_14_1:
 	text "I lost my fishing"
-	line "lure on ROUTE 29."
+	line "lure on ROUTE 31."
 	cont "Could you look for"
 	cont "it?"
 	prompt
-QuestHint_G_LAVENDER_14_2:
-	db "Search ROUTE 29<LF>for the fishing<LF>lure.@"
-QuestSay_G_LAVENDER_14_2:
+QuestHint_G_LAVENDER_13_2:
+	db "Search ROUTE 31<LF>for the fishing<LF>lure.@"
+QuestSay_G_LAVENDER_13_2:
 	text "Found it! A"
 	line "fishing lure, just"
 	cont "like the note"
 	cont "said."
 	prompt
-QuestHint_G_LAVENDER_14_3:
-	db "Return it to<LF>the teacher,<LF>LAVENDER.@"
-QuestSay_G_LAVENDER_14_3:
+QuestHint_G_LAVENDER_13_3:
+	db "Return it to<LF>the teacher in<LF>LAVENDER.@"
+QuestSay_G_LAVENDER_13_3:
 	text "My fishing lure!"
 	line "Thank you so much!"
 	prompt
-QuestTitle_G_LAVENDER_14:
+QuestTitle_G_LAVENDER_13:
 	db "LOST: MY<LF>FISHING LURE@"
+QuestTeaser_G_LAVENDER_13:
+	db "Lost: a fishing<LF>lure on ROUTE 31.@"
+
+QuestHint_G_LAVENDER_14_1:
+	db "Ask the<LF>gentleman.@"
+QuestSay_G_LAVENDER_14_1:
+	text "I lost my glasses"
+	line "on ROUTE 29. Could"
+	cont "you look for it?"
+	prompt
+QuestHint_G_LAVENDER_14_2:
+	db "Search ROUTE 29<LF>for the<LF>glasses.@"
+QuestSay_G_LAVENDER_14_2:
+	text "Found it! A"
+	line "glasses, just like"
+	cont "the note said."
+	prompt
+QuestHint_G_LAVENDER_14_3:
+	db "Return it to<LF>the gentleman.@"
+QuestSay_G_LAVENDER_14_3:
+	text "My glasses! Thank"
+	line "you so much!"
+	prompt
+QuestTitle_G_LAVENDER_14:
+	db "LOST: MY<LF>GLASSES@"
 QuestTeaser_G_LAVENDER_14:
-	db "Lost: a fishing<LF>lure on ROUTE 29.@"
+	db "Lost: a glasses on<LF>ROUTE 29.@"
 
 QuestHint_G_LAVENDER_15_1:
-	db "Show a GASTLY<LF>to the teacher,<LF>LAVENDER.@"
+	db "Show the old<LF>man in LAVENDER<LF>a TAILLOW.@"
 QuestSay_G_LAVENDER_15_1:
-	text "A GASTLY! I have"
+	text "A TAILLOW! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_LAVENDER_15:
-	db "SHOW ME A<LF>GASTLY@"
+	db "SHOW ME A<LF>TAILLOW@"
 QuestTeaser_G_LAVENDER_15:
-	db "Wanted: a look at<LF>a GASTLY.@"
+	db "Wanted: a look at<LF>a TAILLOW.@"
 
 QuestHint_G_LAVENDER_16_1:
-	db "Ask the old<LF>man, LAVENDER.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_LAVENDER_16_1:
 	text "My POKéMON SPOT"
 	line "ran off toward"
-	cont "ROUTE 31. It comes"
+	cont "ROUTE 29. It comes"
 	cont "back when it is"
 	cont "ready, but can you"
 	cont "check?"
 	prompt
 QuestHint_G_LAVENDER_16_2:
-	db "Go look on<LF>ROUTE 31.@"
+	db "Go look on<LF>ROUTE 29.@"
 QuestSay_G_LAVENDER_16_2:
 	text "SPOT is chasing"
 	line "butterflies. It"
@@ -21682,7 +21591,7 @@ QuestSay_G_LAVENDER_16_2:
 	cont "heads home."
 	prompt
 QuestHint_G_LAVENDER_16_3:
-	db "Tell the old<LF>man, LAVENDER.@"
+	db "Tell the<LF>gentleman.@"
 QuestSay_G_LAVENDER_16_3:
 	text "SPOT came home"
 	line "tired and happy."
@@ -21695,38 +21604,47 @@ QuestTeaser_G_LAVENDER_16:
 	db "Have you seen my<LF>POKéMON SPOT?@"
 
 QuestHint_G_LAVENDER_17_1:
-	db "Get the parcel:<LF>boy, LAVENDER<LF>CENTER.@"
+	db "Ask the teacher<LF>in LAVENDER.@"
 QuestSay_G_LAVENDER_17_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "gentleman in"
-	cont "CELADON CENTER."
+	text "The trees on ROUTE"
+	line "30 dropped so many"
+	cont "BERRIES I cannot"
+	cont "carry them. Go"
+	cont "look, take some"
+	cont "home!"
 	prompt
 QuestHint_G_LAVENDER_17_2:
-	db "Take it to the<LF>gentleman,<LF>CELADON CENTER.@"
+	db "Go look on<LF>ROUTE 30.@"
 QuestSay_G_LAVENDER_17_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "BERRIES"
+	line "everywhere! Wild"
+	cont "POKéMON are having"
+	cont "a feast."
+	prompt
+QuestHint_G_LAVENDER_17_3:
+	db "Tell the<LF>teacher in<LF>LAVENDER.@"
+QuestSay_G_LAVENDER_17_3:
+	text "The POKéMON ate"
+	line "them all? That is"
+	cont "a happy ending."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_LAVENDER_17:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "TOO MANY<LF>BERRIES@"
 QuestTeaser_G_LAVENDER_17:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Help! Too many<LF>BERRIES!@"
 
 QuestHint_G_LAVENDER_18_1:
-	db "Ask the old<LF>man, LAVENDER.@"
+	db "Ask the old man<LF>in LAVENDER.@"
 QuestSay_G_LAVENDER_18_1:
 	text "I would love to"
-	line "raise a GASTLY"
+	line "raise a WEEDLE"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_LAVENDER_18_2:
-	db "Bring the old<LF>man, LAVENDER a<LF>GASTLY EGG.@"
+	db "Bring the old<LF>man in LAVENDER<LF>a WEEDLE EGG.@"
 QuestSay_G_LAVENDER_18_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -21737,70 +21655,62 @@ QuestSay_G_LAVENDER_18_2:
 QuestTitle_G_LAVENDER_18:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_LAVENDER_18:
-	db "Wanted: a GASTLY<LF>EGG.@"
+	db "Wanted: a WEEDLE<LF>EGG.@"
 
 QuestHint_G_LAVENDER_19_1:
-	db "Ask the boy,<LF>LAVENDER<LF>CENTER.@"
+	db "Ask the old<LF>woman in a SOUL<LF>house.@"
 QuestSay_G_LAVENDER_19_1:
-	text "A tree on ROUTE 31"
-	line "sneezed at me."
-	cont "Trees do not"
-	cont "sneeze! Go and"
-	cont "look."
+	text "It is way too"
+	line "quiet on ROUTE 29"
+	cont "lately. Could you"
+	cont "check that nothing"
+	cont "strange is going"
+	cont "on?"
 	prompt
 QuestHint_G_LAVENDER_19_2:
-	db "Go look on<LF>ROUTE 31.@"
+	db "Go look on<LF>ROUTE 29.@"
 QuestSay_G_LAVENDER_19_2:
-	text "A POKéMON was"
-	line "hiding in the"
-	cont "leaves and"
-	cont "sneezing. Bless"
-	cont "you!"
+	text "Birds singing,"
+	line "POKéMON playing."
+	cont "It is just a calm"
+	cont "day."
 	prompt
 QuestHint_G_LAVENDER_19_3:
-	db "Tell the boy,<LF>LAVENDER<LF>CENTER.@"
+	db "Tell the old<LF>woman in a SOUL<LF>house.@"
 QuestSay_G_LAVENDER_19_3:
-	text "A POKéMON in the"
-	line "tree? That"
-	cont "explains it!"
-	cont "Thanks."
+	text "Just a calm day?"
+	line "Phew. I worry too"
+	cont "much. Thanks!"
 	prompt
 QuestTitle_G_LAVENDER_19:
-	db "A SNEEZING TREE@"
+	db "TOO QUIET@"
 QuestTeaser_G_LAVENDER_19:
-	db "A tree sneezed at<LF>me!@"
+	db "It is too quiet<LF>out there.@"
 
 QuestHint_G_LAVENDER_20_1:
-	db "Get the parcel:<LF>old man,<LF>LAVENDER.@"
+	db "Show the old<LF>woman a<LF>SPINARAK.@"
 QuestSay_G_LAVENDER_20_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "fisher in CELADON."
-	prompt
-QuestHint_G_LAVENDER_20_2:
-	db "Take it to the<LF>fisher,<LF>CELADON.@"
-QuestSay_G_LAVENDER_20_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "A SPINARAK! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_LAVENDER_20:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "SHOW ME A<LF>SPINARAK@"
 QuestTeaser_G_LAVENDER_20:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Wanted: a look at<LF>a SPINARAK.@"
 
 QuestHint_G_LAVENDER_21_1:
-	db "Get the parcel:<LF>teacher,<LF>LAVENDER.@"
+	db "Get the parcel<LF>from the<LF>teacher.@"
 QuestSay_G_LAVENDER_21_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "fisher in CELADON."
+	cont "clerk in CELADON"
+	cont "GAME CORNER."
 	prompt
 QuestHint_G_LAVENDER_21_2:
-	db "Take it to the<LF>fisher,<LF>CELADON.@"
+	db "Take it to the<LF>clerk.@"
 QuestSay_G_LAVENDER_21_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -21813,36 +21723,35 @@ QuestTeaser_G_LAVENDER_21:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_LAVENDER_22_1:
-	db "Knock out 5<LF>POLIWAG on<LF>ROUTE 30.@"
+	db "Knock out 4<LF>PIDGEY on ROUTE<LF>31.@"
 QuestSay_G_LAVENDER_22_1:
 	text "That is enough"
-	line "POLIWAG for now."
+	line "PIDGEY for now."
 	prompt
 QuestHint_G_LAVENDER_22_2:
-	db "Report to the<LF>boy, LAVENDER<LF>CENTER.@"
+	db "Report to the<LF>old woman in a<LF>LAVENDER house.@"
 QuestSay_G_LAVENDER_22_2:
 	text "You calmed the"
-	line "POLIWAG down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "PIDGEY down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_LAVENDER_22:
-	db "5 POLIWAG<LF>TROUBLE@"
+	db "4 PIDGEY<LF>TROUBLE@"
 QuestTeaser_G_LAVENDER_22:
-	db "Too many POLIWAG<LF>on ROUTE 30!@"
+	db "Too many PIDGEY on<LF>ROUTE 31!@"
 
 QuestHint_G_LAVENDER_23_1:
-	db "Ask the old<LF>woman, LAVENDER<LF>SPEECH HOUSE.@"
+	db "Ask the old<LF>woman in a SOUL<LF>house.@"
 QuestSay_G_LAVENDER_23_1:
 	text "Every time I shout"
-	line "on ROUTE 31,"
+	line "on ROUTE 30,"
 	cont "something shouts"
 	cont "back wrong. Who is"
 	cont "it?"
 	prompt
 QuestHint_G_LAVENDER_23_2:
-	db "Go look on<LF>ROUTE 31.@"
+	db "Go look on<LF>ROUTE 30.@"
 QuestSay_G_LAVENDER_23_2:
 	text "You shout."
 	line "Something giggles"
@@ -21850,7 +21759,7 @@ QuestSay_G_LAVENDER_23_2:
 	cont "prankster POKéMON!"
 	prompt
 QuestHint_G_LAVENDER_23_3:
-	db "Tell the old<LF>woman, LAVENDER<LF>SPEECH HOUSE.@"
+	db "Tell the old<LF>woman in a SOUL<LF>house.@"
 QuestSay_G_LAVENDER_23_3:
 	text "A prankster"
 	line "POKéMON! I knew it"
@@ -21863,58 +21772,50 @@ QuestTeaser_G_LAVENDER_23:
 	db "Who keeps copying<LF>my voice?@"
 
 QuestHint_G_LAVENDER_24_1:
-	db "Show a SPINARAK<LF>to the old man,<LF>LAVENDER.@"
+	db "Show the<LF>gentleman a<LF>WURMPLE.@"
 QuestSay_G_LAVENDER_24_1:
-	text "A SPINARAK! I have"
+	text "A WURMPLE! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_LAVENDER_24:
-	db "SHOW ME A<LF>SPINARAK@"
+	db "SHOW ME A<LF>WURMPLE@"
 QuestTeaser_G_LAVENDER_24:
-	db "Wanted: a look at<LF>a SPINARAK.@"
+	db "Wanted: a look at<LF>a WURMPLE.@"
 
 QuestHint_G_LAVENDER_25_1:
-	db "Ask the old<LF>woman, SOUL<LF>HOUSE.@"
+	db "Ask the old man<LF>in LAVENDER.@"
 QuestSay_G_LAVENDER_25_1:
-	text "There is a rock on"
-	line "ROUTE 29 that"
-	cont "moves a little"
-	cont "every night. Is it"
-	cont "a POKéMON?"
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: a"
+	cont "REPEL. Could you"
+	cont "bring one?"
 	prompt
 QuestHint_G_LAVENDER_25_2:
-	db "Go look on<LF>ROUTE 29.@"
+	db "Bring the old<LF>man in LAVENDER<LF>a REPEL.@"
 QuestSay_G_LAVENDER_25_2:
-	text "The rock yawns and"
-	line "rolls over."
-	cont "Definitely a"
-	cont "POKéMON napping."
-	prompt
-QuestHint_G_LAVENDER_25_3:
-	db "Tell the old<LF>woman, SOUL<LF>HOUSE.@"
-QuestSay_G_LAVENDER_25_3:
-	text "A napping POKéMON?"
-	line "I will tiptoe past"
-	cont "from now on."
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
 	prompt
 QuestTitle_G_LAVENDER_25:
-	db "MOVING BOULDER@"
+	db "PICNIC FOR ONE@"
 QuestTeaser_G_LAVENDER_25:
-	db "A rock keeps<LF>moving by itself.@"
+	db "My picnic needs<LF>one more thing.@"
 
 QuestHint_G_LAVENDER_26_1:
-	db "Get the parcel:<LF>boy, LAVENDER<LF>CENTER.@"
+	db "Get the parcel<LF>from the boy.@"
 QuestSay_G_LAVENDER_26_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "man in CELADON"
-	cont "CENTER."
+	cont "clerk in CELADON"
+	cont "GAME CORNER."
 	prompt
 QuestHint_G_LAVENDER_26_2:
-	db "Take it to the<LF>man, CELADON<LF>CENTER.@"
+	db "Take it to the<LF>clerk.@"
 QuestSay_G_LAVENDER_26_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -21926,20 +21827,18 @@ QuestTitle_G_LAVENDER_26:
 QuestTeaser_G_LAVENDER_26:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
-
-SECTION "Quest Text 29", ROMX
-
 QuestHint_G_LAVENDER_27_1:
-	db "Get the parcel:<LF>old man,<LF>LAVENDER.@"
+	db "Get the parcel<LF>from the<LF>teacher.@"
 QuestSay_G_LAVENDER_27_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "clerk in CELADON"
-	cont "GAME CORNER."
+	cont "gentleman in"
+	cont "CELADON DEPT"
+	cont "STORE."
 	prompt
 QuestHint_G_LAVENDER_27_2:
-	db "Take it to the<LF>clerk, CELADON<LF>GAME CORNER.@"
+	db "Take it to the<LF>gentleman.@"
 QuestSay_G_LAVENDER_27_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -21952,61 +21851,70 @@ QuestTeaser_G_LAVENDER_27:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_LAVENDER_28_1:
-	db "Knock out 6<LF>HOOTHOOT on<LF>ROUTE 30.@"
+	db "Knock out 4<LF>LEDYBA on ROUTE<LF>30.@"
 QuestSay_G_LAVENDER_28_1:
 	text "That is enough"
-	line "HOOTHOOT for now."
+	line "LEDYBA for now."
 	prompt
 QuestHint_G_LAVENDER_28_2:
-	db "Report to the<LF>teacher,<LF>LAVENDER.@"
+	db "Report to the<LF>old man in<LF>LAVENDER.@"
 QuestSay_G_LAVENDER_28_2:
 	text "You calmed the"
-	line "HOOTHOOT down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "LEDYBA down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_LAVENDER_28:
-	db "6 HOOTHOOT<LF>TROUBLE@"
+	db "4 LEDYBA<LF>TROUBLE@"
 QuestTeaser_G_LAVENDER_28:
-	db "Too many HOOTHOOT<LF>on ROUTE 30!@"
+	db "Too many LEDYBA on<LF>ROUTE 30!@"
 
 QuestHint_G_LAVENDER_29_1:
-	db "Ask the<LF>teacher,<LF>LAVENDER.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_LAVENDER_29_1:
-	text "I want a POKéMON"
-	line "friend. Is a"
-	cont "WEEDLE nice? Show"
-	cont "me yours, please!"
+	text "There are huge"
+	line "footprints on"
+	cont "ROUTE 29! Could"
+	cont "you see what made"
+	cont "them?"
 	prompt
 QuestHint_G_LAVENDER_29_2:
-	db "Show a WEEDLE<LF>to the teacher,<LF>LAVENDER.@"
+	db "Go look on<LF>ROUTE 29.@"
 QuestSay_G_LAVENDER_29_2:
-	text "It is so friendly!"
-	line "I want one now."
-	cont "Thanks for showing"
-	cont "me!"
+	text "The footprints"
+	line "lead to a tiny"
+	cont "POKéMON wearing"
+	cont "big leaves on its"
+	cont "feet."
+	prompt
+QuestHint_G_LAVENDER_29_3:
+	db "Tell the<LF>gentleman.@"
+QuestSay_G_LAVENDER_29_3:
+	text "Tiny feet in big"
+	line "leaves? Ha!"
+	cont "Mystery solved."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_LAVENDER_29:
-	db "BEST FRIENDS@"
+	db "FOOTPRINT<LF>MYSTERY@"
 QuestTeaser_G_LAVENDER_29:
-	db "Is a WEEDLE a good<LF>friend?@"
+	db "Giant footprints?!@"
 
 QuestHint_G_LAVENDER_30_1:
-	db "Show a SPINARAK<LF>to the old man,<LF>LAVENDER.@"
+	db "Show the old<LF>woman a<LF>WURMPLE.@"
 QuestSay_G_LAVENDER_30_1:
-	text "A SPINARAK! I have"
+	text "A WURMPLE! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_LAVENDER_30:
-	db "SHOW ME A<LF>SPINARAK@"
+	db "SHOW ME A<LF>WURMPLE@"
 QuestTeaser_G_LAVENDER_30:
-	db "Wanted: a look at<LF>a SPINARAK.@"
+	db "Wanted: a look at<LF>a WURMPLE.@"
 
 QuestHint_G_LAVENDER_31_1:
-	db "Ask the old<LF>man, LAVENDER.@"
+	db "Ask the teacher<LF>in the LAVENDER<LF>CENTER.@"
 QuestSay_G_LAVENDER_31_1:
 	text "I would love to"
 	line "raise a WEEDLE"
@@ -22015,7 +21923,7 @@ QuestSay_G_LAVENDER_31_1:
 	cont "you."
 	prompt
 QuestHint_G_LAVENDER_31_2:
-	db "Bring the old<LF>man, LAVENDER a<LF>WEEDLE EGG.@"
+	db "Bring the<LF>teacher a<LF>WEEDLE EGG.@"
 QuestSay_G_LAVENDER_31_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -22029,16 +21937,15 @@ QuestTeaser_G_LAVENDER_31:
 	db "Wanted: a WEEDLE<LF>EGG.@"
 
 QuestHint_G_CELADON_0_1:
-	db "Get the parcel:<LF>gentleman,<LF>CELADON CENTER.@"
+	db "Get the parcel<LF>from the<LF>scientist.@"
 QuestSay_G_CELADON_0_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "fisher in SAFFRON"
-	cont "CENTER."
+	cont "girl in SAFFRON."
 	prompt
 QuestHint_G_CELADON_0_2:
-	db "Take it to the<LF>fisher, SAFFRON<LF>CENTER.@"
+	db "Take it to the<LF>girl in<LF>SAFFRON.@"
 QuestSay_G_CELADON_0_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -22051,36 +21958,35 @@ QuestTeaser_G_CELADON_0:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CELADON_1_1:
-	db "Knock out 8<LF>WURMPLE on<LF>ROUTE 30.@"
+	db "Knock out 5<LF>HOPPIP on ROUTE<LF>31.@"
 QuestSay_G_CELADON_1_1:
 	text "That is enough"
-	line "WURMPLE for now."
+	line "HOPPIP for now."
 	prompt
 QuestHint_G_CELADON_1_2:
-	db "Report to the<LF>old man,<LF>CELADON.@"
+	db "Report to the<LF>trainer in the<LF>CELADON CENTER.@"
 QuestSay_G_CELADON_1_2:
 	text "You calmed the"
-	line "WURMPLE down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "HOPPIP down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_CELADON_1:
-	db "8 WURMPLE<LF>TROUBLE@"
+	db "5 HOPPIP<LF>TROUBLE@"
 QuestTeaser_G_CELADON_1:
-	db "Too many WURMPLE<LF>on ROUTE 30!@"
+	db "Too many HOPPIP on<LF>ROUTE 31!@"
 
 QuestHint_G_CELADON_2_1:
-	db "Ask the old<LF>man, CELADON.@"
+	db "Ask the trainer<LF>in the CELADON<LF>CENTER.@"
 QuestSay_G_CELADON_2_1:
 	text "I would love to"
-	line "raise a ZUBAT from"
-	cont "an EGG. The"
+	line "raise a SENTRET"
+	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_CELADON_2_2:
-	db "Bring the old<LF>man, CELADON a<LF>ZUBAT EGG.@"
+	db "Bring the<LF>trainer a<LF>SENTRET EGG.@"
 QuestSay_G_CELADON_2_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -22091,179 +21997,155 @@ QuestSay_G_CELADON_2_2:
 QuestTitle_G_CELADON_2:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_CELADON_2:
-	db "Wanted: a ZUBAT<LF>EGG.@"
+	db "Wanted: a SENTRET<LF>EGG.@"
 
 QuestHint_G_CELADON_3_1:
-	db "Ask the man,<LF>CELADON CENTER.@"
+	db "Ask the old man<LF>in CELADON GAME<LF>CORNER.@"
 QuestSay_G_CELADON_3_1:
-	text "I lost my compass"
-	line "on ROUTE 29. Could"
-	cont "you look for it?"
+	text "I lost my house"
+	line "key on ROUTE 30."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_CELADON_3_2:
-	db "Search ROUTE 29<LF>for the<LF>compass.@"
+	db "Search ROUTE 30<LF>for the house<LF>key.@"
 QuestSay_G_CELADON_3_2:
+	text "Found it! A house"
+	line "key, just like the"
+	cont "note said."
+	prompt
+QuestHint_G_CELADON_3_3:
+	db "Return it to<LF>the old man.@"
+QuestSay_G_CELADON_3_3:
+	text "My house key!"
+	line "Thank you so much!"
+	prompt
+QuestTitle_G_CELADON_3:
+	db "LOST: MY HOUSE<LF>KEY@"
+QuestTeaser_G_CELADON_3:
+	db "Lost: a house key<LF>on ROUTE 30.@"
+
+QuestHint_G_CELADON_4_1:
+	db "Ask the old man<LF>in CELADON.@"
+QuestSay_G_CELADON_4_1:
+	text "I lost my compass"
+	line "on ROUTE 31. Could"
+	cont "you look for it?"
+	prompt
+QuestHint_G_CELADON_4_2:
+	db "Search ROUTE 31<LF>for the<LF>compass.@"
+QuestSay_G_CELADON_4_2:
 	text "Found it! A"
 	line "compass, just like"
 	cont "the note said."
 	prompt
-QuestHint_G_CELADON_3_3:
-	db "Return it to<LF>the man,<LF>CELADON CENTER.@"
-QuestSay_G_CELADON_3_3:
+QuestHint_G_CELADON_4_3:
+	db "Return it to<LF>the old man in<LF>CELADON.@"
+QuestSay_G_CELADON_4_3:
 	text "My compass! Thank"
 	line "you so much!"
 	prompt
-QuestTitle_G_CELADON_3:
-	db "LOST: MY<LF>COMPASS@"
-QuestTeaser_G_CELADON_3:
-	db "Lost: a compass on<LF>ROUTE 29.@"
-
-QuestHint_G_CELADON_4_1:
-	db "Ask the<LF>trainer,<LF>CELADON CENTER.@"
-QuestSay_G_CELADON_4_1:
-	text "I lost my lucky"
-	line "hat on ROUTE 30."
-	cont "Could you look for"
-	cont "it?"
-	prompt
-QuestHint_G_CELADON_4_2:
-	db "Search ROUTE 30<LF>for the lucky<LF>hat.@"
-QuestSay_G_CELADON_4_2:
-	text "Found it! A lucky"
-	line "hat, just like the"
-	cont "note said."
-	prompt
-QuestHint_G_CELADON_4_3:
-	db "Return it to<LF>the trainer,<LF>CELADON CENTER.@"
-QuestSay_G_CELADON_4_3:
-	text "My lucky hat!"
-	line "Thank you so much!"
-	prompt
 QuestTitle_G_CELADON_4:
-	db "LOST: MY LUCKY<LF>HAT@"
+	db "LOST: MY<LF>COMPASS@"
 QuestTeaser_G_CELADON_4:
-	db "Lost: a lucky hat<LF>on ROUTE 30.@"
+	db "Lost: a compass on<LF>ROUTE 31.@"
+
+
+SECTION "Quest Text 29", ROMX
 
 QuestHint_G_CELADON_5_1:
-	db "Ask the fisher,<LF>CELADON.@"
+	db "Ask the man in<LF>the CELADON<LF>CENTER.@"
 QuestSay_G_CELADON_5_1:
-	text "I lost my fishing"
-	line "lure on ROUTE 31."
-	cont "Could you look for"
-	cont "it?"
+	text "I lost my lunchbox"
+	line "on ROUTE 29. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_CELADON_5_2:
-	db "Search ROUTE 31<LF>for the fishing<LF>lure.@"
+	db "Search ROUTE 29<LF>for the<LF>lunchbox.@"
 QuestSay_G_CELADON_5_2:
 	text "Found it! A"
-	line "fishing lure, just"
+	line "lunchbox, just"
 	cont "like the note"
 	cont "said."
 	prompt
 QuestHint_G_CELADON_5_3:
-	db "Return it to<LF>the fisher,<LF>CELADON.@"
+	db "Return it to<LF>the man in the<LF>CELADON CENTER.@"
 QuestSay_G_CELADON_5_3:
-	text "My fishing lure!"
-	line "Thank you so much!"
+	text "My lunchbox! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_CELADON_5:
-	db "LOST: MY<LF>FISHING LURE@"
+	db "LOST: MY<LF>LUNCHBOX@"
 QuestTeaser_G_CELADON_5:
-	db "Lost: a fishing<LF>lure on ROUTE 31.@"
+	db "Lost: a lunchbox<LF>on ROUTE 29.@"
 
 QuestHint_G_CELADON_6_1:
-	db "Ask the man,<LF>CELADON CENTER.@"
+	db "Ask the clerk<LF>in CELADON GAME<LF>CORNER.@"
 QuestSay_G_CELADON_6_1:
-	text "The trees on ROUTE"
-	line "29 dropped so many"
-	cont "BERRIES I cannot"
-	cont "carry them. Go"
-	cont "look, take some"
-	cont "home!"
+	text "It is my mom's"
+	line "birthday and I"
+	cont "have no gift! An"
+	cont "AWAKENING would"
+	cont "make her smile."
 	prompt
 QuestHint_G_CELADON_6_2:
-	db "Go look on<LF>ROUTE 29.@"
+	db "Bring the clerk<LF>an AWAKENING.@"
 QuestSay_G_CELADON_6_2:
-	text "BERRIES"
-	line "everywhere! Wild"
-	cont "POKéMON are having"
-	cont "a feast."
-	prompt
-QuestHint_G_CELADON_6_3:
-	db "Tell the man,<LF>CELADON CENTER.@"
-QuestSay_G_CELADON_6_3:
-	text "The POKéMON ate"
-	line "them all? That is"
-	cont "a happy ending."
-	cont "Thanks!"
+	text "She will love it!"
+	line "Thank you so much."
+	cont "Here, take this."
 	prompt
 QuestTitle_G_CELADON_6:
-	db "TOO MANY<LF>BERRIES@"
+	db "A GIFT FOR MOM@"
 QuestTeaser_G_CELADON_6:
-	db "Help! Too many<LF>BERRIES!@"
+	db "I need a gift for<LF>my mom.@"
 
 QuestHint_G_CELADON_7_1:
-	db "Ask the<LF>trainer,<LF>CELADON CENTER.@"
+	db "Ask the old man<LF>in CELADON.@"
 QuestSay_G_CELADON_7_1:
-	text "The trees on ROUTE"
-	line "29 dropped so many"
-	cont "BERRIES I cannot"
-	cont "carry them. Go"
-	cont "look, take some"
-	cont "home!"
+	text "My friend has been"
+	line "napping for hours."
+	cont "An ANTIDOTE might"
+	cont "wake them. Got"
+	cont "one?"
 	prompt
 QuestHint_G_CELADON_7_2:
-	db "Go look on<LF>ROUTE 29.@"
+	db "Bring the old<LF>man in CELADON<LF>an ANTIDOTE.@"
 QuestSay_G_CELADON_7_2:
-	text "BERRIES"
-	line "everywhere! Wild"
-	cont "POKéMON are having"
-	cont "a feast."
-	prompt
-QuestHint_G_CELADON_7_3:
-	db "Tell the<LF>trainer,<LF>CELADON CENTER.@"
-QuestSay_G_CELADON_7_3:
-	text "The POKéMON ate"
-	line "them all? That is"
-	cont "a happy ending."
-	cont "Thanks!"
+	text "Ah! They are"
+	line "awake! Thanks, we"
+	cont "were going to be"
+	cont "late."
 	prompt
 QuestTitle_G_CELADON_7:
-	db "TOO MANY<LF>BERRIES@"
+	db "THE BIG NAP@"
 QuestTeaser_G_CELADON_7:
-	db "Help! Too many<LF>BERRIES!@"
+	db "My SNORLAX friend<LF>will not wake up.@"
 
 QuestHint_G_CELADON_8_1:
-	db "Get the parcel:<LF>gentleman,<LF>CELADON CENTER.@"
+	db "Show the old<LF>man a CATERPIE.@"
 QuestSay_G_CELADON_8_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "girl in SAFFRON."
-	prompt
-QuestHint_G_CELADON_8_2:
-	db "Take it to the<LF>girl, SAFFRON.@"
-QuestSay_G_CELADON_8_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "A CATERPIE! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_CELADON_8:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "SHOW ME A<LF>CATERPIE@"
 QuestTeaser_G_CELADON_8:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Wanted: a look at<LF>a CATERPIE.@"
 
 QuestHint_G_CELADON_9_1:
-	db "Get the parcel:<LF>old man,<LF>CELADON.@"
+	db "Get the parcel<LF>from the<LF>scientist.@"
 QuestSay_G_CELADON_9_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "girl in SAFFRON."
+	cont "fisher in the"
+	cont "SAFFRON CENTER."
 	prompt
 QuestHint_G_CELADON_9_2:
-	db "Take it to the<LF>girl, SAFFRON.@"
+	db "Take it to the<LF>fisher in the<LF>SAFFRON CENTER.@"
 QuestSay_G_CELADON_9_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -22276,47 +22158,38 @@ QuestTeaser_G_CELADON_9:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CELADON_10_1:
-	db "Ask the clerk,<LF>CELADON GAME<LF>CORNER.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_CELADON_10_1:
-	text "My POKéMON SPOT"
-	line "ran off toward"
-	cont "ROUTE 30. It comes"
-	cont "back when it is"
-	cont "ready, but can you"
-	cont "check?"
+	text "I named my"
+	line "MAGIKARP KING. A"
+	cont "king needs a"
+	cont "crown! Bring me a"
+	cont "REPEL, it is shiny"
+	cont "enough."
 	prompt
 QuestHint_G_CELADON_10_2:
-	db "Go look on<LF>ROUTE 30.@"
+	db "Bring the<LF>gentleman a<LF>REPEL.@"
 QuestSay_G_CELADON_10_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
-	prompt
-QuestHint_G_CELADON_10_3:
-	db "Tell the clerk,<LF>CELADON GAME<LF>CORNER.@"
-QuestSay_G_CELADON_10_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "Perfect! KING"
+	line "looks so royal"
+	cont "now. Splash! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_CELADON_10:
-	db "WHERE IS SPOT?@"
+	db "KING NEEDS A<LF>CROWN@"
 QuestTeaser_G_CELADON_10:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "My MAGIKARP KING<LF>needs a crown.@"
 
 QuestHint_G_CELADON_11_1:
-	db "Get the parcel:<LF>clerk, CELADON<LF>GAME CORNER.@"
+	db "Get the parcel<LF>from the man.@"
 QuestSay_G_CELADON_11_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "PSYCHIC FIDEL on"
-	cont "ROUTE 11."
+	cont "this parcel to the"
+	cont "girl in SAFFRON."
 	prompt
 QuestHint_G_CELADON_11_2:
-	db "Take it to the<LF>PSYCHIC FIDEL.@"
+	db "Take it to the<LF>girl in<LF>SAFFRON.@"
 QuestSay_G_CELADON_11_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -22329,35 +22202,35 @@ QuestTeaser_G_CELADON_11:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CELADON_12_1:
-	db "Knock out 4<LF>GASTLY on ROUTE<LF>31.@"
+	db "Knock out 8<LF>PIDGEY on ROUTE<LF>29.@"
 QuestSay_G_CELADON_12_1:
 	text "That is enough"
-	line "GASTLY for now."
+	line "PIDGEY for now."
 	prompt
 QuestHint_G_CELADON_12_2:
-	db "Report to the<LF>trainer,<LF>CELADON CENTER.@"
+	db "Report to the<LF>gentleman.@"
 QuestSay_G_CELADON_12_2:
 	text "You calmed the"
-	line "GASTLY down? Thank"
+	line "PIDGEY down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_CELADON_12:
-	db "4 GASTLY<LF>TROUBLE@"
+	db "8 PIDGEY<LF>TROUBLE@"
 QuestTeaser_G_CELADON_12:
-	db "Too many GASTLY on<LF>ROUTE 31!@"
+	db "Too many PIDGEY on<LF>ROUTE 29!@"
 
 QuestHint_G_CELADON_13_1:
-	db "Get the parcel:<LF>man, CELADON<LF>CENTER.@"
+	db "Get the parcel<LF>from the old<LF>man in CELADON.@"
 QuestSay_G_CELADON_13_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "PSYCHIC FIDEL on"
-	cont "ROUTE 11."
+	cont "this parcel to the"
+	cont "boy in the SAFFRON"
+	cont "CENTER."
 	prompt
 QuestHint_G_CELADON_13_2:
-	db "Take it to the<LF>PSYCHIC FIDEL.@"
+	db "Take it to the<LF>boy in the<LF>SAFFRON CENTER.@"
 QuestSay_G_CELADON_13_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -22370,299 +22243,322 @@ QuestTeaser_G_CELADON_13:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CELADON_14_1:
-	db "Get the parcel:<LF>man, CELADON<LF>CENTER.@"
+	db "Ask the old man<LF>in CELADON.@"
 QuestSay_G_CELADON_14_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "fisher in SAFFRON"
-	cont "CENTER."
+	text "I paint POKéMON,"
+	line "and I need a ZUBAT"
+	cont "to sit for me."
+	cont "Will yours pose?"
 	prompt
 QuestHint_G_CELADON_14_2:
-	db "Take it to the<LF>fisher, SAFFRON<LF>CENTER.@"
+	db "Show the old<LF>man in CELADON<LF>a ZUBAT.@"
 QuestSay_G_CELADON_14_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "Hold still…"
+	line "perfect! A"
+	cont "masterpiece. Here"
+	cont "is your model fee."
 	prompt
 QuestTitle_G_CELADON_14:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "POKéMON<LF>PORTRAIT@"
 QuestTeaser_G_CELADON_14:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Painter wants a<LF>ZUBAT model.@"
 
 QuestHint_G_CELADON_15_1:
-	db "Knock out 8<LF>SPINARAK on<LF>ROUTE 31.@"
+	db "Knock out 5<LF>HOPPIP on ROUTE<LF>30.@"
 QuestSay_G_CELADON_15_1:
 	text "That is enough"
-	line "SPINARAK for now."
+	line "HOPPIP for now."
 	prompt
 QuestHint_G_CELADON_15_2:
-	db "Report to the<LF>fisher,<LF>CELADON.@"
+	db "Report to the<LF>scientist in a<LF>CELADON house.@"
 QuestSay_G_CELADON_15_2:
 	text "You calmed the"
-	line "SPINARAK down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "HOPPIP down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_CELADON_15:
-	db "8 SPINARAK<LF>TROUBLE@"
+	db "5 HOPPIP<LF>TROUBLE@"
 QuestTeaser_G_CELADON_15:
-	db "Too many SPINARAK<LF>on ROUTE 31!@"
+	db "Too many HOPPIP on<LF>ROUTE 30!@"
 
 QuestHint_G_CELADON_16_1:
-	db "Ask the old<LF>man, CELADON.@"
+	db "Ask the old man<LF>in CELADON.@"
 QuestSay_G_CELADON_16_1:
-	text "I lost my bracelet"
-	line "on ROUTE 30. Could"
+	text "I lost my compass"
+	line "on ROUTE 29. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_CELADON_16_2:
-	db "Search ROUTE 30<LF>for the<LF>bracelet.@"
+	db "Search ROUTE 29<LF>for the<LF>compass.@"
 QuestSay_G_CELADON_16_2:
 	text "Found it! A"
-	line "bracelet, just"
-	cont "like the note"
-	cont "said."
+	line "compass, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_CELADON_16_3:
-	db "Return it to<LF>the old man,<LF>CELADON.@"
+	db "Return it to<LF>the old man in<LF>CELADON.@"
 QuestSay_G_CELADON_16_3:
-	text "My bracelet! Thank"
+	text "My compass! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_CELADON_16:
-	db "LOST: MY<LF>BRACELET@"
+	db "LOST: MY<LF>COMPASS@"
 QuestTeaser_G_CELADON_16:
-	db "Lost: a bracelet<LF>on ROUTE 30.@"
+	db "Lost: a compass on<LF>ROUTE 29.@"
 
 QuestHint_G_CELADON_17_1:
-	db "Knock out 6<LF>HOOTHOOT on<LF>ROUTE 30.@"
+	db "Knock out 4<LF>LEDYBA on ROUTE<LF>31.@"
 QuestSay_G_CELADON_17_1:
+	text "That is enough"
+	line "LEDYBA for now."
+	prompt
+QuestHint_G_CELADON_17_2:
+	db "Report to the<LF>trainer in the<LF>CELADON CENTER.@"
+QuestSay_G_CELADON_17_2:
+	text "You calmed the"
+	line "LEDYBA down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
+	prompt
+QuestTitle_G_CELADON_17:
+	db "4 LEDYBA<LF>TROUBLE@"
+QuestTeaser_G_CELADON_17:
+	db "Too many LEDYBA on<LF>ROUTE 31!@"
+
+QuestHint_G_CELADON_18_1:
+	db "Ask the<LF>gentleman.@"
+QuestSay_G_CELADON_18_1:
+	text "I would love to"
+	line "raise a WURMPLE"
+	cont "from an EGG. The"
+	cont "DAY-CARE can help"
+	cont "you."
+	prompt
+QuestHint_G_CELADON_18_2:
+	db "Bring the<LF>gentleman a<LF>WURMPLE EGG.@"
+QuestSay_G_CELADON_18_2:
+	text "This EGG is just"
+	line "right! I will"
+	cont "raise it with"
+	cont "love. Please take"
+	cont "this."
+	prompt
+QuestTitle_G_CELADON_18:
+	db "WANTED: AN EGG@"
+QuestTeaser_G_CELADON_18:
+	db "Wanted: a WURMPLE<LF>EGG.@"
+
+QuestHint_G_CELADON_19_1:
+	db "Ask the old man<LF>in CELADON.@"
+QuestSay_G_CELADON_19_1:
+	text "Every time I shout"
+	line "on ROUTE 29,"
+	cont "something shouts"
+	cont "back wrong. Who is"
+	cont "it?"
+	prompt
+QuestHint_G_CELADON_19_2:
+	db "Go look on<LF>ROUTE 29.@"
+QuestSay_G_CELADON_19_2:
+	text "You shout."
+	line "Something giggles"
+	cont "and runs off. A"
+	cont "prankster POKéMON!"
+	prompt
+QuestHint_G_CELADON_19_3:
+	db "Tell the old<LF>man in CELADON.@"
+QuestSay_G_CELADON_19_3:
+	text "A prankster"
+	line "POKéMON! I knew it"
+	cont "was not a ghost."
+	cont "Thanks!"
+	prompt
+QuestTitle_G_CELADON_19:
+	db "THE ECHO@"
+QuestTeaser_G_CELADON_19:
+	db "Who keeps copying<LF>my voice?@"
+
+QuestHint_G_CELADON_20_1:
+	db "Knock out 6<LF>HOOTHOOT on<LF>ROUTE 30.@"
+QuestSay_G_CELADON_20_1:
 	text "That is enough"
 	line "HOOTHOOT for now."
 	prompt
-QuestHint_G_CELADON_17_2:
-	db "Report to the<LF>clerk, CELADON<LF>GAME CORNER.@"
-QuestSay_G_CELADON_17_2:
+QuestHint_G_CELADON_20_2:
+	db "Report to the<LF>scientist in a<LF>CELADON house.@"
+QuestSay_G_CELADON_20_2:
 	text "You calmed the"
 	line "HOOTHOOT down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
-QuestTitle_G_CELADON_17:
+QuestTitle_G_CELADON_20:
 	db "6 HOOTHOOT<LF>TROUBLE@"
-QuestTeaser_G_CELADON_17:
+QuestTeaser_G_CELADON_20:
 	db "Too many HOOTHOOT<LF>on ROUTE 30!@"
 
-
-SECTION "Quest Text 30", ROMX
-
-QuestHint_G_CELADON_18_1:
-	db "Show a WEEDLE<LF>to the old man,<LF>CELADON.@"
-QuestSay_G_CELADON_18_1:
-	text "A WEEDLE! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_CELADON_18:
-	db "SHOW ME A<LF>WEEDLE@"
-QuestTeaser_G_CELADON_18:
-	db "Wanted: a look at<LF>a WEEDLE.@"
-
-QuestHint_G_CELADON_19_1:
-	db "Ask the fisher,<LF>CELADON.@"
-QuestSay_G_CELADON_19_1:
-	text "I have read all"
-	line "about PIDGEY but"
-	cont "never met one."
-	cont "Could you show me"
-	cont "yours?"
-	prompt
-QuestHint_G_CELADON_19_2:
-	db "Show a PIDGEY<LF>to the fisher,<LF>CELADON.@"
-QuestSay_G_CELADON_19_2:
-	text "Wow, a real"
-	line "PIDGEY! It is even"
-	cont "better than in"
-	cont "books. Thank you!"
-	prompt
-QuestTitle_G_CELADON_19:
-	db "A POKéMON PEN<LF>PAL@"
-QuestTeaser_G_CELADON_19:
-	db "I want to meet a<LF>PIDGEY.@"
-
-QuestHint_G_CELADON_20_1:
-	db "Knock out 4<LF>PIDGEY on ROUTE<LF>31.@"
-QuestSay_G_CELADON_20_1:
-	text "That is enough"
-	line "PIDGEY for now."
-	prompt
-QuestHint_G_CELADON_20_2:
-	db "Report to the<LF>man, CELADON<LF>CENTER.@"
-QuestSay_G_CELADON_20_2:
-	text "You calmed the"
-	line "PIDGEY down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
-	prompt
-QuestTitle_G_CELADON_20:
-	db "4 PIDGEY<LF>TROUBLE@"
-QuestTeaser_G_CELADON_20:
-	db "Too many PIDGEY on<LF>ROUTE 31!@"
-
 QuestHint_G_CELADON_21_1:
-	db "Ask the fisher,<LF>CELADON.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_CELADON_21_1:
-	text "I packed a picnic"
-	line "but forgot the"
-	cont "best part: a"
-	cont "BERRY. Could you"
-	cont "bring one?"
+	text "There are huge"
+	line "footprints on"
+	cont "ROUTE 30! Could"
+	cont "you see what made"
+	cont "them?"
 	prompt
 QuestHint_G_CELADON_21_2:
-	db "Bring a BERRY<LF>to the fisher,<LF>CELADON.@"
+	db "Go look on<LF>ROUTE 30.@"
 QuestSay_G_CELADON_21_2:
-	text "Now it is a real"
-	line "picnic! Share this"
-	cont "with your POKéMON."
+	text "The footprints"
+	line "lead to a tiny"
+	cont "POKéMON wearing"
+	cont "big leaves on its"
+	cont "feet."
+	prompt
+QuestHint_G_CELADON_21_3:
+	db "Tell the<LF>gentleman.@"
+QuestSay_G_CELADON_21_3:
+	text "Tiny feet in big"
+	line "leaves? Ha!"
+	cont "Mystery solved."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_CELADON_21:
-	db "PICNIC FOR ONE@"
+	db "FOOTPRINT<LF>MYSTERY@"
 QuestTeaser_G_CELADON_21:
-	db "My picnic needs<LF>one more thing.@"
+	db "Giant footprints?!@"
 
 QuestHint_G_CELADON_22_1:
-	db "Show a RATTATA<LF>to the fisher,<LF>CELADON.@"
+	db "Show the old<LF>man a GASTLY.@"
 QuestSay_G_CELADON_22_1:
-	text "A RATTATA! I have"
+	text "A GASTLY! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CELADON_22:
-	db "SHOW ME A<LF>RATTATA@"
+	db "SHOW ME A<LF>GASTLY@"
 QuestTeaser_G_CELADON_22:
-	db "Wanted: a look at<LF>a RATTATA.@"
+	db "Wanted: a look at<LF>a GASTLY.@"
 
 QuestHint_G_CELADON_23_1:
-	db "Ask the<LF>trainer,<LF>CELADON CENTER.@"
+	db "Ask the fisher<LF>in CELADON.@"
 QuestSay_G_CELADON_23_1:
-	text "I have read all"
-	line "about SPINARAK but"
-	cont "never met one."
-	cont "Could you show me"
-	cont "yours?"
+	text "My friend says"
+	line "nobody here has a"
+	cont "cute CATERPIE."
+	cont "Show me one so I"
+	cont "can win the"
+	cont "argument!"
 	prompt
 QuestHint_G_CELADON_23_2:
-	db "Show a SPINARAK<LF>to the trainer,<LF>CELADON CENTER.@"
+	db "Show the fisher<LF>in CELADON a<LF>CATERPIE.@"
 QuestSay_G_CELADON_23_2:
-	text "Wow, a real"
-	line "SPINARAK! It is"
-	cont "even better than"
-	cont "in books. Thank"
-	cont "you!"
+	text "Ha! That CATERPIE"
+	line "is adorable. I"
+	cont "win! Here, a prize"
+	cont "for you."
 	prompt
 QuestTitle_G_CELADON_23:
-	db "A POKéMON PEN<LF>PAL@"
+	db "SHOW-OFF<LF>CONTEST@"
 QuestTeaser_G_CELADON_23:
-	db "I want to meet a<LF>SPINARAK.@"
+	db "Who has a cute<LF>CATERPIE?@"
 
 QuestHint_G_CELADON_24_1:
-	db "Show a SEEDOT<LF>to the man,<LF>CELADON CENTER.@"
+	db "Show the<LF>gentleman a<LF>LEDYBA.@"
 QuestSay_G_CELADON_24_1:
-	text "A SEEDOT! I have"
+	text "A LEDYBA! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CELADON_24:
-	db "SHOW ME A<LF>SEEDOT@"
+	db "SHOW ME A<LF>LEDYBA@"
 QuestTeaser_G_CELADON_24:
-	db "Wanted: a look at<LF>a SEEDOT.@"
+	db "Wanted: a look at<LF>a LEDYBA.@"
 
 QuestHint_G_CELADON_25_1:
-	db "Show a SENTRET<LF>to the fisher,<LF>CELADON.@"
+	db "Show the fisher<LF>in CELADON a<LF>POOCHYENA.@"
 QuestSay_G_CELADON_25_1:
-	text "A SENTRET! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A POOCHYENA! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_CELADON_25:
-	db "SHOW ME A<LF>SENTRET@"
+	db "SHOW ME A<LF>POOCHYENA@"
 QuestTeaser_G_CELADON_25:
-	db "Wanted: a look at<LF>a SENTRET.@"
+	db "Wanted: a look at<LF>a POOCHYENA.@"
 
 QuestHint_G_CELADON_26_1:
-	db "Show a HOPPIP<LF>to the fisher,<LF>CELADON.@"
+	db "Show the<LF>trainer a<LF>ZUBAT.@"
 QuestSay_G_CELADON_26_1:
-	text "A HOPPIP! I have"
+	text "A ZUBAT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CELADON_26:
-	db "SHOW ME A<LF>HOPPIP@"
+	db "SHOW ME A ZUBAT@"
 QuestTeaser_G_CELADON_26:
-	db "Wanted: a look at<LF>a HOPPIP.@"
+	db "Wanted: a look at<LF>a ZUBAT.@"
 
 QuestHint_G_CELADON_27_1:
-	db "Show a HOOTHOOT<LF>to the trainer,<LF>CELADON CENTER.@"
+	db "Show the old<LF>man in CELADON<LF>a SEEDOT.@"
 QuestSay_G_CELADON_27_1:
-	text "A HOOTHOOT! I have"
+	text "A SEEDOT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CELADON_27:
-	db "SHOW ME A<LF>HOOTHOOT@"
+	db "SHOW ME A<LF>SEEDOT@"
 QuestTeaser_G_CELADON_27:
-	db "Wanted: a look at<LF>a HOOTHOOT.@"
+	db "Wanted: a look at<LF>a SEEDOT.@"
 
 QuestHint_G_CELADON_28_1:
-	db "Ask the fisher,<LF>CELADON.@"
+	db "Ask the fisher<LF>in CELADON.@"
 QuestSay_G_CELADON_28_1:
-	text "There is a rock on"
-	line "ROUTE 30 that"
-	cont "moves a little"
-	cont "every night. Is it"
-	cont "a POKéMON?"
+	text "Every time I shout"
+	line "on ROUTE 29,"
+	cont "something shouts"
+	cont "back wrong. Who is"
+	cont "it?"
 	prompt
 QuestHint_G_CELADON_28_2:
-	db "Go look on<LF>ROUTE 30.@"
+	db "Go look on<LF>ROUTE 29.@"
 QuestSay_G_CELADON_28_2:
-	text "The rock yawns and"
-	line "rolls over."
-	cont "Definitely a"
-	cont "POKéMON napping."
+	text "You shout."
+	line "Something giggles"
+	cont "and runs off. A"
+	cont "prankster POKéMON!"
 	prompt
 QuestHint_G_CELADON_28_3:
-	db "Tell the<LF>fisher,<LF>CELADON.@"
+	db "Tell the fisher<LF>in CELADON.@"
 QuestSay_G_CELADON_28_3:
-	text "A napping POKéMON?"
-	line "I will tiptoe past"
-	cont "from now on."
+	text "A prankster"
+	line "POKéMON! I knew it"
+	cont "was not a ghost."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_CELADON_28:
-	db "MOVING BOULDER@"
+	db "THE ECHO@"
 QuestTeaser_G_CELADON_28:
-	db "A rock keeps<LF>moving by itself.@"
+	db "Who keeps copying<LF>my voice?@"
 
 QuestHint_G_CELADON_29_1:
-	db "Ask the man,<LF>CELADON CENTER.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_CELADON_29_1:
 	text "I would love to"
-	line "raise a SENTRET"
+	line "raise a SPINARAK"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_CELADON_29_2:
-	db "Bring the man,<LF>CELADON CENTER<LF>a SENTRET EGG.@"
+	db "Bring the<LF>gentleman a<LF>SPINARAK EGG.@"
 QuestSay_G_CELADON_29_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -22673,19 +22569,19 @@ QuestSay_G_CELADON_29_2:
 QuestTitle_G_CELADON_29:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_CELADON_29:
-	db "Wanted: a SENTRET<LF>EGG.@"
+	db "Wanted: a SPINARAK<LF>EGG.@"
 
 QuestHint_G_CELADON_30_1:
-	db "Get the parcel:<LF>gentleman,<LF>CELADON CENTER.@"
+	db "Get the parcel<LF>from the old<LF>man.@"
 QuestSay_G_CELADON_30_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "fisher in SAFFRON"
+	cont "boy in the SAFFRON"
 	cont "CENTER."
 	prompt
 QuestHint_G_CELADON_30_2:
-	db "Take it to the<LF>fisher, SAFFRON<LF>CENTER.@"
+	db "Take it to the<LF>boy in the<LF>SAFFRON CENTER.@"
 QuestSay_G_CELADON_30_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -22697,16 +22593,20 @@ QuestTitle_G_CELADON_30:
 QuestTeaser_G_CELADON_30:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
+
+SECTION "Quest Text 30", ROMX
+
 QuestHint_G_CELADON_31_1:
-	db "Get the parcel:<LF>man, CELADON<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_CELADON_31_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to the"
-	cont "girl in SAFFRON."
+	cont "this parcel to"
+	cont "PSYCHIC FIDEL on"
+	cont "ROUTE 11."
 	prompt
 QuestHint_G_CELADON_31_2:
-	db "Take it to the<LF>girl, SAFFRON.@"
+	db "Take it to<LF>PSYCHIC FIDEL.@"
 QuestSay_G_CELADON_31_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -22725,7 +22625,7 @@ QuestSay_G_SAFFRON_0_1:
 	line "MAGNEMITE for now."
 	prompt
 QuestHint_G_SAFFRON_0_2:
-	db "Report to the<LF>boy, SAFFRON<LF>CENTER.@"
+	db "Report to the<LF>boy in the<LF>SAFFRON CENTER.@"
 QuestSay_G_SAFFRON_0_2:
 	text "You calmed the"
 	line "MAGNEMITE down?"
@@ -22739,16 +22639,16 @@ QuestTeaser_G_SAFFRON_0:
 	db "Too many MAGNEMITE<LF>on ROUTE 11!@"
 
 QuestHint_G_SAFFRON_1_1:
-	db "Ask the PSYCHIC<LF>FIDEL.@"
+	db "Ask the teacher<LF>in the SAFFRON<LF>CENTER.@"
 QuestSay_G_SAFFRON_1_1:
 	text "I would love to"
-	line "raise a PIDGEOTTO"
+	line "raise a RATICATE"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_SAFFRON_1_2:
-	db "Bring the<LF>PSYCHIC FIDEL a<LF>PIDGEOTTO EGG.@"
+	db "Bring the<LF>teacher a<LF>RATICATE EGG.@"
 QuestSay_G_SAFFRON_1_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -22759,19 +22659,19 @@ QuestSay_G_SAFFRON_1_2:
 QuestTitle_G_SAFFRON_1:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_SAFFRON_1:
-	db "Wanted: a<LF>PIDGEOTTO EGG.@"
+	db "Wanted: a RATICATE<LF>EGG.@"
 
 QuestHint_G_SAFFRON_2_1:
-	db "Get the parcel:<LF>teacher,<LF>SAFFRON CENTER.@"
+	db "Get the parcel<LF>from PSYCHIC<LF>FIDEL.@"
 QuestSay_G_SAFFRON_2_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in FUCHSIA"
-	cont "CENTER."
+	cont "teacher in"
+	cont "FUCHSIA."
 	prompt
 QuestHint_G_SAFFRON_2_2:
-	db "Take it to the<LF>trainer,<LF>FUCHSIA CENTER.@"
+	db "Take it to the<LF>teacher in<LF>FUCHSIA.@"
 QuestSay_G_SAFFRON_2_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -22784,16 +22684,16 @@ QuestTeaser_G_SAFFRON_2:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_SAFFRON_3_1:
-	db "Get the parcel:<LF>teacher,<LF>SAFFRON CENTER.@"
+	db "Get the parcel<LF>from PSYCHIC<LF>FIDEL.@"
 QuestSay_G_SAFFRON_3_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "teacher in"
-	cont "FUCHSIA."
+	cont "trainer in the"
+	cont "FUCHSIA CENTER."
 	prompt
 QuestHint_G_SAFFRON_3_2:
-	db "Take it to the<LF>teacher,<LF>FUCHSIA.@"
+	db "Take it to the<LF>trainer in the<LF>FUCHSIA CENTER.@"
 QuestSay_G_SAFFRON_3_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -22806,80 +22706,81 @@ QuestTeaser_G_SAFFRON_3:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_SAFFRON_4_1:
-	db "Show a RATICATE<LF>to the fisher,<LF>SAFFRON CENTER.@"
+	db "Show the<LF>gentleman a<LF>NOCTOWL.@"
 QuestSay_G_SAFFRON_4_1:
-	text "A RATICATE! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_SAFFRON_4:
-	db "SHOW ME A<LF>RATICATE@"
-QuestTeaser_G_SAFFRON_4:
-	db "Wanted: a look at<LF>a RATICATE.@"
-
-QuestHint_G_SAFFRON_5_1:
-	db "Show a NOCTOWL<LF>to the fisher,<LF>SAFFRON CENTER.@"
-QuestSay_G_SAFFRON_5_1:
 	text "A NOCTOWL! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
-QuestTitle_G_SAFFRON_5:
+QuestTitle_G_SAFFRON_4:
 	db "SHOW ME A<LF>NOCTOWL@"
-QuestTeaser_G_SAFFRON_5:
+QuestTeaser_G_SAFFRON_4:
 	db "Wanted: a look at<LF>a NOCTOWL.@"
 
+QuestHint_G_SAFFRON_5_1:
+	db "Show the<LF>teacher a<LF>RATICATE.@"
+QuestSay_G_SAFFRON_5_1:
+	text "A RATICATE! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
+	prompt
+QuestTitle_G_SAFFRON_5:
+	db "SHOW ME A<LF>RATICATE@"
+QuestTeaser_G_SAFFRON_5:
+	db "Wanted: a look at<LF>a RATICATE.@"
+
 QuestHint_G_SAFFRON_6_1:
-	db "Show a HYPNO to<LF>the girl,<LF>SAFFRON.@"
+	db "Show the girl<LF>in SAFFRON a<LF>HOPPIP.@"
 QuestSay_G_SAFFRON_6_1:
-	text "A HYPNO! I have"
+	text "A HOPPIP! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_SAFFRON_6:
-	db "SHOW ME A HYPNO@"
+	db "SHOW ME A<LF>HOPPIP@"
 QuestTeaser_G_SAFFRON_6:
-	db "Wanted: a look at<LF>a HYPNO.@"
+	db "Wanted: a look at<LF>a HOPPIP.@"
 
 QuestHint_G_SAFFRON_7_1:
-	db "Ask the boy,<LF>SAFFRON CENTER.@"
+	db "Ask the boy in<LF>the SAFFRON<LF>CENTER.@"
 QuestSay_G_SAFFRON_7_1:
-	text "I lost my notebook"
-	line "on ROUTE 11. Could"
-	cont "you look for it?"
+	text "I lost my lucky"
+	line "hat on ROUTE 11."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_SAFFRON_7_2:
-	db "Search ROUTE 11<LF>for the<LF>notebook.@"
+	db "Search ROUTE 11<LF>for the lucky<LF>hat.@"
 QuestSay_G_SAFFRON_7_2:
-	text "Found it! A"
-	line "notebook, just"
-	cont "like the note"
-	cont "said."
+	text "Found it! A lucky"
+	line "hat, just like the"
+	cont "note said."
 	prompt
 QuestHint_G_SAFFRON_7_3:
-	db "Return it to<LF>the boy,<LF>SAFFRON CENTER.@"
+	db "Return it to<LF>the boy in the<LF>SAFFRON CENTER.@"
 QuestSay_G_SAFFRON_7_3:
-	text "My notebook! Thank"
-	line "you so much!"
+	text "My lucky hat!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_SAFFRON_7:
-	db "LOST: MY<LF>NOTEBOOK@"
+	db "LOST: MY LUCKY<LF>HAT@"
 QuestTeaser_G_SAFFRON_7:
-	db "Lost: a notebook<LF>on ROUTE 11.@"
+	db "Lost: a lucky hat<LF>on ROUTE 11.@"
 
 QuestHint_G_SAFFRON_8_1:
-	db "Get the parcel:<LF>girl, SAFFRON.@"
+	db "Get the parcel<LF>from PSYCHIC<LF>FIDEL.@"
 QuestSay_G_SAFFRON_8_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "boy in FUCHSIA."
+	cont "trainer in the"
+	cont "FUCHSIA CENTER."
 	prompt
 QuestHint_G_SAFFRON_8_2:
-	db "Take it to the<LF>boy, FUCHSIA.@"
+	db "Take it to the<LF>trainer in the<LF>FUCHSIA CENTER.@"
 QuestSay_G_SAFFRON_8_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -22892,16 +22793,16 @@ QuestTeaser_G_SAFFRON_8:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_SAFFRON_9_1:
-	db "Ask the girl,<LF>SAFFRON.@"
+	db "Ask the girl in<LF>SAFFRON.@"
 QuestSay_G_SAFFRON_9_1:
 	text "I would love to"
-	line "raise a PIDGEOTTO"
+	line "raise a RATICATE"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_SAFFRON_9_2:
-	db "Bring the girl,<LF>SAFFRON a<LF>PIDGEOTTO EGG.@"
+	db "Bring the girl<LF>in SAFFRON a<LF>RATICATE EGG.@"
 QuestSay_G_SAFFRON_9_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -22912,123 +22813,119 @@ QuestSay_G_SAFFRON_9_2:
 QuestTitle_G_SAFFRON_9:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_SAFFRON_9:
-	db "Wanted: a<LF>PIDGEOTTO EGG.@"
+	db "Wanted: a RATICATE<LF>EGG.@"
 
 QuestHint_G_SAFFRON_10_1:
-	db "Ask the PSYCHIC<LF>FIDEL.@"
+	db "Ask PSYCHIC<LF>FIDEL.@"
 QuestSay_G_SAFFRON_10_1:
-	text "Every morning a"
-	line "BERRY sits on my"
-	cont "doorstep. I bet a"
-	cont "POKéMON from ROUTE"
-	cont "11 leaves it. Go"
-	cont "see?"
+	text "The trees on ROUTE"
+	line "11 dropped so many"
+	cont "BERRIES I cannot"
+	cont "carry them. Go"
+	cont "look, take some"
+	cont "home!"
 	prompt
 QuestHint_G_SAFFRON_10_2:
 	db "Go look on<LF>ROUTE 11.@"
 QuestSay_G_SAFFRON_10_2:
-	text "Little paw prints"
-	line "and BERRY juice. A"
-	cont "shy POKéMON lives"
-	cont "around here!"
+	text "BERRIES"
+	line "everywhere! Wild"
+	cont "POKéMON are having"
+	cont "a feast."
 	prompt
 QuestHint_G_SAFFRON_10_3:
-	db "Tell the<LF>PSYCHIC FIDEL.@"
+	db "Tell PSYCHIC<LF>FIDEL.@"
 QuestSay_G_SAFFRON_10_3:
-	text "A shy POKéMON? How"
-	line "sweet! Here, for"
-	cont "your trouble."
+	text "The POKéMON ate"
+	line "them all? That is"
+	cont "a happy ending."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_SAFFRON_10:
-	db "A BERRY A DAY@"
+	db "TOO MANY<LF>BERRIES@"
 QuestTeaser_G_SAFFRON_10:
-	db "Someone leaves a<LF>BERRY at my door.@"
+	db "Help! Too many<LF>BERRIES!@"
 
 QuestHint_G_SAFFRON_11_1:
-	db "Ask the girl,<LF>SAFFRON.@"
+	db "Ask the teacher<LF>in the SAFFRON<LF>CENTER.@"
 QuestSay_G_SAFFRON_11_1:
-	text "I lost my fishing"
-	line "lure on ROUTE 11."
-	cont "Could you look for"
-	cont "it?"
+	text "I lost my glasses"
+	line "on ROUTE 11. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_SAFFRON_11_2:
-	db "Search ROUTE 11<LF>for the fishing<LF>lure.@"
+	db "Search ROUTE 11<LF>for the<LF>glasses.@"
 QuestSay_G_SAFFRON_11_2:
 	text "Found it! A"
-	line "fishing lure, just"
-	cont "like the note"
-	cont "said."
+	line "glasses, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_SAFFRON_11_3:
-	db "Return it to<LF>the girl,<LF>SAFFRON.@"
+	db "Return it to<LF>the teacher.@"
 QuestSay_G_SAFFRON_11_3:
-	text "My fishing lure!"
-	line "Thank you so much!"
+	text "My glasses! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_SAFFRON_11:
-	db "LOST: MY<LF>FISHING LURE@"
+	db "LOST: MY<LF>GLASSES@"
 QuestTeaser_G_SAFFRON_11:
-	db "Lost: a fishing<LF>lure on ROUTE 11.@"
+	db "Lost: a glasses on<LF>ROUTE 11.@"
 
 QuestHint_G_SAFFRON_12_1:
-	db "Ask the fisher,<LF>SAFFRON CENTER.@"
+	db "Ask the boy in<LF>the SAFFRON<LF>CENTER.@"
 QuestSay_G_SAFFRON_12_1:
-	text "My friend always"
-	line "wins at"
-	cont "rock-paper-scissors."
-	cont "Maybe a NOCTOWL"
-	cont "can teach me. Show"
-	cont "me yours?"
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: a"
+	cont "REPEL. Could you"
+	cont "bring one?"
 	prompt
 QuestHint_G_SAFFRON_12_2:
-	db "Show a NOCTOWL<LF>to the fisher,<LF>SAFFRON CENTER.@"
+	db "Bring the boy<LF>in the SAFFRON<LF>CENTER a REPEL.@"
 QuestSay_G_SAFFRON_12_2:
-	text "I see… it always"
-	line "picks rock. Now I"
-	cont "will win! Here!"
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
 	prompt
 QuestTitle_G_SAFFRON_12:
-	db "ROCK PAPER@"
+	db "PICNIC FOR ONE@"
 QuestTeaser_G_SAFFRON_12:
-	db "Help me win<LF>rock-paper-scissors.@"
-
-
-SECTION "Quest Text 31", ROMX
+	db "My picnic needs<LF>one more thing.@"
 
 QuestHint_G_SAFFRON_13_1:
-	db "Ask the girl,<LF>SAFFRON.@"
+	db "Ask the girl in<LF>SAFFRON.@"
 QuestSay_G_SAFFRON_13_1:
-	text "I have a big"
-	line "battle soon and"
-	cont "need a lucky"
-	cont "charm. Any"
-	cont "ANTIDOTE will do!"
+	text "My friend says"
+	line "nobody here has a"
+	cont "cute RATICATE."
+	cont "Show me one so I"
+	cont "can win the"
+	cont "argument!"
 	prompt
 QuestHint_G_SAFFRON_13_2:
-	db "Bring a<LF>ANTIDOTE to the<LF>girl, SAFFRON.@"
+	db "Show the girl<LF>in SAFFRON a<LF>RATICATE.@"
 QuestSay_G_SAFFRON_13_2:
-	text "I feel luckier"
-	line "already! If I win,"
-	cont "it is thanks to"
-	cont "you."
+	text "Ha! That RATICATE"
+	line "is adorable. I"
+	cont "win! Here, a prize"
+	cont "for you."
 	prompt
 QuestTitle_G_SAFFRON_13:
-	db "LUCKY CHARM@"
+	db "SHOW-OFF<LF>CONTEST@"
 QuestTeaser_G_SAFFRON_13:
-	db "I need a lucky<LF>charm.@"
+	db "Who has a cute<LF>RATICATE?@"
 
 QuestHint_G_SAFFRON_14_1:
-	db "Get the parcel:<LF>fisher, SAFFRON<LF>CENTER.@"
+	db "Get the parcel<LF>from PSYCHIC<LF>FIDEL.@"
 QuestSay_G_SAFFRON_14_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "girl in FUCHSIA"
-	cont "CENTER."
+	cont "teacher in"
+	cont "FUCHSIA."
 	prompt
 QuestHint_G_SAFFRON_14_2:
-	db "Take it to the<LF>girl, FUCHSIA<LF>CENTER.@"
+	db "Take it to the<LF>teacher in<LF>FUCHSIA.@"
 QuestSay_G_SAFFRON_14_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -23041,92 +22938,76 @@ QuestTeaser_G_SAFFRON_14:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_SAFFRON_15_1:
-	db "Ask the PSYCHIC<LF>FIDEL.@"
+	db "Ask the girl in<LF>SAFFRON.@"
 QuestSay_G_SAFFRON_15_1:
-	text "I lost my scarf on"
-	line "ROUTE 11. Could"
+	text "I lost my compass"
+	line "on ROUTE 11. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_SAFFRON_15_2:
-	db "Search ROUTE 11<LF>for the scarf.@"
+	db "Search ROUTE 11<LF>for the<LF>compass.@"
 QuestSay_G_SAFFRON_15_2:
-	text "Found it! A scarf,"
-	line "just like the note"
-	cont "said."
+	text "Found it! A"
+	line "compass, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_SAFFRON_15_3:
-	db "Return it to<LF>the PSYCHIC<LF>FIDEL.@"
+	db "Return it to<LF>the girl in<LF>SAFFRON.@"
 QuestSay_G_SAFFRON_15_3:
-	text "My scarf! Thank"
+	text "My compass! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_SAFFRON_15:
-	db "LOST: MY SCARF@"
+	db "LOST: MY<LF>COMPASS@"
 QuestTeaser_G_SAFFRON_15:
-	db "Lost: a scarf on<LF>ROUTE 11.@"
+	db "Lost: a compass on<LF>ROUTE 11.@"
 
 QuestHint_G_SAFFRON_16_1:
-	db "Get the parcel:<LF>girl, SAFFRON.@"
+	db "Show the boy a<LF>MAGNEMITE.@"
 QuestSay_G_SAFFRON_16_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "trainer in FUCHSIA"
-	cont "CENTER."
-	prompt
-QuestHint_G_SAFFRON_16_2:
-	db "Take it to the<LF>trainer,<LF>FUCHSIA CENTER.@"
-QuestSay_G_SAFFRON_16_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "A MAGNEMITE! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_SAFFRON_16:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "SHOW ME A<LF>MAGNEMITE@"
 QuestTeaser_G_SAFFRON_16:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Wanted: a look at<LF>a MAGNEMITE.@"
 
 QuestHint_G_SAFFRON_17_1:
-	db "Ask the boy,<LF>SAFFRON CENTER.@"
+	db "Ask the boy in<LF>the SAFFRON<LF>CENTER.@"
 QuestSay_G_SAFFRON_17_1:
-	text "There is a rock on"
-	line "ROUTE 11 that"
-	cont "moves a little"
-	cont "every night. Is it"
-	cont "a POKéMON?"
+	text "My PSYDUCK has a"
+	line "headache, and now"
+	cont "so do I. Bring a"
+	cont "POTION, it helps"
+	cont "us both."
 	prompt
 QuestHint_G_SAFFRON_17_2:
-	db "Go look on<LF>ROUTE 11.@"
+	db "Bring the boy a<LF>POTION.@"
 QuestSay_G_SAFFRON_17_2:
-	text "The rock yawns and"
-	line "rolls over."
-	cont "Definitely a"
-	cont "POKéMON napping."
-	prompt
-QuestHint_G_SAFFRON_17_3:
-	db "Tell the boy,<LF>SAFFRON CENTER.@"
-QuestSay_G_SAFFRON_17_3:
-	text "A napping POKéMON?"
-	line "I will tiptoe past"
-	cont "from now on."
+	text "Ahh, much better."
+	line "PSYDUCK says"
+	cont "thanks too."
+	cont "Probably."
 	prompt
 QuestTitle_G_SAFFRON_17:
-	db "MOVING BOULDER@"
+	db "HEADACHE HELP@"
 QuestTeaser_G_SAFFRON_17:
-	db "A rock keeps<LF>moving by itself.@"
+	db "My PSYDUCK has a<LF>headache. Me too.@"
 
 QuestHint_G_SAFFRON_18_1:
-	db "Get the parcel:<LF>girl, SAFFRON.@"
+	db "Get the parcel<LF>from the girl<LF>in SAFFRON.@"
 QuestSay_G_SAFFRON_18_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in FUCHSIA"
-	cont "CENTER."
+	cont "teacher in"
+	cont "FUCHSIA."
 	prompt
 QuestHint_G_SAFFRON_18_2:
-	db "Take it to the<LF>trainer,<LF>FUCHSIA CENTER.@"
+	db "Take it to the<LF>teacher in<LF>FUCHSIA.@"
 QuestSay_G_SAFFRON_18_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -23139,35 +23020,34 @@ QuestTeaser_G_SAFFRON_18:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_SAFFRON_19_1:
-	db "Ask the<LF>teacher,<LF>SAFFRON CENTER.@"
+	db "Get the parcel<LF>from the girl<LF>in SAFFRON.@"
 QuestSay_G_SAFFRON_19_1:
-	text "My friend says"
-	line "nobody here has a"
-	cont "cute HYPNO. Show"
-	cont "me one so I can"
-	cont "win the argument!"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "boy in FUCHSIA."
 	prompt
 QuestHint_G_SAFFRON_19_2:
-	db "Show a HYPNO to<LF>the teacher,<LF>SAFFRON CENTER.@"
+	db "Take it to the<LF>boy in FUCHSIA.@"
 QuestSay_G_SAFFRON_19_2:
-	text "Ha! That HYPNO is"
-	line "adorable. I win!"
-	cont "Here, a prize for"
-	cont "you."
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_SAFFRON_19:
-	db "SHOW-OFF<LF>CONTEST@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_SAFFRON_19:
-	db "Who has a cute<LF>HYPNO?@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_SAFFRON_20_1:
-	db "Knock out 8<LF>PIDGEOTTO on<LF>ROUTE 11.@"
+	db "Knock out 5<LF>PIDGEOTTO on<LF>ROUTE 11.@"
 QuestSay_G_SAFFRON_20_1:
 	text "That is enough"
 	line "PIDGEOTTO for now."
 	prompt
 QuestHint_G_SAFFRON_20_2:
-	db "Report to the<LF>gentleman, MR<LF>PSYCHICS HOUSE.@"
+	db "Report to the<LF>girl in<LF>SAFFRON.@"
 QuestSay_G_SAFFRON_20_2:
 	text "You calmed the"
 	line "PIDGEOTTO down?"
@@ -23176,227 +23056,208 @@ QuestSay_G_SAFFRON_20_2:
 	cont "again."
 	prompt
 QuestTitle_G_SAFFRON_20:
-	db "8 PIDGEOTTO<LF>TROUBLE@"
+	db "5 PIDGEOTTO<LF>TROUBLE@"
 QuestTeaser_G_SAFFRON_20:
 	db "Too many PIDGEOTTO<LF>on ROUTE 11!@"
 
 QuestHint_G_SAFFRON_21_1:
-	db "Show a HYPNO to<LF>the teacher,<LF>SAFFRON CENTER.@"
+	db "Show the girl<LF>in SAFFRON a<LF>MAGNEMITE.@"
 QuestSay_G_SAFFRON_21_1:
-	text "A HYPNO! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A MAGNEMITE! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_SAFFRON_21:
-	db "SHOW ME A HYPNO@"
+	db "SHOW ME A<LF>MAGNEMITE@"
 QuestTeaser_G_SAFFRON_21:
-	db "Wanted: a look at<LF>a HYPNO.@"
+	db "Wanted: a look at<LF>a MAGNEMITE.@"
 
 QuestHint_G_SAFFRON_22_1:
-	db "Knock out 5<LF>HYPNO on ROUTE<LF>11.@"
+	db "Knock out 5<LF>NOCTOWL on<LF>ROUTE 11.@"
 QuestSay_G_SAFFRON_22_1:
 	text "That is enough"
-	line "HYPNO for now."
+	line "NOCTOWL for now."
 	prompt
 QuestHint_G_SAFFRON_22_2:
-	db "Report to the<LF>gentleman, MR<LF>PSYCHICS HOUSE.@"
+	db "Report to<LF>PSYCHIC FIDEL.@"
 QuestSay_G_SAFFRON_22_2:
 	text "You calmed the"
-	line "HYPNO down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "NOCTOWL down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_SAFFRON_22:
-	db "5 HYPNO TROUBLE@"
+	db "5 NOCTOWL<LF>TROUBLE@"
 QuestTeaser_G_SAFFRON_22:
-	db "Too many HYPNO on<LF>ROUTE 11!@"
+	db "Too many NOCTOWL<LF>on ROUTE 11!@"
 
 QuestHint_G_SAFFRON_23_1:
-	db "Ask the girl,<LF>SAFFRON.@"
+	db "Ask the<LF>gentleman in a<LF>MR house.@"
 QuestSay_G_SAFFRON_23_1:
-	text "Something goes"
-	line "boing, boing on"
-	cont "ROUTE 11 every"
-	cont "night. Please go"
-	cont "find out what!"
+	text "My friend always"
+	line "wins at"
+	cont "rock-paper-scissors."
+	cont "Maybe a NOCTOWL"
+	cont "can teach me. Show"
+	cont "me yours?"
 	prompt
 QuestHint_G_SAFFRON_23_2:
-	db "Go look on<LF>ROUTE 11.@"
+	db "Show the<LF>gentleman a<LF>NOCTOWL.@"
 QuestSay_G_SAFFRON_23_2:
-	text "A POKéMON bouncing"
-	line "on its tail in the"
-	cont "moonlight. Boing!"
-	prompt
-QuestHint_G_SAFFRON_23_3:
-	db "Tell the girl,<LF>SAFFRON.@"
-QuestSay_G_SAFFRON_23_3:
-	text "Just a bouncing"
-	line "POKéMON? I can"
-	cont "sleep now. Thanks!"
+	text "I see… it always"
+	line "picks rock. Now I"
+	cont "will win! Here!"
 	prompt
 QuestTitle_G_SAFFRON_23:
-	db "NIGHT NOISES@"
+	db "ROCK PAPER@"
 QuestTeaser_G_SAFFRON_23:
-	db "Strange noises at<LF>night!@"
+	db "Help me win<LF>rock-paper-scissors.@"
+
+
+SECTION "Quest Text 31", ROMX
 
 QuestHint_G_SAFFRON_24_1:
-	db "Show a HOPPIP<LF>to the girl,<LF>SAFFRON.@"
+	db "Show the girl<LF>in SAFFRON a<LF>NOCTOWL.@"
 QuestSay_G_SAFFRON_24_1:
-	text "A HOPPIP! I have"
+	text "A NOCTOWL! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_SAFFRON_24:
-	db "SHOW ME A<LF>HOPPIP@"
+	db "SHOW ME A<LF>NOCTOWL@"
 QuestTeaser_G_SAFFRON_24:
-	db "Wanted: a look at<LF>a HOPPIP.@"
+	db "Wanted: a look at<LF>a NOCTOWL.@"
 
 QuestHint_G_SAFFRON_25_1:
-	db "Ask the PSYCHIC<LF>FIDEL.@"
+	db "Ask the<LF>gentleman in a<LF>MR house.@"
 QuestSay_G_SAFFRON_25_1:
-	text "My POKéMON SPOT"
-	line "ran off toward"
-	cont "ROUTE 11. It comes"
-	cont "back when it is"
-	cont "ready, but can you"
-	cont "check?"
+	text "I walked out to"
+	line "ROUTE 11 and"
+	cont "forgot why. Could"
+	cont "you go there and"
+	cont "see if it jogs my"
+	cont "memory?"
 	prompt
 QuestHint_G_SAFFRON_25_2:
 	db "Go look on<LF>ROUTE 11.@"
 QuestSay_G_SAFFRON_25_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
+	text "You look around. A"
+	line "lost picnic"
+	cont "blanket! That must"
+	cont "be it."
 	prompt
 QuestHint_G_SAFFRON_25_3:
-	db "Tell the<LF>PSYCHIC FIDEL.@"
+	db "Tell the<LF>gentleman in a<LF>MR house.@"
 QuestSay_G_SAFFRON_25_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "My picnic blanket!"
+	line "That is why I"
+	cont "went. Thanks!"
 	prompt
 QuestTitle_G_SAFFRON_25:
-	db "WHERE IS SPOT?@"
+	db "LOST IN THOUGHT@"
 QuestTeaser_G_SAFFRON_25:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "I forgot why I<LF>came here.@"
 
 QuestHint_G_SAFFRON_26_1:
-	db "Ask the girl,<LF>SAFFRON.@"
+	db "Ask the<LF>gentleman in a<LF>MR house.@"
 QuestSay_G_SAFFRON_26_1:
-	text "Every morning a"
-	line "BERRY sits on my"
-	cont "doorstep. I bet a"
-	cont "POKéMON from ROUTE"
-	cont "11 leaves it. Go"
-	cont "see?"
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: a"
+	cont "BERRY. Could you"
+	cont "bring one?"
 	prompt
 QuestHint_G_SAFFRON_26_2:
-	db "Go look on<LF>ROUTE 11.@"
+	db "Bring the<LF>gentleman a<LF>BERRY.@"
 QuestSay_G_SAFFRON_26_2:
-	text "Little paw prints"
-	line "and BERRY juice. A"
-	cont "shy POKéMON lives"
-	cont "around here!"
-	prompt
-QuestHint_G_SAFFRON_26_3:
-	db "Tell the girl,<LF>SAFFRON.@"
-QuestSay_G_SAFFRON_26_3:
-	text "A shy POKéMON? How"
-	line "sweet! Here, for"
-	cont "your trouble."
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
 	prompt
 QuestTitle_G_SAFFRON_26:
-	db "A BERRY A DAY@"
+	db "PICNIC FOR ONE@"
 QuestTeaser_G_SAFFRON_26:
-	db "Someone leaves a<LF>BERRY at my door.@"
+	db "My picnic needs<LF>one more thing.@"
 
 QuestHint_G_SAFFRON_27_1:
-	db "Knock out 4<LF>HOPPIP on ROUTE<LF>11.@"
+	db "Knock out 4<LF>RATICATE on<LF>ROUTE 11.@"
 QuestSay_G_SAFFRON_27_1:
 	text "That is enough"
-	line "HOPPIP for now."
+	line "RATICATE for now."
 	prompt
 QuestHint_G_SAFFRON_27_2:
-	db "Report to the<LF>PSYCHIC FIDEL.@"
+	db "Report to the<LF>boy in the<LF>SAFFRON CENTER.@"
 QuestSay_G_SAFFRON_27_2:
 	text "You calmed the"
-	line "HOPPIP down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "RATICATE down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_SAFFRON_27:
-	db "4 HOPPIP<LF>TROUBLE@"
+	db "4 RATICATE<LF>TROUBLE@"
 QuestTeaser_G_SAFFRON_27:
-	db "Too many HOPPIP on<LF>ROUTE 11!@"
+	db "Too many RATICATE<LF>on ROUTE 11!@"
 
 QuestHint_G_SAFFRON_28_1:
-	db "Ask the fisher,<LF>SAFFRON CENTER.@"
+	db "Ask the girl in<LF>SAFFRON.@"
 QuestSay_G_SAFFRON_28_1:
-	text "My POKéMON SPOT"
-	line "ran off toward"
-	cont "ROUTE 11. It comes"
-	cont "back when it is"
-	cont "ready, but can you"
-	cont "check?"
+	text "My PSYDUCK has a"
+	line "headache, and now"
+	cont "so do I. Bring an"
+	cont "ESCAPE ROPE, it"
+	cont "helps us both."
 	prompt
 QuestHint_G_SAFFRON_28_2:
-	db "Go look on<LF>ROUTE 11.@"
+	db "Bring the girl<LF>in SAFFRON an<LF>ESCAPE ROPE.@"
 QuestSay_G_SAFFRON_28_2:
-	text "SPOT is chasing"
-	line "butterflies. It"
-	cont "looks happy and"
-	cont "heads home."
-	prompt
-QuestHint_G_SAFFRON_28_3:
-	db "Tell the<LF>fisher, SAFFRON<LF>CENTER.@"
-QuestSay_G_SAFFRON_28_3:
-	text "SPOT came home"
-	line "tired and happy."
-	cont "Thank you for"
-	cont "checking!"
+	text "Ahh, much better."
+	line "PSYDUCK says"
+	cont "thanks too."
+	cont "Probably."
 	prompt
 QuestTitle_G_SAFFRON_28:
-	db "WHERE IS SPOT?@"
+	db "HEADACHE HELP@"
 QuestTeaser_G_SAFFRON_28:
-	db "Have you seen my<LF>POKéMON SPOT?@"
+	db "My PSYDUCK has a<LF>headache. Me too.@"
 
 QuestHint_G_SAFFRON_29_1:
-	db "Ask the girl,<LF>SAFFRON.@"
+	db "Ask the teacher<LF>in the SAFFRON<LF>CENTER.@"
 QuestSay_G_SAFFRON_29_1:
-	text "I lost my compass"
-	line "on ROUTE 11. Could"
-	cont "you look for it?"
+	text "I lost my house"
+	line "key on ROUTE 11."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_SAFFRON_29_2:
-	db "Search ROUTE 11<LF>for the<LF>compass.@"
+	db "Search ROUTE 11<LF>for the house<LF>key.@"
 QuestSay_G_SAFFRON_29_2:
-	text "Found it! A"
-	line "compass, just like"
-	cont "the note said."
+	text "Found it! A house"
+	line "key, just like the"
+	cont "note said."
 	prompt
 QuestHint_G_SAFFRON_29_3:
-	db "Return it to<LF>the girl,<LF>SAFFRON.@"
+	db "Return it to<LF>the teacher.@"
 QuestSay_G_SAFFRON_29_3:
-	text "My compass! Thank"
-	line "you so much!"
+	text "My house key!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_SAFFRON_29:
-	db "LOST: MY<LF>COMPASS@"
+	db "LOST: MY HOUSE<LF>KEY@"
 QuestTeaser_G_SAFFRON_29:
-	db "Lost: a compass on<LF>ROUTE 11.@"
+	db "Lost: a house key<LF>on ROUTE 11.@"
 
 QuestHint_G_SAFFRON_30_1:
-	db "Knock out 5<LF>HOPPIP on ROUTE<LF>11.@"
+	db "Knock out 6<LF>HOPPIP on ROUTE<LF>11.@"
 QuestSay_G_SAFFRON_30_1:
 	text "That is enough"
 	line "HOPPIP for now."
 	prompt
 QuestHint_G_SAFFRON_30_2:
-	db "Report to the<LF>boy, SAFFRON<LF>CENTER.@"
+	db "Report to the<LF>gentleman in a<LF>MR house.@"
 QuestSay_G_SAFFRON_30_2:
 	text "You calmed the"
 	line "HOPPIP down? Thank"
@@ -23404,12 +23265,12 @@ QuestSay_G_SAFFRON_30_2:
 	cont "be quiet again."
 	prompt
 QuestTitle_G_SAFFRON_30:
-	db "5 HOPPIP<LF>TROUBLE@"
+	db "6 HOPPIP<LF>TROUBLE@"
 QuestTeaser_G_SAFFRON_30:
 	db "Too many HOPPIP on<LF>ROUTE 11!@"
 
 QuestHint_G_SAFFRON_31_1:
-	db "Ask the girl,<LF>SAFFRON.@"
+	db "Ask the fisher<LF>in the SAFFRON<LF>CENTER.@"
 QuestSay_G_SAFFRON_31_1:
 	text "I would love to"
 	line "raise a HYPNO from"
@@ -23418,7 +23279,7 @@ QuestSay_G_SAFFRON_31_1:
 	cont "you."
 	prompt
 QuestHint_G_SAFFRON_31_2:
-	db "Bring the girl,<LF>SAFFRON a HYPNO<LF>EGG.@"
+	db "Bring the<LF>fisher a HYPNO<LF>EGG.@"
 QuestSay_G_SAFFRON_31_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -23432,7 +23293,7 @@ QuestTeaser_G_SAFFRON_31:
 	db "Wanted: a HYPNO<LF>EGG.@"
 
 QuestHint_G_FUCHSIA_0_1:
-	db "Ask the boy,<LF>FUCHSIA.@"
+	db "Ask the boy in<LF>FUCHSIA.@"
 QuestSay_G_FUCHSIA_0_1:
 	text "My friend says"
 	line "nobody here has a"
@@ -23442,7 +23303,7 @@ QuestSay_G_FUCHSIA_0_1:
 	cont "argument!"
 	prompt
 QuestHint_G_FUCHSIA_0_2:
-	db "Show a HOOTHOOT<LF>to the boy,<LF>FUCHSIA.@"
+	db "Show the boy in<LF>FUCHSIA a<LF>HOOTHOOT.@"
 QuestSay_G_FUCHSIA_0_2:
 	text "Ha! That HOOTHOOT"
 	line "is adorable. I"
@@ -23455,60 +23316,51 @@ QuestTeaser_G_FUCHSIA_0:
 	db "Who has a cute<LF>HOOTHOOT?@"
 
 QuestHint_G_FUCHSIA_1_1:
-	db "Show a HOPPIP<LF>to the teacher,<LF>FUCHSIA.@"
+	db "Show the<LF>teacher a<LF>POOCHYENA.@"
 QuestSay_G_FUCHSIA_1_1:
-	text "A HOPPIP! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A POOCHYENA! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_FUCHSIA_1:
-	db "SHOW ME A<LF>HOPPIP@"
+	db "SHOW ME A<LF>POOCHYENA@"
 QuestTeaser_G_FUCHSIA_1:
-	db "Wanted: a look at<LF>a HOPPIP.@"
+	db "Wanted: a look at<LF>a POOCHYENA.@"
 
 QuestHint_G_FUCHSIA_2_1:
-	db "Ask the<LF>trainer,<LF>FUCHSIA CENTER.@"
+	db "Ask the teacher<LF>in FUCHSIA.@"
 QuestSay_G_FUCHSIA_2_1:
-	text "There are huge"
-	line "footprints on"
-	cont "ROUTE 31! Could"
-	cont "you see what made"
-	cont "them?"
+	text "My PSYDUCK has a"
+	line "headache, and now"
+	cont "so do I. Bring an"
+	cont "ANTIDOTE, it helps"
+	cont "us both."
 	prompt
 QuestHint_G_FUCHSIA_2_2:
-	db "Go look on<LF>ROUTE 31.@"
+	db "Bring the<LF>teacher an<LF>ANTIDOTE.@"
 QuestSay_G_FUCHSIA_2_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
-	prompt
-QuestHint_G_FUCHSIA_2_3:
-	db "Tell the<LF>trainer,<LF>FUCHSIA CENTER.@"
-QuestSay_G_FUCHSIA_2_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
+	text "Ahh, much better."
+	line "PSYDUCK says"
+	cont "thanks too."
+	cont "Probably."
 	prompt
 QuestTitle_G_FUCHSIA_2:
-	db "FOOTPRINT<LF>MYSTERY@"
+	db "HEADACHE HELP@"
 QuestTeaser_G_FUCHSIA_2:
-	db "Giant footprints?!@"
+	db "My PSYDUCK has a<LF>headache. Me too.@"
 
 QuestHint_G_FUCHSIA_3_1:
-	db "Ask the boy,<LF>FUCHSIA.@"
+	db "Ask the teacher<LF>in FUCHSIA.@"
 QuestSay_G_FUCHSIA_3_1:
 	text "I would love to"
-	line "raise a ZIGZAGOON"
+	line "raise a SEEDOT"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_FUCHSIA_3_2:
-	db "Bring the boy,<LF>FUCHSIA a<LF>ZIGZAGOON EGG.@"
+	db "Bring the<LF>teacher a<LF>SEEDOT EGG.@"
 QuestSay_G_FUCHSIA_3_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -23519,117 +23371,112 @@ QuestSay_G_FUCHSIA_3_2:
 QuestTitle_G_FUCHSIA_3:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_FUCHSIA_3:
-	db "Wanted: a<LF>ZIGZAGOON EGG.@"
-
-
-SECTION "Quest Text 32", ROMX
+	db "Wanted: a SEEDOT<LF>EGG.@"
 
 QuestHint_G_FUCHSIA_4_1:
-	db "Ask the<LF>teacher,<LF>FUCHSIA.@"
+	db "Ask the boy in<LF>FUCHSIA.@"
 QuestSay_G_FUCHSIA_4_1:
-	text "I lost my lucky"
-	line "hat on ROUTE 30."
+	text "I lost my house"
+	line "key on ROUTE 31."
 	cont "Could you look for"
 	cont "it?"
 	prompt
 QuestHint_G_FUCHSIA_4_2:
-	db "Search ROUTE 30<LF>for the lucky<LF>hat.@"
+	db "Search ROUTE 31<LF>for the house<LF>key.@"
 QuestSay_G_FUCHSIA_4_2:
-	text "Found it! A lucky"
-	line "hat, just like the"
+	text "Found it! A house"
+	line "key, just like the"
 	cont "note said."
 	prompt
 QuestHint_G_FUCHSIA_4_3:
-	db "Return it to<LF>the teacher,<LF>FUCHSIA.@"
+	db "Return it to<LF>the boy in<LF>FUCHSIA.@"
 QuestSay_G_FUCHSIA_4_3:
-	text "My lucky hat!"
+	text "My house key!"
 	line "Thank you so much!"
 	prompt
 QuestTitle_G_FUCHSIA_4:
-	db "LOST: MY LUCKY<LF>HAT@"
+	db "LOST: MY HOUSE<LF>KEY@"
 QuestTeaser_G_FUCHSIA_4:
-	db "Lost: a lucky hat<LF>on ROUTE 30.@"
+	db "Lost: a house key<LF>on ROUTE 31.@"
 
 QuestHint_G_FUCHSIA_5_1:
-	db "Show a CATERPIE<LF>to the girl,<LF>FUCHSIA CENTER.@"
+	db "Show the<LF>trainer a<LF>SPINARAK.@"
 QuestSay_G_FUCHSIA_5_1:
-	text "A CATERPIE! I have"
+	text "A SPINARAK! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_FUCHSIA_5:
-	db "SHOW ME A<LF>CATERPIE@"
+	db "SHOW ME A<LF>SPINARAK@"
 QuestTeaser_G_FUCHSIA_5:
-	db "Wanted: a look at<LF>a CATERPIE.@"
+	db "Wanted: a look at<LF>a SPINARAK.@"
 
 QuestHint_G_FUCHSIA_6_1:
-	db "Show a CATERPIE<LF>to the girl,<LF>FUCHSIA CENTER.@"
+	db "Show the boy in<LF>FUCHSIA a<LF>GASTLY.@"
 QuestSay_G_FUCHSIA_6_1:
-	text "A CATERPIE! I have"
+	text "A GASTLY! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_FUCHSIA_6:
-	db "SHOW ME A<LF>CATERPIE@"
+	db "SHOW ME A<LF>GASTLY@"
 QuestTeaser_G_FUCHSIA_6:
-	db "Wanted: a look at<LF>a CATERPIE.@"
+	db "Wanted: a look at<LF>a GASTLY.@"
 
 QuestHint_G_FUCHSIA_7_1:
-	db "Ask the girl,<LF>FUCHSIA CENTER.@"
+	db "Ask the trainer<LF>in the FUCHSIA<LF>CENTER.@"
 QuestSay_G_FUCHSIA_7_1:
-	text "I lost my"
-	line "sketchbook on"
-	cont "ROUTE 31. Could"
+	text "I lost my scarf on"
+	line "ROUTE 29. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_FUCHSIA_7_2:
-	db "Search ROUTE 31<LF>for the<LF>sketchbook.@"
+	db "Search ROUTE 29<LF>for the scarf.@"
 QuestSay_G_FUCHSIA_7_2:
-	text "Found it! A"
-	line "sketchbook, just"
-	cont "like the note"
+	text "Found it! A scarf,"
+	line "just like the note"
 	cont "said."
 	prompt
 QuestHint_G_FUCHSIA_7_3:
-	db "Return it to<LF>the girl,<LF>FUCHSIA CENTER.@"
+	db "Return it to<LF>the trainer.@"
 QuestSay_G_FUCHSIA_7_3:
-	text "My sketchbook!"
-	line "Thank you so much!"
+	text "My scarf! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_FUCHSIA_7:
-	db "LOST: MY<LF>SKETCHBOOK@"
+	db "LOST: MY SCARF@"
 QuestTeaser_G_FUCHSIA_7:
-	db "Lost: a sketchbook<LF>on ROUTE 31.@"
+	db "Lost: a scarf on<LF>ROUTE 29.@"
 
 QuestHint_G_FUCHSIA_8_1:
-	db "Ask the girl,<LF>FUCHSIA CENTER.@"
+	db "Ask the trainer<LF>in the FUCHSIA<LF>CENTER.@"
 QuestSay_G_FUCHSIA_8_1:
-	text "I lost my compass"
-	line "on ROUTE 30. Could"
+	text "I lost my scarf on"
+	line "ROUTE 29. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_FUCHSIA_8_2:
-	db "Search ROUTE 30<LF>for the<LF>compass.@"
+	db "Search ROUTE 29<LF>for the scarf.@"
 QuestSay_G_FUCHSIA_8_2:
-	text "Found it! A"
-	line "compass, just like"
-	cont "the note said."
+	text "Found it! A scarf,"
+	line "just like the note"
+	cont "said."
 	prompt
 QuestHint_G_FUCHSIA_8_3:
-	db "Return it to<LF>the girl,<LF>FUCHSIA CENTER.@"
+	db "Return it to<LF>the trainer.@"
 QuestSay_G_FUCHSIA_8_3:
-	text "My compass! Thank"
+	text "My scarf! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_FUCHSIA_8:
-	db "LOST: MY<LF>COMPASS@"
+	db "LOST: MY SCARF@"
 QuestTeaser_G_FUCHSIA_8:
-	db "Lost: a compass on<LF>ROUTE 30.@"
+	db "Lost: a scarf on<LF>ROUTE 29.@"
 
 QuestHint_G_FUCHSIA_9_1:
-	db "Show a POLIWAG<LF>to the trainer,<LF>FUCHSIA CENTER.@"
+	db "Show the boy in<LF>FUCHSIA a<LF>POLIWAG.@"
 QuestSay_G_FUCHSIA_9_1:
 	text "A POLIWAG! I have"
 	line "wanted to see one"
@@ -23642,20 +23489,20 @@ QuestTeaser_G_FUCHSIA_9:
 	db "Wanted: a look at<LF>a POLIWAG.@"
 
 QuestHint_G_FUCHSIA_10_1:
-	db "Show a POLIWAG<LF>to the trainer,<LF>FUCHSIA CENTER.@"
+	db "Show the<LF>trainer a<LF>HOOTHOOT.@"
 QuestSay_G_FUCHSIA_10_1:
-	text "A POLIWAG! I have"
+	text "A HOOTHOOT! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_FUCHSIA_10:
-	db "SHOW ME A<LF>POLIWAG@"
+	db "SHOW ME A<LF>HOOTHOOT@"
 QuestTeaser_G_FUCHSIA_10:
-	db "Wanted: a look at<LF>a POLIWAG.@"
+	db "Wanted: a look at<LF>a HOOTHOOT.@"
 
 QuestHint_G_FUCHSIA_11_1:
-	db "Get the parcel:<LF>trainer,<LF>FUCHSIA CENTER.@"
+	db "Get the parcel<LF>from the<LF>teacher.@"
 QuestSay_G_FUCHSIA_11_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -23664,7 +23511,7 @@ QuestSay_G_FUCHSIA_11_1:
 	cont "CINNABAR."
 	prompt
 QuestHint_G_FUCHSIA_11_2:
-	db "Take it to the<LF>trainer,<LF>CINNABAR.@"
+	db "Take it to the<LF>trainer in<LF>CINNABAR.@"
 QuestSay_G_FUCHSIA_11_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -23677,106 +23524,96 @@ QuestTeaser_G_FUCHSIA_11:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_FUCHSIA_12_1:
-	db "Ask the<LF>trainer,<LF>FUCHSIA CENTER.@"
+	db "Ask the boy in<LF>FUCHSIA.@"
 QuestSay_G_FUCHSIA_12_1:
-	text "There are huge"
-	line "footprints on"
-	cont "ROUTE 29! Could"
-	cont "you see what made"
-	cont "them?"
+	text "I have a big"
+	line "battle soon and"
+	cont "need a lucky"
+	cont "charm. Any"
+	cont "LEMONADE will do!"
 	prompt
 QuestHint_G_FUCHSIA_12_2:
-	db "Go look on<LF>ROUTE 29.@"
+	db "Bring the boy<LF>in FUCHSIA a<LF>LEMONADE.@"
 QuestSay_G_FUCHSIA_12_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
-	prompt
-QuestHint_G_FUCHSIA_12_3:
-	db "Tell the<LF>trainer,<LF>FUCHSIA CENTER.@"
-QuestSay_G_FUCHSIA_12_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
+	text "I feel luckier"
+	line "already! If I win,"
+	cont "it is thanks to"
+	cont "you."
 	prompt
 QuestTitle_G_FUCHSIA_12:
-	db "FOOTPRINT<LF>MYSTERY@"
+	db "LUCKY CHARM@"
 QuestTeaser_G_FUCHSIA_12:
-	db "Giant footprints?!@"
+	db "I need a lucky<LF>charm.@"
 
 QuestHint_G_FUCHSIA_13_1:
-	db "Knock out 5<LF>SPINARAK on<LF>ROUTE 30.@"
+	db "Knock out 5<LF>WURMPLE on<LF>ROUTE 30.@"
 QuestSay_G_FUCHSIA_13_1:
 	text "That is enough"
-	line "SPINARAK for now."
+	line "WURMPLE for now."
 	prompt
 QuestHint_G_FUCHSIA_13_2:
-	db "Report to the<LF>boy, FUCHSIA.@"
+	db "Report to the<LF>trainer in the<LF>FUCHSIA CENTER.@"
 QuestSay_G_FUCHSIA_13_2:
 	text "You calmed the"
-	line "SPINARAK down?"
+	line "WURMPLE down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_FUCHSIA_13:
-	db "5 SPINARAK<LF>TROUBLE@"
+	db "5 WURMPLE<LF>TROUBLE@"
 QuestTeaser_G_FUCHSIA_13:
-	db "Too many SPINARAK<LF>on ROUTE 30!@"
+	db "Too many WURMPLE<LF>on ROUTE 30!@"
 
 QuestHint_G_FUCHSIA_14_1:
-	db "Knock out 4<LF>WEEDLE on ROUTE<LF>30.@"
+	db "Knock out 6<LF>HOPPIP on ROUTE<LF>31.@"
 QuestSay_G_FUCHSIA_14_1:
 	text "That is enough"
-	line "WEEDLE for now."
+	line "HOPPIP for now."
 	prompt
 QuestHint_G_FUCHSIA_14_2:
-	db "Report to the<LF>boy, FUCHSIA.@"
+	db "Report to the<LF>trainer in the<LF>FUCHSIA CENTER.@"
 QuestSay_G_FUCHSIA_14_2:
 	text "You calmed the"
-	line "WEEDLE down? Thank"
+	line "HOPPIP down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_FUCHSIA_14:
-	db "4 WEEDLE<LF>TROUBLE@"
+	db "6 HOPPIP<LF>TROUBLE@"
 QuestTeaser_G_FUCHSIA_14:
-	db "Too many WEEDLE on<LF>ROUTE 30!@"
+	db "Too many HOPPIP on<LF>ROUTE 31!@"
 
 QuestHint_G_FUCHSIA_15_1:
-	db "Knock out 8<LF>HOOTHOOT on<LF>ROUTE 30.@"
+	db "Knock out 5<LF>ZUBAT on ROUTE<LF>31.@"
 QuestSay_G_FUCHSIA_15_1:
 	text "That is enough"
-	line "HOOTHOOT for now."
+	line "ZUBAT for now."
 	prompt
 QuestHint_G_FUCHSIA_15_2:
-	db "Report to the<LF>trainer,<LF>FUCHSIA CENTER.@"
+	db "Report to the<LF>boy in FUCHSIA.@"
 QuestSay_G_FUCHSIA_15_2:
 	text "You calmed the"
-	line "HOOTHOOT down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "ZUBAT down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_FUCHSIA_15:
-	db "8 HOOTHOOT<LF>TROUBLE@"
+	db "5 ZUBAT TROUBLE@"
 QuestTeaser_G_FUCHSIA_15:
-	db "Too many HOOTHOOT<LF>on ROUTE 30!@"
+	db "Too many ZUBAT on<LF>ROUTE 31!@"
 
 QuestHint_G_FUCHSIA_16_1:
-	db "Get the parcel:<LF>trainer,<LF>FUCHSIA CENTER.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_FUCHSIA_16_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in"
-	cont "CINNABAR."
+	cont "trainer in the"
+	cont "CINNABAR CENTER."
 	prompt
 QuestHint_G_FUCHSIA_16_2:
-	db "Take it to the<LF>trainer,<LF>CINNABAR.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_FUCHSIA_16_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -23789,16 +23626,16 @@ QuestTeaser_G_FUCHSIA_16:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_FUCHSIA_17_1:
-	db "Get the parcel:<LF>teacher,<LF>FUCHSIA.@"
+	db "Get the parcel<LF>from the boy in<LF>FUCHSIA.@"
 QuestSay_G_FUCHSIA_17_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in"
-	cont "CINNABAR."
+	cont "trainer in the"
+	cont "CINNABAR CENTER."
 	prompt
 QuestHint_G_FUCHSIA_17_2:
-	db "Take it to the<LF>trainer,<LF>CINNABAR.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_FUCHSIA_17_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -23810,17 +23647,20 @@ QuestTitle_G_FUCHSIA_17:
 QuestTeaser_G_FUCHSIA_17:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
+
+SECTION "Quest Text 32", ROMX
+
 QuestHint_G_FUCHSIA_18_1:
-	db "Get the parcel:<LF>teacher,<LF>FUCHSIA.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_FUCHSIA_18_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in"
-	cont "CINNABAR."
+	cont "trainer in the"
+	cont "CINNABAR CENTER."
 	prompt
 QuestHint_G_FUCHSIA_18_2:
-	db "Take it to the<LF>trainer,<LF>CINNABAR.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_FUCHSIA_18_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -23833,61 +23673,60 @@ QuestTeaser_G_FUCHSIA_18:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_FUCHSIA_19_1:
-	db "Ask the boy,<LF>FUCHSIA.@"
+	db "Ask the trainer<LF>in the FUCHSIA<LF>CENTER.@"
 QuestSay_G_FUCHSIA_19_1:
-	text "I lost my house"
-	line "key on ROUTE 29."
-	cont "Could you look for"
-	cont "it?"
+	text "I lost my whistle"
+	line "on ROUTE 29. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_FUCHSIA_19_2:
-	db "Search ROUTE 29<LF>for the house<LF>key.@"
+	db "Search ROUTE 29<LF>for the<LF>whistle.@"
 QuestSay_G_FUCHSIA_19_2:
-	text "Found it! A house"
-	line "key, just like the"
-	cont "note said."
+	text "Found it! A"
+	line "whistle, just like"
+	cont "the note said."
 	prompt
 QuestHint_G_FUCHSIA_19_3:
-	db "Return it to<LF>the boy,<LF>FUCHSIA.@"
+	db "Return it to<LF>the trainer.@"
 QuestSay_G_FUCHSIA_19_3:
-	text "My house key!"
-	line "Thank you so much!"
+	text "My whistle! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_FUCHSIA_19:
-	db "LOST: MY HOUSE<LF>KEY@"
+	db "LOST: MY<LF>WHISTLE@"
 QuestTeaser_G_FUCHSIA_19:
-	db "Lost: a house key<LF>on ROUTE 29.@"
+	db "Lost: a whistle on<LF>ROUTE 29.@"
 
 QuestHint_G_FUCHSIA_20_1:
-	db "Ask the girl,<LF>FUCHSIA CENTER.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_FUCHSIA_20_1:
-	text "My friend always"
-	line "wins at"
-	cont "rock-paper-scissors."
-	cont "Maybe a HOPPIP can"
-	cont "teach me. Show me"
-	cont "yours?"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "trainer in the"
+	cont "CINNABAR CENTER."
 	prompt
 QuestHint_G_FUCHSIA_20_2:
-	db "Show a HOPPIP<LF>to the girl,<LF>FUCHSIA CENTER.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_FUCHSIA_20_2:
-	text "I see… it always"
-	line "picks rock. Now I"
-	cont "will win! Here!"
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_FUCHSIA_20:
-	db "ROCK PAPER@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_FUCHSIA_20:
-	db "Help me win<LF>rock-paper-scissors.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_FUCHSIA_21_1:
-	db "Knock out 5<LF>ZUBAT on ROUTE<LF>30.@"
+	db "Knock out 4<LF>ZUBAT on ROUTE<LF>30.@"
 QuestSay_G_FUCHSIA_21_1:
 	text "That is enough"
 	line "ZUBAT for now."
 	prompt
 QuestHint_G_FUCHSIA_21_2:
-	db "Report to the<LF>trainer,<LF>FUCHSIA CENTER.@"
+	db "Report to the<LF>teacher in<LF>FUCHSIA.@"
 QuestSay_G_FUCHSIA_21_2:
 	text "You calmed the"
 	line "ZUBAT down? Thank"
@@ -23895,34 +23734,35 @@ QuestSay_G_FUCHSIA_21_2:
 	cont "be quiet again."
 	prompt
 QuestTitle_G_FUCHSIA_21:
-	db "5 ZUBAT TROUBLE@"
+	db "4 ZUBAT TROUBLE@"
 QuestTeaser_G_FUCHSIA_21:
 	db "Too many ZUBAT on<LF>ROUTE 30!@"
 
 QuestHint_G_FUCHSIA_22_1:
-	db "Show a SPINARAK<LF>to the trainer,<LF>FUCHSIA CENTER.@"
+	db "Show the<LF>teacher a<LF>GASTLY.@"
 QuestSay_G_FUCHSIA_22_1:
-	text "A SPINARAK! I have"
+	text "A GASTLY! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_FUCHSIA_22:
-	db "SHOW ME A<LF>SPINARAK@"
+	db "SHOW ME A<LF>GASTLY@"
 QuestTeaser_G_FUCHSIA_22:
-	db "Wanted: a look at<LF>a SPINARAK.@"
+	db "Wanted: a look at<LF>a GASTLY.@"
 
 QuestHint_G_FUCHSIA_23_1:
-	db "Ask the girl,<LF>FUCHSIA CENTER.@"
+	db "Ask the boy in<LF>FUCHSIA.@"
 QuestSay_G_FUCHSIA_23_1:
 	text "I would love to"
-	line "raise a SPINARAK"
-	cont "from an EGG. The"
-	cont "DAY-CARE can help"
-	cont "you."
+	line "raise a POLIWAG"
+	cont "from an EGG, one"
+	cont "that knows SPLASH."
+	cont "The DAY-CARE can"
+	cont "help you."
 	prompt
 QuestHint_G_FUCHSIA_23_2:
-	db "Bring the girl,<LF>FUCHSIA CENTER<LF>a SPINARAK EGG.@"
+	db "Bring the boy a<LF>POLIWAG EGG<LF>with SPLASH.@"
 QuestSay_G_FUCHSIA_23_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -23933,144 +23773,126 @@ QuestSay_G_FUCHSIA_23_2:
 QuestTitle_G_FUCHSIA_23:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_FUCHSIA_23:
-	db "Wanted: a SPINARAK<LF>EGG.@"
+	db "Wanted: a POLIWAG<LF>EGG.@"
 
 QuestHint_G_FUCHSIA_24_1:
-	db "Ask the boy,<LF>FUCHSIA.@"
+	db "Ask the teacher<LF>in FUCHSIA.@"
 QuestSay_G_FUCHSIA_24_1:
-	text "It is way too"
-	line "quiet on ROUTE 30"
-	cont "lately. Could you"
-	cont "check that nothing"
-	cont "strange is going"
-	cont "on?"
+	text "My friend always"
+	line "wins at"
+	cont "rock-paper-scissors."
+	cont "Maybe a SEEDOT can"
+	cont "teach me. Show me"
+	cont "yours?"
 	prompt
 QuestHint_G_FUCHSIA_24_2:
-	db "Go look on<LF>ROUTE 30.@"
+	db "Show the<LF>teacher a<LF>SEEDOT.@"
 QuestSay_G_FUCHSIA_24_2:
-	text "Birds singing,"
-	line "POKéMON playing."
-	cont "It is just a calm"
-	cont "day."
-	prompt
-QuestHint_G_FUCHSIA_24_3:
-	db "Tell the boy,<LF>FUCHSIA.@"
-QuestSay_G_FUCHSIA_24_3:
-	text "Just a calm day?"
-	line "Phew. I worry too"
-	cont "much. Thanks!"
+	text "I see… it always"
+	line "picks rock. Now I"
+	cont "will win! Here!"
 	prompt
 QuestTitle_G_FUCHSIA_24:
-	db "TOO QUIET@"
+	db "ROCK PAPER@"
 QuestTeaser_G_FUCHSIA_24:
-	db "It is too quiet<LF>out there.@"
+	db "Help me win<LF>rock-paper-scissors.@"
 
 QuestHint_G_FUCHSIA_25_1:
-	db "Ask the boy,<LF>FUCHSIA.@"
+	db "Ask the trainer<LF>in the FUCHSIA<LF>CENTER.@"
 QuestSay_G_FUCHSIA_25_1:
-	text "It is way too"
-	line "quiet on ROUTE 30"
-	cont "lately. Could you"
-	cont "check that nothing"
-	cont "strange is going"
-	cont "on?"
+	text "My PSYDUCK has a"
+	line "headache, and now"
+	cont "so do I. Bring an"
+	cont "AWAKENING, it"
+	cont "helps us both."
 	prompt
 QuestHint_G_FUCHSIA_25_2:
-	db "Go look on<LF>ROUTE 30.@"
+	db "Bring the<LF>trainer an<LF>AWAKENING.@"
 QuestSay_G_FUCHSIA_25_2:
-	text "Birds singing,"
-	line "POKéMON playing."
-	cont "It is just a calm"
-	cont "day."
-	prompt
-QuestHint_G_FUCHSIA_25_3:
-	db "Tell the boy,<LF>FUCHSIA.@"
-QuestSay_G_FUCHSIA_25_3:
-	text "Just a calm day?"
-	line "Phew. I worry too"
-	cont "much. Thanks!"
+	text "Ahh, much better."
+	line "PSYDUCK says"
+	cont "thanks too."
+	cont "Probably."
 	prompt
 QuestTitle_G_FUCHSIA_25:
-	db "TOO QUIET@"
+	db "HEADACHE HELP@"
 QuestTeaser_G_FUCHSIA_25:
-	db "It is too quiet<LF>out there.@"
+	db "My PSYDUCK has a<LF>headache. Me too.@"
 
 QuestHint_G_FUCHSIA_26_1:
-	db "Ask the boy,<LF>FUCHSIA.@"
+	db "Ask the trainer<LF>in the FUCHSIA<LF>CENTER.@"
 QuestSay_G_FUCHSIA_26_1:
-	text "I paint POKéMON,"
-	line "and I need a"
-	cont "HOPPIP to sit for"
-	cont "me. Will yours"
-	cont "pose?"
+	text "I have read all"
+	line "about LEDYBA but"
+	cont "never met one."
+	cont "Could you show me"
+	cont "yours?"
 	prompt
 QuestHint_G_FUCHSIA_26_2:
-	db "Show a HOPPIP<LF>to the boy,<LF>FUCHSIA.@"
+	db "Show the<LF>trainer a<LF>LEDYBA.@"
 QuestSay_G_FUCHSIA_26_2:
-	text "Hold still…"
-	line "perfect! A"
-	cont "masterpiece. Here"
-	cont "is your model fee."
+	text "Wow, a real"
+	line "LEDYBA! It is even"
+	cont "better than in"
+	cont "books. Thank you!"
 	prompt
 QuestTitle_G_FUCHSIA_26:
-	db "POKéMON<LF>PORTRAIT@"
+	db "A POKéMON PEN<LF>PAL@"
 QuestTeaser_G_FUCHSIA_26:
-	db "Painter wants a<LF>HOPPIP model.@"
+	db "I want to meet a<LF>LEDYBA.@"
 
 QuestHint_G_FUCHSIA_27_1:
-	db "Knock out 4<LF>LEDYBA on ROUTE<LF>30.@"
+	db "Knock out 4<LF>ZUBAT on ROUTE<LF>30.@"
 QuestSay_G_FUCHSIA_27_1:
 	text "That is enough"
-	line "LEDYBA for now."
+	line "ZUBAT for now."
 	prompt
 QuestHint_G_FUCHSIA_27_2:
-	db "Report to the<LF>trainer,<LF>FUCHSIA CENTER.@"
+	db "Report to the<LF>trainer in the<LF>FUCHSIA CENTER.@"
 QuestSay_G_FUCHSIA_27_2:
 	text "You calmed the"
-	line "LEDYBA down? Thank"
+	line "ZUBAT down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_FUCHSIA_27:
-	db "4 LEDYBA<LF>TROUBLE@"
+	db "4 ZUBAT TROUBLE@"
 QuestTeaser_G_FUCHSIA_27:
-	db "Too many LEDYBA on<LF>ROUTE 30!@"
+	db "Too many ZUBAT on<LF>ROUTE 30!@"
 
 QuestHint_G_FUCHSIA_28_1:
-	db "Ask the<LF>teacher,<LF>FUCHSIA.@"
+	db "Get the parcel<LF>from the boy in<LF>FUCHSIA.@"
 QuestSay_G_FUCHSIA_28_1:
-	text "My friend has been"
-	line "napping for hours."
-	cont "A BERRY might wake"
-	cont "them. Got one?"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "trainer in"
+	cont "CINNABAR."
 	prompt
 QuestHint_G_FUCHSIA_28_2:
-	db "Bring a BERRY<LF>to the teacher,<LF>FUCHSIA.@"
+	db "Take it to the<LF>trainer in<LF>CINNABAR.@"
 QuestSay_G_FUCHSIA_28_2:
-	text "Ah! They are"
-	line "awake! Thanks, we"
-	cont "were going to be"
-	cont "late."
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_FUCHSIA_28:
-	db "THE BIG NAP@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_FUCHSIA_28:
-	db "My SNORLAX friend<LF>will not wake up.@"
-
-
-SECTION "Quest Text 33", ROMX
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_FUCHSIA_29_1:
-	db "Ask the girl,<LF>FUCHSIA CENTER.@"
+	db "Ask the girl in<LF>the FUCHSIA<LF>CENTER.@"
 QuestSay_G_FUCHSIA_29_1:
 	text "I would love to"
-	line "raise a WURMPLE"
+	line "raise a SPINARAK"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_FUCHSIA_29_2:
-	db "Bring the girl,<LF>FUCHSIA CENTER<LF>a WURMPLE EGG.@"
+	db "Bring the girl<LF>a SPINARAK EGG.@"
 QuestSay_G_FUCHSIA_29_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -24081,19 +23903,19 @@ QuestSay_G_FUCHSIA_29_2:
 QuestTitle_G_FUCHSIA_29:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_FUCHSIA_29:
-	db "Wanted: a WURMPLE<LF>EGG.@"
+	db "Wanted: a SPINARAK<LF>EGG.@"
 
 QuestHint_G_FUCHSIA_30_1:
-	db "Get the parcel:<LF>trainer,<LF>FUCHSIA CENTER.@"
+	db "Get the parcel<LF>from the girl.@"
 QuestSay_G_FUCHSIA_30_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in"
-	cont "CINNABAR."
+	cont "trainer in the"
+	cont "CINNABAR CENTER."
 	prompt
 QuestHint_G_FUCHSIA_30_2:
-	db "Take it to the<LF>trainer,<LF>CINNABAR.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_FUCHSIA_30_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -24106,29 +23928,29 @@ QuestTeaser_G_FUCHSIA_30:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_FUCHSIA_31_1:
-	db "Show a HOOTHOOT<LF>to the trainer,<LF>FUCHSIA CENTER.@"
+	db "Show the<LF>teacher a<LF>PIDGEY.@"
 QuestSay_G_FUCHSIA_31_1:
-	text "A HOOTHOOT! I have"
+	text "A PIDGEY! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_FUCHSIA_31:
-	db "SHOW ME A<LF>HOOTHOOT@"
+	db "SHOW ME A<LF>PIDGEY@"
 QuestTeaser_G_FUCHSIA_31:
-	db "Wanted: a look at<LF>a HOOTHOOT.@"
+	db "Wanted: a look at<LF>a PIDGEY.@"
 
 QuestHint_G_CINNABAR_0_1:
-	db "Get the parcel:<LF>trainer,<LF>CINNABAR.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_CINNABAR_0_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in ROUTE"
-	cont "10 CENTER."
+	cont "trainer in the"
+	cont "ROUTE 10 CENTER."
 	prompt
 QuestHint_G_CINNABAR_0_2:
-	db "Take it to the<LF>trainer, ROUTE<LF>10 CENTER.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_CINNABAR_0_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -24141,144 +23963,147 @@ QuestTeaser_G_CINNABAR_0:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CINNABAR_1_1:
-	db "Show a LEDYBA<LF>to the trainer,<LF>CINNABAR.@"
+	db "Show the<LF>trainer a<LF>HOPPIP.@"
 QuestSay_G_CINNABAR_1_1:
-	text "A LEDYBA! I have"
+	text "A HOPPIP! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CINNABAR_1:
-	db "SHOW ME A<LF>LEDYBA@"
+	db "SHOW ME A<LF>HOPPIP@"
 QuestTeaser_G_CINNABAR_1:
-	db "Wanted: a look at<LF>a LEDYBA.@"
+	db "Wanted: a look at<LF>a HOPPIP.@"
 
 QuestHint_G_CINNABAR_2_1:
-	db "Get the parcel:<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the trainer<LF>in the CINNABAR<LF>CENTER.@"
 QuestSay_G_CINNABAR_2_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "guide in ROUTE 10"
-	cont "CENTER."
+	text "I would love to"
+	line "raise a PIDGEY"
+	cont "from an EGG. The"
+	cont "DAY-CARE can help"
+	cont "you."
 	prompt
 QuestHint_G_CINNABAR_2_2:
-	db "Take it to the<LF>guide, ROUTE 10<LF>CENTER.@"
+	db "Bring the<LF>trainer a<LF>PIDGEY EGG.@"
 QuestSay_G_CINNABAR_2_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "This EGG is just"
+	line "right! I will"
+	cont "raise it with"
+	cont "love. Please take"
+	cont "this."
 	prompt
 QuestTitle_G_CINNABAR_2:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "WANTED: AN EGG@"
 QuestTeaser_G_CINNABAR_2:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Wanted: a PIDGEY<LF>EGG.@"
 
 QuestHint_G_CINNABAR_3_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the trainer<LF>in CINNABAR.@"
 QuestSay_G_CINNABAR_3_1:
-	text "My friend always"
-	line "wins at"
-	cont "rock-paper-scissors."
-	cont "Maybe a TAILLOW"
-	cont "can teach me. Show"
-	cont "me yours?"
+	text "My friend has been"
+	line "napping for hours."
+	cont "An ANTIDOTE might"
+	cont "wake them. Got"
+	cont "one?"
 	prompt
 QuestHint_G_CINNABAR_3_2:
-	db "Show a TAILLOW<LF>to the trainer,<LF>CINNABAR.@"
+	db "Bring the<LF>trainer an<LF>ANTIDOTE.@"
 QuestSay_G_CINNABAR_3_2:
-	text "I see… it always"
-	line "picks rock. Now I"
-	cont "will win! Here!"
+	text "Ah! They are"
+	line "awake! Thanks, we"
+	cont "were going to be"
+	cont "late."
 	prompt
 QuestTitle_G_CINNABAR_3:
-	db "ROCK PAPER@"
+	db "THE BIG NAP@"
 QuestTeaser_G_CINNABAR_3:
-	db "Help me win<LF>rock-paper-scissors.@"
+	db "My SNORLAX friend<LF>will not wake up.@"
 
 QuestHint_G_CINNABAR_4_1:
-	db "Knock out 5<LF>ZUBAT on ROUTE<LF>31.@"
+	db "Knock out 6<LF>SPINARAK on<LF>ROUTE 31.@"
 QuestSay_G_CINNABAR_4_1:
 	text "That is enough"
-	line "ZUBAT for now."
+	line "SPINARAK for now."
 	prompt
 QuestHint_G_CINNABAR_4_2:
-	db "Report to the<LF>trainer,<LF>CINNABAR.@"
+	db "Report to the<LF>trainer.@"
 QuestSay_G_CINNABAR_4_2:
 	text "You calmed the"
-	line "ZUBAT down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "SPINARAK down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_CINNABAR_4:
-	db "5 ZUBAT TROUBLE@"
+	db "6 SPINARAK<LF>TROUBLE@"
 QuestTeaser_G_CINNABAR_4:
-	db "Too many ZUBAT on<LF>ROUTE 31!@"
+	db "Too many SPINARAK<LF>on ROUTE 31!@"
 
 QuestHint_G_CINNABAR_5_1:
-	db "Get the parcel:<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the trainer<LF>in CINNABAR.@"
 QuestSay_G_CINNABAR_5_1:
+	text "A tree on ROUTE 30"
+	line "sneezed at me."
+	cont "Trees do not"
+	cont "sneeze! Go and"
+	cont "look."
+	prompt
+QuestHint_G_CINNABAR_5_2:
+	db "Go look on<LF>ROUTE 30.@"
+QuestSay_G_CINNABAR_5_2:
+	text "A POKéMON was"
+	line "hiding in the"
+	cont "leaves and"
+	cont "sneezing. Bless"
+	cont "you!"
+	prompt
+QuestHint_G_CINNABAR_5_3:
+	db "Tell the<LF>trainer in<LF>CINNABAR.@"
+QuestSay_G_CINNABAR_5_3:
+	text "A POKéMON in the"
+	line "tree? That"
+	cont "explains it!"
+	cont "Thanks."
+	prompt
+QuestTitle_G_CINNABAR_5:
+	db "A SNEEZING TREE@"
+QuestTeaser_G_CINNABAR_5:
+	db "A tree sneezed at<LF>me!@"
+
+QuestHint_G_CINNABAR_6_1:
+	db "Get the parcel<LF>from the<LF>trainer.@"
+QuestSay_G_CINNABAR_6_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in ROUTE"
+	cont "guide in the ROUTE"
 	cont "10 CENTER."
 	prompt
-QuestHint_G_CINNABAR_5_2:
-	db "Take it to the<LF>trainer, ROUTE<LF>10 CENTER.@"
-QuestSay_G_CINNABAR_5_2:
+QuestHint_G_CINNABAR_6_2:
+	db "Take it to the<LF>guide.@"
+QuestSay_G_CINNABAR_6_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
 	cont "you for bringing"
 	cont "it."
 	prompt
-QuestTitle_G_CINNABAR_5:
+QuestTitle_G_CINNABAR_6:
 	db "PLEASE DELIVER<LF>A PARCEL@"
-QuestTeaser_G_CINNABAR_5:
+QuestTeaser_G_CINNABAR_6:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
-QuestHint_G_CINNABAR_6_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
-QuestSay_G_CINNABAR_6_1:
-	text "It is way too"
-	line "quiet on ROUTE 29"
-	cont "lately. Could you"
-	cont "check that nothing"
-	cont "strange is going"
-	cont "on?"
-	prompt
-QuestHint_G_CINNABAR_6_2:
-	db "Go look on<LF>ROUTE 29.@"
-QuestSay_G_CINNABAR_6_2:
-	text "Birds singing,"
-	line "POKéMON playing."
-	cont "It is just a calm"
-	cont "day."
-	prompt
-QuestHint_G_CINNABAR_6_3:
-	db "Tell the<LF>trainer,<LF>CINNABAR.@"
-QuestSay_G_CINNABAR_6_3:
-	text "Just a calm day?"
-	line "Phew. I worry too"
-	cont "much. Thanks!"
-	prompt
-QuestTitle_G_CINNABAR_6:
-	db "TOO QUIET@"
-QuestTeaser_G_CINNABAR_6:
-	db "It is too quiet<LF>out there.@"
-
 QuestHint_G_CINNABAR_7_1:
-	db "Get the parcel:<LF>trainer,<LF>CINNABAR.@"
+	db "Get the parcel<LF>from the<LF>fisher.@"
 QuestSay_G_CINNABAR_7_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in ROUTE"
-	cont "10 CENTER."
+	cont "gentleman in the"
+	cont "ROUTE 10 CENTER."
 	prompt
 QuestHint_G_CINNABAR_7_2:
-	db "Take it to the<LF>trainer, ROUTE<LF>10 CENTER.@"
+	db "Take it to the<LF>gentleman.@"
 QuestSay_G_CINNABAR_7_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -24291,165 +24116,178 @@ QuestTeaser_G_CINNABAR_7:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CINNABAR_8_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the trainer<LF>in CINNABAR.@"
 QuestSay_G_CINNABAR_8_1:
-	text "I lost my house"
-	line "key on ROUTE 30."
-	cont "Could you look for"
-	cont "it?"
+	text "I lost my lunchbox"
+	line "on ROUTE 30. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_CINNABAR_8_2:
-	db "Search ROUTE 30<LF>for the house<LF>key.@"
+	db "Search ROUTE 30<LF>for the<LF>lunchbox.@"
 QuestSay_G_CINNABAR_8_2:
-	text "Found it! A house"
-	line "key, just like the"
-	cont "note said."
+	text "Found it! A"
+	line "lunchbox, just"
+	cont "like the note"
+	cont "said."
 	prompt
 QuestHint_G_CINNABAR_8_3:
-	db "Return it to<LF>the trainer,<LF>CINNABAR.@"
+	db "Return it to<LF>the trainer in<LF>CINNABAR.@"
 QuestSay_G_CINNABAR_8_3:
-	text "My house key!"
-	line "Thank you so much!"
+	text "My lunchbox! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_CINNABAR_8:
-	db "LOST: MY HOUSE<LF>KEY@"
+	db "LOST: MY<LF>LUNCHBOX@"
 QuestTeaser_G_CINNABAR_8:
-	db "Lost: a house key<LF>on ROUTE 30.@"
+	db "Lost: a lunchbox<LF>on ROUTE 30.@"
 
 QuestHint_G_CINNABAR_9_1:
-	db "Show a TAILLOW<LF>to the trainer,<LF>CINNABAR.@"
+	db "Show the fisher<LF>a BELLSPROUT.@"
 QuestSay_G_CINNABAR_9_1:
-	text "A TAILLOW! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "A BELLSPROUT! I"
+	line "have wanted to see"
+	cont "one up close."
+	cont "Thank you!"
 	prompt
 QuestTitle_G_CINNABAR_9:
-	db "SHOW ME A<LF>TAILLOW@"
+	db "SHOW ME A<LF>BELLSPROUT@"
 QuestTeaser_G_CINNABAR_9:
-	db "Wanted: a look at<LF>a TAILLOW.@"
+	db "Wanted: a look at<LF>a BELLSPROUT.@"
 
 QuestHint_G_CINNABAR_10_1:
-	db "Knock out 5<LF>SEEDOT on ROUTE<LF>31.@"
+	db "Knock out 8<LF>CATERPIE on<LF>ROUTE 31.@"
 QuestSay_G_CINNABAR_10_1:
 	text "That is enough"
-	line "SEEDOT for now."
+	line "CATERPIE for now."
 	prompt
 QuestHint_G_CINNABAR_10_2:
-	db "Report to the<LF>trainer,<LF>CINNABAR.@"
+	db "Report to the<LF>trainer in<LF>CINNABAR.@"
 QuestSay_G_CINNABAR_10_2:
 	text "You calmed the"
-	line "SEEDOT down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "CATERPIE down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_CINNABAR_10:
-	db "5 SEEDOT<LF>TROUBLE@"
+	db "8 CATERPIE<LF>TROUBLE@"
 QuestTeaser_G_CINNABAR_10:
-	db "Too many SEEDOT on<LF>ROUTE 31!@"
+	db "Too many CATERPIE<LF>on ROUTE 31!@"
+
+
+SECTION "Quest Text 33", ROMX
 
 QuestHint_G_CINNABAR_11_1:
-	db "Knock out 8<LF>LEDYBA on ROUTE<LF>31.@"
+	db "Knock out 8<LF>RATTATA on<LF>ROUTE 29.@"
 QuestSay_G_CINNABAR_11_1:
 	text "That is enough"
-	line "LEDYBA for now."
+	line "RATTATA for now."
 	prompt
 QuestHint_G_CINNABAR_11_2:
-	db "Report to the<LF>trainer,<LF>CINNABAR.@"
+	db "Report to the<LF>fisher.@"
 QuestSay_G_CINNABAR_11_2:
 	text "You calmed the"
-	line "LEDYBA down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "RATTATA down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_CINNABAR_11:
-	db "8 LEDYBA<LF>TROUBLE@"
+	db "8 RATTATA<LF>TROUBLE@"
 QuestTeaser_G_CINNABAR_11:
-	db "Too many LEDYBA on<LF>ROUTE 31!@"
+	db "Too many RATTATA<LF>on ROUTE 29!@"
 
 QuestHint_G_CINNABAR_12_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the trainer<LF>in CINNABAR.@"
 QuestSay_G_CINNABAR_12_1:
-	text "My friend says"
-	line "nobody here has a"
-	cont "cute SPINARAK."
-	cont "Show me one so I"
-	cont "can win the"
-	cont "argument!"
+	text "I paint POKéMON,"
+	line "and I need a"
+	cont "SENTRET to sit for"
+	cont "me. Will yours"
+	cont "pose?"
 	prompt
 QuestHint_G_CINNABAR_12_2:
-	db "Show a SPINARAK<LF>to the trainer,<LF>CINNABAR.@"
+	db "Show the<LF>trainer a<LF>SENTRET.@"
 QuestSay_G_CINNABAR_12_2:
-	text "Ha! That SPINARAK"
-	line "is adorable. I"
-	cont "win! Here, a prize"
-	cont "for you."
+	text "Hold still…"
+	line "perfect! A"
+	cont "masterpiece. Here"
+	cont "is your model fee."
 	prompt
 QuestTitle_G_CINNABAR_12:
-	db "SHOW-OFF<LF>CONTEST@"
+	db "POKéMON<LF>PORTRAIT@"
 QuestTeaser_G_CINNABAR_12:
-	db "Who has a cute<LF>SPINARAK?@"
+	db "Painter wants a<LF>SENTRET model.@"
 
 QuestHint_G_CINNABAR_13_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the trainer<LF>in the CINNABAR<LF>CENTER.@"
 QuestSay_G_CINNABAR_13_1:
-	text "I named my"
-	line "MAGIKARP KING. A"
-	cont "king needs a"
-	cont "crown! Bring me a"
-	cont "REPEL, it is shiny"
-	cont "enough."
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: a"
+	cont "REPEL. Could you"
+	cont "bring one?"
 	prompt
 QuestHint_G_CINNABAR_13_2:
-	db "Bring a REPEL<LF>to the trainer,<LF>CINNABAR.@"
+	db "Bring the<LF>trainer a<LF>REPEL.@"
 QuestSay_G_CINNABAR_13_2:
-	text "Perfect! KING"
-	line "looks so royal"
-	cont "now. Splash! Take"
-	cont "this!"
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
 	prompt
 QuestTitle_G_CINNABAR_13:
-	db "KING NEEDS A<LF>CROWN@"
+	db "PICNIC FOR ONE@"
 QuestTeaser_G_CINNABAR_13:
-	db "My MAGIKARP KING<LF>needs a crown.@"
+	db "My picnic needs<LF>one more thing.@"
 
 QuestHint_G_CINNABAR_14_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the fisher<LF>in the CINNABAR<LF>CENTER.@"
 QuestSay_G_CINNABAR_14_1:
-	text "I have a big"
-	line "battle soon and"
-	cont "need a lucky"
-	cont "charm. Any REPEL"
-	cont "will do!"
+	text "I have read all"
+	line "about BELLSPROUT"
+	cont "but never met one."
+	cont "Could you show me"
+	cont "yours?"
 	prompt
 QuestHint_G_CINNABAR_14_2:
-	db "Bring a REPEL<LF>to the trainer,<LF>CINNABAR.@"
+	db "Show the fisher<LF>a BELLSPROUT.@"
 QuestSay_G_CINNABAR_14_2:
-	text "I feel luckier"
-	line "already! If I win,"
-	cont "it is thanks to"
-	cont "you."
-	prompt
-QuestTitle_G_CINNABAR_14:
-	db "LUCKY CHARM@"
-QuestTeaser_G_CINNABAR_14:
-	db "I need a lucky<LF>charm.@"
-
-QuestHint_G_CINNABAR_15_1:
-	db "Show a LEDYBA<LF>to the trainer,<LF>CINNABAR.@"
-QuestSay_G_CINNABAR_15_1:
-	text "A LEDYBA! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
+	text "Wow, a real"
+	line "BELLSPROUT! It is"
+	cont "even better than"
+	cont "in books. Thank"
 	cont "you!"
 	prompt
+QuestTitle_G_CINNABAR_14:
+	db "A POKéMON PEN<LF>PAL@"
+QuestTeaser_G_CINNABAR_14:
+	db "I want to meet a<LF>BELLSPROUT.@"
+
+QuestHint_G_CINNABAR_15_1:
+	db "Ask the fisher<LF>in the CINNABAR<LF>CENTER.@"
+QuestSay_G_CINNABAR_15_1:
+	text "I would love to"
+	line "raise a WURMPLE"
+	cont "from an EGG. The"
+	cont "DAY-CARE can help"
+	cont "you."
+	prompt
+QuestHint_G_CINNABAR_15_2:
+	db "Bring the<LF>fisher a<LF>WURMPLE EGG.@"
+QuestSay_G_CINNABAR_15_2:
+	text "This EGG is just"
+	line "right! I will"
+	cont "raise it with"
+	cont "love. Please take"
+	cont "this."
+	prompt
 QuestTitle_G_CINNABAR_15:
-	db "SHOW ME A<LF>LEDYBA@"
+	db "WANTED: AN EGG@"
 QuestTeaser_G_CINNABAR_15:
-	db "Wanted: a look at<LF>a LEDYBA.@"
+	db "Wanted: a WURMPLE<LF>EGG.@"
 
 QuestHint_G_CINNABAR_16_1:
-	db "Get the parcel:<LF>trainer,<LF>CINNABAR.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_CINNABAR_16_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -24458,7 +24296,7 @@ QuestSay_G_CINNABAR_16_1:
 	cont "PLANT."
 	prompt
 QuestHint_G_CINNABAR_16_2:
-	db "Take it to the<LF>guide, POWER<LF>PLANT.@"
+	db "Take it to the<LF>guide in POWER<LF>PLANT.@"
 QuestSay_G_CINNABAR_16_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -24471,90 +24309,92 @@ QuestTeaser_G_CINNABAR_16:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CINNABAR_17_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the trainer<LF>in the CINNABAR<LF>CENTER.@"
 QuestSay_G_CINNABAR_17_1:
-	text "Every time I shout"
-	line "on ROUTE 30,"
-	cont "something shouts"
-	cont "back wrong. Who is"
-	cont "it?"
+	text "My POKéMON SPOT"
+	line "ran off toward"
+	cont "ROUTE 31. It comes"
+	cont "back when it is"
+	cont "ready, but can you"
+	cont "check?"
 	prompt
 QuestHint_G_CINNABAR_17_2:
-	db "Go look on<LF>ROUTE 30.@"
+	db "Go look on<LF>ROUTE 31.@"
 QuestSay_G_CINNABAR_17_2:
-	text "You shout."
-	line "Something giggles"
-	cont "and runs off. A"
-	cont "prankster POKéMON!"
+	text "SPOT is chasing"
+	line "butterflies. It"
+	cont "looks happy and"
+	cont "heads home."
 	prompt
 QuestHint_G_CINNABAR_17_3:
-	db "Tell the<LF>trainer,<LF>CINNABAR.@"
+	db "Tell the<LF>trainer.@"
 QuestSay_G_CINNABAR_17_3:
-	text "A prankster"
-	line "POKéMON! I knew it"
-	cont "was not a ghost."
-	cont "Thanks!"
+	text "SPOT came home"
+	line "tired and happy."
+	cont "Thank you for"
+	cont "checking!"
 	prompt
 QuestTitle_G_CINNABAR_17:
-	db "THE ECHO@"
+	db "WHERE IS SPOT?@"
 QuestTeaser_G_CINNABAR_17:
-	db "Who keeps copying<LF>my voice?@"
+	db "Have you seen my<LF>POKéMON SPOT?@"
 
 QuestHint_G_CINNABAR_18_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the fisher<LF>in the CINNABAR<LF>CENTER.@"
 QuestSay_G_CINNABAR_18_1:
-	text "I lost my compass"
-	line "on ROUTE 31. Could"
+	text "I lost my glasses"
+	line "on ROUTE 30. Could"
 	cont "you look for it?"
 	prompt
 QuestHint_G_CINNABAR_18_2:
-	db "Search ROUTE 31<LF>for the<LF>compass.@"
+	db "Search ROUTE 30<LF>for the<LF>glasses.@"
 QuestSay_G_CINNABAR_18_2:
 	text "Found it! A"
-	line "compass, just like"
+	line "glasses, just like"
 	cont "the note said."
 	prompt
 QuestHint_G_CINNABAR_18_3:
-	db "Return it to<LF>the trainer,<LF>CINNABAR.@"
+	db "Return it to<LF>the fisher.@"
 QuestSay_G_CINNABAR_18_3:
-	text "My compass! Thank"
+	text "My glasses! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_CINNABAR_18:
-	db "LOST: MY<LF>COMPASS@"
+	db "LOST: MY<LF>GLASSES@"
 QuestTeaser_G_CINNABAR_18:
-	db "Lost: a compass on<LF>ROUTE 31.@"
+	db "Lost: a glasses on<LF>ROUTE 30.@"
 
 QuestHint_G_CINNABAR_19_1:
-	db "Knock out 5<LF>GASTLY on ROUTE<LF>31.@"
+	db "Knock out 8<LF>SPINARAK on<LF>ROUTE 30.@"
 QuestSay_G_CINNABAR_19_1:
 	text "That is enough"
-	line "GASTLY for now."
+	line "SPINARAK for now."
 	prompt
 QuestHint_G_CINNABAR_19_2:
-	db "Report to the<LF>trainer,<LF>CINNABAR.@"
+	db "Report to the<LF>fisher.@"
 QuestSay_G_CINNABAR_19_2:
 	text "You calmed the"
-	line "GASTLY down? Thank"
-	cont "you! Things will"
-	cont "be quiet again."
+	line "SPINARAK down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
 	prompt
 QuestTitle_G_CINNABAR_19:
-	db "5 GASTLY<LF>TROUBLE@"
+	db "8 SPINARAK<LF>TROUBLE@"
 QuestTeaser_G_CINNABAR_19:
-	db "Too many GASTLY on<LF>ROUTE 31!@"
+	db "Too many SPINARAK<LF>on ROUTE 30!@"
 
 QuestHint_G_CINNABAR_20_1:
-	db "Get the parcel:<LF>trainer,<LF>CINNABAR.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_CINNABAR_20_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in ROUTE"
-	cont "10 CENTER."
+	cont "trainer in the"
+	cont "ROUTE 10 CENTER."
 	prompt
 QuestHint_G_CINNABAR_20_2:
-	db "Take it to the<LF>trainer, ROUTE<LF>10 CENTER.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_CINNABAR_20_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -24567,106 +24407,103 @@ QuestTeaser_G_CINNABAR_20:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CINNABAR_21_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the trainer<LF>in the CINNABAR<LF>CENTER.@"
 QuestSay_G_CINNABAR_21_1:
-	text "Every morning a"
-	line "BERRY sits on my"
-	cont "doorstep. I bet a"
-	cont "POKéMON from ROUTE"
-	cont "29 leaves it. Go"
-	cont "see?"
+	text "I trained all day"
+	line "and forgot to"
+	cont "bring a drink!"
+	cont "Please, a"
+	cont "LEMONADE, quick!"
 	prompt
 QuestHint_G_CINNABAR_21_2:
-	db "Go look on<LF>ROUTE 29.@"
+	db "Bring the<LF>trainer a<LF>LEMONADE.@"
 QuestSay_G_CINNABAR_21_2:
-	text "Little paw prints"
-	line "and BERRY juice. A"
-	cont "shy POKéMON lives"
-	cont "around here!"
-	prompt
-QuestHint_G_CINNABAR_21_3:
-	db "Tell the<LF>trainer,<LF>CINNABAR.@"
-QuestSay_G_CINNABAR_21_3:
-	text "A shy POKéMON? How"
-	line "sweet! Here, for"
-	cont "your trouble."
+	text "Gulp gulp… Ahh!"
+	line "You saved me! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_CINNABAR_21:
-	db "A BERRY A DAY@"
+	db "SODA EMERGENCY@"
 QuestTeaser_G_CINNABAR_21:
-	db "Someone leaves a<LF>BERRY at my door.@"
-
-
-SECTION "Quest Text 34", ROMX
+	db "Urgent: I need a<LF>drink!@"
 
 QuestHint_G_CINNABAR_22_1:
-	db "Show a SENTRET<LF>to the trainer,<LF>CINNABAR.@"
+	db "Show the fisher<LF>a WEEDLE.@"
 QuestSay_G_CINNABAR_22_1:
-	text "A SENTRET! I have"
+	text "A WEEDLE! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CINNABAR_22:
-	db "SHOW ME A<LF>SENTRET@"
+	db "SHOW ME A<LF>WEEDLE@"
 QuestTeaser_G_CINNABAR_22:
-	db "Wanted: a look at<LF>a SENTRET.@"
+	db "Wanted: a look at<LF>a WEEDLE.@"
 
 QuestHint_G_CINNABAR_23_1:
-	db "Get the parcel:<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the trainer<LF>in CINNABAR.@"
 QuestSay_G_CINNABAR_23_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "guide in ROUTE 10"
-	cont "CENTER."
-	prompt
-QuestHint_G_CINNABAR_23_2:
-	db "Take it to the<LF>guide, ROUTE 10<LF>CENTER.@"
-QuestSay_G_CINNABAR_23_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
-	prompt
-QuestTitle_G_CINNABAR_23:
-	db "PLEASE DELIVER<LF>A PARCEL@"
-QuestTeaser_G_CINNABAR_23:
-	db "Wanted: someone to<LF>carry a parcel.@"
-
-QuestHint_G_CINNABAR_24_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
-QuestSay_G_CINNABAR_24_1:
-	text "I have a big"
-	line "battle soon and"
-	cont "need a lucky"
-	cont "charm. Any REPEL"
-	cont "will do!"
-	prompt
-QuestHint_G_CINNABAR_24_2:
-	db "Bring a REPEL<LF>to the trainer,<LF>CINNABAR.@"
-QuestSay_G_CINNABAR_24_2:
-	text "I feel luckier"
-	line "already! If I win,"
-	cont "it is thanks to"
+	text "I would love to"
+	line "raise a LEDYBA"
+	cont "from an EGG. The"
+	cont "DAY-CARE can help"
 	cont "you."
 	prompt
+QuestHint_G_CINNABAR_23_2:
+	db "Bring the<LF>trainer a<LF>LEDYBA EGG.@"
+QuestSay_G_CINNABAR_23_2:
+	text "This EGG is just"
+	line "right! I will"
+	cont "raise it with"
+	cont "love. Please take"
+	cont "this."
+	prompt
+QuestTitle_G_CINNABAR_23:
+	db "WANTED: AN EGG@"
+QuestTeaser_G_CINNABAR_23:
+	db "Wanted: a LEDYBA<LF>EGG.@"
+
+QuestHint_G_CINNABAR_24_1:
+	db "Ask the trainer<LF>in the CINNABAR<LF>CENTER.@"
+QuestSay_G_CINNABAR_24_1:
+	text "It is way too"
+	line "quiet on ROUTE 30"
+	cont "lately. Could you"
+	cont "check that nothing"
+	cont "strange is going"
+	cont "on?"
+	prompt
+QuestHint_G_CINNABAR_24_2:
+	db "Go look on<LF>ROUTE 30.@"
+QuestSay_G_CINNABAR_24_2:
+	text "Birds singing,"
+	line "POKéMON playing."
+	cont "It is just a calm"
+	cont "day."
+	prompt
+QuestHint_G_CINNABAR_24_3:
+	db "Tell the<LF>trainer.@"
+QuestSay_G_CINNABAR_24_3:
+	text "Just a calm day?"
+	line "Phew. I worry too"
+	cont "much. Thanks!"
+	prompt
 QuestTitle_G_CINNABAR_24:
-	db "LUCKY CHARM@"
+	db "TOO QUIET@"
 QuestTeaser_G_CINNABAR_24:
-	db "I need a lucky<LF>charm.@"
+	db "It is too quiet<LF>out there.@"
 
 QuestHint_G_CINNABAR_25_1:
-	db "Get the parcel:<LF>trainer,<LF>CINNABAR.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_CINNABAR_25_1:
 	text "Oh, you took my"
 	line "note! Please take"
-	cont "this parcel to"
-	cont "HIKER SIDNEY on"
-	cont "ROUTE 9."
+	cont "this parcel to the"
+	cont "guide in the ROUTE"
+	cont "10 CENTER."
 	prompt
 QuestHint_G_CINNABAR_25_2:
-	db "Take it to the<LF>HIKER SIDNEY.@"
+	db "Take it to the<LF>guide.@"
 QuestSay_G_CINNABAR_25_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -24679,77 +24516,78 @@ QuestTeaser_G_CINNABAR_25:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_CINNABAR_26_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the trainer<LF>in the CINNABAR<LF>CENTER.@"
 QuestSay_G_CINNABAR_26_1:
-	text "I lost my scarf on"
-	line "ROUTE 29. Could"
-	cont "you look for it?"
+	text "I lost my lucky"
+	line "hat on ROUTE 31."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_CINNABAR_26_2:
-	db "Search ROUTE 29<LF>for the scarf.@"
+	db "Search ROUTE 31<LF>for the lucky<LF>hat.@"
 QuestSay_G_CINNABAR_26_2:
-	text "Found it! A scarf,"
-	line "just like the note"
-	cont "said."
+	text "Found it! A lucky"
+	line "hat, just like the"
+	cont "note said."
 	prompt
 QuestHint_G_CINNABAR_26_3:
-	db "Return it to<LF>the trainer,<LF>CINNABAR.@"
+	db "Return it to<LF>the trainer.@"
 QuestSay_G_CINNABAR_26_3:
-	text "My scarf! Thank"
-	line "you so much!"
+	text "My lucky hat!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_CINNABAR_26:
-	db "LOST: MY SCARF@"
+	db "LOST: MY LUCKY<LF>HAT@"
 QuestTeaser_G_CINNABAR_26:
-	db "Lost: a scarf on<LF>ROUTE 29.@"
+	db "Lost: a lucky hat<LF>on ROUTE 31.@"
 
 QuestHint_G_CINNABAR_27_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the trainer<LF>in the CINNABAR<LF>CENTER.@"
 QuestSay_G_CINNABAR_27_1:
-	text "I lost my whistle"
-	line "on ROUTE 29. Could"
-	cont "you look for it?"
+	text "I lost my lucky"
+	line "hat on ROUTE 29."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_CINNABAR_27_2:
-	db "Search ROUTE 29<LF>for the<LF>whistle.@"
+	db "Search ROUTE 29<LF>for the lucky<LF>hat.@"
 QuestSay_G_CINNABAR_27_2:
-	text "Found it! A"
-	line "whistle, just like"
-	cont "the note said."
+	text "Found it! A lucky"
+	line "hat, just like the"
+	cont "note said."
 	prompt
 QuestHint_G_CINNABAR_27_3:
-	db "Return it to<LF>the trainer,<LF>CINNABAR.@"
+	db "Return it to<LF>the trainer.@"
 QuestSay_G_CINNABAR_27_3:
-	text "My whistle! Thank"
-	line "you so much!"
+	text "My lucky hat!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_CINNABAR_27:
-	db "LOST: MY<LF>WHISTLE@"
+	db "LOST: MY LUCKY<LF>HAT@"
 QuestTeaser_G_CINNABAR_27:
-	db "Lost: a whistle on<LF>ROUTE 29.@"
+	db "Lost: a lucky hat<LF>on ROUTE 29.@"
 
 QuestHint_G_CINNABAR_28_1:
-	db "Knock out 8<LF>POLIWAG on<LF>ROUTE 31.@"
+	db "Knock out 8<LF>ZUBAT on ROUTE<LF>31.@"
 QuestSay_G_CINNABAR_28_1:
 	text "That is enough"
-	line "POLIWAG for now."
+	line "ZUBAT for now."
 	prompt
 QuestHint_G_CINNABAR_28_2:
-	db "Report to the<LF>trainer,<LF>CINNABAR.@"
+	db "Report to the<LF>trainer.@"
 QuestSay_G_CINNABAR_28_2:
 	text "You calmed the"
-	line "POLIWAG down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "ZUBAT down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_CINNABAR_28:
-	db "8 POLIWAG<LF>TROUBLE@"
+	db "8 ZUBAT TROUBLE@"
 QuestTeaser_G_CINNABAR_28:
-	db "Too many POLIWAG<LF>on ROUTE 31!@"
+	db "Too many ZUBAT on<LF>ROUTE 31!@"
 
 QuestHint_G_CINNABAR_29_1:
-	db "Ask the<LF>trainer,<LF>CINNABAR.@"
+	db "Ask the trainer<LF>in CINNABAR.@"
 QuestSay_G_CINNABAR_29_1:
 	text "I walked out to"
 	line "ROUTE 29 and"
@@ -24767,7 +24605,7 @@ QuestSay_G_CINNABAR_29_2:
 	cont "be it."
 	prompt
 QuestHint_G_CINNABAR_29_3:
-	db "Tell the<LF>trainer,<LF>CINNABAR.@"
+	db "Tell the<LF>trainer in<LF>CINNABAR.@"
 QuestSay_G_CINNABAR_29_3:
 	text "My picnic blanket!"
 	line "That is why I"
@@ -24779,97 +24617,108 @@ QuestTeaser_G_CINNABAR_29:
 	db "I forgot why I<LF>came here.@"
 
 QuestHint_G_CINNABAR_30_1:
-	db "Show a PIDGEY<LF>to the trainer,<LF>CINNABAR.@"
+	db "Show the<LF>trainer a<LF>RATTATA.@"
 QuestSay_G_CINNABAR_30_1:
-	text "A PIDGEY! I have"
+	text "A RATTATA! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CINNABAR_30:
-	db "SHOW ME A<LF>PIDGEY@"
+	db "SHOW ME A<LF>RATTATA@"
 QuestTeaser_G_CINNABAR_30:
-	db "Wanted: a look at<LF>a PIDGEY.@"
+	db "Wanted: a look at<LF>a RATTATA.@"
 
 QuestHint_G_CINNABAR_31_1:
-	db "Show a SPINARAK<LF>to the trainer,<LF>CINNABAR.@"
+	db "Show the<LF>trainer a<LF>POLIWAG.@"
 QuestSay_G_CINNABAR_31_1:
-	text "A SPINARAK! I have"
+	text "A POLIWAG! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_CINNABAR_31:
-	db "SHOW ME A<LF>SPINARAK@"
+	db "SHOW ME A<LF>POLIWAG@"
 QuestTeaser_G_CINNABAR_31:
-	db "Wanted: a look at<LF>a SPINARAK.@"
+	db "Wanted: a look at<LF>a POLIWAG.@"
 
 QuestHint_G_ROUTE10_0_1:
-	db "Knock out 8<LF>VENOMOTH on<LF>ROUTE 10 NORTH.@"
+	db "Knock out 5<LF>FEAROW on ROUTE<LF>9.@"
 QuestSay_G_ROUTE10_0_1:
 	text "That is enough"
-	line "VENOMOTH for now."
+	line "FEAROW for now."
 	prompt
 QuestHint_G_ROUTE10_0_2:
-	db "Report to the<LF>HIKER SIDNEY.@"
+	db "Report to the<LF>gentleman.@"
 QuestSay_G_ROUTE10_0_2:
 	text "You calmed the"
-	line "VENOMOTH down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "FEAROW down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_ROUTE10_0:
-	db "8 VENOMOTH<LF>TROUBLE@"
+	db "5 FEAROW<LF>TROUBLE@"
 QuestTeaser_G_ROUTE10_0:
-	db "Too many VENOMOTH<LF>on ROUTE 10 NORTH!@"
+	db "Too many FEAROW on<LF>ROUTE 9!@"
 
 QuestHint_G_ROUTE10_1_1:
-	db "Ask the guide,<LF>POWER PLANT.@"
+	db "Ask HIKER<LF>SIDNEY.@"
 QuestSay_G_ROUTE10_1_1:
-	text "My friend says"
-	line "nobody here has a"
-	cont "cute VOLTORB. Show"
-	cont "me one so I can"
-	cont "win the argument!"
+	text "It is way too"
+	line "quiet on ROUTE 9"
+	cont "lately. Could you"
+	cont "check that nothing"
+	cont "strange is going"
+	cont "on?"
 	prompt
 QuestHint_G_ROUTE10_1_2:
-	db "Show a VOLTORB<LF>to the guide,<LF>POWER PLANT.@"
+	db "Go look on<LF>ROUTE 9.@"
 QuestSay_G_ROUTE10_1_2:
-	text "Ha! That VOLTORB"
-	line "is adorable. I"
-	cont "win! Here, a prize"
-	cont "for you."
+	text "Birds singing,"
+	line "POKéMON playing."
+	cont "It is just a calm"
+	cont "day."
+	prompt
+QuestHint_G_ROUTE10_1_3:
+	db "Tell HIKER<LF>SIDNEY.@"
+QuestSay_G_ROUTE10_1_3:
+	text "Just a calm day?"
+	line "Phew. I worry too"
+	cont "much. Thanks!"
 	prompt
 QuestTitle_G_ROUTE10_1:
-	db "SHOW-OFF<LF>CONTEST@"
+	db "TOO QUIET@"
 QuestTeaser_G_ROUTE10_1:
-	db "Who has a cute<LF>VOLTORB?@"
+	db "It is too quiet<LF>out there.@"
 
 QuestHint_G_ROUTE10_2_1:
-	db "Show a FEAROW<LF>to the HIKER<LF>SIDNEY.@"
+	db "Show the<LF>trainer a<LF>MAROWAK.@"
 QuestSay_G_ROUTE10_2_1:
-	text "A FEAROW! I have"
+	text "A MAROWAK! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ROUTE10_2:
-	db "SHOW ME A<LF>FEAROW@"
+	db "SHOW ME A<LF>MAROWAK@"
 QuestTeaser_G_ROUTE10_2:
-	db "Wanted: a look at<LF>a FEAROW.@"
+	db "Wanted: a look at<LF>a MAROWAK.@"
+
+
+SECTION "Quest Text 34", ROMX
 
 QuestHint_G_ROUTE10_3_1:
-	db "Get the parcel:<LF>guide, ROUTE 10<LF>CENTER.@"
+	db "Get the parcel<LF>from the<LF>gentleman.@"
 QuestSay_G_ROUTE10_3_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "boy in ROUTE 29"
-	cont "ROUTE 46 GATE."
+	cont "gentleman in the"
+	cont "CHERRYGROVE"
+	cont "CENTER."
 	prompt
 QuestHint_G_ROUTE10_3_2:
-	db "Take it to the<LF>boy, ROUTE 29<LF>ROUTE 46 GATE.@"
+	db "Take it to the<LF>gentleman.@"
 QuestSay_G_ROUTE10_3_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -24882,29 +24731,29 @@ QuestTeaser_G_ROUTE10_3:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE10_4_1:
-	db "Show a GEODUDE<LF>to the HIKER<LF>SIDNEY.@"
+	db "Show the guide<LF>in POWER PLANT<LF>a VOLTORB.@"
 QuestSay_G_ROUTE10_4_1:
-	text "A GEODUDE! I have"
+	text "A VOLTORB! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ROUTE10_4:
-	db "SHOW ME A<LF>GEODUDE@"
+	db "SHOW ME A<LF>VOLTORB@"
 QuestTeaser_G_ROUTE10_4:
-	db "Wanted: a look at<LF>a GEODUDE.@"
+	db "Wanted: a look at<LF>a VOLTORB.@"
 
 QuestHint_G_ROUTE10_5_1:
-	db "Get the parcel:<LF>guide, POWER<LF>PLANT.@"
+	db "Get the parcel<LF>from the guide.@"
 QuestSay_G_ROUTE10_5_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in ROUTE"
+	cont "trainer on ROUTE"
 	cont "30."
 	prompt
 QuestHint_G_ROUTE10_5_2:
-	db "Take it to the<LF>trainer, ROUTE<LF>30.@"
+	db "Take it to the<LF>trainer on<LF>ROUTE 30.@"
 QuestSay_G_ROUTE10_5_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -24917,71 +24766,63 @@ QuestTeaser_G_ROUTE10_5:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE10_6_1:
-	db "Ask the guide,<LF>POWER PLANT.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_ROUTE10_6_1:
-	text "Something goes"
-	line "boing, boing on"
-	cont "ROUTE 10 NORTH"
-	cont "every night."
-	cont "Please go find out"
-	cont "what!"
+	text "My friend has been"
+	line "napping for hours."
+	cont "A REPEL might wake"
+	cont "them. Got one?"
 	prompt
 QuestHint_G_ROUTE10_6_2:
-	db "Go look on<LF>ROUTE 10 NORTH.@"
+	db "Bring the<LF>gentleman a<LF>REPEL.@"
 QuestSay_G_ROUTE10_6_2:
-	text "A POKéMON bouncing"
-	line "on its tail in the"
-	cont "moonlight. Boing!"
-	prompt
-QuestHint_G_ROUTE10_6_3:
-	db "Tell the guide,<LF>POWER PLANT.@"
-QuestSay_G_ROUTE10_6_3:
-	text "Just a bouncing"
-	line "POKéMON? I can"
-	cont "sleep now. Thanks!"
+	text "Ah! They are"
+	line "awake! Thanks, we"
+	cont "were going to be"
+	cont "late."
 	prompt
 QuestTitle_G_ROUTE10_6:
-	db "NIGHT NOISES@"
+	db "THE BIG NAP@"
 QuestTeaser_G_ROUTE10_6:
-	db "Strange noises at<LF>night!@"
+	db "My SNORLAX friend<LF>will not wake up.@"
 
 QuestHint_G_ROUTE10_7_1:
-	db "Ask the HIKER<LF>SIDNEY.@"
+	db "Ask HIKER<LF>SIDNEY.@"
 QuestSay_G_ROUTE10_7_1:
-	text "I lost my whistle"
-	line "on ROUTE 10 NORTH."
-	cont "Could you look for"
-	cont "it?"
+	text "I lost my lucky"
+	line "hat on ROCK"
+	cont "TUNNEL. Could you"
+	cont "look for it?"
 	prompt
 QuestHint_G_ROUTE10_7_2:
-	db "Search ROUTE 10<LF>NORTH for the<LF>whistle.@"
+	db "Search ROCK<LF>TUNNEL for the<LF>lucky hat.@"
 QuestSay_G_ROUTE10_7_2:
-	text "Found it! A"
-	line "whistle, just like"
-	cont "the note said."
+	text "Found it! A lucky"
+	line "hat, just like the"
+	cont "note said."
 	prompt
 QuestHint_G_ROUTE10_7_3:
-	db "Return it to<LF>the HIKER<LF>SIDNEY.@"
+	db "Return it to<LF>HIKER SIDNEY.@"
 QuestSay_G_ROUTE10_7_3:
-	text "My whistle! Thank"
-	line "you so much!"
+	text "My lucky hat!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_ROUTE10_7:
-	db "LOST: MY<LF>WHISTLE@"
+	db "LOST: MY LUCKY<LF>HAT@"
 QuestTeaser_G_ROUTE10_7:
-	db "Lost: a whistle on<LF>ROUTE 10 NORTH.@"
+	db "Lost: a lucky hat<LF>on ROCK TUNNEL.@"
 
 QuestHint_G_ROUTE10_8_1:
-	db "Ask the HIKER<LF>SIDNEY.@"
+	db "Ask the guide<LF>in POWER PLANT.@"
 QuestSay_G_ROUTE10_8_1:
 	text "I would love to"
-	line "raise a MACHOKE"
+	line "raise a CUBONE"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_ROUTE10_8_2:
-	db "Bring the HIKER<LF>SIDNEY a<LF>MACHOKE EGG.@"
+	db "Bring the guide<LF>in POWER PLANT<LF>a CUBONE EGG.@"
 QuestSay_G_ROUTE10_8_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -24992,17 +24833,18 @@ QuestSay_G_ROUTE10_8_2:
 QuestTitle_G_ROUTE10_8:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_ROUTE10_8:
-	db "Wanted: a MACHOKE<LF>EGG.@"
+	db "Wanted: a CUBONE<LF>EGG.@"
 
 QuestHint_G_ROUTE10_9_1:
-	db "Ask the guide,<LF>POWER PLANT.@"
+	db "Ask HIKER<LF>SIDNEY.@"
 QuestSay_G_ROUTE10_9_1:
 	text "I lost my bracelet"
-	line "on ROUTE 9. Could"
-	cont "you look for it?"
+	line "on ROUTE 10 NORTH."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_ROUTE10_9_2:
-	db "Search ROUTE 9<LF>for the<LF>bracelet.@"
+	db "Search ROUTE 10<LF>NORTH for the<LF>bracelet.@"
 QuestSay_G_ROUTE10_9_2:
 	text "Found it! A"
 	line "bracelet, just"
@@ -25010,7 +24852,7 @@ QuestSay_G_ROUTE10_9_2:
 	cont "said."
 	prompt
 QuestHint_G_ROUTE10_9_3:
-	db "Return it to<LF>the guide,<LF>POWER PLANT.@"
+	db "Return it to<LF>HIKER SIDNEY.@"
 QuestSay_G_ROUTE10_9_3:
 	text "My bracelet! Thank"
 	line "you so much!"
@@ -25018,19 +24860,19 @@ QuestSay_G_ROUTE10_9_3:
 QuestTitle_G_ROUTE10_9:
 	db "LOST: MY<LF>BRACELET@"
 QuestTeaser_G_ROUTE10_9:
-	db "Lost: a bracelet<LF>on ROUTE 9.@"
+	db "Lost: a bracelet<LF>on ROUTE 10 NORTH.@"
 
 QuestHint_G_ROUTE10_10_1:
-	db "Get the parcel:<LF>guide, POWER<LF>PLANT.@"
+	db "Get the parcel<LF>from the guide<LF>in POWER PLANT.@"
 QuestSay_G_ROUTE10_10_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in ROUTE"
-	cont "30."
+	cont "girl in a"
+	cont "CHERRYGROVE house."
 	prompt
 QuestHint_G_ROUTE10_10_2:
-	db "Take it to the<LF>trainer, ROUTE<LF>30.@"
+	db "Take it to the<LF>girl.@"
 QuestSay_G_ROUTE10_10_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -25043,160 +24885,141 @@ QuestTeaser_G_ROUTE10_10:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE10_11_1:
-	db "Ask the guide,<LF>POWER PLANT.@"
+	db "Ask the guide<LF>in POWER PLANT.@"
 QuestSay_G_ROUTE10_11_1:
-	text "A tree on ROCK"
-	line "TUNNEL 1 F sneezed"
-	cont "at me. Trees do"
-	cont "not sneeze! Go and"
-	cont "look."
+	text "I want a POKéMON"
+	line "friend. Is a"
+	cont "RATTATA nice? Show"
+	cont "me yours, please!"
 	prompt
 QuestHint_G_ROUTE10_11_2:
-	db "Go look on ROCK<LF>TUNNEL 1 F.@"
+	db "Show the guide<LF>in POWER PLANT<LF>a RATTATA.@"
 QuestSay_G_ROUTE10_11_2:
-	text "A POKéMON was"
-	line "hiding in the"
-	cont "leaves and"
-	cont "sneezing. Bless"
-	cont "you!"
-	prompt
-QuestHint_G_ROUTE10_11_3:
-	db "Tell the guide,<LF>POWER PLANT.@"
-QuestSay_G_ROUTE10_11_3:
-	text "A POKéMON in the"
-	line "tree? That"
-	cont "explains it!"
-	cont "Thanks."
+	text "It is so friendly!"
+	line "I want one now."
+	cont "Thanks for showing"
+	cont "me!"
 	prompt
 QuestTitle_G_ROUTE10_11:
-	db "A SNEEZING TREE@"
+	db "BEST FRIENDS@"
 QuestTeaser_G_ROUTE10_11:
-	db "A tree sneezed at<LF>me!@"
+	db "Is a RATTATA a<LF>good friend?@"
 
 QuestHint_G_ROUTE10_12_1:
-	db "Ask the HIKER<LF>SIDNEY.@"
+	db "Ask the trainer<LF>in the ROUTE 10<LF>CENTER.@"
 QuestSay_G_ROUTE10_12_1:
-	text "I lost my bracelet"
-	line "on ROUTE 10 NORTH."
-	cont "Could you look for"
-	cont "it?"
+	text "I lost my"
+	line "sketchbook on ROCK"
+	cont "TUNNEL. Could you"
+	cont "look for it?"
 	prompt
 QuestHint_G_ROUTE10_12_2:
-	db "Search ROUTE 10<LF>NORTH for the<LF>bracelet.@"
+	db "Search ROCK<LF>TUNNEL for the<LF>sketchbook.@"
 QuestSay_G_ROUTE10_12_2:
 	text "Found it! A"
-	line "bracelet, just"
+	line "sketchbook, just"
 	cont "like the note"
 	cont "said."
 	prompt
 QuestHint_G_ROUTE10_12_3:
-	db "Return it to<LF>the HIKER<LF>SIDNEY.@"
+	db "Return it to<LF>the trainer.@"
 QuestSay_G_ROUTE10_12_3:
-	text "My bracelet! Thank"
-	line "you so much!"
+	text "My sketchbook!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_ROUTE10_12:
-	db "LOST: MY<LF>BRACELET@"
+	db "LOST: MY<LF>SKETCHBOOK@"
 QuestTeaser_G_ROUTE10_12:
-	db "Lost: a bracelet<LF>on ROUTE 10 NORTH.@"
+	db "Lost: a sketchbook<LF>on ROCK TUNNEL.@"
 
 QuestHint_G_ROUTE10_13_1:
-	db "Ask the guide,<LF>POWER PLANT.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_ROUTE10_13_1:
-	text "My friend says"
-	line "nobody here has a"
-	cont "cute CUBONE. Show"
-	cont "me one so I can"
-	cont "win the argument!"
+	text "The trees on ROUTE"
+	line "10 NORTH dropped"
+	cont "so many BERRIES I"
+	cont "cannot carry them."
+	cont "Go look, take some"
+	cont "home!"
 	prompt
 QuestHint_G_ROUTE10_13_2:
-	db "Show a CUBONE<LF>to the guide,<LF>POWER PLANT.@"
+	db "Go look on<LF>ROUTE 10 NORTH.@"
 QuestSay_G_ROUTE10_13_2:
-	text "Ha! That CUBONE is"
-	line "adorable. I win!"
-	cont "Here, a prize for"
-	cont "you."
+	text "BERRIES"
+	line "everywhere! Wild"
+	cont "POKéMON are having"
+	cont "a feast."
+	prompt
+QuestHint_G_ROUTE10_13_3:
+	db "Tell the<LF>gentleman.@"
+QuestSay_G_ROUTE10_13_3:
+	text "The POKéMON ate"
+	line "them all? That is"
+	cont "a happy ending."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_ROUTE10_13:
-	db "SHOW-OFF<LF>CONTEST@"
+	db "TOO MANY<LF>BERRIES@"
 QuestTeaser_G_ROUTE10_13:
-	db "Who has a cute<LF>CUBONE?@"
-
-
-SECTION "Quest Text 35", ROMX
+	db "Help! Too many<LF>BERRIES!@"
 
 QuestHint_G_ROUTE10_14_1:
-	db "Ask the HIKER<LF>SIDNEY.@"
+	db "Ask the<LF>gentleman.@"
 QuestSay_G_ROUTE10_14_1:
-	text "Every time I shout"
-	line "on ROCK TUNNEL 1"
-	cont "F, something"
-	cont "shouts back wrong."
-	cont "Who is it?"
+	text "I would love to"
+	line "raise a GEODUDE"
+	cont "from an EGG. The"
+	cont "DAY-CARE can help"
+	cont "you."
 	prompt
 QuestHint_G_ROUTE10_14_2:
-	db "Go look on ROCK<LF>TUNNEL 1 F.@"
+	db "Bring the<LF>gentleman a<LF>GEODUDE EGG.@"
 QuestSay_G_ROUTE10_14_2:
-	text "You shout."
-	line "Something giggles"
-	cont "and runs off. A"
-	cont "prankster POKéMON!"
-	prompt
-QuestHint_G_ROUTE10_14_3:
-	db "Tell the HIKER<LF>SIDNEY.@"
-QuestSay_G_ROUTE10_14_3:
-	text "A prankster"
-	line "POKéMON! I knew it"
-	cont "was not a ghost."
-	cont "Thanks!"
+	text "This EGG is just"
+	line "right! I will"
+	cont "raise it with"
+	cont "love. Please take"
+	cont "this."
 	prompt
 QuestTitle_G_ROUTE10_14:
-	db "THE ECHO@"
+	db "WANTED: AN EGG@"
 QuestTeaser_G_ROUTE10_14:
-	db "Who keeps copying<LF>my voice?@"
+	db "Wanted: a GEODUDE<LF>EGG.@"
 
 QuestHint_G_ROUTE10_15_1:
-	db "Ask the guide,<LF>ROUTE 10<LF>CENTER.@"
+	db "Ask the guide<LF>in POWER PLANT.@"
 QuestSay_G_ROUTE10_15_1:
-	text "There are huge"
-	line "footprints on"
-	cont "ROUTE 9! Could you"
-	cont "see what made"
-	cont "them?"
+	text "I would love to"
+	line "raise a RATICATE"
+	cont "from an EGG. The"
+	cont "DAY-CARE can help"
+	cont "you."
 	prompt
 QuestHint_G_ROUTE10_15_2:
-	db "Go look on<LF>ROUTE 9.@"
+	db "Bring the guide<LF>in POWER PLANT<LF>a RATICATE EGG.@"
 QuestSay_G_ROUTE10_15_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
-	prompt
-QuestHint_G_ROUTE10_15_3:
-	db "Tell the guide,<LF>ROUTE 10<LF>CENTER.@"
-QuestSay_G_ROUTE10_15_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
+	text "This EGG is just"
+	line "right! I will"
+	cont "raise it with"
+	cont "love. Please take"
+	cont "this."
 	prompt
 QuestTitle_G_ROUTE10_15:
-	db "FOOTPRINT<LF>MYSTERY@"
+	db "WANTED: AN EGG@"
 QuestTeaser_G_ROUTE10_15:
-	db "Giant footprints?!@"
+	db "Wanted: a RATICATE<LF>EGG.@"
 
 QuestHint_G_ROUTE10_16_1:
-	db "Get the parcel:<LF>guide, POWER<LF>PLANT.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_ROUTE10_16_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "boy in ROUTE 29"
-	cont "ROUTE 46 GATE."
+	cont "girl in a"
+	cont "CHERRYGROVE house."
 	prompt
 QuestHint_G_ROUTE10_16_2:
-	db "Take it to the<LF>boy, ROUTE 29<LF>ROUTE 46 GATE.@"
+	db "Take it to the<LF>girl.@"
 QuestSay_G_ROUTE10_16_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -25209,48 +25032,47 @@ QuestTeaser_G_ROUTE10_16:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE10_17_1:
-	db "Ask the guide,<LF>POWER PLANT.@"
+	db "Ask the guide<LF>in POWER PLANT.@"
 QuestSay_G_ROUTE10_17_1:
-	text "A tree on ROUTE 9"
-	line "sneezed at me."
-	cont "Trees do not"
-	cont "sneeze! Go and"
-	cont "look."
+	text "My PSYDUCK has a"
+	line "headache, and now"
+	cont "so do I. Bring an"
+	cont "AWAKENING, it"
+	cont "helps us both."
 	prompt
 QuestHint_G_ROUTE10_17_2:
-	db "Go look on<LF>ROUTE 9.@"
+	db "Bring the guide<LF>in POWER PLANT<LF>an AWAKENING.@"
 QuestSay_G_ROUTE10_17_2:
-	text "A POKéMON was"
-	line "hiding in the"
-	cont "leaves and"
-	cont "sneezing. Bless"
-	cont "you!"
-	prompt
-QuestHint_G_ROUTE10_17_3:
-	db "Tell the guide,<LF>POWER PLANT.@"
-QuestSay_G_ROUTE10_17_3:
-	text "A POKéMON in the"
-	line "tree? That"
-	cont "explains it!"
-	cont "Thanks."
+	text "Ahh, much better."
+	line "PSYDUCK says"
+	cont "thanks too."
+	cont "Probably."
 	prompt
 QuestTitle_G_ROUTE10_17:
-	db "A SNEEZING TREE@"
+	db "HEADACHE HELP@"
 QuestTeaser_G_ROUTE10_17:
-	db "A tree sneezed at<LF>me!@"
+	db "My PSYDUCK has a<LF>headache. Me too.@"
 
 QuestHint_G_ROUTE10_18_1:
-	db "Show a HAUNTER<LF>to the HIKER<LF>SIDNEY.@"
+	db "Ask the guide<LF>in POWER PLANT.@"
 QuestSay_G_ROUTE10_18_1:
-	text "A HAUNTER! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "I want a POKéMON"
+	line "friend. Is a"
+	cont "GEODUDE nice? Show"
+	cont "me yours, please!"
+	prompt
+QuestHint_G_ROUTE10_18_2:
+	db "Show the guide<LF>in POWER PLANT<LF>a GEODUDE.@"
+QuestSay_G_ROUTE10_18_2:
+	text "It is so friendly!"
+	line "I want one now."
+	cont "Thanks for showing"
+	cont "me!"
 	prompt
 QuestTitle_G_ROUTE10_18:
-	db "SHOW ME A<LF>HAUNTER@"
+	db "BEST FRIENDS@"
 QuestTeaser_G_ROUTE10_18:
-	db "Wanted: a look at<LF>a HAUNTER.@"
+	db "Is a GEODUDE a<LF>good friend?@"
 
 QuestHint_G_ROUTE10_19_1:
 	db "Knock out 4<LF>ZUBAT on ROUTE<LF>10 NORTH.@"
@@ -25259,7 +25081,7 @@ QuestSay_G_ROUTE10_19_1:
 	line "ZUBAT for now."
 	prompt
 QuestHint_G_ROUTE10_19_2:
-	db "Report to the<LF>guide, POWER<LF>PLANT.@"
+	db "Report to HIKER<LF>SIDNEY.@"
 QuestSay_G_ROUTE10_19_2:
 	text "You calmed the"
 	line "ZUBAT down? Thank"
@@ -25272,157 +25094,162 @@ QuestTeaser_G_ROUTE10_19:
 	db "Too many ZUBAT on<LF>ROUTE 10 NORTH!@"
 
 QuestHint_G_ROUTE10_20_1:
-	db "Knock out 6<LF>MACHOP on ROCK<LF>TUNNEL 1 F.@"
+	db "Knock out 4<LF>VOLTORB on<LF>ROUTE 10 NORTH.@"
 QuestSay_G_ROUTE10_20_1:
+	text "That is enough"
+	line "VOLTORB for now."
+	prompt
+QuestHint_G_ROUTE10_20_2:
+	db "Report to the<LF>guide in POWER<LF>PLANT.@"
+QuestSay_G_ROUTE10_20_2:
+	text "You calmed the"
+	line "VOLTORB down?"
+	cont "Thank you! Things"
+	cont "will be quiet"
+	cont "again."
+	prompt
+QuestTitle_G_ROUTE10_20:
+	db "4 VOLTORB<LF>TROUBLE@"
+QuestTeaser_G_ROUTE10_20:
+	db "Too many VOLTORB<LF>on ROUTE 10 NORTH!@"
+
+QuestHint_G_ROUTE10_21_1:
+	db "Ask the trainer<LF>in the ROUTE 10<LF>CENTER.@"
+QuestSay_G_ROUTE10_21_1:
+	text "The trees on ROCK"
+	line "TUNNEL dropped so"
+	cont "many BERRIES I"
+	cont "cannot carry them."
+	cont "Go look, take some"
+	cont "home!"
+	prompt
+QuestHint_G_ROUTE10_21_2:
+	db "Go look on ROCK<LF>TUNNEL.@"
+QuestSay_G_ROUTE10_21_2:
+	text "BERRIES"
+	line "everywhere! Wild"
+	cont "POKéMON are having"
+	cont "a feast."
+	prompt
+QuestHint_G_ROUTE10_21_3:
+	db "Tell the<LF>trainer.@"
+QuestSay_G_ROUTE10_21_3:
+	text "The POKéMON ate"
+	line "them all? That is"
+	cont "a happy ending."
+	cont "Thanks!"
+	prompt
+QuestTitle_G_ROUTE10_21:
+	db "TOO MANY<LF>BERRIES@"
+QuestTeaser_G_ROUTE10_21:
+	db "Help! Too many<LF>BERRIES!@"
+
+QuestHint_G_ROUTE10_22_1:
+	db "Knock out 5<LF>MACHOP on ROCK<LF>TUNNEL.@"
+QuestSay_G_ROUTE10_22_1:
 	text "That is enough"
 	line "MACHOP for now."
 	prompt
-QuestHint_G_ROUTE10_20_2:
-	db "Report to the<LF>trainer, ROUTE<LF>10 CENTER.@"
-QuestSay_G_ROUTE10_20_2:
+QuestHint_G_ROUTE10_22_2:
+	db "Report to the<LF>guide in POWER<LF>PLANT.@"
+QuestSay_G_ROUTE10_22_2:
 	text "You calmed the"
 	line "MACHOP down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
-QuestTitle_G_ROUTE10_20:
-	db "6 MACHOP<LF>TROUBLE@"
-QuestTeaser_G_ROUTE10_20:
-	db "Too many MACHOP on<LF>ROCK TUNNEL 1 F!@"
+QuestTitle_G_ROUTE10_22:
+	db "5 MACHOP<LF>TROUBLE@"
+QuestTeaser_G_ROUTE10_22:
+	db "Too many MACHOP on<LF>ROCK TUNNEL!@"
 
-QuestHint_G_ROUTE10_21_1:
-	db "Ask the HIKER<LF>SIDNEY.@"
-QuestSay_G_ROUTE10_21_1:
-	text "I have a big"
-	line "battle soon and"
-	cont "need a lucky"
-	cont "charm. Any REPEL"
-	cont "will do!"
+QuestHint_G_ROUTE10_23_1:
+	db "Show the guide<LF>in POWER PLANT<LF>a CUBONE.@"
+QuestSay_G_ROUTE10_23_1:
+	text "A CUBONE! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
-QuestHint_G_ROUTE10_21_2:
-	db "Bring a REPEL<LF>to the HIKER<LF>SIDNEY.@"
-QuestSay_G_ROUTE10_21_2:
-	text "I feel luckier"
-	line "already! If I win,"
-	cont "it is thanks to"
-	cont "you."
-	prompt
-QuestTitle_G_ROUTE10_21:
-	db "LUCKY CHARM@"
-QuestTeaser_G_ROUTE10_21:
-	db "I need a lucky<LF>charm.@"
+QuestTitle_G_ROUTE10_23:
+	db "SHOW ME A<LF>CUBONE@"
+QuestTeaser_G_ROUTE10_23:
+	db "Wanted: a look at<LF>a CUBONE.@"
 
-QuestHint_G_ROUTE10_22_1:
-	db "Knock out 4<LF>VENONAT on<LF>ROUTE 10 NORTH.@"
-QuestSay_G_ROUTE10_22_1:
+QuestHint_G_ROUTE10_24_1:
+	db "Knock out 6<LF>VENONAT on<LF>ROUTE 9.@"
+QuestSay_G_ROUTE10_24_1:
 	text "That is enough"
 	line "VENONAT for now."
 	prompt
-QuestHint_G_ROUTE10_22_2:
-	db "Report to the<LF>guide, ROUTE 10<LF>CENTER.@"
-QuestSay_G_ROUTE10_22_2:
+QuestHint_G_ROUTE10_24_2:
+	db "Report to the<LF>trainer.@"
+QuestSay_G_ROUTE10_24_2:
 	text "You calmed the"
 	line "VENONAT down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
-QuestTitle_G_ROUTE10_22:
-	db "4 VENONAT<LF>TROUBLE@"
-QuestTeaser_G_ROUTE10_22:
-	db "Too many VENONAT<LF>on ROUTE 10 NORTH!@"
-
-QuestHint_G_ROUTE10_23_1:
-	db "Show a VOLTORB<LF>to the guide,<LF>POWER PLANT.@"
-QuestSay_G_ROUTE10_23_1:
-	text "A VOLTORB! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
-	prompt
-QuestTitle_G_ROUTE10_23:
-	db "SHOW ME A<LF>VOLTORB@"
-QuestTeaser_G_ROUTE10_23:
-	db "Wanted: a look at<LF>a VOLTORB.@"
-
-QuestHint_G_ROUTE10_24_1:
-	db "Knock out 6<LF>VENOMOTH on<LF>ROUTE 10 NORTH.@"
-QuestSay_G_ROUTE10_24_1:
-	text "That is enough"
-	line "VENOMOTH for now."
-	prompt
-QuestHint_G_ROUTE10_24_2:
-	db "Report to the<LF>trainer, ROUTE<LF>10 CENTER.@"
-QuestSay_G_ROUTE10_24_2:
-	text "You calmed the"
-	line "VENOMOTH down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
-	prompt
 QuestTitle_G_ROUTE10_24:
-	db "6 VENOMOTH<LF>TROUBLE@"
+	db "6 VENONAT<LF>TROUBLE@"
 QuestTeaser_G_ROUTE10_24:
-	db "Too many VENOMOTH<LF>on ROUTE 10 NORTH!@"
+	db "Too many VENONAT<LF>on ROUTE 9!@"
 
 QuestHint_G_ROUTE10_25_1:
-	db "Ask the guide,<LF>POWER PLANT.@"
+	db "Get the parcel<LF>from the<LF>gentleman.@"
 QuestSay_G_ROUTE10_25_1:
-	text "The trees on ROUTE"
-	line "10 NORTH dropped"
-	cont "so many BERRIES I"
-	cont "cannot carry them."
-	cont "Go look, take some"
-	cont "home!"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "boy in the ROUTE"
+	cont "29 gate."
 	prompt
 QuestHint_G_ROUTE10_25_2:
-	db "Go look on<LF>ROUTE 10 NORTH.@"
+	db "Take it to the<LF>boy in the<LF>ROUTE 29 gate.@"
 QuestSay_G_ROUTE10_25_2:
-	text "BERRIES"
-	line "everywhere! Wild"
-	cont "POKéMON are having"
-	cont "a feast."
-	prompt
-QuestHint_G_ROUTE10_25_3:
-	db "Tell the guide,<LF>POWER PLANT.@"
-QuestSay_G_ROUTE10_25_3:
-	text "The POKéMON ate"
-	line "them all? That is"
-	cont "a happy ending."
-	cont "Thanks!"
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_ROUTE10_25:
-	db "TOO MANY<LF>BERRIES@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_ROUTE10_25:
-	db "Help! Too many<LF>BERRIES!@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE10_26_1:
-	db "Ask the HIKER<LF>SIDNEY.@"
+	db "Ask the guide<LF>in POWER PLANT.@"
 QuestSay_G_ROUTE10_26_1:
-	text "I lost my scarf on"
-	line "ROUTE 9. Could you"
-	cont "look for it?"
+	text "I lost my lunchbox"
+	line "on ROCK TUNNEL."
+	cont "Could you look for"
+	cont "it?"
 	prompt
 QuestHint_G_ROUTE10_26_2:
-	db "Search ROUTE 9<LF>for the scarf.@"
+	db "Search ROCK<LF>TUNNEL for the<LF>lunchbox.@"
 QuestSay_G_ROUTE10_26_2:
-	text "Found it! A scarf,"
-	line "just like the note"
+	text "Found it! A"
+	line "lunchbox, just"
+	cont "like the note"
 	cont "said."
 	prompt
 QuestHint_G_ROUTE10_26_3:
-	db "Return it to<LF>the HIKER<LF>SIDNEY.@"
+	db "Return it to<LF>the guide in<LF>POWER PLANT.@"
 QuestSay_G_ROUTE10_26_3:
-	text "My scarf! Thank"
+	text "My lunchbox! Thank"
 	line "you so much!"
 	prompt
 QuestTitle_G_ROUTE10_26:
-	db "LOST: MY SCARF@"
+	db "LOST: MY<LF>LUNCHBOX@"
 QuestTeaser_G_ROUTE10_26:
-	db "Lost: a scarf on<LF>ROUTE 9.@"
+	db "Lost: a lunchbox<LF>on ROCK TUNNEL.@"
+
+
+SECTION "Quest Text 35", ROMX
 
 QuestHint_G_ROUTE10_27_1:
-	db "Get the parcel:<LF>HIKER SIDNEY.@"
+	db "Get the parcel<LF>from the guide.@"
 QuestSay_G_ROUTE10_27_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -25431,7 +25258,7 @@ QuestSay_G_ROUTE10_27_1:
 	cont "ROUTE 46."
 	prompt
 QuestHint_G_ROUTE10_27_2:
-	db "Take it to the<LF>CAMPER TED.@"
+	db "Take it to<LF>CAMPER TED.@"
 QuestSay_G_ROUTE10_27_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -25444,73 +25271,74 @@ QuestTeaser_G_ROUTE10_27:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE10_28_1:
-	db "Ask the guide,<LF>POWER PLANT.@"
+	db "Get the parcel<LF>from HIKER<LF>SIDNEY.@"
 QuestSay_G_ROUTE10_28_1:
-	text "Every time I shout"
-	line "on ROUTE 9,"
-	cont "something shouts"
-	cont "back wrong. Who is"
-	cont "it?"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "gentleman in the"
+	cont "CHERRYGROVE"
+	cont "CENTER."
 	prompt
 QuestHint_G_ROUTE10_28_2:
-	db "Go look on<LF>ROUTE 9.@"
+	db "Take it to the<LF>gentleman.@"
 QuestSay_G_ROUTE10_28_2:
-	text "You shout."
-	line "Something giggles"
-	cont "and runs off. A"
-	cont "prankster POKéMON!"
-	prompt
-QuestHint_G_ROUTE10_28_3:
-	db "Tell the guide,<LF>POWER PLANT.@"
-QuestSay_G_ROUTE10_28_3:
-	text "A prankster"
-	line "POKéMON! I knew it"
-	cont "was not a ghost."
-	cont "Thanks!"
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_ROUTE10_28:
-	db "THE ECHO@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_ROUTE10_28:
-	db "Who keeps copying<LF>my voice?@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE10_29_1:
-	db "Show a SPEAROW<LF>to the guide,<LF>POWER PLANT.@"
+	db "Show the guide<LF>in POWER PLANT<LF>a MAROWAK.@"
 QuestSay_G_ROUTE10_29_1:
-	text "A SPEAROW! I have"
+	text "A MAROWAK! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ROUTE10_29:
-	db "SHOW ME A<LF>SPEAROW@"
+	db "SHOW ME A<LF>MAROWAK@"
 QuestTeaser_G_ROUTE10_29:
-	db "Wanted: a look at<LF>a SPEAROW.@"
+	db "Wanted: a look at<LF>a MAROWAK.@"
 
 QuestHint_G_ROUTE10_30_1:
-	db "Show a MACHOKE<LF>to the HIKER<LF>SIDNEY.@"
+	db "Show HIKER<LF>SIDNEY a<LF>MACHOP.@"
 QuestSay_G_ROUTE10_30_1:
-	text "A MACHOKE! I have"
+	text "A MACHOP! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ROUTE10_30:
-	db "SHOW ME A<LF>MACHOKE@"
+	db "SHOW ME A<LF>MACHOP@"
 QuestTeaser_G_ROUTE10_30:
-	db "Wanted: a look at<LF>a MACHOKE.@"
+	db "Wanted: a look at<LF>a MACHOP.@"
 
 QuestHint_G_ROUTE10_31_1:
-	db "Show a SPEAROW<LF>to the HIKER<LF>SIDNEY.@"
+	db "Ask the trainer<LF>in the ROUTE 10<LF>CENTER.@"
 QuestSay_G_ROUTE10_31_1:
-	text "A SPEAROW! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "I trained all day"
+	line "and forgot to"
+	cont "bring a drink!"
+	cont "Please, an"
+	cont "AWAKENING, quick!"
+	prompt
+QuestHint_G_ROUTE10_31_2:
+	db "Bring the<LF>trainer an<LF>AWAKENING.@"
+QuestSay_G_ROUTE10_31_2:
+	text "Gulp gulp… Ahh!"
+	line "You saved me! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_ROUTE10_31:
-	db "SHOW ME A<LF>SPEAROW@"
+	db "SODA EMERGENCY@"
 QuestTeaser_G_ROUTE10_31:
-	db "Wanted: a look at<LF>a SPEAROW.@"
+	db "Urgent: I need a<LF>drink!@"
 
 QuestBoardName_CHERRYGROVE:
 	db "CHERRYGROVE@"
@@ -26281,43 +26109,41 @@ QuestSteps_J44:
 SECTION "Generic Quest Steps 1", ROMX
 
 QuestSteps_G_CHERRYGROVE_0:
-	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_0_1, QuestSay_G_CHERRYGROVE_0_1
-	db QSTEP_VISIT, GROUP_DARK_CAVE_VIOLET_ENTRANCE, MAP_DARK_CAVE_VIOLET_ENTRANCE, 0, 0, 0
+	db QSTEP_TALK, TALKER_10, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_0_2, QuestSay_G_CHERRYGROVE_0_2
-	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
-	dba QuestHint_G_CHERRYGROVE_0_3, QuestSay_G_CHERRYGROVE_0_3
 QuestSteps_G_CHERRYGROVE_1:
-	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_1_1, QuestSay_G_CHERRYGROVE_1_1
 	db QSTEP_VISIT, GROUP_ROUTE_46, MAP_ROUTE_46, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_1_2, QuestSay_G_CHERRYGROVE_1_2
-	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_1_3, QuestSay_G_CHERRYGROVE_1_3
 QuestSteps_G_CHERRYGROVE_2:
-	db QSTEP_SHOW, TALKER_1, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_SHOW, TALKER_147, LOW(ARON), HIGH(ARON), 0, 0
 	dba QuestHint_G_CHERRYGROVE_2_1, QuestSay_G_CHERRYGROVE_2_1
 QuestSteps_G_CHERRYGROVE_3:
-	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_3_1, QuestSay_G_CHERRYGROVE_3_1
 	db QSTEP_FIND, FIND_35, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_3_2, QuestSay_G_CHERRYGROVE_3_2
-	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_3_3, QuestSay_G_CHERRYGROVE_3_3
 QuestSteps_G_CHERRYGROVE_4:
-	db QSTEP_KO, LOW(POLIWAG), HIGH(POLIWAG), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (8 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
 	dba QuestHint_G_CHERRYGROVE_4_1, QuestSay_G_CHERRYGROVE_4_1
-	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_4_2, QuestSay_G_CHERRYGROVE_4_2
 QuestSteps_G_CHERRYGROVE_5:
-	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_5_1, QuestSay_G_CHERRYGROVE_5_1
-	db QSTEP_TALK, TALKER_14, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_5_2, QuestSay_G_CHERRYGROVE_5_2
 QuestSteps_G_CHERRYGROVE_6:
-	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_6_1, QuestSay_G_CHERRYGROVE_6_1
-	db QSTEP_GIVE, TALKER_2, AWAKENING, 1, 0, 0
+	db QSTEP_GIVE, TALKER_6, BERRY, 1, 0, 0
 	dba QuestHint_G_CHERRYGROVE_6_2, QuestSay_G_CHERRYGROVE_6_2
 QuestSteps_G_CHERRYGROVE_7:
 	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
@@ -26325,35 +26151,37 @@ QuestSteps_G_CHERRYGROVE_7:
 	db QSTEP_EGG, TALKER_4, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
 	dba QuestHint_G_CHERRYGROVE_7_2, QuestSay_G_CHERRYGROVE_7_2
 QuestSteps_G_CHERRYGROVE_8:
-	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_8_1, QuestSay_G_CHERRYGROVE_8_1
-	db QSTEP_GIVE, TALKER_2, SODA_POP, 1, 0, 0
+	db QSTEP_GIVE, TALKER_148, REPEL, 1, 0, 0
 	dba QuestHint_G_CHERRYGROVE_8_2, QuestSay_G_CHERRYGROVE_8_2
 QuestSteps_G_CHERRYGROVE_9:
-	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_9_1, QuestSay_G_CHERRYGROVE_9_1
 	db QSTEP_FIND, FIND_36, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_9_2, QuestSay_G_CHERRYGROVE_9_2
-	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_9_3, QuestSay_G_CHERRYGROVE_9_3
 QuestSteps_G_CHERRYGROVE_10:
-	db QSTEP_SHOW, TALKER_2, LOW(PHANPY), HIGH(PHANPY), 0, 0
+	db QSTEP_SHOW, TALKER_4, LOW(SPEAROW), HIGH(SPEAROW), 0, 0
 	dba QuestHint_G_CHERRYGROVE_10_1, QuestSay_G_CHERRYGROVE_10_1
 QuestSteps_G_CHERRYGROVE_11:
-	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
+	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (6 << 1)
 	dba QuestHint_G_CHERRYGROVE_11_1, QuestSay_G_CHERRYGROVE_11_1
-	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_3, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_11_2, QuestSay_G_CHERRYGROVE_11_2
 QuestSteps_G_CHERRYGROVE_12:
-	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_12_1, QuestSay_G_CHERRYGROVE_12_1
-	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_12, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_12_2, QuestSay_G_CHERRYGROVE_12_2
 QuestSteps_G_CHERRYGROVE_13:
-	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_13_1, QuestSay_G_CHERRYGROVE_13_1
-	db QSTEP_SHOW, TALKER_1, LOW(MAWILE), HIGH(MAWILE), 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_13_2, QuestSay_G_CHERRYGROVE_13_2
+	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
+	dba QuestHint_G_CHERRYGROVE_13_3, QuestSay_G_CHERRYGROVE_13_3
 QuestSteps_G_CHERRYGROVE_14:
 	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_14_1, QuestSay_G_CHERRYGROVE_14_1
@@ -26362,416 +26190,432 @@ QuestSteps_G_CHERRYGROVE_14:
 	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_14_3, QuestSay_G_CHERRYGROVE_14_3
 QuestSteps_G_CHERRYGROVE_15:
-	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_15_1, QuestSay_G_CHERRYGROVE_15_1
-	db QSTEP_EGG, TALKER_2, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
+	db QSTEP_EGG, TALKER_4, LOW(ARON), HIGH(ARON), 0, 0
 	dba QuestHint_G_CHERRYGROVE_15_2, QuestSay_G_CHERRYGROVE_15_2
 QuestSteps_G_CHERRYGROVE_16:
-	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (8 << 1)
+	db QSTEP_KO, LOW(CATERPIE), HIGH(CATERPIE), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (5 << 1)
 	dba QuestHint_G_CHERRYGROVE_16_1, QuestSay_G_CHERRYGROVE_16_1
-	db QSTEP_TALK, TALKER_3, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_16_2, QuestSay_G_CHERRYGROVE_16_2
 QuestSteps_G_CHERRYGROVE_17:
-	db QSTEP_SHOW, TALKER_2, LOW(POOCHYENA), HIGH(POOCHYENA), 0, 0
+	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_17_1, QuestSay_G_CHERRYGROVE_17_1
+	db QSTEP_TALK, TALKER_7, 0, 0, 0, 0
+	dba QuestHint_G_CHERRYGROVE_17_2, QuestSay_G_CHERRYGROVE_17_2
 QuestSteps_G_CHERRYGROVE_18:
-	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_18_1, QuestSay_G_CHERRYGROVE_18_1
 	db QSTEP_FIND, FIND_38, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_18_2, QuestSay_G_CHERRYGROVE_18_2
-	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_18_3, QuestSay_G_CHERRYGROVE_18_3
 QuestSteps_G_CHERRYGROVE_19:
-	db QSTEP_SHOW, TALKER_4, LOW(POLIWAG), HIGH(POLIWAG), 0, 0
+	db QSTEP_SHOW, TALKER_5, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
 	dba QuestHint_G_CHERRYGROVE_19_1, QuestSay_G_CHERRYGROVE_19_1
 QuestSteps_G_CHERRYGROVE_20:
-	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_3, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_20_1, QuestSay_G_CHERRYGROVE_20_1
-	db QSTEP_EGG, TALKER_2, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
+	db QSTEP_EGG, TALKER_3, LOW(MAWILE), HIGH(MAWILE), LOW(POWER_UP_PUNCH), 0 | (HIGH(POWER_UP_PUNCH) << 1)
 	dba QuestHint_G_CHERRYGROVE_20_2, QuestSay_G_CHERRYGROVE_20_2
 QuestSteps_G_CHERRYGROVE_21:
-	db QSTEP_SHOW, TALKER_2, LOW(POLIWAG), HIGH(POLIWAG), 0, 0
+	db QSTEP_SHOW, TALKER_5, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
 	dba QuestHint_G_CHERRYGROVE_21_1, QuestSay_G_CHERRYGROVE_21_1
 QuestSteps_G_CHERRYGROVE_22:
-	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_22_1, QuestSay_G_CHERRYGROVE_22_1
-	db QSTEP_TALK, TALKER_11, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_10, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_22_2, QuestSay_G_CHERRYGROVE_22_2
 QuestSteps_G_CHERRYGROVE_23:
-	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_23_1, QuestSay_G_CHERRYGROVE_23_1
-	db QSTEP_TALK, TALKER_10, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_23_2, QuestSay_G_CHERRYGROVE_23_2
 QuestSteps_G_CHERRYGROVE_24:
-	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_3, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_24_1, QuestSay_G_CHERRYGROVE_24_1
-	db QSTEP_VISIT, GROUP_DARK_CAVE_VIOLET_ENTRANCE, MAP_DARK_CAVE_VIOLET_ENTRANCE, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_24_2, QuestSay_G_CHERRYGROVE_24_2
-	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_3, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_24_3, QuestSay_G_CHERRYGROVE_24_3
 QuestSteps_G_CHERRYGROVE_25:
-	db QSTEP_KO, LOW(WURMPLE), HIGH(WURMPLE), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (5 << 1)
+	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
 	dba QuestHint_G_CHERRYGROVE_25_1, QuestSay_G_CHERRYGROVE_25_1
 	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_25_2, QuestSay_G_CHERRYGROVE_25_2
 QuestSteps_G_CHERRYGROVE_26:
-	db QSTEP_SHOW, TALKER_2, LOW(TEDDIURSA), HIGH(TEDDIURSA), 0, 0
+	db QSTEP_SHOW, TALKER_3, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_CHERRYGROVE_26_1, QuestSay_G_CHERRYGROVE_26_1
 QuestSteps_G_CHERRYGROVE_27:
-	db QSTEP_KO, LOW(SPINARAK), HIGH(SPINARAK), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
+	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (8 << 1)
 	dba QuestHint_G_CHERRYGROVE_27_1, QuestSay_G_CHERRYGROVE_27_1
 	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_27_2, QuestSay_G_CHERRYGROVE_27_2
 QuestSteps_G_CHERRYGROVE_28:
-	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_5, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_28_1, QuestSay_G_CHERRYGROVE_28_1
-	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
+	db QSTEP_SHOW, TALKER_5, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_CHERRYGROVE_28_2, QuestSay_G_CHERRYGROVE_28_2
-	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
-	dba QuestHint_G_CHERRYGROVE_28_3, QuestSay_G_CHERRYGROVE_28_3
 QuestSteps_G_CHERRYGROVE_29:
-	db QSTEP_SHOW, TALKER_1, LOW(MAWILE), HIGH(MAWILE), 0, 0
+	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_29_1, QuestSay_G_CHERRYGROVE_29_1
+	db QSTEP_TALK, TALKER_12, 0, 0, 0, 0
+	dba QuestHint_G_CHERRYGROVE_29_2, QuestSay_G_CHERRYGROVE_29_2
 QuestSteps_G_CHERRYGROVE_30:
-	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_5, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_30_1, QuestSay_G_CHERRYGROVE_30_1
-	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_14, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_30_2, QuestSay_G_CHERRYGROVE_30_2
 QuestSteps_G_CHERRYGROVE_31:
-	db QSTEP_TALK, TALKER_4, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_31_1, QuestSay_G_CHERRYGROVE_31_1
-	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_31_2, QuestSay_G_CHERRYGROVE_31_2
 QuestSteps_G_ROUTE32_0:
 	db QSTEP_TALK, TALKER_8, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_0_1, QuestSay_G_ROUTE32_0_1
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_0_2, QuestSay_G_ROUTE32_0_2
 QuestSteps_G_ROUTE32_1:
-	db QSTEP_SHOW, TALKER_8, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_13, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
 	dba QuestHint_G_ROUTE32_1_1, QuestSay_G_ROUTE32_1_1
 QuestSteps_G_ROUTE32_2:
-	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_10, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_2_1, QuestSay_G_ROUTE32_2_1
-	db QSTEP_GIVE, TALKER_9, ESCAPE_ROPE, 1, 0, 0
+	db QSTEP_VISIT, GROUP_UNION_CAVE_1F, MAP_UNION_CAVE_1F, 0, 0, 0
 	dba QuestHint_G_ROUTE32_2_2, QuestSay_G_ROUTE32_2_2
+	db QSTEP_TALK, TALKER_10, 0, 0, 0, 0
+	dba QuestHint_G_ROUTE32_2_3, QuestSay_G_ROUTE32_2_3
 QuestSteps_G_ROUTE32_3:
-	db QSTEP_TALK, TALKER_8, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_3_1, QuestSay_G_ROUTE32_3_1
-	db QSTEP_GIVE, TALKER_8, POTION, 1, 0, 0
+	db QSTEP_VISIT, GROUP_UNION_CAVE_1F, MAP_UNION_CAVE_1F, 0, 0, 0
 	dba QuestHint_G_ROUTE32_3_2, QuestSay_G_ROUTE32_3_2
+	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
+	dba QuestHint_G_ROUTE32_3_3, QuestSay_G_ROUTE32_3_3
 QuestSteps_G_ROUTE32_4:
 	db QSTEP_TALK, TALKER_15, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_4_1, QuestSay_G_ROUTE32_4_1
-	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_4_2, QuestSay_G_ROUTE32_4_2
 QuestSteps_G_ROUTE32_5:
-	db QSTEP_SHOW, TALKER_16, LOW(GASTLY), HIGH(GASTLY), 0, 0
+	db QSTEP_SHOW, TALKER_8, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
 	dba QuestHint_G_ROUTE32_5_1, QuestSay_G_ROUTE32_5_1
 QuestSteps_G_ROUTE32_6:
-	db QSTEP_TALK, TALKER_8, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_7, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_6_1, QuestSay_G_ROUTE32_6_1
-	db QSTEP_SHOW, TALKER_8, LOW(EKANS), HIGH(EKANS), 0, 0
+	db QSTEP_VISIT, GROUP_UNION_CAVE_1F, MAP_UNION_CAVE_1F, 0, 0, 0
 	dba QuestHint_G_ROUTE32_6_2, QuestSay_G_ROUTE32_6_2
+	db QSTEP_TALK, TALKER_7, 0, 0, 0, 0
+	dba QuestHint_G_ROUTE32_6_3, QuestSay_G_ROUTE32_6_3
 QuestSteps_G_ROUTE32_7:
-	db QSTEP_TALK, TALKER_15, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_7_1, QuestSay_G_ROUTE32_7_1
-	db QSTEP_GIVE, TALKER_15, BERRY, 1, 0, 0
+	db QSTEP_VISIT, GROUP_UNION_CAVE_1F, MAP_UNION_CAVE_1F, 0, 0, 0
 	dba QuestHint_G_ROUTE32_7_2, QuestSay_G_ROUTE32_7_2
+	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
+	dba QuestHint_G_ROUTE32_7_3, QuestSay_G_ROUTE32_7_3
 QuestSteps_G_ROUTE32_8:
-	db QSTEP_KO, LOW(EKANS), HIGH(EKANS), GROUP_ROUTE_32, MAP_ROUTE_32, 0 | (4 << 1)
+	db QSTEP_KO, LOW(GASTLY), HIGH(GASTLY), GROUP_ROUTE_32, MAP_ROUTE_32, 0 | (6 << 1)
 	dba QuestHint_G_ROUTE32_8_1, QuestSay_G_ROUTE32_8_1
-	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_15, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_8_2, QuestSay_G_ROUTE32_8_2
 QuestSteps_G_ROUTE32_9:
-	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_15, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_9_1, QuestSay_G_ROUTE32_9_1
 	db QSTEP_FIND, FIND_39, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_9_2, QuestSay_G_ROUTE32_9_2
-	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_15, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_9_3, QuestSay_G_ROUTE32_9_3
 QuestSteps_G_ROUTE32_10:
-	db QSTEP_SHOW, TALKER_16, LOW(LOTAD), HIGH(LOTAD), 0, 0
+	db QSTEP_SHOW, TALKER_9, LOW(WOOPER), HIGH(WOOPER), 0, 0
 	dba QuestHint_G_ROUTE32_10_1, QuestSay_G_ROUTE32_10_1
 QuestSteps_G_ROUTE32_11:
-	db QSTEP_TALK, TALKER_15, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_10, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_11_1, QuestSay_G_ROUTE32_11_1
-	db QSTEP_TALK, TALKER_19, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_23, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_11_2, QuestSay_G_ROUTE32_11_2
 QuestSteps_G_ROUTE32_12:
-	db QSTEP_KO, LOW(GEODUDE), HIGH(GEODUDE), GROUP_UNION_CAVE_1F, MAP_UNION_CAVE_1F, 0 | (8 << 1)
+	db QSTEP_KO, LOW(RATTATA), HIGH(RATTATA), GROUP_UNION_CAVE_B1F, MAP_UNION_CAVE_B1F, 0 | (8 << 1)
 	dba QuestHint_G_ROUTE32_12_1, QuestSay_G_ROUTE32_12_1
 	db QSTEP_TALK, TALKER_15, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_12_2, QuestSay_G_ROUTE32_12_2
 QuestSteps_G_ROUTE32_13:
-	db QSTEP_KO, LOW(WINGULL), HIGH(WINGULL), GROUP_ROUTE_32, MAP_ROUTE_32, 0 | (6 << 1)
+	db QSTEP_KO, LOW(EKANS), HIGH(EKANS), GROUP_ROUTE_32, MAP_ROUTE_32, 0 | (4 << 1)
 	dba QuestHint_G_ROUTE32_13_1, QuestSay_G_ROUTE32_13_1
-	db QSTEP_TALK, TALKER_15, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_8, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_13_2, QuestSay_G_ROUTE32_13_2
 QuestSteps_G_ROUTE32_14:
-	db QSTEP_TALK, TALKER_15, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_8, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_14_1, QuestSay_G_ROUTE32_14_1
 	db QSTEP_FIND, FIND_40, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_14_2, QuestSay_G_ROUTE32_14_2
-	db QSTEP_TALK, TALKER_15, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_8, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_14_3, QuestSay_G_ROUTE32_14_3
 QuestSteps_G_ROUTE32_15:
-	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_15_1, QuestSay_G_ROUTE32_15_1
 	db QSTEP_FIND, FIND_41, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_15_2, QuestSay_G_ROUTE32_15_2
-	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_15_3, QuestSay_G_ROUTE32_15_3
 QuestSteps_G_ROUTE32_16:
-	db QSTEP_KO, LOW(ONIX), HIGH(ONIX), GROUP_UNION_CAVE_B1F, MAP_UNION_CAVE_B1F, 0 | (4 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_UNION_CAVE_1F, MAP_UNION_CAVE_1F, 0 | (4 << 1)
 	dba QuestHint_G_ROUTE32_16_1, QuestSay_G_ROUTE32_16_1
-	db QSTEP_TALK, TALKER_10, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_8, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_16_2, QuestSay_G_ROUTE32_16_2
 QuestSteps_G_ROUTE32_17:
-	db QSTEP_TALK, TALKER_14, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_11, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_17_1, QuestSay_G_ROUTE32_17_1
-	db QSTEP_VISIT, GROUP_UNION_CAVE_B1F, MAP_UNION_CAVE_B1F, 0, 0, 0
+	db QSTEP_GIVE, TALKER_11, BERRY, 1, 0, 0
 	dba QuestHint_G_ROUTE32_17_2, QuestSay_G_ROUTE32_17_2
-	db QSTEP_TALK, TALKER_14, 0, 0, 0, 0
-	dba QuestHint_G_ROUTE32_17_3, QuestSay_G_ROUTE32_17_3
 QuestSteps_G_ROUTE32_18:
-	db QSTEP_TALK, TALKER_8, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_18_1, QuestSay_G_ROUTE32_18_1
-	db QSTEP_VISIT, GROUP_UNION_CAVE_B1F, MAP_UNION_CAVE_B1F, 0, 0, 0
+	db QSTEP_VISIT, GROUP_UNION_CAVE_1F, MAP_UNION_CAVE_1F, 0, 0, 0
 	dba QuestHint_G_ROUTE32_18_2, QuestSay_G_ROUTE32_18_2
-	db QSTEP_TALK, TALKER_8, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_18_3, QuestSay_G_ROUTE32_18_3
 QuestSteps_G_ROUTE32_19:
 	db QSTEP_TALK, TALKER_8, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_19_1, QuestSay_G_ROUTE32_19_1
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_19_2, QuestSay_G_ROUTE32_19_2
 QuestSteps_G_ROUTE32_20:
-	db QSTEP_SHOW, TALKER_13, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_TALK, TALKER_11, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_20_1, QuestSay_G_ROUTE32_20_1
+	db QSTEP_VISIT, GROUP_ROUTE_32, MAP_ROUTE_32, 0, 0, 0
+	dba QuestHint_G_ROUTE32_20_2, QuestSay_G_ROUTE32_20_2
+	db QSTEP_TALK, TALKER_11, 0, 0, 0, 0
+	dba QuestHint_G_ROUTE32_20_3, QuestSay_G_ROUTE32_20_3
 QuestSteps_G_ROUTE32_21:
-	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_7, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_21_1, QuestSay_G_ROUTE32_21_1
-	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_21_2, QuestSay_G_ROUTE32_21_2
 QuestSteps_G_ROUTE32_22:
-	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_11, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_22_1, QuestSay_G_ROUTE32_22_1
-	db QSTEP_GIVE, TALKER_13, POTION, 1, 0, 0
+	db QSTEP_VISIT, GROUP_UNION_CAVE_1F, MAP_UNION_CAVE_1F, 0, 0, 0
 	dba QuestHint_G_ROUTE32_22_2, QuestSay_G_ROUTE32_22_2
+	db QSTEP_TALK, TALKER_11, 0, 0, 0, 0
+	dba QuestHint_G_ROUTE32_22_3, QuestSay_G_ROUTE32_22_3
 QuestSteps_G_ROUTE32_23:
 	db QSTEP_SHOW, TALKER_13, LOW(ONIX), HIGH(ONIX), 0, 0
 	dba QuestHint_G_ROUTE32_23_1, QuestSay_G_ROUTE32_23_1
 QuestSteps_G_ROUTE32_24:
-	db QSTEP_SHOW, TALKER_14, LOW(GASTLY), HIGH(GASTLY), 0, 0
+	db QSTEP_SHOW, TALKER_16, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_ROUTE32_24_1, QuestSay_G_ROUTE32_24_1
 QuestSteps_G_ROUTE32_25:
-	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_32, MAP_ROUTE_32, 0 | (5 << 1)
+	db QSTEP_KO, LOW(WOOPER), HIGH(WOOPER), GROUP_UNION_CAVE_1F, MAP_UNION_CAVE_1F, 0 | (4 << 1)
 	dba QuestHint_G_ROUTE32_25_1, QuestSay_G_ROUTE32_25_1
-	db QSTEP_TALK, TALKER_12, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_25_2, QuestSay_G_ROUTE32_25_2
 QuestSteps_G_ROUTE32_26:
-	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_7, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_26_1, QuestSay_G_ROUTE32_26_1
-	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_26_2, QuestSay_G_ROUTE32_26_2
 QuestSteps_G_ROUTE32_27:
-	db QSTEP_SHOW, TALKER_15, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
+	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_27_1, QuestSay_G_ROUTE32_27_1
+	db QSTEP_TALK, TALKER_23, 0, 0, 0, 0
+	dba QuestHint_G_ROUTE32_27_2, QuestSay_G_ROUTE32_27_2
 QuestSteps_G_ROUTE32_28:
-	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_12, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_28_1, QuestSay_G_ROUTE32_28_1
-	db QSTEP_EGG, TALKER_9, LOW(BELLSPROUT), HIGH(BELLSPROUT), 0, 0
+	db QSTEP_EGG, TALKER_12, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
 	dba QuestHint_G_ROUTE32_28_2, QuestSay_G_ROUTE32_28_2
 QuestSteps_G_ROUTE32_29:
-	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_29_1, QuestSay_G_ROUTE32_29_1
-	db QSTEP_EGG, TALKER_13, LOW(LOTAD), HIGH(LOTAD), 0, 0
+	db QSTEP_EGG, TALKER_9, LOW(ONIX), HIGH(ONIX), 0, 0
 	dba QuestHint_G_ROUTE32_29_2, QuestSay_G_ROUTE32_29_2
 QuestSteps_G_ROUTE32_30:
-	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_10, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_30_1, QuestSay_G_ROUTE32_30_1
-	db QSTEP_EGG, TALKER_16, LOW(LOTAD), HIGH(LOTAD), 0, 0
+	db QSTEP_EGG, TALKER_10, LOW(EKANS), HIGH(EKANS), 0, 0
 	dba QuestHint_G_ROUTE32_30_2, QuestSay_G_ROUTE32_30_2
 QuestSteps_G_ROUTE32_31:
-	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_31_1, QuestSay_G_ROUTE32_31_1
 	db QSTEP_FIND, FIND_42, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_31_2, QuestSay_G_ROUTE32_31_2
-	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_31_3, QuestSay_G_ROUTE32_31_3
 QuestSteps_G_VIOLET_0:
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_0_1, QuestSay_G_VIOLET_0_1
 	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_0_2, QuestSay_G_VIOLET_0_2
 QuestSteps_G_VIOLET_1:
-	db QSTEP_SHOW, TALKER_148, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_24, LOW(TEDDIURSA), HIGH(TEDDIURSA), 0, 0
 	dba QuestHint_G_VIOLET_1_1, QuestSay_G_VIOLET_1_1
 QuestSteps_G_VIOLET_2:
-	db QSTEP_TALK, TALKER_19, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_2_1, QuestSay_G_VIOLET_2_1
-	db QSTEP_EGG, TALKER_19, LOW(QUAGSIRE), HIGH(QUAGSIRE), 0, 0
+	db QSTEP_EGG, TALKER_18, LOW(BALTOY), HIGH(BALTOY), 0, 0
 	dba QuestHint_G_VIOLET_2_2, QuestSay_G_VIOLET_2_2
 QuestSteps_G_VIOLET_3:
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_149, LOW(SNORUNT), HIGH(SNORUNT), 0, 0
 	dba QuestHint_G_VIOLET_3_1, QuestSay_G_VIOLET_3_1
-	db QSTEP_VISIT, GROUP_RUINS_OF_ALPH_OUTSIDE, MAP_RUINS_OF_ALPH_OUTSIDE, 0, 0, 0
-	dba QuestHint_G_VIOLET_3_2, QuestSay_G_VIOLET_3_2
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
-	dba QuestHint_G_VIOLET_3_3, QuestSay_G_VIOLET_3_3
 QuestSteps_G_VIOLET_4:
-	db QSTEP_SHOW, TALKER_19, LOW(MACHOP), HIGH(MACHOP), 0, 0
+	db QSTEP_SHOW, TALKER_21, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_VIOLET_4_1, QuestSay_G_VIOLET_4_1
 QuestSteps_G_VIOLET_5:
-	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_24, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_5_1, QuestSay_G_VIOLET_5_1
-	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_5_2, QuestSay_G_VIOLET_5_2
 QuestSteps_G_VIOLET_6:
 	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_6_1, QuestSay_G_VIOLET_6_1
-	db QSTEP_EGG, TALKER_149, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
+	db QSTEP_EGG, TALKER_149, LOW(DUNSPARCE), HIGH(DUNSPARCE), 0, 0
 	dba QuestHint_G_VIOLET_6_2, QuestSay_G_VIOLET_6_2
 QuestSteps_G_VIOLET_7:
-	db QSTEP_SHOW, TALKER_19, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_150, LOW(DUNSPARCE), HIGH(DUNSPARCE), 0, 0
 	dba QuestHint_G_VIOLET_7_1, QuestSay_G_VIOLET_7_1
 QuestSteps_G_VIOLET_8:
-	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_8_1, QuestSay_G_VIOLET_8_1
-	db QSTEP_GIVE, TALKER_149, POTION, 1, 0, 0
+	db QSTEP_GIVE, TALKER_17, BERRY, 1, 0, 0
 	dba QuestHint_G_VIOLET_8_2, QuestSay_G_VIOLET_8_2
 QuestSteps_G_VIOLET_9:
-	db QSTEP_TALK, TALKER_19, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_22, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_9_1, QuestSay_G_VIOLET_9_1
-	db QSTEP_GIVE, TALKER_19, BERRY, 1, 0, 0
+	db QSTEP_FIND, FIND_43, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_9_2, QuestSay_G_VIOLET_9_2
+	db QSTEP_TALK, TALKER_22, 0, 0, 0, 0
+	dba QuestHint_G_VIOLET_9_3, QuestSay_G_VIOLET_9_3
 QuestSteps_G_VIOLET_10:
 	db QSTEP_KO, LOW(DELIBIRD), HIGH(DELIBIRD), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (8 << 1)
 	dba QuestHint_G_VIOLET_10_1, QuestSay_G_VIOLET_10_1
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_10_2, QuestSay_G_VIOLET_10_2
 QuestSteps_G_VIOLET_11:
-	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_11_1, QuestSay_G_VIOLET_11_1
-	db QSTEP_GIVE, TALKER_148, BERRY, 1, 0, 0
+	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_11_2, QuestSay_G_VIOLET_11_2
 QuestSteps_G_VIOLET_12:
-	db QSTEP_SHOW, TALKER_149, LOW(ARON), HIGH(ARON), 0, 0
+	db QSTEP_TALK, TALKER_24, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_12_1, QuestSay_G_VIOLET_12_1
+	db QSTEP_FIND, FIND_44, 0, 0, 0, 0
+	dba QuestHint_G_VIOLET_12_2, QuestSay_G_VIOLET_12_2
+	db QSTEP_TALK, TALKER_24, 0, 0, 0, 0
+	dba QuestHint_G_VIOLET_12_3, QuestSay_G_VIOLET_12_3
 QuestSteps_G_VIOLET_13:
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_13_1, QuestSay_G_VIOLET_13_1
-	db QSTEP_FIND, FIND_43, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_45, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_13_2, QuestSay_G_VIOLET_13_2
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_13_3, QuestSay_G_VIOLET_13_3
 QuestSteps_G_VIOLET_14:
-	db QSTEP_TALK, TALKER_19, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_14_1, QuestSay_G_VIOLET_14_1
-	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
+	db QSTEP_VISIT, GROUP_RUINS_OF_ALPH_OUTSIDE, MAP_RUINS_OF_ALPH_OUTSIDE, 0, 0, 0
 	dba QuestHint_G_VIOLET_14_2, QuestSay_G_VIOLET_14_2
+	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
+	dba QuestHint_G_VIOLET_14_3, QuestSay_G_VIOLET_14_3
 QuestSteps_G_VIOLET_15:
-	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
+	db QSTEP_KO, LOW(DELIBIRD), HIGH(DELIBIRD), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (6 << 1)
 	dba QuestHint_G_VIOLET_15_1, QuestSay_G_VIOLET_15_1
-	db QSTEP_GIVE, TALKER_149, BERRY, 1, 0, 0
+	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_15_2, QuestSay_G_VIOLET_15_2
 QuestSteps_G_VIOLET_16:
-	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_24, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_16_1, QuestSay_G_VIOLET_16_1
-	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_16_2, QuestSay_G_VIOLET_16_2
 QuestSteps_G_VIOLET_17:
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_17_1, QuestSay_G_VIOLET_17_1
-	db QSTEP_VISIT, GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0, 0, 0
+	db QSTEP_SHOW, TALKER_17, LOW(SNORUNT), HIGH(SNORUNT), 0, 0
 	dba QuestHint_G_VIOLET_17_2, QuestSay_G_VIOLET_17_2
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
-	dba QuestHint_G_VIOLET_17_3, QuestSay_G_VIOLET_17_3
 QuestSteps_G_VIOLET_18:
-	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_18_1, QuestSay_G_VIOLET_18_1
-	db QSTEP_GIVE, TALKER_148, POTION, 1, 0, 0
+	db QSTEP_SHOW, TALKER_21, LOW(MACHOP), HIGH(MACHOP), 0, 0
 	dba QuestHint_G_VIOLET_18_2, QuestSay_G_VIOLET_18_2
 QuestSteps_G_VIOLET_19:
-	db QSTEP_TALK, TALKER_19, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_19_1, QuestSay_G_VIOLET_19_1
-	db QSTEP_EGG, TALKER_19, LOW(WOOPER), HIGH(WOOPER), 0, 0
+	db QSTEP_EGG, TALKER_20, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_VIOLET_19_2, QuestSay_G_VIOLET_19_2
 QuestSteps_G_VIOLET_20:
-	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_150, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_20_1, QuestSay_G_VIOLET_20_1
-	db QSTEP_VISIT, GROUP_RUINS_OF_ALPH_OUTSIDE, MAP_RUINS_OF_ALPH_OUTSIDE, 0, 0, 0
+	db QSTEP_GIVE, TALKER_150, BERRY, 1, 0, 0
 	dba QuestHint_G_VIOLET_20_2, QuestSay_G_VIOLET_20_2
-	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
-	dba QuestHint_G_VIOLET_20_3, QuestSay_G_VIOLET_20_3
 QuestSteps_G_VIOLET_21:
-	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_21_1, QuestSay_G_VIOLET_21_1
-	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_21_2, QuestSay_G_VIOLET_21_2
 QuestSteps_G_VIOLET_22:
-	db QSTEP_SHOW, TALKER_148, LOW(NATU), HIGH(NATU), 0, 0
+	db QSTEP_SHOW, TALKER_20, LOW(SWINUB), HIGH(SWINUB), 0, 0
 	dba QuestHint_G_VIOLET_22_1, QuestSay_G_VIOLET_22_1
 QuestSteps_G_VIOLET_23:
-	db QSTEP_KO, LOW(SWINUB), HIGH(SWINUB), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (5 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (4 << 1)
 	dba QuestHint_G_VIOLET_23_1, QuestSay_G_VIOLET_23_1
-	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_23_2, QuestSay_G_VIOLET_23_2
 QuestSteps_G_VIOLET_24:
-	db QSTEP_TALK, TALKER_24, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_24_1, QuestSay_G_VIOLET_24_1
-	db QSTEP_VISIT, GROUP_MOUNT_MORTAR_1F_INSIDE, MAP_MOUNT_MORTAR_1F_INSIDE, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0, 0, 0
 	dba QuestHint_G_VIOLET_24_2, QuestSay_G_VIOLET_24_2
-	db QSTEP_TALK, TALKER_24, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_24_3, QuestSay_G_VIOLET_24_3
 QuestSteps_G_VIOLET_25:
-	db QSTEP_SHOW, TALKER_19, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_25_1, QuestSay_G_VIOLET_25_1
+	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
+	dba QuestHint_G_VIOLET_25_2, QuestSay_G_VIOLET_25_2
 QuestSteps_G_VIOLET_26:
-	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_26_1, QuestSay_G_VIOLET_26_1
-	db QSTEP_FIND, FIND_44, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_26_2, QuestSay_G_VIOLET_26_2
-	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
-	dba QuestHint_G_VIOLET_26_3, QuestSay_G_VIOLET_26_3
 QuestSteps_G_VIOLET_27:
-	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_22, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_27_1, QuestSay_G_VIOLET_27_1
-	db QSTEP_VISIT, GROUP_DARK_CAVE_VIOLET_ENTRANCE, MAP_DARK_CAVE_VIOLET_ENTRANCE, 0, 0, 0
+	db QSTEP_SHOW, TALKER_22, LOW(SWINUB), HIGH(SWINUB), 0, 0
 	dba QuestHint_G_VIOLET_27_2, QuestSay_G_VIOLET_27_2
-	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
-	dba QuestHint_G_VIOLET_27_3, QuestSay_G_VIOLET_27_3
 QuestSteps_G_VIOLET_28:
-	db QSTEP_SHOW, TALKER_19, LOW(ARON), HIGH(ARON), 0, 0
+	db QSTEP_SHOW, TALKER_23, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_VIOLET_28_1, QuestSay_G_VIOLET_28_1
 QuestSteps_G_VIOLET_29:
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	db QSTEP_KO, LOW(SWINUB), HIGH(SWINUB), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (4 << 1)
 	dba QuestHint_G_VIOLET_29_1, QuestSay_G_VIOLET_29_1
-	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_29_2, QuestSay_G_VIOLET_29_2
 QuestSteps_G_VIOLET_30:
-	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
+	db QSTEP_KO, LOW(SNORUNT), HIGH(SNORUNT), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (4 << 1)
 	dba QuestHint_G_VIOLET_30_1, QuestSay_G_VIOLET_30_1
-	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_22, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_30_2, QuestSay_G_VIOLET_30_2
 QuestSteps_G_VIOLET_31:
-	db QSTEP_SHOW, TALKER_149, LOW(MACHOP), HIGH(MACHOP), 0, 0
+	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_31_1, QuestSay_G_VIOLET_31_1
+	db QSTEP_GIVE, TALKER_20, POTION, 1, 0, 0
+	dba QuestHint_G_VIOLET_31_2, QuestSay_G_VIOLET_31_2
 QuestSteps_G_AZALEA_0:
 	db QSTEP_SHOW, TALKER_26, LOW(ODDISH), HIGH(ODDISH), 0, 0
 	dba QuestHint_G_AZALEA_0_1, QuestSay_G_AZALEA_0_1
 QuestSteps_G_AZALEA_1:
 	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_1_1, QuestSay_G_AZALEA_1_1
-	db QSTEP_FIND, FIND_45, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_46, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_1_2, QuestSay_G_AZALEA_1_2
 	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_1_3, QuestSay_G_AZALEA_1_3
 QuestSteps_G_AZALEA_2:
 	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_2_1, QuestSay_G_AZALEA_2_1
-	db QSTEP_FIND, FIND_46, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_47, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_2_2, QuestSay_G_AZALEA_2_2
 	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_2_3, QuestSay_G_AZALEA_2_3
@@ -26781,325 +26625,325 @@ QuestSteps_G_AZALEA_3:
 	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_3_2, QuestSay_G_AZALEA_3_2
 QuestSteps_G_AZALEA_4:
-	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_4_1, QuestSay_G_AZALEA_4_1
-	db QSTEP_FIND, FIND_47, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_48, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_4_2, QuestSay_G_AZALEA_4_2
-	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_4_3, QuestSay_G_AZALEA_4_3
 QuestSteps_G_AZALEA_5:
-	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_33, MAP_ROUTE_33, 0 | (8 << 1)
+	db QSTEP_KO, LOW(CASCOON), HIGH(CASCOON), GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0 | (8 << 1)
 	dba QuestHint_G_AZALEA_5_1, QuestSay_G_AZALEA_5_1
-	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_5_2, QuestSay_G_AZALEA_5_2
 QuestSteps_G_AZALEA_6:
-	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_25, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_6_1, QuestSay_G_AZALEA_6_1
-	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_43, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_6_2, QuestSay_G_AZALEA_6_2
 QuestSteps_G_AZALEA_7:
-	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_33, LOW(VENONAT), HIGH(VENONAT), 0, 0
 	dba QuestHint_G_AZALEA_7_1, QuestSay_G_AZALEA_7_1
-	db QSTEP_VISIT, GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0, 0, 0
-	dba QuestHint_G_AZALEA_7_2, QuestSay_G_AZALEA_7_2
-	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
-	dba QuestHint_G_AZALEA_7_3, QuestSay_G_AZALEA_7_3
 QuestSteps_G_AZALEA_8:
-	db QSTEP_SHOW, TALKER_33, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
+	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_8_1, QuestSay_G_AZALEA_8_1
+	db QSTEP_VISIT, GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0, 0, 0
+	dba QuestHint_G_AZALEA_8_2, QuestSay_G_AZALEA_8_2
+	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
+	dba QuestHint_G_AZALEA_8_3, QuestSay_G_AZALEA_8_3
 QuestSteps_G_AZALEA_9:
-	db QSTEP_SHOW, TALKER_25, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_SHOW, TALKER_26, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_AZALEA_9_1, QuestSay_G_AZALEA_9_1
 QuestSteps_G_AZALEA_10:
-	db QSTEP_TALK, TALKER_150, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_10_1, QuestSay_G_AZALEA_10_1
 	db QSTEP_TALK, TALKER_44, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_10_2, QuestSay_G_AZALEA_10_2
 QuestSteps_G_AZALEA_11:
-	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_11_1, QuestSay_G_AZALEA_11_1
-	db QSTEP_FIND, FIND_48, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_49, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_11_2, QuestSay_G_AZALEA_11_2
-	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_11_3, QuestSay_G_AZALEA_11_3
 QuestSteps_G_AZALEA_12:
-	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_12_1, QuestSay_G_AZALEA_12_1
-	db QSTEP_EGG, TALKER_26, LOW(METAPOD), HIGH(METAPOD), 0, 0
+	db QSTEP_EGG, TALKER_30, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_AZALEA_12_2, QuestSay_G_AZALEA_12_2
 QuestSteps_G_AZALEA_13:
-	db QSTEP_SHOW, TALKER_26, LOW(PARAS), HIGH(PARAS), 0, 0
+	db QSTEP_SHOW, TALKER_33, LOW(METAPOD), HIGH(METAPOD), 0, 0
 	dba QuestHint_G_AZALEA_13_1, QuestSay_G_AZALEA_13_1
 QuestSteps_G_AZALEA_14:
-	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_14_1, QuestSay_G_AZALEA_14_1
-	db QSTEP_VISIT, GROUP_ROUTE_33, MAP_ROUTE_33, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0, 0, 0
 	dba QuestHint_G_AZALEA_14_2, QuestSay_G_AZALEA_14_2
-	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_14_3, QuestSay_G_AZALEA_14_3
 QuestSteps_G_AZALEA_15:
-	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_15_1, QuestSay_G_AZALEA_15_1
-	db QSTEP_EGG, TALKER_33, LOW(CASCOON), HIGH(CASCOON), 0, 0
+	db QSTEP_EGG, TALKER_152, LOW(CASCOON), HIGH(CASCOON), 0, 0
 	dba QuestHint_G_AZALEA_15_2, QuestSay_G_AZALEA_15_2
 QuestSteps_G_AZALEA_16:
-	db QSTEP_KO, LOW(SKITTY), HIGH(SKITTY), GROUP_ROUTE_33, MAP_ROUTE_33, 0 | (4 << 1)
+	db QSTEP_KO, LOW(SHROOMISH), HIGH(SHROOMISH), GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0 | (4 << 1)
 	dba QuestHint_G_AZALEA_16_1, QuestSay_G_AZALEA_16_1
-	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_16_2, QuestSay_G_AZALEA_16_2
 QuestSteps_G_AZALEA_17:
-	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_34, LOW(CASCOON), HIGH(CASCOON), 0, 0
 	dba QuestHint_G_AZALEA_17_1, QuestSay_G_AZALEA_17_1
-	db QSTEP_VISIT, GROUP_ROUTE_33, MAP_ROUTE_33, 0, 0, 0
-	dba QuestHint_G_AZALEA_17_2, QuestSay_G_AZALEA_17_2
-	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
-	dba QuestHint_G_AZALEA_17_3, QuestSay_G_AZALEA_17_3
 QuestSteps_G_AZALEA_18:
-	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_18_1, QuestSay_G_AZALEA_18_1
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_43, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_18_2, QuestSay_G_AZALEA_18_2
 QuestSteps_G_AZALEA_19:
-	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_19_1, QuestSay_G_AZALEA_19_1
-	db QSTEP_EGG, TALKER_32, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_EGG, TALKER_28, LOW(ZUBAT), HIGH(ZUBAT), LOW(DEFOG), 0 | (HIGH(DEFOG) << 1)
 	dba QuestHint_G_AZALEA_19_2, QuestSay_G_AZALEA_19_2
 QuestSteps_G_AZALEA_20:
-	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_25, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_20_1, QuestSay_G_AZALEA_20_1
-	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_35, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_20_2, QuestSay_G_AZALEA_20_2
 QuestSteps_G_AZALEA_21:
-	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_21_1, QuestSay_G_AZALEA_21_1
-	db QSTEP_SHOW, TALKER_28, LOW(SILCOON), HIGH(SILCOON), 0, 0
+	db QSTEP_SHOW, TALKER_34, LOW(CASCOON), HIGH(CASCOON), 0, 0
 	dba QuestHint_G_AZALEA_21_2, QuestSay_G_AZALEA_21_2
 QuestSteps_G_AZALEA_22:
-	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_25, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_22_1, QuestSay_G_AZALEA_22_1
-	db QSTEP_SHOW, TALKER_26, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
+	db QSTEP_SHOW, TALKER_25, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_AZALEA_22_2, QuestSay_G_AZALEA_22_2
 QuestSteps_G_AZALEA_23:
-	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_23_1, QuestSay_G_AZALEA_23_1
-	db QSTEP_SHOW, TALKER_28, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
+	db QSTEP_VISIT, GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0, 0, 0
 	dba QuestHint_G_AZALEA_23_2, QuestSay_G_AZALEA_23_2
+	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
+	dba QuestHint_G_AZALEA_23_3, QuestSay_G_AZALEA_23_3
 QuestSteps_G_AZALEA_24:
-	db QSTEP_TALK, TALKER_25, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_24_1, QuestSay_G_AZALEA_24_1
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_36, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_24_2, QuestSay_G_AZALEA_24_2
 QuestSteps_G_AZALEA_25:
-	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_25_1, QuestSay_G_AZALEA_25_1
 	db QSTEP_VISIT, GROUP_ROUTE_33, MAP_ROUTE_33, 0, 0, 0
 	dba QuestHint_G_AZALEA_25_2, QuestSay_G_AZALEA_25_2
-	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_25_3, QuestSay_G_AZALEA_25_3
 QuestSteps_G_AZALEA_26:
-	db QSTEP_SHOW, TALKER_27, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
+	db QSTEP_SHOW, TALKER_29, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
 	dba QuestHint_G_AZALEA_26_1, QuestSay_G_AZALEA_26_1
 QuestSteps_G_AZALEA_27:
-	db QSTEP_SHOW, TALKER_26, LOW(CASCOON), HIGH(CASCOON), 0, 0
+	db QSTEP_SHOW, TALKER_28, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
 	dba QuestHint_G_AZALEA_27_1, QuestSay_G_AZALEA_27_1
 QuestSteps_G_AZALEA_28:
-	db QSTEP_TALK, TALKER_150, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_29, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_28_1, QuestSay_G_AZALEA_28_1
-	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_28_2, QuestSay_G_AZALEA_28_2
 QuestSteps_G_AZALEA_29:
-	db QSTEP_KO, LOW(PARAS), HIGH(PARAS), GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0 | (8 << 1)
+	db QSTEP_KO, LOW(PARAS), HIGH(PARAS), GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0 | (5 << 1)
 	dba QuestHint_G_AZALEA_29_1, QuestSay_G_AZALEA_29_1
 	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_29_2, QuestSay_G_AZALEA_29_2
 QuestSteps_G_AZALEA_30:
-	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_30_1, QuestSay_G_AZALEA_30_1
-	db QSTEP_SHOW, TALKER_32, LOW(PARAS), HIGH(PARAS), 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_33, MAP_ROUTE_33, 0, 0, 0
 	dba QuestHint_G_AZALEA_30_2, QuestSay_G_AZALEA_30_2
+	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
+	dba QuestHint_G_AZALEA_30_3, QuestSay_G_AZALEA_30_3
 QuestSteps_G_AZALEA_31:
-	db QSTEP_KO, LOW(GEODUDE), HIGH(GEODUDE), GROUP_ROUTE_33, MAP_ROUTE_33, 0 | (6 << 1)
+	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0 | (6 << 1)
 	dba QuestHint_G_AZALEA_31_1, QuestSay_G_AZALEA_31_1
-	db QSTEP_TALK, TALKER_150, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_31_2, QuestSay_G_AZALEA_31_2
 QuestSteps_G_GOLDENROD_0:
-	db QSTEP_TALK, TALKER_38, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_36, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_0_1, QuestSay_G_GOLDENROD_0_1
-	db QSTEP_VISIT, GROUP_NATIONAL_PARK, MAP_NATIONAL_PARK, 0, 0, 0
+	db QSTEP_SHOW, TALKER_36, LOW(SNUBBULL), HIGH(SNUBBULL), 0, 0
 	dba QuestHint_G_GOLDENROD_0_2, QuestSay_G_GOLDENROD_0_2
-	db QSTEP_TALK, TALKER_38, 0, 0, 0, 0
-	dba QuestHint_G_GOLDENROD_0_3, QuestSay_G_GOLDENROD_0_3
 QuestSteps_G_GOLDENROD_1:
-	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_34, MAP_ROUTE_34, 0 | (8 << 1)
+	db QSTEP_KO, LOW(RALTS), HIGH(RALTS), GROUP_ROUTE_34, MAP_ROUTE_34, 0 | (5 << 1)
 	dba QuestHint_G_GOLDENROD_1_1, QuestSay_G_GOLDENROD_1_1
-	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_46, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_1_2, QuestSay_G_GOLDENROD_1_2
 QuestSteps_G_GOLDENROD_2:
-	db QSTEP_SHOW, TALKER_39, LOW(RALTS), HIGH(RALTS), 0, 0
+	db QSTEP_SHOW, TALKER_44, LOW(VOLBEAT), HIGH(VOLBEAT), 0, 0
 	dba QuestHint_G_GOLDENROD_2_1, QuestSay_G_GOLDENROD_2_1
 QuestSteps_G_GOLDENROD_3:
-	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_3_1, QuestSay_G_GOLDENROD_3_1
-	db QSTEP_VISIT, GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0, 0, 0
+	db QSTEP_VISIT, GROUP_NATIONAL_PARK, MAP_NATIONAL_PARK, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_3_2, QuestSay_G_GOLDENROD_3_2
-	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_3_3, QuestSay_G_GOLDENROD_3_3
 QuestSteps_G_GOLDENROD_4:
-	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_45, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_4_1, QuestSay_G_GOLDENROD_4_1
-	db QSTEP_FIND, FIND_49, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_50, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_4_2, QuestSay_G_GOLDENROD_4_2
-	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_45, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_4_3, QuestSay_G_GOLDENROD_4_3
 QuestSteps_G_GOLDENROD_5:
-	db QSTEP_TALK, TALKER_38, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_5_1, QuestSay_G_GOLDENROD_5_1
-	db QSTEP_TALK, TALKER_54, 0, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_34, MAP_ROUTE_34, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_5_2, QuestSay_G_GOLDENROD_5_2
+	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
+	dba QuestHint_G_GOLDENROD_5_3, QuestSay_G_GOLDENROD_5_3
 QuestSteps_G_GOLDENROD_6:
 	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_6_1, QuestSay_G_GOLDENROD_6_1
-	db QSTEP_FIND, FIND_50, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_51, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_6_2, QuestSay_G_GOLDENROD_6_2
 	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_6_3, QuestSay_G_GOLDENROD_6_3
 QuestSteps_G_GOLDENROD_7:
-	db QSTEP_SHOW, TALKER_40, LOW(KOFFING), HIGH(KOFFING), 0, 0
+	db QSTEP_SHOW, TALKER_43, LOW(JIGGLYPUFF), HIGH(JIGGLYPUFF), 0, 0
 	dba QuestHint_G_GOLDENROD_7_1, QuestSay_G_GOLDENROD_7_1
 QuestSteps_G_GOLDENROD_8:
-	db QSTEP_TALK, TALKER_43, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_8_1, QuestSay_G_GOLDENROD_8_1
-	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_8_2, QuestSay_G_GOLDENROD_8_2
 QuestSteps_G_GOLDENROD_9:
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_9_1, QuestSay_G_GOLDENROD_9_1
-	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_9_2, QuestSay_G_GOLDENROD_9_2
 QuestSteps_G_GOLDENROD_10:
-	db QSTEP_SHOW, TALKER_42, LOW(RALTS), HIGH(RALTS), 0, 0
+	db QSTEP_SHOW, TALKER_41, LOW(ILLUMISE), HIGH(ILLUMISE), 0, 0
 	dba QuestHint_G_GOLDENROD_10_1, QuestSay_G_GOLDENROD_10_1
 QuestSteps_G_GOLDENROD_11:
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_38, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_11_1, QuestSay_G_GOLDENROD_11_1
-	db QSTEP_GIVE, TALKER_39, REPEL, 1, 0, 0
+	db QSTEP_SHOW, TALKER_38, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_GOLDENROD_11_2, QuestSay_G_GOLDENROD_11_2
 QuestSteps_G_GOLDENROD_12:
-	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_35, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_12_1, QuestSay_G_GOLDENROD_12_1
-	db QSTEP_TALK, TALKER_54, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_12_2, QuestSay_G_GOLDENROD_12_2
 QuestSteps_G_GOLDENROD_13:
-	db QSTEP_SHOW, TALKER_40, LOW(NUMEL), HIGH(NUMEL), 0, 0
+	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_13_1, QuestSay_G_GOLDENROD_13_1
+	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
+	dba QuestHint_G_GOLDENROD_13_2, QuestSay_G_GOLDENROD_13_2
 QuestSteps_G_GOLDENROD_14:
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_14_1, QuestSay_G_GOLDENROD_14_1
-	db QSTEP_TALK, TALKER_50, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_14_2, QuestSay_G_GOLDENROD_14_2
 QuestSteps_G_GOLDENROD_15:
-	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_15_1, QuestSay_G_GOLDENROD_15_1
-	db QSTEP_EGG, TALKER_40, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
+	db QSTEP_EGG, TALKER_39, LOW(SUNKERN), HIGH(SUNKERN), 0, 0
 	dba QuestHint_G_GOLDENROD_15_2, QuestSay_G_GOLDENROD_15_2
 QuestSteps_G_GOLDENROD_16:
-	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_16_1, QuestSay_G_GOLDENROD_16_1
 	db QSTEP_VISIT, GROUP_ROUTE_34, MAP_ROUTE_34, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_16_2, QuestSay_G_GOLDENROD_16_2
-	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_16_3, QuestSay_G_GOLDENROD_16_3
 QuestSteps_G_GOLDENROD_17:
-	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_17_1, QuestSay_G_GOLDENROD_17_1
-	db QSTEP_FIND, FIND_51, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_52, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_17_2, QuestSay_G_GOLDENROD_17_2
-	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_17_3, QuestSay_G_GOLDENROD_17_3
 QuestSteps_G_GOLDENROD_18:
-	db QSTEP_KO, LOW(NUMEL), HIGH(NUMEL), GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0 | (8 << 1)
+	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_NATIONAL_PARK, MAP_NATIONAL_PARK, 0 | (5 << 1)
 	dba QuestHint_G_GOLDENROD_18_1, QuestSay_G_GOLDENROD_18_1
-	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_35, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_18_2, QuestSay_G_GOLDENROD_18_2
 QuestSteps_G_GOLDENROD_19:
-	db QSTEP_SHOW, TALKER_40, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_SHOW, TALKER_37, LOW(RALTS), HIGH(RALTS), 0, 0
 	dba QuestHint_G_GOLDENROD_19_1, QuestSay_G_GOLDENROD_19_1
 QuestSteps_G_GOLDENROD_20:
-	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_45, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_20_1, QuestSay_G_GOLDENROD_20_1
-	db QSTEP_VISIT, GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0, 0, 0
+	db QSTEP_SHOW, TALKER_45, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_GOLDENROD_20_2, QuestSay_G_GOLDENROD_20_2
-	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
-	dba QuestHint_G_GOLDENROD_20_3, QuestSay_G_GOLDENROD_20_3
 QuestSteps_G_GOLDENROD_21:
 	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_21_1, QuestSay_G_GOLDENROD_21_1
-	db QSTEP_EGG, TALKER_41, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_EGG, TALKER_41, LOW(RATTATA), HIGH(RATTATA), LOW(SCREECH), 0 | (HIGH(SCREECH) << 1)
 	dba QuestHint_G_GOLDENROD_21_2, QuestSay_G_GOLDENROD_21_2
 QuestSteps_G_GOLDENROD_22:
-	db QSTEP_KO, LOW(WEEDLE), HIGH(WEEDLE), GROUP_NATIONAL_PARK, MAP_NATIONAL_PARK, 0 | (8 << 1)
+	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_NATIONAL_PARK, MAP_NATIONAL_PARK, 0 | (5 << 1)
 	dba QuestHint_G_GOLDENROD_22_1, QuestSay_G_GOLDENROD_22_1
-	db QSTEP_TALK, TALKER_38, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_46, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_22_2, QuestSay_G_GOLDENROD_22_2
 QuestSteps_G_GOLDENROD_23:
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_23_1, QuestSay_G_GOLDENROD_23_1
-	db QSTEP_TALK, TALKER_52, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_23_2, QuestSay_G_GOLDENROD_23_2
 QuestSteps_G_GOLDENROD_24:
-	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_ROUTE_34, MAP_ROUTE_34, 0 | (4 << 1)
+	db QSTEP_KO, LOW(RATTATA), HIGH(RATTATA), GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0 | (6 << 1)
 	dba QuestHint_G_GOLDENROD_24_1, QuestSay_G_GOLDENROD_24_1
-	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_24_2, QuestSay_G_GOLDENROD_24_2
 QuestSteps_G_GOLDENROD_25:
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_25_1, QuestSay_G_GOLDENROD_25_1
-	db QSTEP_SHOW, TALKER_39, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
+	db QSTEP_SHOW, TALKER_153, LOW(NUMEL), HIGH(NUMEL), 0, 0
 	dba QuestHint_G_GOLDENROD_25_2, QuestSay_G_GOLDENROD_25_2
 QuestSteps_G_GOLDENROD_26:
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_36, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_26_1, QuestSay_G_GOLDENROD_26_1
-	db QSTEP_EGG, TALKER_39, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_EGG, TALKER_36, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
 	dba QuestHint_G_GOLDENROD_26_2, QuestSay_G_GOLDENROD_26_2
 QuestSteps_G_GOLDENROD_27:
-	db QSTEP_SHOW, TALKER_40, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_SHOW, TALKER_43, LOW(RALTS), HIGH(RALTS), 0, 0
 	dba QuestHint_G_GOLDENROD_27_1, QuestSay_G_GOLDENROD_27_1
 QuestSteps_G_GOLDENROD_28:
-	db QSTEP_KO, LOW(ABRA), HIGH(ABRA), GROUP_ROUTE_34, MAP_ROUTE_34, 0 | (4 << 1)
+	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_NATIONAL_PARK, MAP_NATIONAL_PARK, 0 | (5 << 1)
 	dba QuestHint_G_GOLDENROD_28_1, QuestSay_G_GOLDENROD_28_1
-	db QSTEP_TALK, TALKER_38, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_44, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_28_2, QuestSay_G_GOLDENROD_28_2
 QuestSteps_G_GOLDENROD_29:
-	db QSTEP_TALK, TALKER_44, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_29_1, QuestSay_G_GOLDENROD_29_1
-	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_29_2, QuestSay_G_GOLDENROD_29_2
 QuestSteps_G_GOLDENROD_30:
-	db QSTEP_SHOW, TALKER_39, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
+	db QSTEP_SHOW, TALKER_40, LOW(NUMEL), HIGH(NUMEL), 0, 0
 	dba QuestHint_G_GOLDENROD_30_1, QuestSay_G_GOLDENROD_30_1
 QuestSteps_G_GOLDENROD_31:
-	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_31_1, QuestSay_G_GOLDENROD_31_1
-	db QSTEP_FIND, FIND_52, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_53, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_31_2, QuestSay_G_GOLDENROD_31_2
-	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_31_3, QuestSay_G_GOLDENROD_31_3
 QuestSteps_G_ECRUTEAK_0:
 	db QSTEP_TALK, TALKER_54, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_0_1, QuestSay_G_ECRUTEAK_0_1
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_0_2, QuestSay_G_ECRUTEAK_0_2
 QuestSteps_G_ECRUTEAK_1:
 	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_1_1, QuestSay_G_ECRUTEAK_1_1
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_1_2, QuestSay_G_ECRUTEAK_1_2
 QuestSteps_G_ECRUTEAK_2:
-	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_2_1, QuestSay_G_ECRUTEAK_2_1
-	db QSTEP_VISIT, GROUP_TIN_TOWER_2F, MAP_TIN_TOWER_2F, 0, 0, 0
+	db QSTEP_VISIT, GROUP_TIN_TOWER_1F, MAP_TIN_TOWER_1F, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_2_2, QuestSay_G_ECRUTEAK_2_2
-	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_2_3, QuestSay_G_ECRUTEAK_2_3
 QuestSteps_G_ECRUTEAK_3:
 	db QSTEP_TALK, TALKER_48, 0, 0, 0, 0
@@ -27107,146 +26951,146 @@ QuestSteps_G_ECRUTEAK_3:
 	db QSTEP_EGG, TALKER_48, LOW(DUSKULL), HIGH(DUSKULL), 0, 0
 	dba QuestHint_G_ECRUTEAK_3_2, QuestSay_G_ECRUTEAK_3_2
 QuestSteps_G_ECRUTEAK_4:
-	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_4_1, QuestSay_G_ECRUTEAK_4_1
-	db QSTEP_VISIT, GROUP_ROUTE_36, MAP_ROUTE_36, 0, 0, 0
+	db QSTEP_SHOW, TALKER_53, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_ECRUTEAK_4_2, QuestSay_G_ECRUTEAK_4_2
-	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
-	dba QuestHint_G_ECRUTEAK_4_3, QuestSay_G_ECRUTEAK_4_3
 QuestSteps_G_ECRUTEAK_5:
-	db QSTEP_TALK, TALKER_50, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_5_1, QuestSay_G_ECRUTEAK_5_1
 	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_5_2, QuestSay_G_ECRUTEAK_5_2
 QuestSteps_G_ECRUTEAK_6:
-	db QSTEP_SHOW, TALKER_55, LOW(KOFFING), HIGH(KOFFING), 0, 0
+	db QSTEP_SHOW, TALKER_156, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
 	dba QuestHint_G_ECRUTEAK_6_1, QuestSay_G_ECRUTEAK_6_1
 QuestSteps_G_ECRUTEAK_7:
-	db QSTEP_SHOW, TALKER_56, LOW(KOFFING), HIGH(KOFFING), 0, 0
+	db QSTEP_SHOW, TALKER_48, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
 	dba QuestHint_G_ECRUTEAK_7_1, QuestSay_G_ECRUTEAK_7_1
 QuestSteps_G_ECRUTEAK_8:
-	db QSTEP_SHOW, TALKER_57, LOW(DUSKULL), HIGH(DUSKULL), 0, 0
+	db QSTEP_SHOW, TALKER_56, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
 	dba QuestHint_G_ECRUTEAK_8_1, QuestSay_G_ECRUTEAK_8_1
 QuestSteps_G_ECRUTEAK_9:
-	db QSTEP_TALK, TALKER_48, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_52, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_9_1, QuestSay_G_ECRUTEAK_9_1
-	db QSTEP_VISIT, GROUP_ROUTE_36, MAP_ROUTE_36, 0, 0, 0
+	db QSTEP_VISIT, GROUP_TIN_TOWER_1F, MAP_TIN_TOWER_1F, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_9_2, QuestSay_G_ECRUTEAK_9_2
-	db QSTEP_TALK, TALKER_48, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_52, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_9_3, QuestSay_G_ECRUTEAK_9_3
 QuestSteps_G_ECRUTEAK_10:
-	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_10_1, QuestSay_G_ECRUTEAK_10_1
-	db QSTEP_GIVE, TALKER_56, FRESH_WATER, 1, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_10_2, QuestSay_G_ECRUTEAK_10_2
+	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
+	dba QuestHint_G_ECRUTEAK_10_3, QuestSay_G_ECRUTEAK_10_3
 QuestSteps_G_ECRUTEAK_11:
-	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_11_1, QuestSay_G_ECRUTEAK_11_1
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_11_2, QuestSay_G_ECRUTEAK_11_2
 QuestSteps_G_ECRUTEAK_12:
-	db QSTEP_KO, LOW(GROWLITHE), HIGH(GROWLITHE), GROUP_ROUTE_36, MAP_ROUTE_36, 0 | (4 << 1)
+	db QSTEP_KO, LOW(SPINARAK), HIGH(SPINARAK), GROUP_ROUTE_36, MAP_ROUTE_36, 0 | (4 << 1)
 	dba QuestHint_G_ECRUTEAK_12_1, QuestSay_G_ECRUTEAK_12_1
 	db QSTEP_TALK, TALKER_48, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_12_2, QuestSay_G_ECRUTEAK_12_2
 QuestSteps_G_ECRUTEAK_13:
-	db QSTEP_SHOW, TALKER_52, LOW(DUSKULL), HIGH(DUSKULL), 0, 0
+	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_13_1, QuestSay_G_ECRUTEAK_13_1
+	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 0, 0
+	dba QuestHint_G_ECRUTEAK_13_2, QuestSay_G_ECRUTEAK_13_2
+	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
+	dba QuestHint_G_ECRUTEAK_13_3, QuestSay_G_ECRUTEAK_13_3
 QuestSteps_G_ECRUTEAK_14:
-	db QSTEP_TALK, TALKER_50, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_14_1, QuestSay_G_ECRUTEAK_14_1
-	db QSTEP_FIND, FIND_53, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_54, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_14_2, QuestSay_G_ECRUTEAK_14_2
-	db QSTEP_TALK, TALKER_50, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_14_3, QuestSay_G_ECRUTEAK_14_3
 QuestSteps_G_ECRUTEAK_15:
-	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_15_1, QuestSay_G_ECRUTEAK_15_1
-	db QSTEP_VISIT, GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0, 0, 0
+	db QSTEP_GIVE, TALKER_47, REPEL, 1, 0, 0
 	dba QuestHint_G_ECRUTEAK_15_2, QuestSay_G_ECRUTEAK_15_2
-	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
-	dba QuestHint_G_ECRUTEAK_15_3, QuestSay_G_ECRUTEAK_15_3
 QuestSteps_G_ECRUTEAK_16:
-	db QSTEP_KO, LOW(NUMEL), HIGH(NUMEL), GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0 | (8 << 1)
+	db QSTEP_KO, LOW(RATICATE), HIGH(RATICATE), GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0 | (4 << 1)
 	dba QuestHint_G_ECRUTEAK_16_1, QuestSay_G_ECRUTEAK_16_1
-	db QSTEP_TALK, TALKER_57, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_16_2, QuestSay_G_ECRUTEAK_16_2
 QuestSteps_G_ECRUTEAK_17:
-	db QSTEP_KO, LOW(MILTANK), HIGH(MILTANK), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (8 << 1)
+	db QSTEP_KO, LOW(RATTATA), HIGH(RATTATA), GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0 | (5 << 1)
 	dba QuestHint_G_ECRUTEAK_17_1, QuestSay_G_ECRUTEAK_17_1
-	db QSTEP_TALK, TALKER_57, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_55, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_17_2, QuestSay_G_ECRUTEAK_17_2
 QuestSteps_G_ECRUTEAK_18:
-	db QSTEP_TALK, TALKER_50, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_18_1, QuestSay_G_ECRUTEAK_18_1
-	db QSTEP_GIVE, TALKER_50, BERRY, 1, 0, 0
+	db QSTEP_VISIT, GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_18_2, QuestSay_G_ECRUTEAK_18_2
+	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
+	dba QuestHint_G_ECRUTEAK_18_3, QuestSay_G_ECRUTEAK_18_3
 QuestSteps_G_ECRUTEAK_19:
-	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_19_1, QuestSay_G_ECRUTEAK_19_1
-	db QSTEP_VISIT, GROUP_ROUTE_36, MAP_ROUTE_36, 0, 0, 0
+	db QSTEP_SHOW, TALKER_155, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
 	dba QuestHint_G_ECRUTEAK_19_2, QuestSay_G_ECRUTEAK_19_2
-	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
-	dba QuestHint_G_ECRUTEAK_19_3, QuestSay_G_ECRUTEAK_19_3
 QuestSteps_G_ECRUTEAK_20:
-	db QSTEP_SHOW, TALKER_54, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_55, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_ECRUTEAK_20_1, QuestSay_G_ECRUTEAK_20_1
 QuestSteps_G_ECRUTEAK_21:
-	db QSTEP_TALK, TALKER_57, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_21_1, QuestSay_G_ECRUTEAK_21_1
-	db QSTEP_FIND, FIND_54, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_55, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_21_2, QuestSay_G_ECRUTEAK_21_2
-	db QSTEP_TALK, TALKER_57, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_21_3, QuestSay_G_ECRUTEAK_21_3
 QuestSteps_G_ECRUTEAK_22:
-	db QSTEP_SHOW, TALKER_48, LOW(MILTANK), HIGH(MILTANK), 0, 0
+	db QSTEP_SHOW, TALKER_55, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
 	dba QuestHint_G_ECRUTEAK_22_1, QuestSay_G_ECRUTEAK_22_1
 QuestSteps_G_ECRUTEAK_23:
-	db QSTEP_TALK, TALKER_55, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_23_1, QuestSay_G_ECRUTEAK_23_1
-	db QSTEP_EGG, TALKER_55, LOW(MILTANK), HIGH(MILTANK), 0, 0
+	db QSTEP_EGG, TALKER_58, LOW(GROWLITHE), HIGH(GROWLITHE), 0, 0
 	dba QuestHint_G_ECRUTEAK_23_2, QuestSay_G_ECRUTEAK_23_2
 QuestSteps_G_ECRUTEAK_24:
-	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_24_1, QuestSay_G_ECRUTEAK_24_1
-	db QSTEP_FIND, FIND_55, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_56, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_24_2, QuestSay_G_ECRUTEAK_24_2
-	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_24_3, QuestSay_G_ECRUTEAK_24_3
 QuestSteps_G_ECRUTEAK_25:
-	db QSTEP_KO, LOW(MEOWTH), HIGH(MEOWTH), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (5 << 1)
+	db QSTEP_KO, LOW(MEOWTH), HIGH(MEOWTH), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (8 << 1)
 	dba QuestHint_G_ECRUTEAK_25_1, QuestSay_G_ECRUTEAK_25_1
-	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_54, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_25_2, QuestSay_G_ECRUTEAK_25_2
 QuestSteps_G_ECRUTEAK_26:
-	db QSTEP_TALK, TALKER_57, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_26_1, QuestSay_G_ECRUTEAK_26_1
-	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_26_2, QuestSay_G_ECRUTEAK_26_2
 QuestSteps_G_ECRUTEAK_27:
-	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_51, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_27_1, QuestSay_G_ECRUTEAK_27_1
-	db QSTEP_EGG, TALKER_58, LOW(GASTLY), HIGH(GASTLY), 0, 0
+	db QSTEP_EGG, TALKER_51, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_ECRUTEAK_27_2, QuestSay_G_ECRUTEAK_27_2
 QuestSteps_G_ECRUTEAK_28:
-	db QSTEP_TALK, TALKER_52, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_28_1, QuestSay_G_ECRUTEAK_28_1
-	db QSTEP_FIND, FIND_56, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_57, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_28_2, QuestSay_G_ECRUTEAK_28_2
-	db QSTEP_TALK, TALKER_52, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_28_3, QuestSay_G_ECRUTEAK_28_3
 QuestSteps_G_ECRUTEAK_29:
-	db QSTEP_KO, LOW(NOCTOWL), HIGH(NOCTOWL), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (6 << 1)
+	db QSTEP_KO, LOW(GASTLY), HIGH(GASTLY), GROUP_ROUTE_36, MAP_ROUTE_36, 0 | (8 << 1)
 	dba QuestHint_G_ECRUTEAK_29_1, QuestSay_G_ECRUTEAK_29_1
-	db QSTEP_TALK, TALKER_48, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_29_2, QuestSay_G_ECRUTEAK_29_2
 QuestSteps_G_ECRUTEAK_30:
-	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_156, LOW(NUMEL), HIGH(NUMEL), 0, 0
 	dba QuestHint_G_ECRUTEAK_30_1, QuestSay_G_ECRUTEAK_30_1
-	db QSTEP_GIVE, TALKER_56, SODA_POP, 1, 0, 0
-	dba QuestHint_G_ECRUTEAK_30_2, QuestSay_G_ECRUTEAK_30_2
 QuestSteps_G_ECRUTEAK_31:
-	db QSTEP_SHOW, TALKER_55, LOW(GASTLY), HIGH(GASTLY), 0, 0
+	db QSTEP_SHOW, TALKER_53, LOW(DUSKULL), HIGH(DUSKULL), 0, 0
 	dba QuestHint_G_ECRUTEAK_31_1, QuestSay_G_ECRUTEAK_31_1
 QuestSteps_G_OLIVINE_0:
 	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
@@ -27256,496 +27100,490 @@ QuestSteps_G_OLIVINE_0:
 QuestSteps_G_OLIVINE_1:
 	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_1_1, QuestSay_G_OLIVINE_1_1
-	db QSTEP_FIND, FIND_57, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_58, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_1_2, QuestSay_G_OLIVINE_1_2
 	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_1_3, QuestSay_G_OLIVINE_1_3
 QuestSteps_G_OLIVINE_2:
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_2_1, QuestSay_G_OLIVINE_2_1
-	db QSTEP_SHOW, TALKER_63, LOW(TAUROS), HIGH(TAUROS), 0, 0
+	db QSTEP_SHOW, TALKER_64, LOW(ELECTRIKE), HIGH(ELECTRIKE), 0, 0
 	dba QuestHint_G_OLIVINE_2_2, QuestSay_G_OLIVINE_2_2
 QuestSteps_G_OLIVINE_3:
-	db QSTEP_SHOW, TALKER_152, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_3_1, QuestSay_G_OLIVINE_3_1
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
+	dba QuestHint_G_OLIVINE_3_2, QuestSay_G_OLIVINE_3_2
 QuestSteps_G_OLIVINE_4:
-	db QSTEP_SHOW, TALKER_62, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_61, LOW(MILTANK), HIGH(MILTANK), 0, 0
 	dba QuestHint_G_OLIVINE_4_1, QuestSay_G_OLIVINE_4_1
 QuestSteps_G_OLIVINE_5:
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_5_1, QuestSay_G_OLIVINE_5_1
-	db QSTEP_FIND, FIND_58, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_59, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_5_2, QuestSay_G_OLIVINE_5_2
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_5_3, QuestSay_G_OLIVINE_5_3
 QuestSteps_G_OLIVINE_6:
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_6_1, QuestSay_G_OLIVINE_6_1
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_6_2, QuestSay_G_OLIVINE_6_2
 QuestSteps_G_OLIVINE_7:
-	db QSTEP_KO, LOW(TAUROS), HIGH(TAUROS), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (8 << 1)
+	db QSTEP_KO, LOW(ELECTRIKE), HIGH(ELECTRIKE), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (8 << 1)
 	dba QuestHint_G_OLIVINE_7_1, QuestSay_G_OLIVINE_7_1
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_7_2, QuestSay_G_OLIVINE_7_2
 
 SECTION "Generic Quest Steps 2", ROMX
 
 QuestSteps_G_OLIVINE_8:
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_154, LOW(MILTANK), HIGH(MILTANK), 0, 0
 	dba QuestHint_G_OLIVINE_8_1, QuestSay_G_OLIVINE_8_1
-	db QSTEP_SHOW, TALKER_64, LOW(MILTANK), HIGH(MILTANK), 0, 0
-	dba QuestHint_G_OLIVINE_8_2, QuestSay_G_OLIVINE_8_2
 QuestSteps_G_OLIVINE_9:
-	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_9_1, QuestSay_G_OLIVINE_9_1
 	db QSTEP_VISIT, GROUP_ROUTE_39, MAP_ROUTE_39, 0, 0, 0
 	dba QuestHint_G_OLIVINE_9_2, QuestSay_G_OLIVINE_9_2
-	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_9_3, QuestSay_G_OLIVINE_9_3
 QuestSteps_G_OLIVINE_10:
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_10_1, QuestSay_G_OLIVINE_10_1
-	db QSTEP_FIND, FIND_59, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_60, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_10_2, QuestSay_G_OLIVINE_10_2
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_10_3, QuestSay_G_OLIVINE_10_3
 QuestSteps_G_OLIVINE_11:
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_11_1, QuestSay_G_OLIVINE_11_1
-	db QSTEP_VISIT, GROUP_ROUTE_39, MAP_ROUTE_39, 0, 0, 0
+	db QSTEP_GIVE, TALKER_157, SODA_POP, 1, 0, 0
 	dba QuestHint_G_OLIVINE_11_2, QuestSay_G_OLIVINE_11_2
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
-	dba QuestHint_G_OLIVINE_11_3, QuestSay_G_OLIVINE_11_3
 QuestSteps_G_OLIVINE_12:
-	db QSTEP_SHOW, TALKER_152, LOW(MILTANK), HIGH(MILTANK), 0, 0
+	db QSTEP_SHOW, TALKER_157, LOW(TAUROS), HIGH(TAUROS), 0, 0
 	dba QuestHint_G_OLIVINE_12_1, QuestSay_G_OLIVINE_12_1
 QuestSteps_G_OLIVINE_13:
-	db QSTEP_KO, LOW(RATICATE), HIGH(RATICATE), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (4 << 1)
+	db QSTEP_KO, LOW(MAGNEMITE), HIGH(MAGNEMITE), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (4 << 1)
 	dba QuestHint_G_OLIVINE_13_1, QuestSay_G_OLIVINE_13_1
-	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_13_2, QuestSay_G_OLIVINE_13_2
 QuestSteps_G_OLIVINE_14:
-	db QSTEP_KO, LOW(MILTANK), HIGH(MILTANK), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (4 << 1)
+	db QSTEP_KO, LOW(NOCTOWL), HIGH(NOCTOWL), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (4 << 1)
 	dba QuestHint_G_OLIVINE_14_1, QuestSay_G_OLIVINE_14_1
-	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_14_2, QuestSay_G_OLIVINE_14_2
 QuestSteps_G_OLIVINE_15:
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_15_1, QuestSay_G_OLIVINE_15_1
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_15_2, QuestSay_G_OLIVINE_15_2
 QuestSteps_G_OLIVINE_16:
-	db QSTEP_KO, LOW(NOCTOWL), HIGH(NOCTOWL), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (8 << 1)
+	db QSTEP_KO, LOW(ELECTRIKE), HIGH(ELECTRIKE), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (4 << 1)
 	dba QuestHint_G_OLIVINE_16_1, QuestSay_G_OLIVINE_16_1
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_16_2, QuestSay_G_OLIVINE_16_2
 QuestSteps_G_OLIVINE_17:
-	db QSTEP_SHOW, TALKER_63, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_62, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_OLIVINE_17_1, QuestSay_G_OLIVINE_17_1
 QuestSteps_G_OLIVINE_18:
-	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_64, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
 	dba QuestHint_G_OLIVINE_18_1, QuestSay_G_OLIVINE_18_1
-	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
-	dba QuestHint_G_OLIVINE_18_2, QuestSay_G_OLIVINE_18_2
 QuestSteps_G_OLIVINE_19:
-	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_19_1, QuestSay_G_OLIVINE_19_1
-	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_19_2, QuestSay_G_OLIVINE_19_2
 QuestSteps_G_OLIVINE_20:
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_20_1, QuestSay_G_OLIVINE_20_1
 	db QSTEP_VISIT, GROUP_ROUTE_39, MAP_ROUTE_39, 0, 0, 0
 	dba QuestHint_G_OLIVINE_20_2, QuestSay_G_OLIVINE_20_2
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_20_3, QuestSay_G_OLIVINE_20_3
 QuestSteps_G_OLIVINE_21:
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_21_1, QuestSay_G_OLIVINE_21_1
-	db QSTEP_FIND, FIND_60, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_61, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_21_2, QuestSay_G_OLIVINE_21_2
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_21_3, QuestSay_G_OLIVINE_21_3
 QuestSteps_G_OLIVINE_22:
-	db QSTEP_KO, LOW(MEOWTH), HIGH(MEOWTH), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (5 << 1)
+	db QSTEP_KO, LOW(NOCTOWL), HIGH(NOCTOWL), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (6 << 1)
 	dba QuestHint_G_OLIVINE_22_1, QuestSay_G_OLIVINE_22_1
 	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_22_2, QuestSay_G_OLIVINE_22_2
 QuestSteps_G_OLIVINE_23:
-	db QSTEP_SHOW, TALKER_62, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_62, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
 	dba QuestHint_G_OLIVINE_23_1, QuestSay_G_OLIVINE_23_1
 QuestSteps_G_OLIVINE_24:
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_24_1, QuestSay_G_OLIVINE_24_1
 	db QSTEP_VISIT, GROUP_ROUTE_39, MAP_ROUTE_39, 0, 0, 0
 	dba QuestHint_G_OLIVINE_24_2, QuestSay_G_OLIVINE_24_2
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_24_3, QuestSay_G_OLIVINE_24_3
 QuestSteps_G_OLIVINE_25:
-	db QSTEP_SHOW, TALKER_152, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_25_1, QuestSay_G_OLIVINE_25_1
+	db QSTEP_EGG, TALKER_63, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	dba QuestHint_G_OLIVINE_25_2, QuestSay_G_OLIVINE_25_2
 QuestSteps_G_OLIVINE_26:
-	db QSTEP_SHOW, TALKER_64, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
+	db QSTEP_SHOW, TALKER_61, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_OLIVINE_26_1, QuestSay_G_OLIVINE_26_1
 QuestSteps_G_OLIVINE_27:
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_27_1, QuestSay_G_OLIVINE_27_1
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_27_2, QuestSay_G_OLIVINE_27_2
 QuestSteps_G_OLIVINE_28:
 	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_28_1, QuestSay_G_OLIVINE_28_1
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_EGG, TALKER_61, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_OLIVINE_28_2, QuestSay_G_OLIVINE_28_2
 QuestSteps_G_OLIVINE_29:
-	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_29_1, QuestSay_G_OLIVINE_29_1
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_29_2, QuestSay_G_OLIVINE_29_2
 QuestSteps_G_OLIVINE_30:
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_30_1, QuestSay_G_OLIVINE_30_1
-	db QSTEP_EGG, TALKER_64, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_EGG, TALKER_63, LOW(ELECTRIKE), HIGH(ELECTRIKE), 0, 0
 	dba QuestHint_G_OLIVINE_30_2, QuestSay_G_OLIVINE_30_2
 QuestSteps_G_OLIVINE_31:
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_31_1, QuestSay_G_OLIVINE_31_1
-	db QSTEP_SHOW, TALKER_63, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_62, LOW(MAGNEMITE), HIGH(MAGNEMITE), 0, 0
 	dba QuestHint_G_OLIVINE_31_2, QuestSay_G_OLIVINE_31_2
 QuestSteps_G_CIANWOOD_0:
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_0_1, QuestSay_G_CIANWOOD_0_1
-	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_0_2, QuestSay_G_CIANWOOD_0_2
 QuestSteps_G_CIANWOOD_1:
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_1_1, QuestSay_G_CIANWOOD_1_1
-	db QSTEP_GIVE, TALKER_66, ESCAPE_ROPE, 1, 0, 0
+	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_SW, MAP_WHIRL_ISLAND_SW, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_1_2, QuestSay_G_CIANWOOD_1_2
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
+	dba QuestHint_G_CIANWOOD_1_3, QuestSay_G_CIANWOOD_1_3
 QuestSteps_G_CIANWOOD_2:
-	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_2_1, QuestSay_G_CIANWOOD_2_1
-	db QSTEP_EGG, TALKER_71, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_EGG, TALKER_65, LOW(SEEL), HIGH(SEEL), 0, 0
 	dba QuestHint_G_CIANWOOD_2_2, QuestSay_G_CIANWOOD_2_2
 QuestSteps_G_CIANWOOD_3:
-	db QSTEP_KO, LOW(GOLBAT), HIGH(GOLBAT), GROUP_WHIRL_ISLAND_B1F, MAP_WHIRL_ISLAND_B1F, 0 | (6 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_WHIRL_ISLAND_NW, MAP_WHIRL_ISLAND_NW, 0 | (6 << 1)
 	dba QuestHint_G_CIANWOOD_3_1, QuestSay_G_CIANWOOD_3_1
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_3_2, QuestSay_G_CIANWOOD_3_2
 QuestSteps_G_CIANWOOD_4:
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_4_1, QuestSay_G_CIANWOOD_4_1
-	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
+	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_B1F, MAP_WHIRL_ISLAND_B1F, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_4_2, QuestSay_G_CIANWOOD_4_2
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	dba QuestHint_G_CIANWOOD_4_3, QuestSay_G_CIANWOOD_4_3
 QuestSteps_G_CIANWOOD_5:
-	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_71, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_CIANWOOD_5_1, QuestSay_G_CIANWOOD_5_1
-	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
-	dba QuestHint_G_CIANWOOD_5_2, QuestSay_G_CIANWOOD_5_2
 QuestSteps_G_CIANWOOD_6:
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_6_1, QuestSay_G_CIANWOOD_6_1
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_6_2, QuestSay_G_CIANWOOD_6_2
 QuestSteps_G_CIANWOOD_7:
-	db QSTEP_SHOW, TALKER_66, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_SHOW, TALKER_158, LOW(SPHEAL), HIGH(SPHEAL), 0, 0
 	dba QuestHint_G_CIANWOOD_7_1, QuestSay_G_CIANWOOD_7_1
 QuestSteps_G_CIANWOOD_8:
-	db QSTEP_KO, LOW(SEEL), HIGH(SEEL), GROUP_WHIRL_ISLAND_NW, MAP_WHIRL_ISLAND_NW, 0 | (4 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_WHIRL_ISLAND_NW, MAP_WHIRL_ISLAND_NW, 0 | (5 << 1)
 	dba QuestHint_G_CIANWOOD_8_1, QuestSay_G_CIANWOOD_8_1
 	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_8_2, QuestSay_G_CIANWOOD_8_2
 QuestSteps_G_CIANWOOD_9:
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_9_1, QuestSay_G_CIANWOOD_9_1
-	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_NW, MAP_WHIRL_ISLAND_NW, 0, 0, 0
+	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_SW, MAP_WHIRL_ISLAND_SW, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_9_2, QuestSay_G_CIANWOOD_9_2
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_9_3, QuestSay_G_CIANWOOD_9_3
 QuestSteps_G_CIANWOOD_10:
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_10_1, QuestSay_G_CIANWOOD_10_1
-	db QSTEP_EGG, TALKER_66, LOW(SEEL), HIGH(SEEL), 0, 0
+	db QSTEP_EGG, TALKER_65, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_CIANWOOD_10_2, QuestSay_G_CIANWOOD_10_2
 QuestSteps_G_CIANWOOD_11:
-	db QSTEP_SHOW, TALKER_66, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_SHOW, TALKER_67, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_CIANWOOD_11_1, QuestSay_G_CIANWOOD_11_1
 QuestSteps_G_CIANWOOD_12:
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_12_1, QuestSay_G_CIANWOOD_12_1
-	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_12_2, QuestSay_G_CIANWOOD_12_2
 QuestSteps_G_CIANWOOD_13:
-	db QSTEP_SHOW, TALKER_66, LOW(SPHEAL), HIGH(SPHEAL), 0, 0
+	db QSTEP_SHOW, TALKER_158, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_CIANWOOD_13_1, QuestSay_G_CIANWOOD_13_1
 QuestSteps_G_CIANWOOD_14:
 	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_14_1, QuestSay_G_CIANWOOD_14_1
-	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_SW, MAP_WHIRL_ISLAND_SW, 0, 0, 0
+	db QSTEP_GIVE, TALKER_68, BERRY, 1, 0, 0
 	dba QuestHint_G_CIANWOOD_14_2, QuestSay_G_CIANWOOD_14_2
-	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
-	dba QuestHint_G_CIANWOOD_14_3, QuestSay_G_CIANWOOD_14_3
 QuestSteps_G_CIANWOOD_15:
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_15_1, QuestSay_G_CIANWOOD_15_1
-	db QSTEP_FIND, FIND_61, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_62, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_15_2, QuestSay_G_CIANWOOD_15_2
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_15_3, QuestSay_G_CIANWOOD_15_3
 QuestSteps_G_CIANWOOD_16:
-	db QSTEP_SHOW, TALKER_66, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
+	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_16_1, QuestSay_G_CIANWOOD_16_1
+	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	dba QuestHint_G_CIANWOOD_16_2, QuestSay_G_CIANWOOD_16_2
 QuestSteps_G_CIANWOOD_17:
 	db QSTEP_KO, LOW(KRABBY), HIGH(KRABBY), GROUP_WHIRL_ISLAND_SW, MAP_WHIRL_ISLAND_SW, 0 | (6 << 1)
 	dba QuestHint_G_CIANWOOD_17_1, QuestSay_G_CIANWOOD_17_1
-	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_17_2, QuestSay_G_CIANWOOD_17_2
 QuestSteps_G_CIANWOOD_18:
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_18_1, QuestSay_G_CIANWOOD_18_1
-	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_SE, MAP_WHIRL_ISLAND_SE, 0, 0, 0
+	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_B1F, MAP_WHIRL_ISLAND_B1F, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_18_2, QuestSay_G_CIANWOOD_18_2
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_18_3, QuestSay_G_CIANWOOD_18_3
 QuestSteps_G_CIANWOOD_19:
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_19_1, QuestSay_G_CIANWOOD_19_1
-	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_63, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_19_2, QuestSay_G_CIANWOOD_19_2
+	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
+	dba QuestHint_G_CIANWOOD_19_3, QuestSay_G_CIANWOOD_19_3
 QuestSteps_G_CIANWOOD_20:
 	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_20_1, QuestSay_G_CIANWOOD_20_1
-	db QSTEP_EGG, TALKER_66, LOW(SPHEAL), HIGH(SPHEAL), 0, 0
+	db QSTEP_EGG, TALKER_66, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_CIANWOOD_20_2, QuestSay_G_CIANWOOD_20_2
 QuestSteps_G_CIANWOOD_21:
-	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_21_1, QuestSay_G_CIANWOOD_21_1
 	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_NW, MAP_WHIRL_ISLAND_NW, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_21_2, QuestSay_G_CIANWOOD_21_2
-	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_21_3, QuestSay_G_CIANWOOD_21_3
 QuestSteps_G_CIANWOOD_22:
-	db QSTEP_KO, LOW(SEEL), HIGH(SEEL), GROUP_WHIRL_ISLAND_B2F, MAP_WHIRL_ISLAND_B2F, 0 | (8 << 1)
+	db QSTEP_KO, LOW(GOLBAT), HIGH(GOLBAT), GROUP_WHIRL_ISLAND_SE, MAP_WHIRL_ISLAND_SE, 0 | (4 << 1)
 	dba QuestHint_G_CIANWOOD_22_1, QuestSay_G_CIANWOOD_22_1
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_22_2, QuestSay_G_CIANWOOD_22_2
 QuestSteps_G_CIANWOOD_23:
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_23_1, QuestSay_G_CIANWOOD_23_1
-	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_23_2, QuestSay_G_CIANWOOD_23_2
 QuestSteps_G_CIANWOOD_24:
-	db QSTEP_SHOW, TALKER_66, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_SHOW, TALKER_71, LOW(SPHEAL), HIGH(SPHEAL), 0, 0
 	dba QuestHint_G_CIANWOOD_24_1, QuestSay_G_CIANWOOD_24_1
 QuestSteps_G_CIANWOOD_25:
-	db QSTEP_SHOW, TALKER_66, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_SHOW, TALKER_65, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_CIANWOOD_25_1, QuestSay_G_CIANWOOD_25_1
 QuestSteps_G_CIANWOOD_26:
-	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_26_1, QuestSay_G_CIANWOOD_26_1
-	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_B2F, MAP_WHIRL_ISLAND_B2F, 0, 0, 0
+	db QSTEP_FIND, FIND_64, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_26_2, QuestSay_G_CIANWOOD_26_2
-	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_26_3, QuestSay_G_CIANWOOD_26_3
 QuestSteps_G_CIANWOOD_27:
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_27_1, QuestSay_G_CIANWOOD_27_1
-	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
+	db QSTEP_GIVE, TALKER_69, REPEL, 1, 0, 0
 	dba QuestHint_G_CIANWOOD_27_2, QuestSay_G_CIANWOOD_27_2
 QuestSteps_G_CIANWOOD_28:
-	db QSTEP_KO, LOW(GOLBAT), HIGH(GOLBAT), GROUP_WHIRL_ISLAND_SW, MAP_WHIRL_ISLAND_SW, 0 | (8 << 1)
+	db QSTEP_KO, LOW(GOLBAT), HIGH(GOLBAT), GROUP_WHIRL_ISLAND_SE, MAP_WHIRL_ISLAND_SE, 0 | (4 << 1)
 	dba QuestHint_G_CIANWOOD_28_1, QuestSay_G_CIANWOOD_28_1
 	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_28_2, QuestSay_G_CIANWOOD_28_2
 QuestSteps_G_CIANWOOD_29:
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_29_1, QuestSay_G_CIANWOOD_29_1
-	db QSTEP_TALK, TALKER_75, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_29_2, QuestSay_G_CIANWOOD_29_2
 QuestSteps_G_CIANWOOD_30:
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_30_1, QuestSay_G_CIANWOOD_30_1
-	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_NW, MAP_WHIRL_ISLAND_NW, 0, 0, 0
+	db QSTEP_FIND, FIND_65, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_30_2, QuestSay_G_CIANWOOD_30_2
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_30_3, QuestSay_G_CIANWOOD_30_3
 QuestSteps_G_CIANWOOD_31:
-	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_31_1, QuestSay_G_CIANWOOD_31_1
 	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_SE, MAP_WHIRL_ISLAND_SE, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_31_2, QuestSay_G_CIANWOOD_31_2
-	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_31_3, QuestSay_G_CIANWOOD_31_3
 QuestSteps_G_MAHOGANY_0:
-	db QSTEP_KO, LOW(SENTRET), HIGH(SENTRET), GROUP_ROUTE_43, MAP_ROUTE_43, 0 | (4 << 1)
+	db QSTEP_KO, LOW(FURRET), HIGH(FURRET), GROUP_ROUTE_43, MAP_ROUTE_43, 0 | (8 << 1)
 	dba QuestHint_G_MAHOGANY_0_1, QuestSay_G_MAHOGANY_0_1
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_0_2, QuestSay_G_MAHOGANY_0_2
 QuestSteps_G_MAHOGANY_1:
-	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_1_1, QuestSay_G_MAHOGANY_1_1
-	db QSTEP_EGG, TALKER_73, LOW(FARFETCH_D), HIGH(FARFETCH_D), 0, 0
+	db QSTEP_EGG, TALKER_78, LOW(MARILL), HIGH(MARILL), LOW(SING), 0 | (HIGH(SING) << 1)
 	dba QuestHint_G_MAHOGANY_1_2, QuestSay_G_MAHOGANY_1_2
 QuestSteps_G_MAHOGANY_2:
-	db QSTEP_SHOW, TALKER_75, LOW(VENOMOTH), HIGH(VENOMOTH), 0, 0
+	db QSTEP_SHOW, TALKER_77, LOW(FARFETCH_D), HIGH(FARFETCH_D), 0, 0
 	dba QuestHint_G_MAHOGANY_2_1, QuestSay_G_MAHOGANY_2_1
 QuestSteps_G_MAHOGANY_3:
-	db QSTEP_SHOW, TALKER_80, LOW(SPEAROW), HIGH(SPEAROW), 0, 0
+	db QSTEP_SHOW, TALKER_81, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_MAHOGANY_3_1, QuestSay_G_MAHOGANY_3_1
 QuestSteps_G_MAHOGANY_4:
-	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_75, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_4_1, QuestSay_G_MAHOGANY_4_1
-	db QSTEP_VISIT, GROUP_ROUTE_42, MAP_ROUTE_42, 0, 0, 0
+	db QSTEP_SHOW, TALKER_75, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_MAHOGANY_4_2, QuestSay_G_MAHOGANY_4_2
-	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
-	dba QuestHint_G_MAHOGANY_4_3, QuestSay_G_MAHOGANY_4_3
 QuestSteps_G_MAHOGANY_5:
-	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_5_1, QuestSay_G_MAHOGANY_5_1
-	db QSTEP_FIND, FIND_62, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_66, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_5_2, QuestSay_G_MAHOGANY_5_2
-	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_5_3, QuestSay_G_MAHOGANY_5_3
 QuestSteps_G_MAHOGANY_6:
-	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_6_1, QuestSay_G_MAHOGANY_6_1
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_6_2, QuestSay_G_MAHOGANY_6_2
 QuestSteps_G_MAHOGANY_7:
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_7_1, QuestSay_G_MAHOGANY_7_1
-	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_7_2, QuestSay_G_MAHOGANY_7_2
 QuestSteps_G_MAHOGANY_8:
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_8_1, QuestSay_G_MAHOGANY_8_1
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_8_2, QuestSay_G_MAHOGANY_8_2
 QuestSteps_G_MAHOGANY_9:
-	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_9_1, QuestSay_G_MAHOGANY_9_1
-	db QSTEP_VISIT, GROUP_ICE_PATH_B1F, MAP_ICE_PATH_B1F, 0, 0, 0
+	db QSTEP_SHOW, TALKER_79, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_MAHOGANY_9_2, QuestSay_G_MAHOGANY_9_2
-	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
-	dba QuestHint_G_MAHOGANY_9_3, QuestSay_G_MAHOGANY_9_3
 QuestSteps_G_MAHOGANY_10:
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_10_1, QuestSay_G_MAHOGANY_10_1
-	db QSTEP_SHOW, TALKER_80, LOW(SEVIPER), HIGH(SEVIPER), 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_43, MAP_ROUTE_43, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_10_2, QuestSay_G_MAHOGANY_10_2
+	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
+	dba QuestHint_G_MAHOGANY_10_3, QuestSay_G_MAHOGANY_10_3
 QuestSteps_G_MAHOGANY_11:
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_11_1, QuestSay_G_MAHOGANY_11_1
-	db QSTEP_VISIT, GROUP_ICE_PATH_B3F, MAP_ICE_PATH_B3F, 0, 0, 0
+	db QSTEP_SHOW, TALKER_72, LOW(DELIBIRD), HIGH(DELIBIRD), 0, 0
 	dba QuestHint_G_MAHOGANY_11_2, QuestSay_G_MAHOGANY_11_2
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
-	dba QuestHint_G_MAHOGANY_11_3, QuestSay_G_MAHOGANY_11_3
 QuestSteps_G_MAHOGANY_12:
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_75, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_12_1, QuestSay_G_MAHOGANY_12_1
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_12_2, QuestSay_G_MAHOGANY_12_2
 QuestSteps_G_MAHOGANY_13:
-	db QSTEP_KO, LOW(SNORUNT), HIGH(SNORUNT), GROUP_ICE_PATH_B3F, MAP_ICE_PATH_B3F, 0 | (6 << 1)
+	db QSTEP_KO, LOW(SPHEAL), HIGH(SPHEAL), GROUP_ICE_PATH_B1F, MAP_ICE_PATH_B1F, 0 | (6 << 1)
 	dba QuestHint_G_MAHOGANY_13_1, QuestSay_G_MAHOGANY_13_1
-	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_13_2, QuestSay_G_MAHOGANY_13_2
 QuestSteps_G_MAHOGANY_14:
 	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_14_1, QuestSay_G_MAHOGANY_14_1
-	db QSTEP_FIND, FIND_63, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_67, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_14_2, QuestSay_G_MAHOGANY_14_2
 	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_14_3, QuestSay_G_MAHOGANY_14_3
 QuestSteps_G_MAHOGANY_15:
-	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_15_1, QuestSay_G_MAHOGANY_15_1
-	db QSTEP_EGG, TALKER_74, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_EGG, TALKER_80, LOW(JYNX), HIGH(JYNX), 0, 0
 	dba QuestHint_G_MAHOGANY_15_2, QuestSay_G_MAHOGANY_15_2
 QuestSteps_G_MAHOGANY_16:
-	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_72, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_MAHOGANY_16_1, QuestSay_G_MAHOGANY_16_1
-	db QSTEP_VISIT, GROUP_ICE_PATH_B1F, MAP_ICE_PATH_B1F, 0, 0, 0
-	dba QuestHint_G_MAHOGANY_16_2, QuestSay_G_MAHOGANY_16_2
-	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
-	dba QuestHint_G_MAHOGANY_16_3, QuestSay_G_MAHOGANY_16_3
 QuestSteps_G_MAHOGANY_17:
 	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_17_1, QuestSay_G_MAHOGANY_17_1
-	db QSTEP_FIND, FIND_64, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_68, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_17_2, QuestSay_G_MAHOGANY_17_2
 	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_17_3, QuestSay_G_MAHOGANY_17_3
 QuestSteps_G_MAHOGANY_18:
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_18_1, QuestSay_G_MAHOGANY_18_1
-	db QSTEP_VISIT, GROUP_ROUTE_42, MAP_ROUTE_42, 0, 0, 0
+	db QSTEP_GIVE, TALKER_72, ESCAPE_ROPE, 1, 0, 0
 	dba QuestHint_G_MAHOGANY_18_2, QuestSay_G_MAHOGANY_18_2
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
-	dba QuestHint_G_MAHOGANY_18_3, QuestSay_G_MAHOGANY_18_3
 QuestSteps_G_MAHOGANY_19:
-	db QSTEP_SHOW, TALKER_73, LOW(VENOMOTH), HIGH(VENOMOTH), 0, 0
+	db QSTEP_SHOW, TALKER_79, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_MAHOGANY_19_1, QuestSay_G_MAHOGANY_19_1
 QuestSteps_G_MAHOGANY_20:
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_20_1, QuestSay_G_MAHOGANY_20_1
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_20_2, QuestSay_G_MAHOGANY_20_2
 QuestSteps_G_MAHOGANY_21:
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_21_1, QuestSay_G_MAHOGANY_21_1
-	db QSTEP_EGG, TALKER_80, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_EGG, TALKER_78, LOW(SPHEAL), HIGH(SPHEAL), 0, 0
 	dba QuestHint_G_MAHOGANY_21_2, QuestSay_G_MAHOGANY_21_2
 QuestSteps_G_MAHOGANY_22:
 	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_22_1, QuestSay_G_MAHOGANY_22_1
-	db QSTEP_SHOW, TALKER_80, LOW(VENOMOTH), HIGH(VENOMOTH), 0, 0
+	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_22_2, QuestSay_G_MAHOGANY_22_2
 QuestSteps_G_MAHOGANY_23:
-	db QSTEP_KO, LOW(GOLBAT), HIGH(GOLBAT), GROUP_ROUTE_42, MAP_ROUTE_42, 0 | (8 << 1)
+	db QSTEP_KO, LOW(SENTRET), HIGH(SENTRET), GROUP_ROUTE_43, MAP_ROUTE_43, 0 | (4 << 1)
 	dba QuestHint_G_MAHOGANY_23_1, QuestSay_G_MAHOGANY_23_1
-	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_23_2, QuestSay_G_MAHOGANY_23_2
 QuestSteps_G_MAHOGANY_24:
-	db QSTEP_KO, LOW(JYNX), HIGH(JYNX), GROUP_ICE_PATH_B3F, MAP_ICE_PATH_B3F, 0 | (8 << 1)
+	db QSTEP_KO, LOW(RATICATE), HIGH(RATICATE), GROUP_ROUTE_42, MAP_ROUTE_42, 0 | (6 << 1)
 	dba QuestHint_G_MAHOGANY_24_1, QuestSay_G_MAHOGANY_24_1
-	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_24_2, QuestSay_G_MAHOGANY_24_2
 QuestSteps_G_MAHOGANY_25:
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_25_1, QuestSay_G_MAHOGANY_25_1
-	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_42, MAP_ROUTE_42, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_25_2, QuestSay_G_MAHOGANY_25_2
+	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
+	dba QuestHint_G_MAHOGANY_25_3, QuestSay_G_MAHOGANY_25_3
 QuestSteps_G_MAHOGANY_26:
-	db QSTEP_SHOW, TALKER_75, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_79, LOW(JYNX), HIGH(JYNX), 0, 0
 	dba QuestHint_G_MAHOGANY_26_1, QuestSay_G_MAHOGANY_26_1
 QuestSteps_G_MAHOGANY_27:
 	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_27_1, QuestSay_G_MAHOGANY_27_1
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_27_2, QuestSay_G_MAHOGANY_27_2
 QuestSteps_G_MAHOGANY_28:
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_28_1, QuestSay_G_MAHOGANY_28_1
-	db QSTEP_FIND, FIND_65, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_69, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_28_2, QuestSay_G_MAHOGANY_28_2
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_28_3, QuestSay_G_MAHOGANY_28_3
 QuestSteps_G_MAHOGANY_29:
-	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_29_1, QuestSay_G_MAHOGANY_29_1
-	db QSTEP_VISIT, GROUP_ICE_PATH_B3F, MAP_ICE_PATH_B3F, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_42, MAP_ROUTE_42, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_29_2, QuestSay_G_MAHOGANY_29_2
-	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_29_3, QuestSay_G_MAHOGANY_29_3
 QuestSteps_G_MAHOGANY_30:
-	db QSTEP_KO, LOW(SNEASEL), HIGH(SNEASEL), GROUP_ICE_PATH_B3F, MAP_ICE_PATH_B3F, 0 | (4 << 1)
+	db QSTEP_KO, LOW(DELIBIRD), HIGH(DELIBIRD), GROUP_ICE_PATH_B1F, MAP_ICE_PATH_B1F, 0 | (6 << 1)
 	dba QuestHint_G_MAHOGANY_30_1, QuestSay_G_MAHOGANY_30_1
-	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_75, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_30_2, QuestSay_G_MAHOGANY_30_2
 QuestSteps_G_MAHOGANY_31:
-	db QSTEP_SHOW, TALKER_73, LOW(SEVIPER), HIGH(SEVIPER), 0, 0
+	db QSTEP_SHOW, TALKER_75, LOW(FEAROW), HIGH(FEAROW), 0, 0
 	dba QuestHint_G_MAHOGANY_31_1, QuestSay_G_MAHOGANY_31_1
 QuestSteps_G_BLACKTHORN_0:
 	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
@@ -27753,327 +27591,319 @@ QuestSteps_G_BLACKTHORN_0:
 	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_0_2, QuestSay_G_BLACKTHORN_0_2
 QuestSteps_G_BLACKTHORN_1:
-	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_1_1, QuestSay_G_BLACKTHORN_1_1
-	db QSTEP_FIND, FIND_66, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_70, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_1_2, QuestSay_G_BLACKTHORN_1_2
-	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_1_3, QuestSay_G_BLACKTHORN_1_3
 QuestSteps_G_BLACKTHORN_2:
-	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_84, LOW(BELLSPROUT), HIGH(BELLSPROUT), 0, 0
 	dba QuestHint_G_BLACKTHORN_2_1, QuestSay_G_BLACKTHORN_2_1
-	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
-	dba QuestHint_G_BLACKTHORN_2_2, QuestSay_G_BLACKTHORN_2_2
 QuestSteps_G_BLACKTHORN_3:
-	db QSTEP_SHOW, TALKER_83, LOW(DELIBIRD), HIGH(DELIBIRD), 0, 0
+	db QSTEP_SHOW, TALKER_82, LOW(WOBBUFFET), HIGH(WOBBUFFET), 0, 0
 	dba QuestHint_G_BLACKTHORN_3_1, QuestSay_G_BLACKTHORN_3_1
 QuestSteps_G_BLACKTHORN_4:
-	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_4_1, QuestSay_G_BLACKTHORN_4_1
-	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_4_2, QuestSay_G_BLACKTHORN_4_2
 QuestSteps_G_BLACKTHORN_5:
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_88, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_5_1, QuestSay_G_BLACKTHORN_5_1
-	db QSTEP_SHOW, TALKER_84, LOW(SWINUB), HIGH(SWINUB), 0, 0
+	db QSTEP_GIVE, TALKER_88, REPEL, 1, 0, 0
 	dba QuestHint_G_BLACKTHORN_5_2, QuestSay_G_BLACKTHORN_5_2
 QuestSteps_G_BLACKTHORN_6:
-	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_6_1, QuestSay_G_BLACKTHORN_6_1
-	db QSTEP_FIND, FIND_67, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_71, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_6_2, QuestSay_G_BLACKTHORN_6_2
-	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_6_3, QuestSay_G_BLACKTHORN_6_3
 QuestSteps_G_BLACKTHORN_7:
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_7_1, QuestSay_G_BLACKTHORN_7_1
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_7_2, QuestSay_G_BLACKTHORN_7_2
 QuestSteps_G_BLACKTHORN_8:
-	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_8_1, QuestSay_G_BLACKTHORN_8_1
-	db QSTEP_EGG, TALKER_85, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_EGG, TALKER_90, LOW(DONPHAN), HIGH(DONPHAN), 0, 0
 	dba QuestHint_G_BLACKTHORN_8_2, QuestSay_G_BLACKTHORN_8_2
 QuestSteps_G_BLACKTHORN_9:
-	db QSTEP_KO, LOW(GLIGAR), HIGH(GLIGAR), GROUP_ROUTE_45, MAP_ROUTE_45, 0 | (5 << 1)
+	db QSTEP_KO, LOW(PHANPY), HIGH(PHANPY), GROUP_ROUTE_45, MAP_ROUTE_45, 0 | (5 << 1)
 	dba QuestHint_G_BLACKTHORN_9_1, QuestSay_G_BLACKTHORN_9_1
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_9_2, QuestSay_G_BLACKTHORN_9_2
 QuestSteps_G_BLACKTHORN_10:
-	db QSTEP_SHOW, TALKER_85, LOW(POLIWAG), HIGH(POLIWAG), 0, 0
+	db QSTEP_SHOW, TALKER_87, LOW(WOBBUFFET), HIGH(WOBBUFFET), 0, 0
 	dba QuestHint_G_BLACKTHORN_10_1, QuestSay_G_BLACKTHORN_10_1
 QuestSteps_G_BLACKTHORN_11:
-	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_11_1, QuestSay_G_BLACKTHORN_11_1
-	db QSTEP_VISIT, GROUP_DARK_CAVE_BLACKTHORN_ENTRANCE, MAP_DARK_CAVE_BLACKTHORN_ENTRANCE, 0, 0, 0
+	db QSTEP_GIVE, TALKER_87, BERRY, 1, 0, 0
 	dba QuestHint_G_BLACKTHORN_11_2, QuestSay_G_BLACKTHORN_11_2
-	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
-	dba QuestHint_G_BLACKTHORN_11_3, QuestSay_G_BLACKTHORN_11_3
 QuestSteps_G_BLACKTHORN_12:
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_12_1, QuestSay_G_BLACKTHORN_12_1
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_12_2, QuestSay_G_BLACKTHORN_12_2
 QuestSteps_G_BLACKTHORN_13:
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_13_1, QuestSay_G_BLACKTHORN_13_1
-	db QSTEP_VISIT, GROUP_ROUTE_45, MAP_ROUTE_45, 0, 0, 0
+	db QSTEP_VISIT, GROUP_DARK_CAVE_BLACKTHORN_ENTRANCE, MAP_DARK_CAVE_BLACKTHORN_ENTRANCE, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_13_2, QuestSay_G_BLACKTHORN_13_2
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_13_3, QuestSay_G_BLACKTHORN_13_3
 QuestSteps_G_BLACKTHORN_14:
-	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_14_1, QuestSay_G_BLACKTHORN_14_1
-	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
+	db QSTEP_EGG, TALKER_83, LOW(ZUBAT), HIGH(ZUBAT), LOW(CURSE), 0 | (HIGH(CURSE) << 1)
 	dba QuestHint_G_BLACKTHORN_14_2, QuestSay_G_BLACKTHORN_14_2
 QuestSteps_G_BLACKTHORN_15:
-	db QSTEP_SHOW, TALKER_86, LOW(GRAVELER), HIGH(GRAVELER), 0, 0
+	db QSTEP_SHOW, TALKER_91, LOW(PHANPY), HIGH(PHANPY), 0, 0
 	dba QuestHint_G_BLACKTHORN_15_1, QuestSay_G_BLACKTHORN_15_1
 QuestSteps_G_BLACKTHORN_16:
-	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_16_1, QuestSay_G_BLACKTHORN_16_1
-	db QSTEP_SHOW, TALKER_86, LOW(DONPHAN), HIGH(DONPHAN), 0, 0
+	db QSTEP_SHOW, TALKER_82, LOW(TANGELA), HIGH(TANGELA), 0, 0
 	dba QuestHint_G_BLACKTHORN_16_2, QuestSay_G_BLACKTHORN_16_2
 QuestSteps_G_BLACKTHORN_17:
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_17_1, QuestSay_G_BLACKTHORN_17_1
-	db QSTEP_VISIT, GROUP_ROUTE_45, MAP_ROUTE_45, 0, 0, 0
+	db QSTEP_VISIT, GROUP_DARK_CAVE_BLACKTHORN_ENTRANCE, MAP_DARK_CAVE_BLACKTHORN_ENTRANCE, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_17_2, QuestSay_G_BLACKTHORN_17_2
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_17_3, QuestSay_G_BLACKTHORN_17_3
 QuestSteps_G_BLACKTHORN_18:
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_18_1, QuestSay_G_BLACKTHORN_18_1
-	db QSTEP_FIND, FIND_68, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_72, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_18_2, QuestSay_G_BLACKTHORN_18_2
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_18_3, QuestSay_G_BLACKTHORN_18_3
 QuestSteps_G_BLACKTHORN_19:
-	db QSTEP_SHOW, TALKER_85, LOW(SKARMORY), HIGH(SKARMORY), 0, 0
+	db QSTEP_SHOW, TALKER_86, LOW(SKARMORY), HIGH(SKARMORY), 0, 0
 	dba QuestHint_G_BLACKTHORN_19_1, QuestSay_G_BLACKTHORN_19_1
 QuestSteps_G_BLACKTHORN_20:
-	db QSTEP_SHOW, TALKER_84, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_20_1, QuestSay_G_BLACKTHORN_20_1
+	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
+	dba QuestHint_G_BLACKTHORN_20_2, QuestSay_G_BLACKTHORN_20_2
 QuestSteps_G_BLACKTHORN_21:
-	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_88, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_21_1, QuestSay_G_BLACKTHORN_21_1
 	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_21_2, QuestSay_G_BLACKTHORN_21_2
 QuestSteps_G_BLACKTHORN_22:
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_22_1, QuestSay_G_BLACKTHORN_22_1
-	db QSTEP_FIND, FIND_69, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_73, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_22_2, QuestSay_G_BLACKTHORN_22_2
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_22_3, QuestSay_G_BLACKTHORN_22_3
 QuestSteps_G_BLACKTHORN_23:
-	db QSTEP_KO, LOW(GEODUDE), HIGH(GEODUDE), GROUP_ROUTE_45, MAP_ROUTE_45, 0 | (5 << 1)
+	db QSTEP_KO, LOW(KECLEON), HIGH(KECLEON), GROUP_ROUTE_44, MAP_ROUTE_44, 0 | (8 << 1)
 	dba QuestHint_G_BLACKTHORN_23_1, QuestSay_G_BLACKTHORN_23_1
-	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_23_2, QuestSay_G_BLACKTHORN_23_2
 QuestSteps_G_BLACKTHORN_24:
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_24_1, QuestSay_G_BLACKTHORN_24_1
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_24_2, QuestSay_G_BLACKTHORN_24_2
 QuestSteps_G_BLACKTHORN_25:
-	db QSTEP_KO, LOW(GRAVELER), HIGH(GRAVELER), GROUP_ROUTE_45, MAP_ROUTE_45, 0 | (8 << 1)
+	db QSTEP_KO, LOW(PHANPY), HIGH(PHANPY), GROUP_ROUTE_45, MAP_ROUTE_45, 0 | (5 << 1)
 	dba QuestHint_G_BLACKTHORN_25_1, QuestSay_G_BLACKTHORN_25_1
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_25_2, QuestSay_G_BLACKTHORN_25_2
 QuestSteps_G_BLACKTHORN_26:
-	db QSTEP_KO, LOW(PHANPY), HIGH(PHANPY), GROUP_ROUTE_45, MAP_ROUTE_45, 0 | (6 << 1)
+	db QSTEP_KO, LOW(KECLEON), HIGH(KECLEON), GROUP_ROUTE_44, MAP_ROUTE_44, 0 | (5 << 1)
 	dba QuestHint_G_BLACKTHORN_26_1, QuestSay_G_BLACKTHORN_26_1
 	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_26_2, QuestSay_G_BLACKTHORN_26_2
 QuestSteps_G_BLACKTHORN_27:
-	db QSTEP_SHOW, TALKER_83, LOW(DELIBIRD), HIGH(DELIBIRD), 0, 0
+	db QSTEP_SHOW, TALKER_82, LOW(POLIWHIRL), HIGH(POLIWHIRL), 0, 0
 	dba QuestHint_G_BLACKTHORN_27_1, QuestSay_G_BLACKTHORN_27_1
 QuestSteps_G_BLACKTHORN_28:
-	db QSTEP_SHOW, TALKER_86, LOW(DELIBIRD), HIGH(DELIBIRD), 0, 0
+	db QSTEP_SHOW, TALKER_87, LOW(GRAVELER), HIGH(GRAVELER), 0, 0
 	dba QuestHint_G_BLACKTHORN_28_1, QuestSay_G_BLACKTHORN_28_1
 QuestSteps_G_BLACKTHORN_29:
-	db QSTEP_KO, LOW(KECLEON), HIGH(KECLEON), GROUP_ROUTE_44, MAP_ROUTE_44, 0 | (6 << 1)
+	db QSTEP_KO, LOW(SKARMORY), HIGH(SKARMORY), GROUP_ROUTE_45, MAP_ROUTE_45, 0 | (5 << 1)
 	dba QuestHint_G_BLACKTHORN_29_1, QuestSay_G_BLACKTHORN_29_1
-	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_29_2, QuestSay_G_BLACKTHORN_29_2
 QuestSteps_G_BLACKTHORN_30:
-	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_30_1, QuestSay_G_BLACKTHORN_30_1
-	db QSTEP_GIVE, TALKER_86, POTION, 1, 0, 0
+	db QSTEP_SHOW, TALKER_82, LOW(SNEASEL), HIGH(SNEASEL), 0, 0
 	dba QuestHint_G_BLACKTHORN_30_2, QuestSay_G_BLACKTHORN_30_2
 QuestSteps_G_BLACKTHORN_31:
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_31_1, QuestSay_G_BLACKTHORN_31_1
-	db QSTEP_EGG, TALKER_84, LOW(DELIBIRD), HIGH(DELIBIRD), 0, 0
+	db QSTEP_EGG, TALKER_87, LOW(KECLEON), HIGH(KECLEON), 0, 0
 	dba QuestHint_G_BLACKTHORN_31_2, QuestSay_G_BLACKTHORN_31_2
 QuestSteps_G_INDIGO_0:
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_0_1, QuestSay_G_INDIGO_0_1
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_0_2, QuestSay_G_INDIGO_0_2
 QuestSteps_G_INDIGO_1:
-	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_1_1, QuestSay_G_INDIGO_1_1
-	db QSTEP_SHOW, TALKER_95, LOW(DODRIO), HIGH(DODRIO), 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_27, MAP_ROUTE_27, 0, 0, 0
 	dba QuestHint_G_INDIGO_1_2, QuestSay_G_INDIGO_1_2
+	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	dba QuestHint_G_INDIGO_1_3, QuestSay_G_INDIGO_1_3
 QuestSteps_G_INDIGO_2:
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_2_1, QuestSay_G_INDIGO_2_1
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_2_2, QuestSay_G_INDIGO_2_2
 QuestSteps_G_INDIGO_3:
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_3_1, QuestSay_G_INDIGO_3_1
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_3_2, QuestSay_G_INDIGO_3_2
 QuestSteps_G_INDIGO_4:
-	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_4_1, QuestSay_G_INDIGO_4_1
-	db QSTEP_VISIT, GROUP_ROUTE_26, MAP_ROUTE_26, 0, 0, 0
+	db QSTEP_SHOW, TALKER_159, LOW(QUAGSIRE), HIGH(QUAGSIRE), 0, 0
 	dba QuestHint_G_INDIGO_4_2, QuestSay_G_INDIGO_4_2
-	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
-	dba QuestHint_G_INDIGO_4_3, QuestSay_G_INDIGO_4_3
 QuestSteps_G_INDIGO_5:
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_5_1, QuestSay_G_INDIGO_5_1
-	db QSTEP_VISIT, GROUP_VICTORY_ROAD, MAP_VICTORY_ROAD, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_5_2, QuestSay_G_INDIGO_5_2
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
-	dba QuestHint_G_INDIGO_5_3, QuestSay_G_INDIGO_5_3
 QuestSteps_G_INDIGO_6:
-	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_6_1, QuestSay_G_INDIGO_6_1
-	db QSTEP_GIVE, TALKER_95, POTION, 1, 0, 0
+	db QSTEP_GIVE, TALKER_159, ESCAPE_ROPE, 1, 0, 0
 	dba QuestHint_G_INDIGO_6_2, QuestSay_G_INDIGO_6_2
 QuestSteps_G_INDIGO_7:
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_7_1, QuestSay_G_INDIGO_7_1
-	db QSTEP_VISIT, GROUP_ROUTE_27, MAP_ROUTE_27, 0, 0, 0
+	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_7_2, QuestSay_G_INDIGO_7_2
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
-	dba QuestHint_G_INDIGO_7_3, QuestSay_G_INDIGO_7_3
 QuestSteps_G_INDIGO_8:
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_8_1, QuestSay_G_INDIGO_8_1
-	db QSTEP_VISIT, GROUP_VICTORY_ROAD, MAP_VICTORY_ROAD, 0, 0, 0
+	db QSTEP_SHOW, TALKER_97, LOW(DODRIO), HIGH(DODRIO), 0, 0
 	dba QuestHint_G_INDIGO_8_2, QuestSay_G_INDIGO_8_2
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
-	dba QuestHint_G_INDIGO_8_3, QuestSay_G_INDIGO_8_3
 QuestSteps_G_INDIGO_9:
-	db QSTEP_KO, LOW(ONIX), HIGH(ONIX), GROUP_VICTORY_ROAD, MAP_VICTORY_ROAD, 0 | (6 << 1)
+	db QSTEP_KO, LOW(DODUO), HIGH(DODUO), GROUP_ROUTE_27, MAP_ROUTE_27, 0 | (4 << 1)
 	dba QuestHint_G_INDIGO_9_1, QuestSay_G_INDIGO_9_1
-	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_9_2, QuestSay_G_INDIGO_9_2
 QuestSteps_G_INDIGO_10:
-	db QSTEP_KO, LOW(SANDSLASH), HIGH(SANDSLASH), GROUP_VICTORY_ROAD, MAP_VICTORY_ROAD, 0 | (4 << 1)
+	db QSTEP_KO, LOW(ARBOK), HIGH(ARBOK), GROUP_ROUTE_27, MAP_ROUTE_27, 0 | (6 << 1)
 	dba QuestHint_G_INDIGO_10_1, QuestSay_G_INDIGO_10_1
-	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_10_2, QuestSay_G_INDIGO_10_2
 QuestSteps_G_INDIGO_11:
-	db QSTEP_SHOW, TALKER_95, LOW(DODRIO), HIGH(DODRIO), 0, 0
+	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_11_1, QuestSay_G_INDIGO_11_1
+	db QSTEP_SHOW, TALKER_95, LOW(LAIRON), HIGH(LAIRON), 0, 0
+	dba QuestHint_G_INDIGO_11_2, QuestSay_G_INDIGO_11_2
 QuestSteps_G_INDIGO_12:
-	db QSTEP_KO, LOW(PONYTA), HIGH(PONYTA), GROUP_ROUTE_26, MAP_ROUTE_26, 0 | (8 << 1)
+	db QSTEP_KO, LOW(LAIRON), HIGH(LAIRON), GROUP_VICTORY_ROAD, MAP_VICTORY_ROAD, 0 | (4 << 1)
 	dba QuestHint_G_INDIGO_12_1, QuestSay_G_INDIGO_12_1
 	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_12_2, QuestSay_G_INDIGO_12_2
 QuestSteps_G_INDIGO_13:
 	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_13_1, QuestSay_G_INDIGO_13_1
-	db QSTEP_FIND, FIND_70, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_74, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_13_2, QuestSay_G_INDIGO_13_2
 	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_13_3, QuestSay_G_INDIGO_13_3
 QuestSteps_G_INDIGO_14:
-	db QSTEP_SHOW, TALKER_96, LOW(ARBOK), HIGH(ARBOK), 0, 0
+	db QSTEP_SHOW, TALKER_98, LOW(GRAVELER), HIGH(GRAVELER), 0, 0
 	dba QuestHint_G_INDIGO_14_1, QuestSay_G_INDIGO_14_1
 QuestSteps_G_INDIGO_15:
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_15_1, QuestSay_G_INDIGO_15_1
-	db QSTEP_EGG, TALKER_98, LOW(ARBOK), HIGH(ARBOK), 0, 0
+	db QSTEP_EGG, TALKER_95, LOW(DODRIO), HIGH(DODRIO), 0, 0
 	dba QuestHint_G_INDIGO_15_2, QuestSay_G_INDIGO_15_2
 QuestSteps_G_INDIGO_16:
-	db QSTEP_SHOW, TALKER_96, LOW(ONIX), HIGH(ONIX), 0, 0
+	db QSTEP_SHOW, TALKER_92, LOW(PONYTA), HIGH(PONYTA), 0, 0
 	dba QuestHint_G_INDIGO_16_1, QuestSay_G_INDIGO_16_1
 QuestSteps_G_INDIGO_17:
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_17_1, QuestSay_G_INDIGO_17_1
-	db QSTEP_VISIT, GROUP_ROUTE_27, MAP_ROUTE_27, 0, 0, 0
+	db QSTEP_VISIT, GROUP_VICTORY_ROAD, MAP_VICTORY_ROAD, 0, 0, 0
 	dba QuestHint_G_INDIGO_17_2, QuestSay_G_INDIGO_17_2
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_17_3, QuestSay_G_INDIGO_17_3
 QuestSteps_G_INDIGO_18:
-	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_18_1, QuestSay_G_INDIGO_18_1
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_18_2, QuestSay_G_INDIGO_18_2
 QuestSteps_G_INDIGO_19:
-	db QSTEP_SHOW, TALKER_98, LOW(QUAGSIRE), HIGH(QUAGSIRE), 0, 0
+	db QSTEP_SHOW, TALKER_95, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_INDIGO_19_1, QuestSay_G_INDIGO_19_1
 QuestSteps_G_INDIGO_20:
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_20_1, QuestSay_G_INDIGO_20_1
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_EGG, TALKER_92, LOW(RHYDON), HIGH(RHYDON), 0, 0
 	dba QuestHint_G_INDIGO_20_2, QuestSay_G_INDIGO_20_2
 QuestSteps_G_INDIGO_21:
-	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_21_1, QuestSay_G_INDIGO_21_1
-	db QSTEP_GIVE, TALKER_95, REPEL, 1, 0, 0
+	db QSTEP_SHOW, TALKER_97, LOW(DODRIO), HIGH(DODRIO), 0, 0
 	dba QuestHint_G_INDIGO_21_2, QuestSay_G_INDIGO_21_2
 QuestSteps_G_INDIGO_22:
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_22_1, QuestSay_G_INDIGO_22_1
-	db QSTEP_VISIT, GROUP_ROUTE_27, MAP_ROUTE_27, 0, 0, 0
+	db QSTEP_SHOW, TALKER_96, LOW(LAIRON), HIGH(LAIRON), 0, 0
 	dba QuestHint_G_INDIGO_22_2, QuestSay_G_INDIGO_22_2
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
-	dba QuestHint_G_INDIGO_22_3, QuestSay_G_INDIGO_22_3
 QuestSteps_G_INDIGO_23:
 	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_23_1, QuestSay_G_INDIGO_23_1
-	db QSTEP_FIND, FIND_71, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_75, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_23_2, QuestSay_G_INDIGO_23_2
 	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_23_3, QuestSay_G_INDIGO_23_3
 QuestSteps_G_INDIGO_24:
-	db QSTEP_SHOW, TALKER_96, LOW(DODUO), HIGH(DODUO), 0, 0
+	db QSTEP_SHOW, TALKER_98, LOW(DODRIO), HIGH(DODRIO), 0, 0
 	dba QuestHint_G_INDIGO_24_1, QuestSay_G_INDIGO_24_1
 QuestSteps_G_INDIGO_25:
-	db QSTEP_KO, LOW(SANDSLASH), HIGH(SANDSLASH), GROUP_ROUTE_26, MAP_ROUTE_26, 0 | (8 << 1)
+	db QSTEP_KO, LOW(DODUO), HIGH(DODUO), GROUP_ROUTE_26, MAP_ROUTE_26, 0 | (4 << 1)
 	dba QuestHint_G_INDIGO_25_1, QuestSay_G_INDIGO_25_1
-	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_25_2, QuestSay_G_INDIGO_25_2
 QuestSteps_G_INDIGO_26:
-	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_26_1, QuestSay_G_INDIGO_26_1
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_26_2, QuestSay_G_INDIGO_26_2
 QuestSteps_G_INDIGO_27:
-	db QSTEP_SHOW, TALKER_98, LOW(ARBOK), HIGH(ARBOK), 0, 0
+	db QSTEP_SHOW, TALKER_97, LOW(QUAGSIRE), HIGH(QUAGSIRE), 0, 0
 	dba QuestHint_G_INDIGO_27_1, QuestSay_G_INDIGO_27_1
 QuestSteps_G_INDIGO_28:
 	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_28_1, QuestSay_G_INDIGO_28_1
-	db QSTEP_EGG, TALKER_98, LOW(SANDSLASH), HIGH(SANDSLASH), 0, 0
+	db QSTEP_EGG, TALKER_98, LOW(RHYHORN), HIGH(RHYHORN), 0, 0
 	dba QuestHint_G_INDIGO_28_2, QuestSay_G_INDIGO_28_2
 QuestSteps_G_INDIGO_29:
-	db QSTEP_KO, LOW(ARBOK), HIGH(ARBOK), GROUP_ROUTE_26, MAP_ROUTE_26, 0 | (6 << 1)
+	db QSTEP_KO, LOW(RATICATE), HIGH(RATICATE), GROUP_ROUTE_27, MAP_ROUTE_27, 0 | (8 << 1)
 	dba QuestHint_G_INDIGO_29_1, QuestSay_G_INDIGO_29_1
-	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_29_2, QuestSay_G_INDIGO_29_2
 QuestSteps_G_INDIGO_30:
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_30_1, QuestSay_G_INDIGO_30_1
-	db QSTEP_FIND, FIND_72, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_76, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_30_2, QuestSay_G_INDIGO_30_2
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_30_3, QuestSay_G_INDIGO_30_3
 QuestSteps_G_INDIGO_31:
-	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_31_1, QuestSay_G_INDIGO_31_1
-	db QSTEP_FIND, FIND_73, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_77, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_31_2, QuestSay_G_INDIGO_31_2
-	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_31_3, QuestSay_G_INDIGO_31_3
 QuestSteps_G_SILVERCAVE_0:
 	db QSTEP_SHOW, TALKER_100, LOW(DODUO), HIGH(DODUO), 0, 0
@@ -28089,231 +27919,225 @@ QuestSteps_G_SILVERCAVE_2:
 	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_2_3, QuestSay_G_SILVERCAVE_2_3
 QuestSteps_G_SILVERCAVE_3:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_3_1, QuestSay_G_SILVERCAVE_3_1
-	db QSTEP_SHOW, TALKER_101, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_GIVE, TALKER_99, BERRY, 1, 0, 0
 	dba QuestHint_G_SILVERCAVE_3_2, QuestSay_G_SILVERCAVE_3_2
 QuestSteps_G_SILVERCAVE_4:
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_4_1, QuestSay_G_SILVERCAVE_4_1
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_4_2, QuestSay_G_SILVERCAVE_4_2
 QuestSteps_G_SILVERCAVE_5:
 	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_5_1, QuestSay_G_SILVERCAVE_5_1
-	db QSTEP_FIND, FIND_74, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_78, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_5_2, QuestSay_G_SILVERCAVE_5_2
 	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_5_3, QuestSay_G_SILVERCAVE_5_3
 QuestSteps_G_SILVERCAVE_6:
-	db QSTEP_KO, LOW(DODRIO), HIGH(DODRIO), GROUP_ROUTE_27, MAP_ROUTE_27, 0 | (8 << 1)
+	db QSTEP_KO, LOW(PONYTA), HIGH(PONYTA), GROUP_ROUTE_28, MAP_ROUTE_28, 0 | (5 << 1)
 	dba QuestHint_G_SILVERCAVE_6_1, QuestSay_G_SILVERCAVE_6_1
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_6_2, QuestSay_G_SILVERCAVE_6_2
 QuestSteps_G_SILVERCAVE_7:
-	db QSTEP_KO, LOW(RAPIDASH), HIGH(RAPIDASH), GROUP_ROUTE_28, MAP_ROUTE_28, 0 | (4 << 1)
+	db QSTEP_KO, LOW(DODRIO), HIGH(DODRIO), GROUP_ROUTE_28, MAP_ROUTE_28, 0 | (5 << 1)
 	dba QuestHint_G_SILVERCAVE_7_1, QuestSay_G_SILVERCAVE_7_1
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_7_2, QuestSay_G_SILVERCAVE_7_2
 QuestSteps_G_SILVERCAVE_8:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_8_1, QuestSay_G_SILVERCAVE_8_1
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
+	db QSTEP_VISIT, GROUP_SILVER_CAVE_ITEM_ROOMS, MAP_SILVER_CAVE_ITEM_ROOMS, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_8_2, QuestSay_G_SILVERCAVE_8_2
+	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	dba QuestHint_G_SILVERCAVE_8_3, QuestSay_G_SILVERCAVE_8_3
 QuestSteps_G_SILVERCAVE_9:
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_9_1, QuestSay_G_SILVERCAVE_9_1
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_27, MAP_ROUTE_27, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_9_2, QuestSay_G_SILVERCAVE_9_2
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	dba QuestHint_G_SILVERCAVE_9_3, QuestSay_G_SILVERCAVE_9_3
 QuestSteps_G_SILVERCAVE_10:
-	db QSTEP_SHOW, TALKER_101, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_99, LOW(PARASECT), HIGH(PARASECT), 0, 0
 	dba QuestHint_G_SILVERCAVE_10_1, QuestSay_G_SILVERCAVE_10_1
 QuestSteps_G_SILVERCAVE_11:
-	db QSTEP_KO, LOW(MANECTRIC), HIGH(MANECTRIC), GROUP_ROUTE_28, MAP_ROUTE_28, 0 | (6 << 1)
+	db QSTEP_KO, LOW(QUAGSIRE), HIGH(QUAGSIRE), GROUP_ROUTE_27, MAP_ROUTE_27, 0 | (6 << 1)
 	dba QuestHint_G_SILVERCAVE_11_1, QuestSay_G_SILVERCAVE_11_1
 	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_11_2, QuestSay_G_SILVERCAVE_11_2
 QuestSteps_G_SILVERCAVE_12:
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_12_1, QuestSay_G_SILVERCAVE_12_1
-	db QSTEP_FIND, FIND_75, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_79, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_12_2, QuestSay_G_SILVERCAVE_12_2
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_12_3, QuestSay_G_SILVERCAVE_12_3
 QuestSteps_G_SILVERCAVE_13:
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_13_1, QuestSay_G_SILVERCAVE_13_1
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_13_2, QuestSay_G_SILVERCAVE_13_2
 QuestSteps_G_SILVERCAVE_14:
-	db QSTEP_SHOW, TALKER_101, LOW(QUAGSIRE), HIGH(QUAGSIRE), 0, 0
+	db QSTEP_SHOW, TALKER_100, LOW(ARBOK), HIGH(ARBOK), 0, 0
 	dba QuestHint_G_SILVERCAVE_14_1, QuestSay_G_SILVERCAVE_14_1
 QuestSteps_G_SILVERCAVE_15:
 	db QSTEP_KO, LOW(PONYTA), HIGH(PONYTA), GROUP_ROUTE_28, MAP_ROUTE_28, 0 | (8 << 1)
 	dba QuestHint_G_SILVERCAVE_15_1, QuestSay_G_SILVERCAVE_15_1
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_15_2, QuestSay_G_SILVERCAVE_15_2
 QuestSteps_G_SILVERCAVE_16:
-	db QSTEP_SHOW, TALKER_101, LOW(ARBOK), HIGH(ARBOK), 0, 0
+	db QSTEP_SHOW, TALKER_102, LOW(MAGMAR), HIGH(MAGMAR), 0, 0
 	dba QuestHint_G_SILVERCAVE_16_1, QuestSay_G_SILVERCAVE_16_1
 QuestSteps_G_SILVERCAVE_17:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_17_1, QuestSay_G_SILVERCAVE_17_1
-	db QSTEP_EGG, TALKER_101, LOW(GRAVELER), HIGH(GRAVELER), 0, 0
+	db QSTEP_EGG, TALKER_99, LOW(TANGELA), HIGH(TANGELA), 0, 0
 	dba QuestHint_G_SILVERCAVE_17_2, QuestSay_G_SILVERCAVE_17_2
 QuestSteps_G_SILVERCAVE_18:
 	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_18_1, QuestSay_G_SILVERCAVE_18_1
-	db QSTEP_EGG, TALKER_101, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_EGG, TALKER_101, LOW(ARBOK), HIGH(ARBOK), 0, 0
 	dba QuestHint_G_SILVERCAVE_18_2, QuestSay_G_SILVERCAVE_18_2
 QuestSteps_G_SILVERCAVE_19:
-	db QSTEP_SHOW, TALKER_101, LOW(PONYTA), HIGH(PONYTA), 0, 0
+	db QSTEP_SHOW, TALKER_102, LOW(DODRIO), HIGH(DODRIO), 0, 0
 	dba QuestHint_G_SILVERCAVE_19_1, QuestSay_G_SILVERCAVE_19_1
 QuestSteps_G_SILVERCAVE_20:
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_100, LOW(PONYTA), HIGH(PONYTA), 0, 0
 	dba QuestHint_G_SILVERCAVE_20_1, QuestSay_G_SILVERCAVE_20_1
-	db QSTEP_VISIT, GROUP_ROUTE_27, MAP_ROUTE_27, 0, 0, 0
-	dba QuestHint_G_SILVERCAVE_20_2, QuestSay_G_SILVERCAVE_20_2
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
-	dba QuestHint_G_SILVERCAVE_20_3, QuestSay_G_SILVERCAVE_20_3
 QuestSteps_G_SILVERCAVE_21:
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_21_1, QuestSay_G_SILVERCAVE_21_1
-	db QSTEP_VISIT, GROUP_ROUTE_27, MAP_ROUTE_27, 0, 0, 0
+	db QSTEP_VISIT, GROUP_SILVER_CAVE_ROOM_1, MAP_SILVER_CAVE_ROOM_1, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_21_2, QuestSay_G_SILVERCAVE_21_2
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_21_3, QuestSay_G_SILVERCAVE_21_3
 QuestSteps_G_SILVERCAVE_22:
 	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_22_1, QuestSay_G_SILVERCAVE_22_1
-	db QSTEP_EGG, TALKER_101, LOW(GOLDUCK), HIGH(GOLDUCK), 0, 0
+	db QSTEP_EGG, TALKER_101, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_SILVERCAVE_22_2, QuestSay_G_SILVERCAVE_22_2
 QuestSteps_G_SILVERCAVE_23:
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_23_1, QuestSay_G_SILVERCAVE_23_1
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_23_2, QuestSay_G_SILVERCAVE_23_2
 QuestSteps_G_SILVERCAVE_24:
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_24_1, QuestSay_G_SILVERCAVE_24_1
-	db QSTEP_VISIT, GROUP_SILVER_CAVE_OUTSIDE, MAP_SILVER_CAVE_OUTSIDE, 0, 0, 0
+	db QSTEP_VISIT, GROUP_SILVER_CAVE_ROOM_1, MAP_SILVER_CAVE_ROOM_1, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_24_2, QuestSay_G_SILVERCAVE_24_2
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_24_3, QuestSay_G_SILVERCAVE_24_3
 QuestSteps_G_SILVERCAVE_25:
-	db QSTEP_KO, LOW(PONYTA), HIGH(PONYTA), GROUP_ROUTE_28, MAP_ROUTE_28, 0 | (5 << 1)
+	db QSTEP_KO, LOW(TANGELA), HIGH(TANGELA), GROUP_ROUTE_28, MAP_ROUTE_28, 0 | (6 << 1)
 	dba QuestHint_G_SILVERCAVE_25_1, QuestSay_G_SILVERCAVE_25_1
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_25_2, QuestSay_G_SILVERCAVE_25_2
 QuestSteps_G_SILVERCAVE_26:
 	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_26_1, QuestSay_G_SILVERCAVE_26_1
-	db QSTEP_VISIT, GROUP_SILVER_CAVE_ITEM_ROOMS, MAP_SILVER_CAVE_ITEM_ROOMS, 0, 0, 0
+	db QSTEP_GIVE, TALKER_101, AWAKENING, 1, 0, 0
 	dba QuestHint_G_SILVERCAVE_26_2, QuestSay_G_SILVERCAVE_26_2
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
-	dba QuestHint_G_SILVERCAVE_26_3, QuestSay_G_SILVERCAVE_26_3
 QuestSteps_G_SILVERCAVE_27:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_27_1, QuestSay_G_SILVERCAVE_27_1
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_27_2, QuestSay_G_SILVERCAVE_27_2
 QuestSteps_G_SILVERCAVE_28:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_28_1, QuestSay_G_SILVERCAVE_28_1
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_28_2, QuestSay_G_SILVERCAVE_28_2
 QuestSteps_G_SILVERCAVE_29:
-	db QSTEP_SHOW, TALKER_101, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_102, LOW(MAGMAR), HIGH(MAGMAR), 0, 0
 	dba QuestHint_G_SILVERCAVE_29_1, QuestSay_G_SILVERCAVE_29_1
 QuestSteps_G_SILVERCAVE_30:
 	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_30_1, QuestSay_G_SILVERCAVE_30_1
-	db QSTEP_VISIT, GROUP_ROUTE_28, MAP_ROUTE_28, 0, 0, 0
+	db QSTEP_GIVE, TALKER_101, REPEL, 1, 0, 0
 	dba QuestHint_G_SILVERCAVE_30_2, QuestSay_G_SILVERCAVE_30_2
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
-	dba QuestHint_G_SILVERCAVE_30_3, QuestSay_G_SILVERCAVE_30_3
 QuestSteps_G_SILVERCAVE_31:
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_31_1, QuestSay_G_SILVERCAVE_31_1
-	db QSTEP_FIND, FIND_76, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_80, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_31_2, QuestSay_G_SILVERCAVE_31_2
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_31_3, QuestSay_G_SILVERCAVE_31_3
 QuestSteps_G_VIRIDIAN_0:
-	db QSTEP_SHOW, TALKER_106, LOW(DODUO), HIGH(DODUO), 0, 0
+	db QSTEP_SHOW, TALKER_160, LOW(PONYTA), HIGH(PONYTA), 0, 0
 	dba QuestHint_G_VIRIDIAN_0_1, QuestSay_G_VIRIDIAN_0_1
 QuestSteps_G_VIRIDIAN_1:
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_1_1, QuestSay_G_VIRIDIAN_1_1
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_1_2, QuestSay_G_VIRIDIAN_1_2
 QuestSteps_G_VIRIDIAN_2:
-	db QSTEP_KO, LOW(PIDGEOTTO), HIGH(PIDGEOTTO), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (6 << 1)
+	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (5 << 1)
 	dba QuestHint_G_VIRIDIAN_2_1, QuestSay_G_VIRIDIAN_2_1
 	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_2_2, QuestSay_G_VIRIDIAN_2_2
 QuestSteps_G_VIRIDIAN_3:
-	db QSTEP_SHOW, TALKER_104, LOW(SPEAROW), HIGH(SPEAROW), 0, 0
+	db QSTEP_SHOW, TALKER_107, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_VIRIDIAN_3_1, QuestSay_G_VIRIDIAN_3_1
 QuestSteps_G_VIRIDIAN_4:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_4_1, QuestSay_G_VIRIDIAN_4_1
-	db QSTEP_FIND, FIND_77, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_81, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_4_2, QuestSay_G_VIRIDIAN_4_2
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_4_3, QuestSay_G_VIRIDIAN_4_3
 QuestSteps_G_VIRIDIAN_5:
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_5_1, QuestSay_G_VIRIDIAN_5_1
-	db QSTEP_FIND, FIND_78, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_82, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_5_2, QuestSay_G_VIRIDIAN_5_2
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_5_3, QuestSay_G_VIRIDIAN_5_3
 QuestSteps_G_VIRIDIAN_6:
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_6_1, QuestSay_G_VIRIDIAN_6_1
-	db QSTEP_VISIT, GROUP_ROUTE_22, MAP_ROUTE_22, 0, 0, 0
+	db QSTEP_SHOW, TALKER_161, LOW(LEDIAN), HIGH(LEDIAN), 0, 0
 	dba QuestHint_G_VIRIDIAN_6_2, QuestSay_G_VIRIDIAN_6_2
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
-	dba QuestHint_G_VIRIDIAN_6_3, QuestSay_G_VIRIDIAN_6_3
 QuestSteps_G_VIRIDIAN_7:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_7_1, QuestSay_G_VIRIDIAN_7_1
 	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_7_2, QuestSay_G_VIRIDIAN_7_2
 QuestSteps_G_VIRIDIAN_8:
 	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_8_1, QuestSay_G_VIRIDIAN_8_1
-	db QSTEP_EGG, TALKER_104, LOW(DODUO), HIGH(DODUO), 0, 0
+	db QSTEP_EGG, TALKER_104, LOW(LEDIAN), HIGH(LEDIAN), 0, 0
 	dba QuestHint_G_VIRIDIAN_8_2, QuestSay_G_VIRIDIAN_8_2
 QuestSteps_G_VIRIDIAN_9:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_9_1, QuestSay_G_VIRIDIAN_9_1
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_9_2, QuestSay_G_VIRIDIAN_9_2
 QuestSteps_G_VIRIDIAN_10:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_10_1, QuestSay_G_VIRIDIAN_10_1
-	db QSTEP_GIVE, TALKER_107, POTION, 1, 0, 0
+	db QSTEP_SHOW, TALKER_103, LOW(DODUO), HIGH(DODUO), 0, 0
 	dba QuestHint_G_VIRIDIAN_10_2, QuestSay_G_VIRIDIAN_10_2
 QuestSteps_G_VIRIDIAN_11:
-	db QSTEP_SHOW, TALKER_103, LOW(FEAROW), HIGH(FEAROW), 0, 0
+	db QSTEP_SHOW, TALKER_160, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
 	dba QuestHint_G_VIRIDIAN_11_1, QuestSay_G_VIRIDIAN_11_1
 QuestSteps_G_VIRIDIAN_12:
-	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (4 << 1)
+	db QSTEP_KO, LOW(CATERPIE), HIGH(CATERPIE), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (4 << 1)
 	dba QuestHint_G_VIRIDIAN_12_1, QuestSay_G_VIRIDIAN_12_1
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_12_2, QuestSay_G_VIRIDIAN_12_2
 QuestSteps_G_VIRIDIAN_13:
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_13_1, QuestSay_G_VIRIDIAN_13_1
-	db QSTEP_EGG, TALKER_103, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
+	db QSTEP_EGG, TALKER_161, LOW(BUTTERFREE), HIGH(BUTTERFREE), 0, 0
 	dba QuestHint_G_VIRIDIAN_13_2, QuestSay_G_VIRIDIAN_13_2
 QuestSteps_G_VIRIDIAN_14:
-	db QSTEP_SHOW, TALKER_106, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
+	db QSTEP_SHOW, TALKER_107, LOW(FEAROW), HIGH(FEAROW), 0, 0
 	dba QuestHint_G_VIRIDIAN_14_1, QuestSay_G_VIRIDIAN_14_1
 QuestSteps_G_VIRIDIAN_15:
-	db QSTEP_KO, LOW(CATERPIE), HIGH(CATERPIE), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (5 << 1)
+	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (4 << 1)
 	dba QuestHint_G_VIRIDIAN_15_1, QuestSay_G_VIRIDIAN_15_1
 	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_15_2, QuestSay_G_VIRIDIAN_15_2
@@ -28321,93 +28145,93 @@ QuestSteps_G_VIRIDIAN_15:
 SECTION "Generic Quest Steps 3", ROMX
 
 QuestSteps_G_VIRIDIAN_16:
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_16_1, QuestSay_G_VIRIDIAN_16_1
-	db QSTEP_VISIT, GROUP_ROUTE_22, MAP_ROUTE_22, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_16_2, QuestSay_G_VIRIDIAN_16_2
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
-	dba QuestHint_G_VIRIDIAN_16_3, QuestSay_G_VIRIDIAN_16_3
 QuestSteps_G_VIRIDIAN_17:
-	db QSTEP_KO, LOW(SPEAROW), HIGH(SPEAROW), GROUP_ROUTE_22, MAP_ROUTE_22, 0 | (5 << 1)
+	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (5 << 1)
 	dba QuestHint_G_VIRIDIAN_17_1, QuestSay_G_VIRIDIAN_17_1
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_17_2, QuestSay_G_VIRIDIAN_17_2
 QuestSteps_G_VIRIDIAN_18:
-	db QSTEP_SHOW, TALKER_107, LOW(ARIADOS), HIGH(ARIADOS), 0, 0
+	db QSTEP_SHOW, TALKER_107, LOW(SPEAROW), HIGH(SPEAROW), 0, 0
 	dba QuestHint_G_VIRIDIAN_18_1, QuestSay_G_VIRIDIAN_18_1
 QuestSteps_G_VIRIDIAN_19:
-	db QSTEP_KO, LOW(LEDIAN), HIGH(LEDIAN), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (8 << 1)
+	db QSTEP_KO, LOW(ARIADOS), HIGH(ARIADOS), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (6 << 1)
 	dba QuestHint_G_VIRIDIAN_19_1, QuestSay_G_VIRIDIAN_19_1
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_19_2, QuestSay_G_VIRIDIAN_19_2
 QuestSteps_G_VIRIDIAN_20:
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_20_1, QuestSay_G_VIRIDIAN_20_1
-	db QSTEP_VISIT, GROUP_ROUTE_2, MAP_ROUTE_2, 0, 0, 0
+	db QSTEP_GIVE, TALKER_107, ESCAPE_ROPE, 1, 0, 0
 	dba QuestHint_G_VIRIDIAN_20_2, QuestSay_G_VIRIDIAN_20_2
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
-	dba QuestHint_G_VIRIDIAN_20_3, QuestSay_G_VIRIDIAN_20_3
 QuestSteps_G_VIRIDIAN_21:
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_21_1, QuestSay_G_VIRIDIAN_21_1
-	db QSTEP_EGG, TALKER_106, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_EGG, TALKER_161, LOW(ARIADOS), HIGH(ARIADOS), 0, 0
 	dba QuestHint_G_VIRIDIAN_21_2, QuestSay_G_VIRIDIAN_21_2
 QuestSteps_G_VIRIDIAN_22:
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_22_1, QuestSay_G_VIRIDIAN_22_1
-	db QSTEP_VISIT, GROUP_ROUTE_22, MAP_ROUTE_22, 0, 0, 0
+	db QSTEP_GIVE, TALKER_105, LEMONADE, 1, 0, 0
 	dba QuestHint_G_VIRIDIAN_22_2, QuestSay_G_VIRIDIAN_22_2
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
-	dba QuestHint_G_VIRIDIAN_22_3, QuestSay_G_VIRIDIAN_22_3
 QuestSteps_G_VIRIDIAN_23:
 	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_23_1, QuestSay_G_VIRIDIAN_23_1
-	db QSTEP_GIVE, TALKER_103, POTION, 1, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_22, MAP_ROUTE_22, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_23_2, QuestSay_G_VIRIDIAN_23_2
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
+	dba QuestHint_G_VIRIDIAN_23_3, QuestSay_G_VIRIDIAN_23_3
 QuestSteps_G_VIRIDIAN_24:
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_24_1, QuestSay_G_VIRIDIAN_24_1
-	db QSTEP_FIND, FIND_79, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_83, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_24_2, QuestSay_G_VIRIDIAN_24_2
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_24_3, QuestSay_G_VIRIDIAN_24_3
 QuestSteps_G_VIRIDIAN_25:
-	db QSTEP_SHOW, TALKER_103, LOW(LEDIAN), HIGH(LEDIAN), 0, 0
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_25_1, QuestSay_G_VIRIDIAN_25_1
+	db QSTEP_VISIT, GROUP_ROUTE_2, MAP_ROUTE_2, 0, 0, 0
+	dba QuestHint_G_VIRIDIAN_25_2, QuestSay_G_VIRIDIAN_25_2
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	dba QuestHint_G_VIRIDIAN_25_3, QuestSay_G_VIRIDIAN_25_3
 QuestSteps_G_VIRIDIAN_26:
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_26_1, QuestSay_G_VIRIDIAN_26_1
 	db QSTEP_VISIT, GROUP_ROUTE_2, MAP_ROUTE_2, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_26_2, QuestSay_G_VIRIDIAN_26_2
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_26_3, QuestSay_G_VIRIDIAN_26_3
 QuestSteps_G_VIRIDIAN_27:
 	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_27_1, QuestSay_G_VIRIDIAN_27_1
-	db QSTEP_FIND, FIND_80, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_84, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_27_2, QuestSay_G_VIRIDIAN_27_2
 	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_27_3, QuestSay_G_VIRIDIAN_27_3
 QuestSteps_G_VIRIDIAN_28:
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_28_1, QuestSay_G_VIRIDIAN_28_1
-	db QSTEP_VISIT, GROUP_ROUTE_22, MAP_ROUTE_22, 0, 0, 0
+	db QSTEP_SHOW, TALKER_105, LOW(ARIADOS), HIGH(ARIADOS), 0, 0
 	dba QuestHint_G_VIRIDIAN_28_2, QuestSay_G_VIRIDIAN_28_2
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
-	dba QuestHint_G_VIRIDIAN_28_3, QuestSay_G_VIRIDIAN_28_3
 QuestSteps_G_VIRIDIAN_29:
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_29_1, QuestSay_G_VIRIDIAN_29_1
 	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_29_2, QuestSay_G_VIRIDIAN_29_2
 QuestSteps_G_VIRIDIAN_30:
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_30_1, QuestSay_G_VIRIDIAN_30_1
 	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_30_2, QuestSay_G_VIRIDIAN_30_2
 QuestSteps_G_VIRIDIAN_31:
-	db QSTEP_SHOW, TALKER_107, LOW(FEAROW), HIGH(FEAROW), 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_31_1, QuestSay_G_VIRIDIAN_31_1
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	dba QuestHint_G_VIRIDIAN_31_2, QuestSay_G_VIRIDIAN_31_2
 QuestSteps_G_PEWTER_0:
 	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_0_1, QuestSay_G_PEWTER_0_1
@@ -28418,50 +28242,56 @@ QuestSteps_G_PEWTER_0:
 QuestSteps_G_PEWTER_1:
 	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_1_1, QuestSay_G_PEWTER_1_1
-	db QSTEP_FIND, FIND_81, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_85, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_1_2, QuestSay_G_PEWTER_1_2
 	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_1_3, QuestSay_G_PEWTER_1_3
 QuestSteps_G_PEWTER_2:
-	db QSTEP_SHOW, TALKER_108, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
+	db QSTEP_SHOW, TALKER_107, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
 	dba QuestHint_G_PEWTER_2_1, QuestSay_G_PEWTER_2_1
 QuestSteps_G_PEWTER_3:
-	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (4 << 1)
+	db QSTEP_KO, LOW(GEODUDE), HIGH(GEODUDE), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (8 << 1)
 	dba QuestHint_G_PEWTER_3_1, QuestSay_G_PEWTER_3_1
-	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_3_2, QuestSay_G_PEWTER_3_2
 QuestSteps_G_PEWTER_4:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_4_1, QuestSay_G_PEWTER_4_1
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_4_2, QuestSay_G_PEWTER_4_2
 QuestSteps_G_PEWTER_5:
-	db QSTEP_KO, LOW(CLEFAIRY), HIGH(CLEFAIRY), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (4 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (4 << 1)
 	dba QuestHint_G_PEWTER_5_1, QuestSay_G_PEWTER_5_1
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_5_2, QuestSay_G_PEWTER_5_2
 QuestSteps_G_PEWTER_6:
-	db QSTEP_SHOW, TALKER_108, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_6_1, QuestSay_G_PEWTER_6_1
+	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	dba QuestHint_G_PEWTER_6_2, QuestSay_G_PEWTER_6_2
 QuestSteps_G_PEWTER_7:
-	db QSTEP_SHOW, TALKER_108, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_7_1, QuestSay_G_PEWTER_7_1
+	db QSTEP_GIVE, TALKER_108, REPEL, 1, 0, 0
+	dba QuestHint_G_PEWTER_7_2, QuestSay_G_PEWTER_7_2
 QuestSteps_G_PEWTER_8:
-	db QSTEP_KO, LOW(PARAS), HIGH(PARAS), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (8 << 1)
+	db QSTEP_KO, LOW(CLEFAIRY), HIGH(CLEFAIRY), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (8 << 1)
 	dba QuestHint_G_PEWTER_8_1, QuestSay_G_PEWTER_8_1
 	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_8_2, QuestSay_G_PEWTER_8_2
 QuestSteps_G_PEWTER_9:
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_9_1, QuestSay_G_PEWTER_9_1
-	db QSTEP_GIVE, TALKER_108, POTION, 1, 0, 0
+	db QSTEP_VISIT, GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0, 0, 0
 	dba QuestHint_G_PEWTER_9_2, QuestSay_G_PEWTER_9_2
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
+	dba QuestHint_G_PEWTER_9_3, QuestSay_G_PEWTER_9_3
 QuestSteps_G_PEWTER_10:
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_10_1, QuestSay_G_PEWTER_10_1
 	db QSTEP_VISIT, GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0, 0, 0
 	dba QuestHint_G_PEWTER_10_2, QuestSay_G_PEWTER_10_2
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_10_3, QuestSay_G_PEWTER_10_3
 QuestSteps_G_PEWTER_11:
 	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
@@ -28469,106 +28299,106 @@ QuestSteps_G_PEWTER_11:
 	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_11_2, QuestSay_G_PEWTER_11_2
 QuestSteps_G_PEWTER_12:
-	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_12_1, QuestSay_G_PEWTER_12_1
-	db QSTEP_FIND, FIND_82, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_86, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_12_2, QuestSay_G_PEWTER_12_2
-	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_12_3, QuestSay_G_PEWTER_12_3
 QuestSteps_G_PEWTER_13:
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_13_1, QuestSay_G_PEWTER_13_1
 	db QSTEP_VISIT, GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0, 0, 0
 	dba QuestHint_G_PEWTER_13_2, QuestSay_G_PEWTER_13_2
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_13_3, QuestSay_G_PEWTER_13_3
 QuestSteps_G_PEWTER_14:
-	db QSTEP_SHOW, TALKER_107, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
+	db QSTEP_SHOW, TALKER_108, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
 	dba QuestHint_G_PEWTER_14_1, QuestSay_G_PEWTER_14_1
 QuestSteps_G_PEWTER_15:
-	db QSTEP_KO, LOW(GEODUDE), HIGH(GEODUDE), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (8 << 1)
+	db QSTEP_KO, LOW(SANDSHREW), HIGH(SANDSHREW), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (8 << 1)
 	dba QuestHint_G_PEWTER_15_1, QuestSay_G_PEWTER_15_1
-	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_15_2, QuestSay_G_PEWTER_15_2
 QuestSteps_G_PEWTER_16:
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_16_1, QuestSay_G_PEWTER_16_1
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_16_2, QuestSay_G_PEWTER_16_2
 QuestSteps_G_PEWTER_17:
-	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_17_1, QuestSay_G_PEWTER_17_1
-	db QSTEP_EGG, TALKER_110, LOW(PARAS), HIGH(PARAS), 0, 0
+	db QSTEP_EGG, TALKER_107, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
 	dba QuestHint_G_PEWTER_17_2, QuestSay_G_PEWTER_17_2
 QuestSteps_G_PEWTER_18:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_18_1, QuestSay_G_PEWTER_18_1
 	db QSTEP_VISIT, GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0, 0, 0
 	dba QuestHint_G_PEWTER_18_2, QuestSay_G_PEWTER_18_2
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_18_3, QuestSay_G_PEWTER_18_3
 QuestSteps_G_PEWTER_19:
 	db QSTEP_SHOW, TALKER_110, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
 	dba QuestHint_G_PEWTER_19_1, QuestSay_G_PEWTER_19_1
 QuestSteps_G_PEWTER_20:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_20_1, QuestSay_G_PEWTER_20_1
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	db QSTEP_GIVE, TALKER_108, AWAKENING, 1, 0, 0
 	dba QuestHint_G_PEWTER_20_2, QuestSay_G_PEWTER_20_2
 QuestSteps_G_PEWTER_21:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_21_1, QuestSay_G_PEWTER_21_1
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_21_2, QuestSay_G_PEWTER_21_2
 QuestSteps_G_PEWTER_22:
-	db QSTEP_KO, LOW(CLEFAIRY), HIGH(CLEFAIRY), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (6 << 1)
+	db QSTEP_KO, LOW(PARAS), HIGH(PARAS), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (8 << 1)
 	dba QuestHint_G_PEWTER_22_1, QuestSay_G_PEWTER_22_1
 	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_22_2, QuestSay_G_PEWTER_22_2
 QuestSteps_G_PEWTER_23:
 	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_23_1, QuestSay_G_PEWTER_23_1
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_23_2, QuestSay_G_PEWTER_23_2
 QuestSteps_G_PEWTER_24:
-	db QSTEP_SHOW, TALKER_110, LOW(PARAS), HIGH(PARAS), 0, 0
+	db QSTEP_SHOW, TALKER_108, LOW(PARAS), HIGH(PARAS), 0, 0
 	dba QuestHint_G_PEWTER_24_1, QuestSay_G_PEWTER_24_1
 QuestSteps_G_PEWTER_25:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_25_1, QuestSay_G_PEWTER_25_1
-	db QSTEP_FIND, FIND_83, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_87, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_25_2, QuestSay_G_PEWTER_25_2
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_25_3, QuestSay_G_PEWTER_25_3
 QuestSteps_G_PEWTER_26:
-	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_26_1, QuestSay_G_PEWTER_26_1
-	db QSTEP_EGG, TALKER_110, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
+	db QSTEP_EGG, TALKER_109, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
 	dba QuestHint_G_PEWTER_26_2, QuestSay_G_PEWTER_26_2
 QuestSteps_G_PEWTER_27:
-	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_27_1, QuestSay_G_PEWTER_27_1
-	db QSTEP_SHOW, TALKER_110, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
+	db QSTEP_SHOW, TALKER_107, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
 	dba QuestHint_G_PEWTER_27_2, QuestSay_G_PEWTER_27_2
 QuestSteps_G_PEWTER_28:
-	db QSTEP_SHOW, TALKER_108, LOW(PARAS), HIGH(PARAS), 0, 0
+	db QSTEP_SHOW, TALKER_108, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
 	dba QuestHint_G_PEWTER_28_1, QuestSay_G_PEWTER_28_1
 QuestSteps_G_PEWTER_29:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_29_1, QuestSay_G_PEWTER_29_1
-	db QSTEP_FIND, FIND_84, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_88, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_29_2, QuestSay_G_PEWTER_29_2
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_29_3, QuestSay_G_PEWTER_29_3
 QuestSteps_G_PEWTER_30:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_30_1, QuestSay_G_PEWTER_30_1
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_30_2, QuestSay_G_PEWTER_30_2
 QuestSteps_G_PEWTER_31:
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_31_1, QuestSay_G_PEWTER_31_1
-	db QSTEP_EGG, TALKER_108, LOW(PARAS), HIGH(PARAS), 0, 0
+	db QSTEP_EGG, TALKER_107, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
 	dba QuestHint_G_PEWTER_31_2, QuestSay_G_PEWTER_31_2
 QuestSteps_G_CERULEAN_0:
 	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
@@ -28576,202 +28406,182 @@ QuestSteps_G_CERULEAN_0:
 	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_0_2, QuestSay_G_CERULEAN_0_2
 QuestSteps_G_CERULEAN_1:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_1_1, QuestSay_G_CERULEAN_1_1
-	db QSTEP_EGG, TALKER_112, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
+	db QSTEP_EGG, TALKER_113, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_CERULEAN_1_2, QuestSay_G_CERULEAN_1_2
 QuestSteps_G_CERULEAN_2:
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_2_1, QuestSay_G_CERULEAN_2_1
-	db QSTEP_VISIT, GROUP_ROUTE_25, MAP_ROUTE_25, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_2_2, QuestSay_G_CERULEAN_2_2
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
-	dba QuestHint_G_CERULEAN_2_3, QuestSay_G_CERULEAN_2_3
 QuestSteps_G_CERULEAN_3:
 	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_3_1, QuestSay_G_CERULEAN_3_1
-	db QSTEP_VISIT, GROUP_ROUTE_25, MAP_ROUTE_25, 0, 0, 0
+	db QSTEP_GIVE, TALKER_112, FRESH_WATER, 1, 0, 0
 	dba QuestHint_G_CERULEAN_3_2, QuestSay_G_CERULEAN_3_2
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
-	dba QuestHint_G_CERULEAN_3_3, QuestSay_G_CERULEAN_3_3
 QuestSteps_G_CERULEAN_4:
-	db QSTEP_SHOW, TALKER_112, LOW(EKANS), HIGH(EKANS), 0, 0
+	db QSTEP_SHOW, TALKER_113, LOW(BEAUTIFLY), HIGH(BEAUTIFLY), 0, 0
 	dba QuestHint_G_CERULEAN_4_1, QuestSay_G_CERULEAN_4_1
 QuestSteps_G_CERULEAN_5:
-	db QSTEP_SHOW, TALKER_112, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
+	db QSTEP_SHOW, TALKER_112, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_CERULEAN_5_1, QuestSay_G_CERULEAN_5_1
 QuestSteps_G_CERULEAN_6:
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_6_1, QuestSay_G_CERULEAN_6_1
-	db QSTEP_VISIT, GROUP_ROUTE_25, MAP_ROUTE_25, 0, 0, 0
+	db QSTEP_GIVE, TALKER_162, AWAKENING, 1, 0, 0
 	dba QuestHint_G_CERULEAN_6_2, QuestSay_G_CERULEAN_6_2
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
-	dba QuestHint_G_CERULEAN_6_3, QuestSay_G_CERULEAN_6_3
 QuestSteps_G_CERULEAN_7:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_162, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
 	dba QuestHint_G_CERULEAN_7_1, QuestSay_G_CERULEAN_7_1
-	db QSTEP_VISIT, GROUP_ROUTE_25, MAP_ROUTE_25, 0, 0, 0
-	dba QuestHint_G_CERULEAN_7_2, QuestSay_G_CERULEAN_7_2
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
-	dba QuestHint_G_CERULEAN_7_3, QuestSay_G_CERULEAN_7_3
 QuestSteps_G_CERULEAN_8:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_8_1, QuestSay_G_CERULEAN_8_1
-	db QSTEP_FIND, FIND_85, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_89, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_8_2, QuestSay_G_CERULEAN_8_2
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_8_3, QuestSay_G_CERULEAN_8_3
 QuestSteps_G_CERULEAN_9:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_9_1, QuestSay_G_CERULEAN_9_1
-	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_9_2, QuestSay_G_CERULEAN_9_2
 QuestSteps_G_CERULEAN_10:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_10_1, QuestSay_G_CERULEAN_10_1
-	db QSTEP_EGG, TALKER_112, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_EGG, TALKER_162, LOW(PIDGEY), HIGH(PIDGEY), LOW(AIR_SLASH), 0 | (HIGH(AIR_SLASH) << 1)
 	dba QuestHint_G_CERULEAN_10_2, QuestSay_G_CERULEAN_10_2
 QuestSteps_G_CERULEAN_11:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_11_1, QuestSay_G_CERULEAN_11_1
-	db QSTEP_VISIT, GROUP_ROUTE_4, MAP_ROUTE_4, 0, 0, 0
+	db QSTEP_GIVE, TALKER_113, POTION, 1, 0, 0
 	dba QuestHint_G_CERULEAN_11_2, QuestSay_G_CERULEAN_11_2
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
-	dba QuestHint_G_CERULEAN_11_3, QuestSay_G_CERULEAN_11_3
 QuestSteps_G_CERULEAN_12:
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_12_1, QuestSay_G_CERULEAN_12_1
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_12_2, QuestSay_G_CERULEAN_12_2
 QuestSteps_G_CERULEAN_13:
-	db QSTEP_KO, LOW(BEAUTIFLY), HIGH(BEAUTIFLY), GROUP_ROUTE_25, MAP_ROUTE_25, 0 | (5 << 1)
+	db QSTEP_KO, LOW(CLEFAIRY), HIGH(CLEFAIRY), GROUP_ROUTE_4, MAP_ROUTE_4, 0 | (5 << 1)
 	dba QuestHint_G_CERULEAN_13_1, QuestSay_G_CERULEAN_13_1
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_13_2, QuestSay_G_CERULEAN_13_2
 QuestSteps_G_CERULEAN_14:
-	db QSTEP_SHOW, TALKER_112, LOW(DUSTOX), HIGH(DUSTOX), 0, 0
+	db QSTEP_SHOW, TALKER_112, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
 	dba QuestHint_G_CERULEAN_14_1, QuestSay_G_CERULEAN_14_1
 QuestSteps_G_CERULEAN_15:
-	db QSTEP_KO, LOW(VENONAT), HIGH(VENONAT), GROUP_ROUTE_25, MAP_ROUTE_25, 0 | (6 << 1)
+	db QSTEP_KO, LOW(CLEFAIRY), HIGH(CLEFAIRY), GROUP_ROUTE_4, MAP_ROUTE_4, 0 | (8 << 1)
 	dba QuestHint_G_CERULEAN_15_1, QuestSay_G_CERULEAN_15_1
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_15_2, QuestSay_G_CERULEAN_15_2
 QuestSteps_G_CERULEAN_16:
-	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_ROUTE_25, MAP_ROUTE_25, 0 | (6 << 1)
+	db QSTEP_KO, LOW(RATICATE), HIGH(RATICATE), GROUP_ROUTE_4, MAP_ROUTE_4, 0 | (8 << 1)
 	dba QuestHint_G_CERULEAN_16_1, QuestSay_G_CERULEAN_16_1
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_16_2, QuestSay_G_CERULEAN_16_2
 QuestSteps_G_CERULEAN_17:
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_17_1, QuestSay_G_CERULEAN_17_1
-	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_17_2, QuestSay_G_CERULEAN_17_2
 QuestSteps_G_CERULEAN_18:
-	db QSTEP_SHOW, TALKER_112, LOW(METAPOD), HIGH(METAPOD), 0, 0
+	db QSTEP_SHOW, TALKER_164, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_CERULEAN_18_1, QuestSay_G_CERULEAN_18_1
 QuestSteps_G_CERULEAN_19:
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_19_1, QuestSay_G_CERULEAN_19_1
-	db QSTEP_FIND, FIND_86, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_90, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_19_2, QuestSay_G_CERULEAN_19_2
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_19_3, QuestSay_G_CERULEAN_19_3
 QuestSteps_G_CERULEAN_20:
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_20_1, QuestSay_G_CERULEAN_20_1
-	db QSTEP_VISIT, GROUP_ROUTE_4, MAP_ROUTE_4, 0, 0, 0
+	db QSTEP_GIVE, TALKER_164, POTION, 1, 0, 0
 	dba QuestHint_G_CERULEAN_20_2, QuestSay_G_CERULEAN_20_2
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
-	dba QuestHint_G_CERULEAN_20_3, QuestSay_G_CERULEAN_20_3
 QuestSteps_G_CERULEAN_21:
 	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_21_1, QuestSay_G_CERULEAN_21_1
-	db QSTEP_VISIT, GROUP_ROUTE_4, MAP_ROUTE_4, 0, 0, 0
+	db QSTEP_GIVE, TALKER_112, POTION, 1, 0, 0
 	dba QuestHint_G_CERULEAN_21_2, QuestSay_G_CERULEAN_21_2
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
-	dba QuestHint_G_CERULEAN_21_3, QuestSay_G_CERULEAN_21_3
 QuestSteps_G_CERULEAN_22:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_22_1, QuestSay_G_CERULEAN_22_1
-	db QSTEP_FIND, FIND_87, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_91, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_22_2, QuestSay_G_CERULEAN_22_2
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_22_3, QuestSay_G_CERULEAN_22_3
 QuestSteps_G_CERULEAN_23:
-	db QSTEP_KO, LOW(RATTATA), HIGH(RATTATA), GROUP_ROUTE_4, MAP_ROUTE_4, 0 | (6 << 1)
+	db QSTEP_KO, LOW(SPEAROW), HIGH(SPEAROW), GROUP_ROUTE_4, MAP_ROUTE_4, 0 | (4 << 1)
 	dba QuestHint_G_CERULEAN_23_1, QuestSay_G_CERULEAN_23_1
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_23_2, QuestSay_G_CERULEAN_23_2
 QuestSteps_G_CERULEAN_24:
 	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_24_1, QuestSay_G_CERULEAN_24_1
-	db QSTEP_SHOW, TALKER_112, LOW(DUSTOX), HIGH(DUSTOX), 0, 0
+	db QSTEP_SHOW, TALKER_112, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_CERULEAN_24_2, QuestSay_G_CERULEAN_24_2
 QuestSteps_G_CERULEAN_25:
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_25_1, QuestSay_G_CERULEAN_25_1
-	db QSTEP_FIND, FIND_88, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_92, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_25_2, QuestSay_G_CERULEAN_25_2
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_25_3, QuestSay_G_CERULEAN_25_3
 QuestSteps_G_CERULEAN_26:
-	db QSTEP_KO, LOW(DUSTOX), HIGH(DUSTOX), GROUP_ROUTE_25, MAP_ROUTE_25, 0 | (8 << 1)
+	db QSTEP_KO, LOW(VENONAT), HIGH(VENONAT), GROUP_ROUTE_25, MAP_ROUTE_25, 0 | (6 << 1)
 	dba QuestHint_G_CERULEAN_26_1, QuestSay_G_CERULEAN_26_1
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_26_2, QuestSay_G_CERULEAN_26_2
 QuestSteps_G_CERULEAN_27:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_27_1, QuestSay_G_CERULEAN_27_1
-	db QSTEP_VISIT, GROUP_ROUTE_25, MAP_ROUTE_25, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_4, MAP_ROUTE_4, 0, 0, 0
 	dba QuestHint_G_CERULEAN_27_2, QuestSay_G_CERULEAN_27_2
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_27_3, QuestSay_G_CERULEAN_27_3
 QuestSteps_G_CERULEAN_28:
-	db QSTEP_SHOW, TALKER_112, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
+	db QSTEP_SHOW, TALKER_164, LOW(METAPOD), HIGH(METAPOD), 0, 0
 	dba QuestHint_G_CERULEAN_28_1, QuestSay_G_CERULEAN_28_1
 QuestSteps_G_CERULEAN_29:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_29_1, QuestSay_G_CERULEAN_29_1
-	db QSTEP_EGG, TALKER_112, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_EGG, TALKER_113, LOW(SPEAROW), HIGH(SPEAROW), 0, 0
 	dba QuestHint_G_CERULEAN_29_2, QuestSay_G_CERULEAN_29_2
 QuestSteps_G_CERULEAN_30:
 	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_30_1, QuestSay_G_CERULEAN_30_1
-	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_30_2, QuestSay_G_CERULEAN_30_2
 QuestSteps_G_CERULEAN_31:
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_31_1, QuestSay_G_CERULEAN_31_1
-	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_31_2, QuestSay_G_CERULEAN_31_2
 QuestSteps_G_VERMILION_0:
-	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_0_1, QuestSay_G_VERMILION_0_1
-	db QSTEP_FIND, FIND_89, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_93, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_0_2, QuestSay_G_VERMILION_0_2
-	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_0_3, QuestSay_G_VERMILION_0_3
 QuestSteps_G_VERMILION_1:
-	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_1_1, QuestSay_G_VERMILION_1_1
-	db QSTEP_EGG, TALKER_119, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_EGG, TALKER_115, LOW(PIDGEOTTO), HIGH(PIDGEOTTO), 0, 0
 	dba QuestHint_G_VERMILION_1_2, QuestSay_G_VERMILION_1_2
 QuestSteps_G_VERMILION_2:
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_2_1, QuestSay_G_VERMILION_2_1
-	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 0, 0
+	db QSTEP_GIVE, TALKER_163, REPEL, 1, 0, 0
 	dba QuestHint_G_VERMILION_2_2, QuestSay_G_VERMILION_2_2
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
-	dba QuestHint_G_VERMILION_2_3, QuestSay_G_VERMILION_2_3
 QuestSteps_G_VERMILION_3:
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_3_1, QuestSay_G_VERMILION_3_1
-	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 0, 0
+	db QSTEP_GIVE, TALKER_118, REPEL, 1, 0, 0
 	dba QuestHint_G_VERMILION_3_2, QuestSay_G_VERMILION_3_2
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
-	dba QuestHint_G_VERMILION_3_3, QuestSay_G_VERMILION_3_3
 QuestSteps_G_VERMILION_4:
-	db QSTEP_SHOW, TALKER_115, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_120, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_VERMILION_4_1, QuestSay_G_VERMILION_4_1
 QuestSteps_G_VERMILION_5:
 	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
@@ -28779,136 +28589,134 @@ QuestSteps_G_VERMILION_5:
 	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_5_2, QuestSay_G_VERMILION_5_2
 QuestSteps_G_VERMILION_6:
-	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_6_1, QuestSay_G_VERMILION_6_1
-	db QSTEP_SHOW, TALKER_115, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_6_2, QuestSay_G_VERMILION_6_2
 QuestSteps_G_VERMILION_7:
-	db QSTEP_KO, LOW(DUGTRIO), HIGH(DUGTRIO), GROUP_DIGLETTS_CAVE, MAP_DIGLETTS_CAVE, 0 | (8 << 1)
+	db QSTEP_KO, LOW(DUGTRIO), HIGH(DUGTRIO), GROUP_DIGLETTS_CAVE, MAP_DIGLETTS_CAVE, 0 | (6 << 1)
 	dba QuestHint_G_VERMILION_7_1, QuestSay_G_VERMILION_7_1
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_7_2, QuestSay_G_VERMILION_7_2
 QuestSteps_G_VERMILION_8:
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_8_1, QuestSay_G_VERMILION_8_1
-	db QSTEP_GIVE, TALKER_116, BERRY, 1, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 0, 0
 	dba QuestHint_G_VERMILION_8_2, QuestSay_G_VERMILION_8_2
+	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	dba QuestHint_G_VERMILION_8_3, QuestSay_G_VERMILION_8_3
 QuestSteps_G_VERMILION_9:
-	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_9_1, QuestSay_G_VERMILION_9_1
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_9_2, QuestSay_G_VERMILION_9_2
 QuestSteps_G_VERMILION_10:
 	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_10_1, QuestSay_G_VERMILION_10_1
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_10_2, QuestSay_G_VERMILION_10_2
 QuestSteps_G_VERMILION_11:
 	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_11_1, QuestSay_G_VERMILION_11_1
-	db QSTEP_VISIT, GROUP_DIGLETTS_CAVE, MAP_DIGLETTS_CAVE, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 0, 0
 	dba QuestHint_G_VERMILION_11_2, QuestSay_G_VERMILION_11_2
 	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_11_3, QuestSay_G_VERMILION_11_3
 QuestSteps_G_VERMILION_12:
-	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_12_1, QuestSay_G_VERMILION_12_1
-	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_12_2, QuestSay_G_VERMILION_12_2
 QuestSteps_G_VERMILION_13:
-	db QSTEP_SHOW, TALKER_116, LOW(DIGLETT), HIGH(DIGLETT), 0, 0
+	db QSTEP_SHOW, TALKER_120, LOW(MILTANK), HIGH(MILTANK), 0, 0
 	dba QuestHint_G_VERMILION_13_1, QuestSay_G_VERMILION_13_1
 QuestSteps_G_VERMILION_14:
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_14_1, QuestSay_G_VERMILION_14_1
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_14_2, QuestSay_G_VERMILION_14_2
 QuestSteps_G_VERMILION_15:
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_15_1, QuestSay_G_VERMILION_15_1
-	db QSTEP_VISIT, GROUP_DIGLETTS_CAVE, MAP_DIGLETTS_CAVE, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 0, 0
 	dba QuestHint_G_VERMILION_15_2, QuestSay_G_VERMILION_15_2
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_15_3, QuestSay_G_VERMILION_15_3
 QuestSteps_G_VERMILION_16:
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_16_1, QuestSay_G_VERMILION_16_1
-	db QSTEP_VISIT, GROUP_DIGLETTS_CAVE, MAP_DIGLETTS_CAVE, 0, 0, 0
+	db QSTEP_SHOW, TALKER_116, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_VERMILION_16_2, QuestSay_G_VERMILION_16_2
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
-	dba QuestHint_G_VERMILION_16_3, QuestSay_G_VERMILION_16_3
 QuestSteps_G_VERMILION_17:
 	db QSTEP_KO, LOW(MILTANK), HIGH(MILTANK), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (4 << 1)
 	dba QuestHint_G_VERMILION_17_1, QuestSay_G_VERMILION_17_1
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_17_2, QuestSay_G_VERMILION_17_2
 QuestSteps_G_VERMILION_18:
-	db QSTEP_KO, LOW(DIGLETT), HIGH(DIGLETT), GROUP_DIGLETTS_CAVE, MAP_DIGLETTS_CAVE, 0 | (8 << 1)
+	db QSTEP_KO, LOW(DIGLETT), HIGH(DIGLETT), GROUP_DIGLETTS_CAVE, MAP_DIGLETTS_CAVE, 0 | (6 << 1)
 	dba QuestHint_G_VERMILION_18_1, QuestSay_G_VERMILION_18_1
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_18_2, QuestSay_G_VERMILION_18_2
 QuestSteps_G_VERMILION_19:
-	db QSTEP_KO, LOW(PIDGEOTTO), HIGH(PIDGEOTTO), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (5 << 1)
+	db QSTEP_KO, LOW(PIDGEOTTO), HIGH(PIDGEOTTO), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (8 << 1)
 	dba QuestHint_G_VERMILION_19_1, QuestSay_G_VERMILION_19_1
-	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_19_2, QuestSay_G_VERMILION_19_2
 QuestSteps_G_VERMILION_20:
 	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_20_1, QuestSay_G_VERMILION_20_1
-	db QSTEP_FIND, FIND_90, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_94, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_20_2, QuestSay_G_VERMILION_20_2
 	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_20_3, QuestSay_G_VERMILION_20_3
 QuestSteps_G_VERMILION_21:
-	db QSTEP_SHOW, TALKER_115, LOW(DUGTRIO), HIGH(DUGTRIO), 0, 0
+	db QSTEP_SHOW, TALKER_117, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_VERMILION_21_1, QuestSay_G_VERMILION_21_1
 QuestSteps_G_VERMILION_22:
-	db QSTEP_SHOW, TALKER_118, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_116, LOW(MAGNEMITE), HIGH(MAGNEMITE), 0, 0
 	dba QuestHint_G_VERMILION_22_1, QuestSay_G_VERMILION_22_1
 QuestSteps_G_VERMILION_23:
-	db QSTEP_KO, LOW(RATTATA), HIGH(RATTATA), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (4 << 1)
+	db QSTEP_KO, LOW(MILTANK), HIGH(MILTANK), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (8 << 1)
 	dba QuestHint_G_VERMILION_23_1, QuestSay_G_VERMILION_23_1
 	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_23_2, QuestSay_G_VERMILION_23_2
 QuestSteps_G_VERMILION_24:
-	db QSTEP_SHOW, TALKER_118, LOW(MILTANK), HIGH(MILTANK), 0, 0
+	db QSTEP_SHOW, TALKER_115, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_VERMILION_24_1, QuestSay_G_VERMILION_24_1
 QuestSteps_G_VERMILION_25:
-	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_25_1, QuestSay_G_VERMILION_25_1
-	db QSTEP_FIND, FIND_91, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_95, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_25_2, QuestSay_G_VERMILION_25_2
-	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_25_3, QuestSay_G_VERMILION_25_3
 QuestSteps_G_VERMILION_26:
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_26_1, QuestSay_G_VERMILION_26_1
-	db QSTEP_EGG, TALKER_118, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_EGG, TALKER_120, LOW(MILTANK), HIGH(MILTANK), 0, 0
 	dba QuestHint_G_VERMILION_26_2, QuestSay_G_VERMILION_26_2
 QuestSteps_G_VERMILION_27:
 	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_27_1, QuestSay_G_VERMILION_27_1
-	db QSTEP_FIND, FIND_92, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_96, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_27_2, QuestSay_G_VERMILION_27_2
 	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_27_3, QuestSay_G_VERMILION_27_3
 QuestSteps_G_VERMILION_28:
-	db QSTEP_SHOW, TALKER_114, LOW(DUGTRIO), HIGH(DUGTRIO), 0, 0
+	db QSTEP_SHOW, TALKER_115, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
 	dba QuestHint_G_VERMILION_28_1, QuestSay_G_VERMILION_28_1
 QuestSteps_G_VERMILION_29:
-	db QSTEP_SHOW, TALKER_114, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_163, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_VERMILION_29_1, QuestSay_G_VERMILION_29_1
 QuestSteps_G_VERMILION_30:
-	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_30_1, QuestSay_G_VERMILION_30_1
-	db QSTEP_VISIT, GROUP_DIGLETTS_CAVE, MAP_DIGLETTS_CAVE, 0, 0, 0
+	db QSTEP_SHOW, TALKER_163, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_VERMILION_30_2, QuestSay_G_VERMILION_30_2
-	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
-	dba QuestHint_G_VERMILION_30_3, QuestSay_G_VERMILION_30_3
 QuestSteps_G_VERMILION_31:
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_31_1, QuestSay_G_VERMILION_31_1
-	db QSTEP_EGG, TALKER_118, LOW(DUGTRIO), HIGH(DUGTRIO), 0, 0
+	db QSTEP_EGG, TALKER_120, LOW(DIGLETT), HIGH(DIGLETT), 0, 0
 	dba QuestHint_G_VERMILION_31_2, QuestSay_G_VERMILION_31_2
 QuestSteps_G_LAVENDER_0:
 	db QSTEP_KO, LOW(HOPPIP), HIGH(HOPPIP), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (4 << 1)
@@ -28923,372 +28731,366 @@ QuestSteps_G_LAVENDER_1:
 	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_1_3, QuestSay_G_LAVENDER_1_3
 QuestSteps_G_LAVENDER_2:
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_2_1, QuestSay_G_LAVENDER_2_1
-	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_130, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_2_2, QuestSay_G_LAVENDER_2_2
 QuestSteps_G_LAVENDER_3:
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_3_1, QuestSay_G_LAVENDER_3_1
 	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_3_2, QuestSay_G_LAVENDER_3_2
 QuestSteps_G_LAVENDER_4:
-	db QSTEP_SHOW, TALKER_123, LOW(TAILLOW), HIGH(TAILLOW), 0, 0
+	db QSTEP_SHOW, TALKER_123, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
 	dba QuestHint_G_LAVENDER_4_1, QuestSay_G_LAVENDER_4_1
 QuestSteps_G_LAVENDER_5:
-	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_122, LOW(GASTLY), HIGH(GASTLY), 0, 0
 	dba QuestHint_G_LAVENDER_5_1, QuestSay_G_LAVENDER_5_1
-	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
-	dba QuestHint_G_LAVENDER_5_2, QuestSay_G_LAVENDER_5_2
-	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
-	dba QuestHint_G_LAVENDER_5_3, QuestSay_G_LAVENDER_5_3
 QuestSteps_G_LAVENDER_6:
-	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_6_1, QuestSay_G_LAVENDER_6_1
-	db QSTEP_EGG, TALKER_160, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
+	db QSTEP_EGG, TALKER_165, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_LAVENDER_6_2, QuestSay_G_LAVENDER_6_2
 QuestSteps_G_LAVENDER_7:
-	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (8 << 1)
+	db QSTEP_KO, LOW(POLIWAG), HIGH(POLIWAG), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (6 << 1)
 	dba QuestHint_G_LAVENDER_7_1, QuestSay_G_LAVENDER_7_1
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_7_2, QuestSay_G_LAVENDER_7_2
 QuestSteps_G_LAVENDER_8:
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_8_1, QuestSay_G_LAVENDER_8_1
-	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_8_2, QuestSay_G_LAVENDER_8_2
 QuestSteps_G_LAVENDER_9:
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_9_1, QuestSay_G_LAVENDER_9_1
-	db QSTEP_FIND, FIND_93, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_97, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_9_2, QuestSay_G_LAVENDER_9_2
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_9_3, QuestSay_G_LAVENDER_9_3
 QuestSteps_G_LAVENDER_10:
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_10_1, QuestSay_G_LAVENDER_10_1
-	db QSTEP_FIND, FIND_94, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_98, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_10_2, QuestSay_G_LAVENDER_10_2
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_10_3, QuestSay_G_LAVENDER_10_3
 QuestSteps_G_LAVENDER_11:
-	db QSTEP_KO, LOW(RATTATA), HIGH(RATTATA), GROUP_ROUTE_29, MAP_ROUTE_29, 0 | (4 << 1)
+	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (5 << 1)
 	dba QuestHint_G_LAVENDER_11_1, QuestSay_G_LAVENDER_11_1
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_168, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_11_2, QuestSay_G_LAVENDER_11_2
 QuestSteps_G_LAVENDER_12:
-	db QSTEP_SHOW, TALKER_123, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
+	db QSTEP_SHOW, TALKER_167, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
 	dba QuestHint_G_LAVENDER_12_1, QuestSay_G_LAVENDER_12_1
 QuestSteps_G_LAVENDER_13:
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_13_1, QuestSay_G_LAVENDER_13_1
-	db QSTEP_FIND, FIND_95, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_99, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_13_2, QuestSay_G_LAVENDER_13_2
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_13_3, QuestSay_G_LAVENDER_13_3
 QuestSteps_G_LAVENDER_14:
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_14_1, QuestSay_G_LAVENDER_14_1
-	db QSTEP_FIND, FIND_96, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_100, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_14_2, QuestSay_G_LAVENDER_14_2
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_14_3, QuestSay_G_LAVENDER_14_3
 QuestSteps_G_LAVENDER_15:
-	db QSTEP_SHOW, TALKER_123, LOW(GASTLY), HIGH(GASTLY), 0, 0
+	db QSTEP_SHOW, TALKER_121, LOW(TAILLOW), HIGH(TAILLOW), 0, 0
 	dba QuestHint_G_LAVENDER_15_1, QuestSay_G_LAVENDER_15_1
 QuestSteps_G_LAVENDER_16:
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_16_1, QuestSay_G_LAVENDER_16_1
-	db QSTEP_VISIT, GROUP_ROUTE_31, MAP_ROUTE_31, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
 	dba QuestHint_G_LAVENDER_16_2, QuestSay_G_LAVENDER_16_2
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_16_3, QuestSay_G_LAVENDER_16_3
 QuestSteps_G_LAVENDER_17:
-	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_17_1, QuestSay_G_LAVENDER_17_1
-	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
 	dba QuestHint_G_LAVENDER_17_2, QuestSay_G_LAVENDER_17_2
+	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	dba QuestHint_G_LAVENDER_17_3, QuestSay_G_LAVENDER_17_3
 QuestSteps_G_LAVENDER_18:
 	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_18_1, QuestSay_G_LAVENDER_18_1
-	db QSTEP_EGG, TALKER_121, LOW(GASTLY), HIGH(GASTLY), 0, 0
+	db QSTEP_EGG, TALKER_121, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_LAVENDER_18_2, QuestSay_G_LAVENDER_18_2
 QuestSteps_G_LAVENDER_19:
-	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_19_1, QuestSay_G_LAVENDER_19_1
-	db QSTEP_VISIT, GROUP_ROUTE_31, MAP_ROUTE_31, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
 	dba QuestHint_G_LAVENDER_19_2, QuestSay_G_LAVENDER_19_2
-	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_19_3, QuestSay_G_LAVENDER_19_3
 QuestSteps_G_LAVENDER_20:
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_124, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
 	dba QuestHint_G_LAVENDER_20_1, QuestSay_G_LAVENDER_20_1
-	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
-	dba QuestHint_G_LAVENDER_20_2, QuestSay_G_LAVENDER_20_2
 QuestSteps_G_LAVENDER_21:
 	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_21_1, QuestSay_G_LAVENDER_21_1
-	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_21_2, QuestSay_G_LAVENDER_21_2
 QuestSteps_G_LAVENDER_22:
-	db QSTEP_KO, LOW(POLIWAG), HIGH(POLIWAG), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (5 << 1)
+	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (4 << 1)
 	dba QuestHint_G_LAVENDER_22_1, QuestSay_G_LAVENDER_22_1
-	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_22_2, QuestSay_G_LAVENDER_22_2
 QuestSteps_G_LAVENDER_23:
-	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_23_1, QuestSay_G_LAVENDER_23_1
-	db QSTEP_VISIT, GROUP_ROUTE_31, MAP_ROUTE_31, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
 	dba QuestHint_G_LAVENDER_23_2, QuestSay_G_LAVENDER_23_2
-	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_23_3, QuestSay_G_LAVENDER_23_3
 QuestSteps_G_LAVENDER_24:
-	db QSTEP_SHOW, TALKER_121, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_SHOW, TALKER_167, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
 	dba QuestHint_G_LAVENDER_24_1, QuestSay_G_LAVENDER_24_1
 QuestSteps_G_LAVENDER_25:
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_25_1, QuestSay_G_LAVENDER_25_1
-	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
+	db QSTEP_GIVE, TALKER_121, REPEL, 1, 0, 0
 	dba QuestHint_G_LAVENDER_25_2, QuestSay_G_LAVENDER_25_2
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
-	dba QuestHint_G_LAVENDER_25_3, QuestSay_G_LAVENDER_25_3
 QuestSteps_G_LAVENDER_26:
-	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_168, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_26_1, QuestSay_G_LAVENDER_26_1
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_26_2, QuestSay_G_LAVENDER_26_2
 QuestSteps_G_LAVENDER_27:
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_27_1, QuestSay_G_LAVENDER_27_1
-	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_130, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_27_2, QuestSay_G_LAVENDER_27_2
 QuestSteps_G_LAVENDER_28:
-	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (6 << 1)
+	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
 	dba QuestHint_G_LAVENDER_28_1, QuestSay_G_LAVENDER_28_1
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_28_2, QuestSay_G_LAVENDER_28_2
 QuestSteps_G_LAVENDER_29:
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_29_1, QuestSay_G_LAVENDER_29_1
-	db QSTEP_SHOW, TALKER_123, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
 	dba QuestHint_G_LAVENDER_29_2, QuestSay_G_LAVENDER_29_2
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	dba QuestHint_G_LAVENDER_29_3, QuestSay_G_LAVENDER_29_3
 QuestSteps_G_LAVENDER_30:
-	db QSTEP_SHOW, TALKER_121, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_SHOW, TALKER_124, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
 	dba QuestHint_G_LAVENDER_30_1, QuestSay_G_LAVENDER_30_1
 QuestSteps_G_LAVENDER_31:
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_31_1, QuestSay_G_LAVENDER_31_1
-	db QSTEP_EGG, TALKER_121, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_EGG, TALKER_165, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_LAVENDER_31_2, QuestSay_G_LAVENDER_31_2
 QuestSteps_G_CELADON_0:
-	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_0_1, QuestSay_G_CELADON_0_1
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_0_2, QuestSay_G_CELADON_0_2
 QuestSteps_G_CELADON_1:
-	db QSTEP_KO, LOW(WURMPLE), HIGH(WURMPLE), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (8 << 1)
+	db QSTEP_KO, LOW(HOPPIP), HIGH(HOPPIP), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (5 << 1)
 	dba QuestHint_G_CELADON_1_1, QuestSay_G_CELADON_1_1
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_1_2, QuestSay_G_CELADON_1_2
 QuestSteps_G_CELADON_2:
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_2_1, QuestSay_G_CELADON_2_1
-	db QSTEP_EGG, TALKER_125, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
+	db QSTEP_EGG, TALKER_169, LOW(SENTRET), HIGH(SENTRET), 0, 0
 	dba QuestHint_G_CELADON_2_2, QuestSay_G_CELADON_2_2
 QuestSteps_G_CELADON_3:
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_128, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_3_1, QuestSay_G_CELADON_3_1
-	db QSTEP_FIND, FIND_97, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_101, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_3_2, QuestSay_G_CELADON_3_2
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_128, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_3_3, QuestSay_G_CELADON_3_3
 QuestSteps_G_CELADON_4:
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_4_1, QuestSay_G_CELADON_4_1
-	db QSTEP_FIND, FIND_98, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_102, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_4_2, QuestSay_G_CELADON_4_2
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_4_3, QuestSay_G_CELADON_4_3
 QuestSteps_G_CELADON_5:
-	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_170, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_5_1, QuestSay_G_CELADON_5_1
-	db QSTEP_FIND, FIND_99, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_103, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_5_2, QuestSay_G_CELADON_5_2
-	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_170, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_5_3, QuestSay_G_CELADON_5_3
 QuestSteps_G_CELADON_6:
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_6_1, QuestSay_G_CELADON_6_1
-	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
+	db QSTEP_GIVE, TALKER_127, AWAKENING, 1, 0, 0
 	dba QuestHint_G_CELADON_6_2, QuestSay_G_CELADON_6_2
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
-	dba QuestHint_G_CELADON_6_3, QuestSay_G_CELADON_6_3
 QuestSteps_G_CELADON_7:
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
-	dba QuestHint_G_CELADON_7_1, QuestSay_G_CELADON_7_1
-	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
-	dba QuestHint_G_CELADON_7_2, QuestSay_G_CELADON_7_2
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
-	dba QuestHint_G_CELADON_7_3, QuestSay_G_CELADON_7_3
-QuestSteps_G_CELADON_8:
-	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
-	dba QuestHint_G_CELADON_8_1, QuestSay_G_CELADON_8_1
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
-	dba QuestHint_G_CELADON_8_2, QuestSay_G_CELADON_8_2
-QuestSteps_G_CELADON_9:
 	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	dba QuestHint_G_CELADON_7_1, QuestSay_G_CELADON_7_1
+	db QSTEP_GIVE, TALKER_125, ANTIDOTE, 1, 0, 0
+	dba QuestHint_G_CELADON_7_2, QuestSay_G_CELADON_7_2
+QuestSteps_G_CELADON_8:
+	db QSTEP_SHOW, TALKER_128, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
+	dba QuestHint_G_CELADON_8_1, QuestSay_G_CELADON_8_1
+QuestSteps_G_CELADON_9:
+	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_9_1, QuestSay_G_CELADON_9_1
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_171, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_9_2, QuestSay_G_CELADON_9_2
 QuestSteps_G_CELADON_10:
-	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_10_1, QuestSay_G_CELADON_10_1
-	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
+	db QSTEP_GIVE, TALKER_131, REPEL, 1, 0, 0
 	dba QuestHint_G_CELADON_10_2, QuestSay_G_CELADON_10_2
-	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
-	dba QuestHint_G_CELADON_10_3, QuestSay_G_CELADON_10_3
 QuestSteps_G_CELADON_11:
-	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_170, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_11_1, QuestSay_G_CELADON_11_1
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_11_2, QuestSay_G_CELADON_11_2
 QuestSteps_G_CELADON_12:
-	db QSTEP_KO, LOW(GASTLY), HIGH(GASTLY), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (4 << 1)
+	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_29, MAP_ROUTE_29, 0 | (8 << 1)
 	dba QuestHint_G_CELADON_12_1, QuestSay_G_CELADON_12_1
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_12_2, QuestSay_G_CELADON_12_2
 QuestSteps_G_CELADON_13:
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_13_1, QuestSay_G_CELADON_13_1
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_13_2, QuestSay_G_CELADON_13_2
 QuestSteps_G_CELADON_14:
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_14_1, QuestSay_G_CELADON_14_1
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_125, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_CELADON_14_2, QuestSay_G_CELADON_14_2
 QuestSteps_G_CELADON_15:
-	db QSTEP_KO, LOW(SPINARAK), HIGH(SPINARAK), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (8 << 1)
+	db QSTEP_KO, LOW(HOPPIP), HIGH(HOPPIP), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (5 << 1)
 	dba QuestHint_G_CELADON_15_1, QuestSay_G_CELADON_15_1
-	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_15_2, QuestSay_G_CELADON_15_2
 QuestSteps_G_CELADON_16:
 	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_16_1, QuestSay_G_CELADON_16_1
-	db QSTEP_FIND, FIND_100, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_104, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_16_2, QuestSay_G_CELADON_16_2
 	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_16_3, QuestSay_G_CELADON_16_3
 QuestSteps_G_CELADON_17:
-	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (6 << 1)
+	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (4 << 1)
 	dba QuestHint_G_CELADON_17_1, QuestSay_G_CELADON_17_1
-	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_17_2, QuestSay_G_CELADON_17_2
 QuestSteps_G_CELADON_18:
-	db QSTEP_SHOW, TALKER_125, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_18_1, QuestSay_G_CELADON_18_1
+	db QSTEP_EGG, TALKER_131, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
+	dba QuestHint_G_CELADON_18_2, QuestSay_G_CELADON_18_2
 QuestSteps_G_CELADON_19:
-	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_19_1, QuestSay_G_CELADON_19_1
-	db QSTEP_SHOW, TALKER_129, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
 	dba QuestHint_G_CELADON_19_2, QuestSay_G_CELADON_19_2
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	dba QuestHint_G_CELADON_19_3, QuestSay_G_CELADON_19_3
 QuestSteps_G_CELADON_20:
-	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (4 << 1)
+	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (6 << 1)
 	dba QuestHint_G_CELADON_20_1, QuestSay_G_CELADON_20_1
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_20_2, QuestSay_G_CELADON_20_2
 QuestSteps_G_CELADON_21:
-	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_21_1, QuestSay_G_CELADON_21_1
-	db QSTEP_GIVE, TALKER_129, BERRY, 1, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
 	dba QuestHint_G_CELADON_21_2, QuestSay_G_CELADON_21_2
+	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
+	dba QuestHint_G_CELADON_21_3, QuestSay_G_CELADON_21_3
 QuestSteps_G_CELADON_22:
-	db QSTEP_SHOW, TALKER_129, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_128, LOW(GASTLY), HIGH(GASTLY), 0, 0
 	dba QuestHint_G_CELADON_22_1, QuestSay_G_CELADON_22_1
 QuestSteps_G_CELADON_23:
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_23_1, QuestSay_G_CELADON_23_1
-	db QSTEP_SHOW, TALKER_163, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_SHOW, TALKER_129, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
 	dba QuestHint_G_CELADON_23_2, QuestSay_G_CELADON_23_2
 QuestSteps_G_CELADON_24:
-	db QSTEP_SHOW, TALKER_161, LOW(SEEDOT), HIGH(SEEDOT), 0, 0
+	db QSTEP_SHOW, TALKER_130, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
 	dba QuestHint_G_CELADON_24_1, QuestSay_G_CELADON_24_1
 QuestSteps_G_CELADON_25:
-	db QSTEP_SHOW, TALKER_129, LOW(SENTRET), HIGH(SENTRET), 0, 0
+	db QSTEP_SHOW, TALKER_129, LOW(POOCHYENA), HIGH(POOCHYENA), 0, 0
 	dba QuestHint_G_CELADON_25_1, QuestSay_G_CELADON_25_1
 QuestSteps_G_CELADON_26:
-	db QSTEP_SHOW, TALKER_129, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
+	db QSTEP_SHOW, TALKER_169, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_CELADON_26_1, QuestSay_G_CELADON_26_1
 QuestSteps_G_CELADON_27:
-	db QSTEP_SHOW, TALKER_163, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
+	db QSTEP_SHOW, TALKER_125, LOW(SEEDOT), HIGH(SEEDOT), 0, 0
 	dba QuestHint_G_CELADON_27_1, QuestSay_G_CELADON_27_1
 QuestSteps_G_CELADON_28:
 	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_28_1, QuestSay_G_CELADON_28_1
-	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
 	dba QuestHint_G_CELADON_28_2, QuestSay_G_CELADON_28_2
 	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_28_3, QuestSay_G_CELADON_28_3
 QuestSteps_G_CELADON_29:
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_29_1, QuestSay_G_CELADON_29_1
-	db QSTEP_EGG, TALKER_161, LOW(SENTRET), HIGH(SENTRET), 0, 0
+	db QSTEP_EGG, TALKER_131, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
 	dba QuestHint_G_CELADON_29_2, QuestSay_G_CELADON_29_2
 QuestSteps_G_CELADON_30:
-	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_128, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_30_1, QuestSay_G_CELADON_30_1
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_30_2, QuestSay_G_CELADON_30_2
 QuestSteps_G_CELADON_31:
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_31_1, QuestSay_G_CELADON_31_1
-	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_31_2, QuestSay_G_CELADON_31_2
 QuestSteps_G_SAFFRON_0:
 	db QSTEP_KO, LOW(MAGNEMITE), HIGH(MAGNEMITE), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (8 << 1)
 	dba QuestHint_G_SAFFRON_0_1, QuestSay_G_SAFFRON_0_1
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_0_2, QuestSay_G_SAFFRON_0_2
 QuestSteps_G_SAFFRON_1:
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_173, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_1_1, QuestSay_G_SAFFRON_1_1
-	db QSTEP_EGG, TALKER_134, LOW(PIDGEOTTO), HIGH(PIDGEOTTO), 0, 0
+	db QSTEP_EGG, TALKER_173, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_SAFFRON_1_2, QuestSay_G_SAFFRON_1_2
 QuestSteps_G_SAFFRON_2:
-	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_2_1, QuestSay_G_SAFFRON_2_1
-	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_2_2, QuestSay_G_SAFFRON_2_2
 QuestSteps_G_SAFFRON_3:
-	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_3_1, QuestSay_G_SAFFRON_3_1
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_3_2, QuestSay_G_SAFFRON_3_2
 QuestSteps_G_SAFFRON_4:
-	db QSTEP_SHOW, TALKER_162, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_132, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_SAFFRON_4_1, QuestSay_G_SAFFRON_4_1
 QuestSteps_G_SAFFRON_5:
-	db QSTEP_SHOW, TALKER_162, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_173, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_SAFFRON_5_1, QuestSay_G_SAFFRON_5_1
 QuestSteps_G_SAFFRON_6:
-	db QSTEP_SHOW, TALKER_133, LOW(HYPNO), HIGH(HYPNO), 0, 0
+	db QSTEP_SHOW, TALKER_135, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
 	dba QuestHint_G_SAFFRON_6_1, QuestSay_G_SAFFRON_6_1
 QuestSteps_G_SAFFRON_7:
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_7_1, QuestSay_G_SAFFRON_7_1
-	db QSTEP_FIND, FIND_101, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_105, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_7_2, QuestSay_G_SAFFRON_7_2
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_7_3, QuestSay_G_SAFFRON_7_3
 QuestSteps_G_SAFFRON_8:
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_8_1, QuestSay_G_SAFFRON_8_1
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_8_2, QuestSay_G_SAFFRON_8_2
 QuestSteps_G_SAFFRON_9:
 	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_9_1, QuestSay_G_SAFFRON_9_1
-	db QSTEP_EGG, TALKER_133, LOW(PIDGEOTTO), HIGH(PIDGEOTTO), 0, 0
+	db QSTEP_EGG, TALKER_133, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_SAFFRON_9_2, QuestSay_G_SAFFRON_9_2
 QuestSteps_G_SAFFRON_10:
 	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
@@ -29298,124 +29100,114 @@ QuestSteps_G_SAFFRON_10:
 	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_10_3, QuestSay_G_SAFFRON_10_3
 QuestSteps_G_SAFFRON_11:
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_173, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_11_1, QuestSay_G_SAFFRON_11_1
-	db QSTEP_FIND, FIND_102, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_106, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_11_2, QuestSay_G_SAFFRON_11_2
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_173, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_11_3, QuestSay_G_SAFFRON_11_3
 QuestSteps_G_SAFFRON_12:
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_12_1, QuestSay_G_SAFFRON_12_1
-	db QSTEP_SHOW, TALKER_162, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_GIVE, TALKER_172, REPEL, 1, 0, 0
 	dba QuestHint_G_SAFFRON_12_2, QuestSay_G_SAFFRON_12_2
 QuestSteps_G_SAFFRON_13:
 	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_13_1, QuestSay_G_SAFFRON_13_1
-	db QSTEP_GIVE, TALKER_133, ANTIDOTE, 1, 0, 0
+	db QSTEP_SHOW, TALKER_133, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_SAFFRON_13_2, QuestSay_G_SAFFRON_13_2
 QuestSteps_G_SAFFRON_14:
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_14_1, QuestSay_G_SAFFRON_14_1
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_14_2, QuestSay_G_SAFFRON_14_2
 QuestSteps_G_SAFFRON_15:
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_15_1, QuestSay_G_SAFFRON_15_1
-	db QSTEP_FIND, FIND_103, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_107, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_15_2, QuestSay_G_SAFFRON_15_2
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_15_3, QuestSay_G_SAFFRON_15_3
 QuestSteps_G_SAFFRON_16:
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_172, LOW(MAGNEMITE), HIGH(MAGNEMITE), 0, 0
 	dba QuestHint_G_SAFFRON_16_1, QuestSay_G_SAFFRON_16_1
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
-	dba QuestHint_G_SAFFRON_16_2, QuestSay_G_SAFFRON_16_2
 QuestSteps_G_SAFFRON_17:
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_17_1, QuestSay_G_SAFFRON_17_1
-	db QSTEP_VISIT, GROUP_ROUTE_11, MAP_ROUTE_11, 0, 0, 0
+	db QSTEP_GIVE, TALKER_172, POTION, 1, 0, 0
 	dba QuestHint_G_SAFFRON_17_2, QuestSay_G_SAFFRON_17_2
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
-	dba QuestHint_G_SAFFRON_17_3, QuestSay_G_SAFFRON_17_3
 QuestSteps_G_SAFFRON_18:
 	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_18_1, QuestSay_G_SAFFRON_18_1
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_18_2, QuestSay_G_SAFFRON_18_2
 QuestSteps_G_SAFFRON_19:
-	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_19_1, QuestSay_G_SAFFRON_19_1
-	db QSTEP_SHOW, TALKER_165, LOW(HYPNO), HIGH(HYPNO), 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_19_2, QuestSay_G_SAFFRON_19_2
 QuestSteps_G_SAFFRON_20:
-	db QSTEP_KO, LOW(PIDGEOTTO), HIGH(PIDGEOTTO), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (8 << 1)
+	db QSTEP_KO, LOW(PIDGEOTTO), HIGH(PIDGEOTTO), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (5 << 1)
 	dba QuestHint_G_SAFFRON_20_1, QuestSay_G_SAFFRON_20_1
-	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_20_2, QuestSay_G_SAFFRON_20_2
 QuestSteps_G_SAFFRON_21:
-	db QSTEP_SHOW, TALKER_165, LOW(HYPNO), HIGH(HYPNO), 0, 0
+	db QSTEP_SHOW, TALKER_135, LOW(MAGNEMITE), HIGH(MAGNEMITE), 0, 0
 	dba QuestHint_G_SAFFRON_21_1, QuestSay_G_SAFFRON_21_1
 QuestSteps_G_SAFFRON_22:
-	db QSTEP_KO, LOW(HYPNO), HIGH(HYPNO), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (5 << 1)
+	db QSTEP_KO, LOW(NOCTOWL), HIGH(NOCTOWL), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (5 << 1)
 	dba QuestHint_G_SAFFRON_22_1, QuestSay_G_SAFFRON_22_1
-	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_22_2, QuestSay_G_SAFFRON_22_2
 QuestSteps_G_SAFFRON_23:
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_23_1, QuestSay_G_SAFFRON_23_1
-	db QSTEP_VISIT, GROUP_ROUTE_11, MAP_ROUTE_11, 0, 0, 0
+	db QSTEP_SHOW, TALKER_132, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_SAFFRON_23_2, QuestSay_G_SAFFRON_23_2
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
-	dba QuestHint_G_SAFFRON_23_3, QuestSay_G_SAFFRON_23_3
 
 SECTION "Generic Quest Steps 4", ROMX
 
 QuestSteps_G_SAFFRON_24:
-	db QSTEP_SHOW, TALKER_133, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
+	db QSTEP_SHOW, TALKER_135, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_SAFFRON_24_1, QuestSay_G_SAFFRON_24_1
 QuestSteps_G_SAFFRON_25:
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_25_1, QuestSay_G_SAFFRON_25_1
 	db QSTEP_VISIT, GROUP_ROUTE_11, MAP_ROUTE_11, 0, 0, 0
 	dba QuestHint_G_SAFFRON_25_2, QuestSay_G_SAFFRON_25_2
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_25_3, QuestSay_G_SAFFRON_25_3
 QuestSteps_G_SAFFRON_26:
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_26_1, QuestSay_G_SAFFRON_26_1
-	db QSTEP_VISIT, GROUP_ROUTE_11, MAP_ROUTE_11, 0, 0, 0
+	db QSTEP_GIVE, TALKER_132, BERRY, 1, 0, 0
 	dba QuestHint_G_SAFFRON_26_2, QuestSay_G_SAFFRON_26_2
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
-	dba QuestHint_G_SAFFRON_26_3, QuestSay_G_SAFFRON_26_3
 QuestSteps_G_SAFFRON_27:
-	db QSTEP_KO, LOW(HOPPIP), HIGH(HOPPIP), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (4 << 1)
+	db QSTEP_KO, LOW(RATICATE), HIGH(RATICATE), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (4 << 1)
 	dba QuestHint_G_SAFFRON_27_1, QuestSay_G_SAFFRON_27_1
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_27_2, QuestSay_G_SAFFRON_27_2
 QuestSteps_G_SAFFRON_28:
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_28_1, QuestSay_G_SAFFRON_28_1
-	db QSTEP_VISIT, GROUP_ROUTE_11, MAP_ROUTE_11, 0, 0, 0
+	db QSTEP_GIVE, TALKER_133, ESCAPE_ROPE, 1, 0, 0
 	dba QuestHint_G_SAFFRON_28_2, QuestSay_G_SAFFRON_28_2
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
-	dba QuestHint_G_SAFFRON_28_3, QuestSay_G_SAFFRON_28_3
 QuestSteps_G_SAFFRON_29:
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_173, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_29_1, QuestSay_G_SAFFRON_29_1
-	db QSTEP_FIND, FIND_104, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_108, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_29_2, QuestSay_G_SAFFRON_29_2
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_173, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_29_3, QuestSay_G_SAFFRON_29_3
 QuestSteps_G_SAFFRON_30:
-	db QSTEP_KO, LOW(HOPPIP), HIGH(HOPPIP), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (5 << 1)
+	db QSTEP_KO, LOW(HOPPIP), HIGH(HOPPIP), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (6 << 1)
 	dba QuestHint_G_SAFFRON_30_1, QuestSay_G_SAFFRON_30_1
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_30_2, QuestSay_G_SAFFRON_30_2
 QuestSteps_G_SAFFRON_31:
-	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_171, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_31_1, QuestSay_G_SAFFRON_31_1
-	db QSTEP_EGG, TALKER_135, LOW(HYPNO), HIGH(HYPNO), 0, 0
+	db QSTEP_EGG, TALKER_171, LOW(HYPNO), HIGH(HYPNO), 0, 0
 	dba QuestHint_G_SAFFRON_31_2, QuestSay_G_SAFFRON_31_2
 QuestSteps_G_FUCHSIA_0:
 	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
@@ -29423,263 +29215,257 @@ QuestSteps_G_FUCHSIA_0:
 	db QSTEP_SHOW, TALKER_138, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
 	dba QuestHint_G_FUCHSIA_0_2, QuestSay_G_FUCHSIA_0_2
 QuestSteps_G_FUCHSIA_1:
-	db QSTEP_SHOW, TALKER_136, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
+	db QSTEP_SHOW, TALKER_136, LOW(POOCHYENA), HIGH(POOCHYENA), 0, 0
 	dba QuestHint_G_FUCHSIA_1_1, QuestSay_G_FUCHSIA_1_1
 QuestSteps_G_FUCHSIA_2:
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_2_1, QuestSay_G_FUCHSIA_2_1
-	db QSTEP_VISIT, GROUP_ROUTE_31, MAP_ROUTE_31, 0, 0, 0
+	db QSTEP_GIVE, TALKER_136, ANTIDOTE, 1, 0, 0
 	dba QuestHint_G_FUCHSIA_2_2, QuestSay_G_FUCHSIA_2_2
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
-	dba QuestHint_G_FUCHSIA_2_3, QuestSay_G_FUCHSIA_2_3
 QuestSteps_G_FUCHSIA_3:
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_3_1, QuestSay_G_FUCHSIA_3_1
-	db QSTEP_EGG, TALKER_138, LOW(ZIGZAGOON), HIGH(ZIGZAGOON), 0, 0
+	db QSTEP_EGG, TALKER_136, LOW(SEEDOT), HIGH(SEEDOT), 0, 0
 	dba QuestHint_G_FUCHSIA_3_2, QuestSay_G_FUCHSIA_3_2
 QuestSteps_G_FUCHSIA_4:
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_4_1, QuestSay_G_FUCHSIA_4_1
-	db QSTEP_FIND, FIND_105, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_109, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_4_2, QuestSay_G_FUCHSIA_4_2
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_4_3, QuestSay_G_FUCHSIA_4_3
 QuestSteps_G_FUCHSIA_5:
-	db QSTEP_SHOW, TALKER_167, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
+	db QSTEP_SHOW, TALKER_137, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
 	dba QuestHint_G_FUCHSIA_5_1, QuestSay_G_FUCHSIA_5_1
 QuestSteps_G_FUCHSIA_6:
-	db QSTEP_SHOW, TALKER_167, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
+	db QSTEP_SHOW, TALKER_138, LOW(GASTLY), HIGH(GASTLY), 0, 0
 	dba QuestHint_G_FUCHSIA_6_1, QuestSay_G_FUCHSIA_6_1
 QuestSteps_G_FUCHSIA_7:
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_7_1, QuestSay_G_FUCHSIA_7_1
-	db QSTEP_FIND, FIND_106, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_110, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_7_2, QuestSay_G_FUCHSIA_7_2
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_7_3, QuestSay_G_FUCHSIA_7_3
 QuestSteps_G_FUCHSIA_8:
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_8_1, QuestSay_G_FUCHSIA_8_1
-	db QSTEP_FIND, FIND_107, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_111, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_8_2, QuestSay_G_FUCHSIA_8_2
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_8_3, QuestSay_G_FUCHSIA_8_3
 QuestSteps_G_FUCHSIA_9:
-	db QSTEP_SHOW, TALKER_137, LOW(POLIWAG), HIGH(POLIWAG), 0, 0
+	db QSTEP_SHOW, TALKER_138, LOW(POLIWAG), HIGH(POLIWAG), 0, 0
 	dba QuestHint_G_FUCHSIA_9_1, QuestSay_G_FUCHSIA_9_1
 QuestSteps_G_FUCHSIA_10:
-	db QSTEP_SHOW, TALKER_137, LOW(POLIWAG), HIGH(POLIWAG), 0, 0
+	db QSTEP_SHOW, TALKER_137, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
 	dba QuestHint_G_FUCHSIA_10_1, QuestSay_G_FUCHSIA_10_1
 QuestSteps_G_FUCHSIA_11:
-	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_11_1, QuestSay_G_FUCHSIA_11_1
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_11_2, QuestSay_G_FUCHSIA_11_2
 QuestSteps_G_FUCHSIA_12:
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
-	dba QuestHint_G_FUCHSIA_12_1, QuestSay_G_FUCHSIA_12_1
-	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
-	dba QuestHint_G_FUCHSIA_12_2, QuestSay_G_FUCHSIA_12_2
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
-	dba QuestHint_G_FUCHSIA_12_3, QuestSay_G_FUCHSIA_12_3
-QuestSteps_G_FUCHSIA_13:
-	db QSTEP_KO, LOW(SPINARAK), HIGH(SPINARAK), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (5 << 1)
-	dba QuestHint_G_FUCHSIA_13_1, QuestSay_G_FUCHSIA_13_1
 	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	dba QuestHint_G_FUCHSIA_12_1, QuestSay_G_FUCHSIA_12_1
+	db QSTEP_GIVE, TALKER_138, LEMONADE, 1, 0, 0
+	dba QuestHint_G_FUCHSIA_12_2, QuestSay_G_FUCHSIA_12_2
+QuestSteps_G_FUCHSIA_13:
+	db QSTEP_KO, LOW(WURMPLE), HIGH(WURMPLE), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (5 << 1)
+	dba QuestHint_G_FUCHSIA_13_1, QuestSay_G_FUCHSIA_13_1
+	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_13_2, QuestSay_G_FUCHSIA_13_2
 QuestSteps_G_FUCHSIA_14:
-	db QSTEP_KO, LOW(WEEDLE), HIGH(WEEDLE), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
+	db QSTEP_KO, LOW(HOPPIP), HIGH(HOPPIP), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (6 << 1)
 	dba QuestHint_G_FUCHSIA_14_1, QuestSay_G_FUCHSIA_14_1
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_14_2, QuestSay_G_FUCHSIA_14_2
 QuestSteps_G_FUCHSIA_15:
-	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (8 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (5 << 1)
 	dba QuestHint_G_FUCHSIA_15_1, QuestSay_G_FUCHSIA_15_1
-	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_15_2, QuestSay_G_FUCHSIA_15_2
 QuestSteps_G_FUCHSIA_16:
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_16_1, QuestSay_G_FUCHSIA_16_1
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_16_2, QuestSay_G_FUCHSIA_16_2
 QuestSteps_G_FUCHSIA_17:
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_17_1, QuestSay_G_FUCHSIA_17_1
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_17_2, QuestSay_G_FUCHSIA_17_2
 QuestSteps_G_FUCHSIA_18:
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_18_1, QuestSay_G_FUCHSIA_18_1
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_18_2, QuestSay_G_FUCHSIA_18_2
 QuestSteps_G_FUCHSIA_19:
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_19_1, QuestSay_G_FUCHSIA_19_1
-	db QSTEP_FIND, FIND_108, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_112, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_19_2, QuestSay_G_FUCHSIA_19_2
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_19_3, QuestSay_G_FUCHSIA_19_3
 QuestSteps_G_FUCHSIA_20:
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_20_1, QuestSay_G_FUCHSIA_20_1
-	db QSTEP_SHOW, TALKER_167, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_20_2, QuestSay_G_FUCHSIA_20_2
 QuestSteps_G_FUCHSIA_21:
-	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (5 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
 	dba QuestHint_G_FUCHSIA_21_1, QuestSay_G_FUCHSIA_21_1
-	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_21_2, QuestSay_G_FUCHSIA_21_2
 QuestSteps_G_FUCHSIA_22:
-	db QSTEP_SHOW, TALKER_137, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_SHOW, TALKER_136, LOW(GASTLY), HIGH(GASTLY), 0, 0
 	dba QuestHint_G_FUCHSIA_22_1, QuestSay_G_FUCHSIA_22_1
 QuestSteps_G_FUCHSIA_23:
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_23_1, QuestSay_G_FUCHSIA_23_1
-	db QSTEP_EGG, TALKER_167, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_EGG, TALKER_138, LOW(POLIWAG), HIGH(POLIWAG), LOW(SPLASH), 0 | (HIGH(SPLASH) << 1)
 	dba QuestHint_G_FUCHSIA_23_2, QuestSay_G_FUCHSIA_23_2
 QuestSteps_G_FUCHSIA_24:
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_24_1, QuestSay_G_FUCHSIA_24_1
-	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
+	db QSTEP_SHOW, TALKER_136, LOW(SEEDOT), HIGH(SEEDOT), 0, 0
 	dba QuestHint_G_FUCHSIA_24_2, QuestSay_G_FUCHSIA_24_2
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
-	dba QuestHint_G_FUCHSIA_24_3, QuestSay_G_FUCHSIA_24_3
 QuestSteps_G_FUCHSIA_25:
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_25_1, QuestSay_G_FUCHSIA_25_1
-	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
+	db QSTEP_GIVE, TALKER_174, AWAKENING, 1, 0, 0
 	dba QuestHint_G_FUCHSIA_25_2, QuestSay_G_FUCHSIA_25_2
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
-	dba QuestHint_G_FUCHSIA_25_3, QuestSay_G_FUCHSIA_25_3
 QuestSteps_G_FUCHSIA_26:
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_26_1, QuestSay_G_FUCHSIA_26_1
-	db QSTEP_SHOW, TALKER_138, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
+	db QSTEP_SHOW, TALKER_137, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
 	dba QuestHint_G_FUCHSIA_26_2, QuestSay_G_FUCHSIA_26_2
 QuestSteps_G_FUCHSIA_27:
-	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
 	dba QuestHint_G_FUCHSIA_27_1, QuestSay_G_FUCHSIA_27_1
 	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_27_2, QuestSay_G_FUCHSIA_27_2
 QuestSteps_G_FUCHSIA_28:
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_28_1, QuestSay_G_FUCHSIA_28_1
-	db QSTEP_GIVE, TALKER_136, BERRY, 1, 0, 0
+	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_28_2, QuestSay_G_FUCHSIA_28_2
 QuestSteps_G_FUCHSIA_29:
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_175, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_29_1, QuestSay_G_FUCHSIA_29_1
-	db QSTEP_EGG, TALKER_167, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
+	db QSTEP_EGG, TALKER_175, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
 	dba QuestHint_G_FUCHSIA_29_2, QuestSay_G_FUCHSIA_29_2
 QuestSteps_G_FUCHSIA_30:
-	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_175, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_30_1, QuestSay_G_FUCHSIA_30_1
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_30_2, QuestSay_G_FUCHSIA_30_2
 QuestSteps_G_FUCHSIA_31:
-	db QSTEP_SHOW, TALKER_166, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
+	db QSTEP_SHOW, TALKER_136, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
 	dba QuestHint_G_FUCHSIA_31_1, QuestSay_G_FUCHSIA_31_1
 QuestSteps_G_CINNABAR_0:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_0_1, QuestSay_G_CINNABAR_0_1
 	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_0_2, QuestSay_G_CINNABAR_0_2
 QuestSteps_G_CINNABAR_1:
-	db QSTEP_SHOW, TALKER_141, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
+	db QSTEP_SHOW, TALKER_141, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
 	dba QuestHint_G_CINNABAR_1_1, QuestSay_G_CINNABAR_1_1
 QuestSteps_G_CINNABAR_2:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_2_1, QuestSay_G_CINNABAR_2_1
-	db QSTEP_TALK, TALKER_168, 0, 0, 0, 0
+	db QSTEP_EGG, TALKER_140, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
 	dba QuestHint_G_CINNABAR_2_2, QuestSay_G_CINNABAR_2_2
 QuestSteps_G_CINNABAR_3:
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_3_1, QuestSay_G_CINNABAR_3_1
-	db QSTEP_SHOW, TALKER_141, LOW(TAILLOW), HIGH(TAILLOW), 0, 0
+	db QSTEP_GIVE, TALKER_141, ANTIDOTE, 1, 0, 0
 	dba QuestHint_G_CINNABAR_3_2, QuestSay_G_CINNABAR_3_2
 QuestSteps_G_CINNABAR_4:
-	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (5 << 1)
+	db QSTEP_KO, LOW(SPINARAK), HIGH(SPINARAK), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (6 << 1)
 	dba QuestHint_G_CINNABAR_4_1, QuestSay_G_CINNABAR_4_1
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_4_2, QuestSay_G_CINNABAR_4_2
 QuestSteps_G_CINNABAR_5:
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_5_1, QuestSay_G_CINNABAR_5_1
-	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
 	dba QuestHint_G_CINNABAR_5_2, QuestSay_G_CINNABAR_5_2
+	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	dba QuestHint_G_CINNABAR_5_3, QuestSay_G_CINNABAR_5_3
 QuestSteps_G_CINNABAR_6:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_6_1, QuestSay_G_CINNABAR_6_1
-	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_6_2, QuestSay_G_CINNABAR_6_2
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
-	dba QuestHint_G_CINNABAR_6_3, QuestSay_G_CINNABAR_6_3
 QuestSteps_G_CINNABAR_7:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_7_1, QuestSay_G_CINNABAR_7_1
-	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_7_2, QuestSay_G_CINNABAR_7_2
 QuestSteps_G_CINNABAR_8:
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_8_1, QuestSay_G_CINNABAR_8_1
-	db QSTEP_FIND, FIND_109, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_113, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_8_2, QuestSay_G_CINNABAR_8_2
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_8_3, QuestSay_G_CINNABAR_8_3
 QuestSteps_G_CINNABAR_9:
-	db QSTEP_SHOW, TALKER_141, LOW(TAILLOW), HIGH(TAILLOW), 0, 0
+	db QSTEP_SHOW, TALKER_139, LOW(BELLSPROUT), HIGH(BELLSPROUT), 0, 0
 	dba QuestHint_G_CINNABAR_9_1, QuestSay_G_CINNABAR_9_1
 QuestSteps_G_CINNABAR_10:
-	db QSTEP_KO, LOW(SEEDOT), HIGH(SEEDOT), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (5 << 1)
+	db QSTEP_KO, LOW(CATERPIE), HIGH(CATERPIE), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (8 << 1)
 	dba QuestHint_G_CINNABAR_10_1, QuestSay_G_CINNABAR_10_1
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_10_2, QuestSay_G_CINNABAR_10_2
 QuestSteps_G_CINNABAR_11:
-	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (8 << 1)
+	db QSTEP_KO, LOW(RATTATA), HIGH(RATTATA), GROUP_ROUTE_29, MAP_ROUTE_29, 0 | (8 << 1)
 	dba QuestHint_G_CINNABAR_11_1, QuestSay_G_CINNABAR_11_1
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_11_2, QuestSay_G_CINNABAR_11_2
 QuestSteps_G_CINNABAR_12:
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_12_1, QuestSay_G_CINNABAR_12_1
-	db QSTEP_SHOW, TALKER_141, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_SHOW, TALKER_141, LOW(SENTRET), HIGH(SENTRET), 0, 0
 	dba QuestHint_G_CINNABAR_12_2, QuestSay_G_CINNABAR_12_2
 QuestSteps_G_CINNABAR_13:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_13_1, QuestSay_G_CINNABAR_13_1
-	db QSTEP_GIVE, TALKER_141, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_140, REPEL, 1, 0, 0
 	dba QuestHint_G_CINNABAR_13_2, QuestSay_G_CINNABAR_13_2
 QuestSteps_G_CINNABAR_14:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_14_1, QuestSay_G_CINNABAR_14_1
-	db QSTEP_GIVE, TALKER_141, REPEL, 1, 0, 0
+	db QSTEP_SHOW, TALKER_139, LOW(BELLSPROUT), HIGH(BELLSPROUT), 0, 0
 	dba QuestHint_G_CINNABAR_14_2, QuestSay_G_CINNABAR_14_2
 QuestSteps_G_CINNABAR_15:
-	db QSTEP_SHOW, TALKER_141, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_15_1, QuestSay_G_CINNABAR_15_1
+	db QSTEP_EGG, TALKER_139, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
+	dba QuestHint_G_CINNABAR_15_2, QuestSay_G_CINNABAR_15_2
 QuestSteps_G_CINNABAR_16:
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_16_1, QuestSay_G_CINNABAR_16_1
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_16_2, QuestSay_G_CINNABAR_16_2
 QuestSteps_G_CINNABAR_17:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_17_1, QuestSay_G_CINNABAR_17_1
-	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_31, MAP_ROUTE_31, 0, 0, 0
 	dba QuestHint_G_CINNABAR_17_2, QuestSay_G_CINNABAR_17_2
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_17_3, QuestSay_G_CINNABAR_17_3
 QuestSteps_G_CINNABAR_18:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_18_1, QuestSay_G_CINNABAR_18_1
-	db QSTEP_FIND, FIND_110, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_114, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_18_2, QuestSay_G_CINNABAR_18_2
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_18_3, QuestSay_G_CINNABAR_18_3
 QuestSteps_G_CINNABAR_19:
-	db QSTEP_KO, LOW(GASTLY), HIGH(GASTLY), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (5 << 1)
+	db QSTEP_KO, LOW(SPINARAK), HIGH(SPINARAK), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (8 << 1)
 	dba QuestHint_G_CINNABAR_19_1, QuestSay_G_CINNABAR_19_1
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_19_2, QuestSay_G_CINNABAR_19_2
 QuestSteps_G_CINNABAR_20:
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
@@ -29687,48 +29473,48 @@ QuestSteps_G_CINNABAR_20:
 	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_20_2, QuestSay_G_CINNABAR_20_2
 QuestSteps_G_CINNABAR_21:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_21_1, QuestSay_G_CINNABAR_21_1
-	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
+	db QSTEP_GIVE, TALKER_140, LEMONADE, 1, 0, 0
 	dba QuestHint_G_CINNABAR_21_2, QuestSay_G_CINNABAR_21_2
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
-	dba QuestHint_G_CINNABAR_21_3, QuestSay_G_CINNABAR_21_3
 QuestSteps_G_CINNABAR_22:
-	db QSTEP_SHOW, TALKER_141, LOW(SENTRET), HIGH(SENTRET), 0, 0
+	db QSTEP_SHOW, TALKER_139, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_CINNABAR_22_1, QuestSay_G_CINNABAR_22_1
 QuestSteps_G_CINNABAR_23:
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_23_1, QuestSay_G_CINNABAR_23_1
-	db QSTEP_TALK, TALKER_168, 0, 0, 0, 0
+	db QSTEP_EGG, TALKER_141, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
 	dba QuestHint_G_CINNABAR_23_2, QuestSay_G_CINNABAR_23_2
 QuestSteps_G_CINNABAR_24:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_24_1, QuestSay_G_CINNABAR_24_1
-	db QSTEP_GIVE, TALKER_141, REPEL, 1, 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
 	dba QuestHint_G_CINNABAR_24_2, QuestSay_G_CINNABAR_24_2
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	dba QuestHint_G_CINNABAR_24_3, QuestSay_G_CINNABAR_24_3
 QuestSteps_G_CINNABAR_25:
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_25_1, QuestSay_G_CINNABAR_25_1
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_25_2, QuestSay_G_CINNABAR_25_2
 QuestSteps_G_CINNABAR_26:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_26_1, QuestSay_G_CINNABAR_26_1
-	db QSTEP_FIND, FIND_111, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_115, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_26_2, QuestSay_G_CINNABAR_26_2
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_26_3, QuestSay_G_CINNABAR_26_3
 QuestSteps_G_CINNABAR_27:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_27_1, QuestSay_G_CINNABAR_27_1
-	db QSTEP_FIND, FIND_112, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_116, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_27_2, QuestSay_G_CINNABAR_27_2
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_27_3, QuestSay_G_CINNABAR_27_3
 QuestSteps_G_CINNABAR_28:
-	db QSTEP_KO, LOW(POLIWAG), HIGH(POLIWAG), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (8 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (8 << 1)
 	dba QuestHint_G_CINNABAR_28_1, QuestSay_G_CINNABAR_28_1
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_28_2, QuestSay_G_CINNABAR_28_2
 QuestSteps_G_CINNABAR_29:
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
@@ -29738,179 +29524,175 @@ QuestSteps_G_CINNABAR_29:
 	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_29_3, QuestSay_G_CINNABAR_29_3
 QuestSteps_G_CINNABAR_30:
-	db QSTEP_SHOW, TALKER_141, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
+	db QSTEP_SHOW, TALKER_140, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_CINNABAR_30_1, QuestSay_G_CINNABAR_30_1
 QuestSteps_G_CINNABAR_31:
-	db QSTEP_SHOW, TALKER_141, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_SHOW, TALKER_141, LOW(POLIWAG), HIGH(POLIWAG), 0, 0
 	dba QuestHint_G_CINNABAR_31_1, QuestSay_G_CINNABAR_31_1
 QuestSteps_G_ROUTE10_0:
-	db QSTEP_KO, LOW(VENOMOTH), HIGH(VENOMOTH), GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0 | (8 << 1)
+	db QSTEP_KO, LOW(FEAROW), HIGH(FEAROW), GROUP_ROUTE_9, MAP_ROUTE_9, 0 | (5 << 1)
 	dba QuestHint_G_ROUTE10_0_1, QuestSay_G_ROUTE10_0_1
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_0_2, QuestSay_G_ROUTE10_0_2
 QuestSteps_G_ROUTE10_1:
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_1_1, QuestSay_G_ROUTE10_1_1
-	db QSTEP_SHOW, TALKER_144, LOW(VOLTORB), HIGH(VOLTORB), 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_9, MAP_ROUTE_9, 0, 0, 0
 	dba QuestHint_G_ROUTE10_1_2, QuestSay_G_ROUTE10_1_2
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	dba QuestHint_G_ROUTE10_1_3, QuestSay_G_ROUTE10_1_3
 QuestSteps_G_ROUTE10_2:
-	db QSTEP_SHOW, TALKER_145, LOW(FEAROW), HIGH(FEAROW), 0, 0
+	db QSTEP_SHOW, TALKER_143, LOW(MAROWAK), HIGH(MAROWAK), 0, 0
 	dba QuestHint_G_ROUTE10_2_1, QuestSay_G_ROUTE10_2_1
 QuestSteps_G_ROUTE10_3:
-	db QSTEP_TALK, TALKER_168, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_3_1, QuestSay_G_ROUTE10_3_1
-	db QSTEP_TALK, TALKER_3, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_3_2, QuestSay_G_ROUTE10_3_2
 QuestSteps_G_ROUTE10_4:
-	db QSTEP_SHOW, TALKER_145, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
+	db QSTEP_SHOW, TALKER_144, LOW(VOLTORB), HIGH(VOLTORB), 0, 0
 	dba QuestHint_G_ROUTE10_4_1, QuestSay_G_ROUTE10_4_1
 QuestSteps_G_ROUTE10_5:
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_5_1, QuestSay_G_ROUTE10_5_1
 	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_5_2, QuestSay_G_ROUTE10_5_2
 QuestSteps_G_ROUTE10_6:
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_6_1, QuestSay_G_ROUTE10_6_1
-	db QSTEP_VISIT, GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0, 0, 0
+	db QSTEP_GIVE, TALKER_142, REPEL, 1, 0, 0
 	dba QuestHint_G_ROUTE10_6_2, QuestSay_G_ROUTE10_6_2
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
-	dba QuestHint_G_ROUTE10_6_3, QuestSay_G_ROUTE10_6_3
 QuestSteps_G_ROUTE10_7:
 	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_7_1, QuestSay_G_ROUTE10_7_1
-	db QSTEP_FIND, FIND_113, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_117, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_7_2, QuestSay_G_ROUTE10_7_2
 	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_7_3, QuestSay_G_ROUTE10_7_3
 QuestSteps_G_ROUTE10_8:
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_8_1, QuestSay_G_ROUTE10_8_1
-	db QSTEP_EGG, TALKER_145, LOW(MACHOKE), HIGH(MACHOKE), 0, 0
+	db QSTEP_EGG, TALKER_144, LOW(CUBONE), HIGH(CUBONE), 0, 0
 	dba QuestHint_G_ROUTE10_8_2, QuestSay_G_ROUTE10_8_2
 QuestSteps_G_ROUTE10_9:
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_9_1, QuestSay_G_ROUTE10_9_1
-	db QSTEP_FIND, FIND_114, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_118, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_9_2, QuestSay_G_ROUTE10_9_2
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_9_3, QuestSay_G_ROUTE10_9_3
 QuestSteps_G_ROUTE10_10:
 	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_10_1, QuestSay_G_ROUTE10_10_1
-	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_10_2, QuestSay_G_ROUTE10_10_2
 QuestSteps_G_ROUTE10_11:
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_11_1, QuestSay_G_ROUTE10_11_1
-	db QSTEP_VISIT, GROUP_ROCK_TUNNEL_1F, MAP_ROCK_TUNNEL_1F, 0, 0, 0
+	db QSTEP_SHOW, TALKER_146, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_ROUTE10_11_2, QuestSay_G_ROUTE10_11_2
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
-	dba QuestHint_G_ROUTE10_11_3, QuestSay_G_ROUTE10_11_3
 QuestSteps_G_ROUTE10_12:
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_12_1, QuestSay_G_ROUTE10_12_1
-	db QSTEP_FIND, FIND_115, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_119, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_12_2, QuestSay_G_ROUTE10_12_2
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_12_3, QuestSay_G_ROUTE10_12_3
 QuestSteps_G_ROUTE10_13:
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_13_1, QuestSay_G_ROUTE10_13_1
-	db QSTEP_SHOW, TALKER_144, LOW(CUBONE), HIGH(CUBONE), 0, 0
+	db QSTEP_VISIT, GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0, 0, 0
 	dba QuestHint_G_ROUTE10_13_2, QuestSay_G_ROUTE10_13_2
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
+	dba QuestHint_G_ROUTE10_13_3, QuestSay_G_ROUTE10_13_3
 QuestSteps_G_ROUTE10_14:
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_14_1, QuestSay_G_ROUTE10_14_1
-	db QSTEP_VISIT, GROUP_ROCK_TUNNEL_1F, MAP_ROCK_TUNNEL_1F, 0, 0, 0
+	db QSTEP_EGG, TALKER_142, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
 	dba QuestHint_G_ROUTE10_14_2, QuestSay_G_ROUTE10_14_2
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
-	dba QuestHint_G_ROUTE10_14_3, QuestSay_G_ROUTE10_14_3
 QuestSteps_G_ROUTE10_15:
-	db QSTEP_TALK, TALKER_168, 0, 0, 0, 0
-	dba QuestHint_G_ROUTE10_15_1, QuestSay_G_ROUTE10_15_1
-	db QSTEP_VISIT, GROUP_ROUTE_9, MAP_ROUTE_9, 0, 0, 0
-	dba QuestHint_G_ROUTE10_15_2, QuestSay_G_ROUTE10_15_2
-	db QSTEP_TALK, TALKER_168, 0, 0, 0, 0
-	dba QuestHint_G_ROUTE10_15_3, QuestSay_G_ROUTE10_15_3
-QuestSteps_G_ROUTE10_16:
 	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
+	dba QuestHint_G_ROUTE10_15_1, QuestSay_G_ROUTE10_15_1
+	db QSTEP_EGG, TALKER_146, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	dba QuestHint_G_ROUTE10_15_2, QuestSay_G_ROUTE10_15_2
+QuestSteps_G_ROUTE10_16:
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_16_1, QuestSay_G_ROUTE10_16_1
-	db QSTEP_TALK, TALKER_3, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_16_2, QuestSay_G_ROUTE10_16_2
 QuestSteps_G_ROUTE10_17:
 	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_17_1, QuestSay_G_ROUTE10_17_1
-	db QSTEP_VISIT, GROUP_ROUTE_9, MAP_ROUTE_9, 0, 0, 0
+	db QSTEP_GIVE, TALKER_144, AWAKENING, 1, 0, 0
 	dba QuestHint_G_ROUTE10_17_2, QuestSay_G_ROUTE10_17_2
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
-	dba QuestHint_G_ROUTE10_17_3, QuestSay_G_ROUTE10_17_3
 QuestSteps_G_ROUTE10_18:
-	db QSTEP_SHOW, TALKER_145, LOW(HAUNTER), HIGH(HAUNTER), 0, 0
+	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_18_1, QuestSay_G_ROUTE10_18_1
+	db QSTEP_SHOW, TALKER_146, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
+	dba QuestHint_G_ROUTE10_18_2, QuestSay_G_ROUTE10_18_2
 QuestSteps_G_ROUTE10_19:
 	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0 | (4 << 1)
 	dba QuestHint_G_ROUTE10_19_1, QuestSay_G_ROUTE10_19_1
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_19_2, QuestSay_G_ROUTE10_19_2
 QuestSteps_G_ROUTE10_20:
-	db QSTEP_KO, LOW(MACHOP), HIGH(MACHOP), GROUP_ROCK_TUNNEL_1F, MAP_ROCK_TUNNEL_1F, 0 | (6 << 1)
+	db QSTEP_KO, LOW(VOLTORB), HIGH(VOLTORB), GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0 | (4 << 1)
 	dba QuestHint_G_ROUTE10_20_1, QuestSay_G_ROUTE10_20_1
-	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_20_2, QuestSay_G_ROUTE10_20_2
 QuestSteps_G_ROUTE10_21:
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_21_1, QuestSay_G_ROUTE10_21_1
-	db QSTEP_GIVE, TALKER_145, REPEL, 1, 0, 0
+	db QSTEP_VISIT, GROUP_ROCK_TUNNEL_1F, MAP_ROCK_TUNNEL_1F, 0, 0, 0
 	dba QuestHint_G_ROUTE10_21_2, QuestSay_G_ROUTE10_21_2
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	dba QuestHint_G_ROUTE10_21_3, QuestSay_G_ROUTE10_21_3
 QuestSteps_G_ROUTE10_22:
-	db QSTEP_KO, LOW(VENONAT), HIGH(VENONAT), GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0 | (4 << 1)
+	db QSTEP_KO, LOW(MACHOP), HIGH(MACHOP), GROUP_ROCK_TUNNEL_1F, MAP_ROCK_TUNNEL_1F, 0 | (5 << 1)
 	dba QuestHint_G_ROUTE10_22_1, QuestSay_G_ROUTE10_22_1
-	db QSTEP_TALK, TALKER_168, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_22_2, QuestSay_G_ROUTE10_22_2
 QuestSteps_G_ROUTE10_23:
-	db QSTEP_SHOW, TALKER_144, LOW(VOLTORB), HIGH(VOLTORB), 0, 0
+	db QSTEP_SHOW, TALKER_146, LOW(CUBONE), HIGH(CUBONE), 0, 0
 	dba QuestHint_G_ROUTE10_23_1, QuestSay_G_ROUTE10_23_1
 QuestSteps_G_ROUTE10_24:
-	db QSTEP_KO, LOW(VENOMOTH), HIGH(VENOMOTH), GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0 | (6 << 1)
+	db QSTEP_KO, LOW(VENONAT), HIGH(VENONAT), GROUP_ROUTE_9, MAP_ROUTE_9, 0 | (6 << 1)
 	dba QuestHint_G_ROUTE10_24_1, QuestSay_G_ROUTE10_24_1
 	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_24_2, QuestSay_G_ROUTE10_24_2
 QuestSteps_G_ROUTE10_25:
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_25_1, QuestSay_G_ROUTE10_25_1
-	db QSTEP_VISIT, GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0, 0, 0
+	db QSTEP_TALK, TALKER_3, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_25_2, QuestSay_G_ROUTE10_25_2
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
-	dba QuestHint_G_ROUTE10_25_3, QuestSay_G_ROUTE10_25_3
 QuestSteps_G_ROUTE10_26:
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_26_1, QuestSay_G_ROUTE10_26_1
-	db QSTEP_FIND, FIND_116, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_120, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_26_2, QuestSay_G_ROUTE10_26_2
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_26_3, QuestSay_G_ROUTE10_26_3
 QuestSteps_G_ROUTE10_27:
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_27_1, QuestSay_G_ROUTE10_27_1
 	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_27_2, QuestSay_G_ROUTE10_27_2
 QuestSteps_G_ROUTE10_28:
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_28_1, QuestSay_G_ROUTE10_28_1
-	db QSTEP_VISIT, GROUP_ROUTE_9, MAP_ROUTE_9, 0, 0, 0
+	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_28_2, QuestSay_G_ROUTE10_28_2
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
-	dba QuestHint_G_ROUTE10_28_3, QuestSay_G_ROUTE10_28_3
 QuestSteps_G_ROUTE10_29:
-	db QSTEP_SHOW, TALKER_144, LOW(SPEAROW), HIGH(SPEAROW), 0, 0
+	db QSTEP_SHOW, TALKER_144, LOW(MAROWAK), HIGH(MAROWAK), 0, 0
 	dba QuestHint_G_ROUTE10_29_1, QuestSay_G_ROUTE10_29_1
 QuestSteps_G_ROUTE10_30:
-	db QSTEP_SHOW, TALKER_145, LOW(MACHOKE), HIGH(MACHOKE), 0, 0
+	db QSTEP_SHOW, TALKER_145, LOW(MACHOP), HIGH(MACHOP), 0, 0
 	dba QuestHint_G_ROUTE10_30_1, QuestSay_G_ROUTE10_30_1
 QuestSteps_G_ROUTE10_31:
-	db QSTEP_SHOW, TALKER_145, LOW(SPEAROW), HIGH(SPEAROW), 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_31_1, QuestSay_G_ROUTE10_31_1
+	db QSTEP_GIVE, TALKER_143, AWAKENING, 1, 0, 0
+	dba QuestHint_G_ROUTE10_31_2, QuestSay_G_ROUTE10_31_2
 
 SECTION "Quest Show Lists", ROMX
 

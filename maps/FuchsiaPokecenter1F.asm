@@ -22,12 +22,12 @@ FuchsiaPokecenter1FCooltrainerMScript:
 	jumptextfaceplayer FuchsiaPokecenter1FCooltrainerMText
 
 FuchsiaPokecenter1FCooltrainerFScript:
-	setval TALKER_166 ; quest
+	setval TALKER_174 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer FuchsiaPokecenter1FCooltrainerFText
 
 FuchsiaPokecenter1FJanineImpersonatorScript:
-	setval TALKER_167 ; quest
+	setval TALKER_175 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

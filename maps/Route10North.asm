@@ -36,12 +36,10 @@ Route10NorthZapdosGalarText:
 
 
 
-QuestFind113:
-	setval FIND_113
-	jumpstd QuestFindScript
 
-QuestFind115:
-	setval FIND_115
+
+QuestFind118:
+	setval FIND_118
 	jumpstd QuestFindScript
 
 Route10North_MapEvents:
@@ -54,8 +52,7 @@ Route10North_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 15, 10, BGEVENT_READ, QuestFind115 ; quest
-	bg_event  2,  1, BGEVENT_READ, QuestFind113 ; quest
+	bg_event 18, 16, BGEVENT_READ, QuestFind118 ; quest
 	bg_event  2, 10, BGEVENT_READ, PowerPlantSign ; hack: left of the door (the bench is on the right)
 	bg_event 12,  1, BGEVENT_READ, Route10PokecenterSign
 

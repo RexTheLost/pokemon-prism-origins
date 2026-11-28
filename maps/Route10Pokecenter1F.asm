@@ -18,7 +18,7 @@ Route10Pokecenter1FGentlemanScript:
 	jumptextfaceplayer Route10Pokecenter1FGentlemanText
 
 Route10Pokecenter1FGymGuideScript:
-	setval TALKER_168 ; quest
+	setval TALKER_176 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

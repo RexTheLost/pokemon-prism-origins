@@ -944,16 +944,15 @@ BugCatcherWayneAfterBattleText:
 
 
 
-QuestFind46:
-	setval FIND_46
-	jumpstd QuestFindScript
+
+
 
 QuestFind47:
 	setval FIND_47
 	jumpstd QuestFindScript
 
-QuestFind48:
-	setval FIND_48
+QuestFind49:
+	setval FIND_49
 	jumpstd QuestFindScript
 
 IlexForest_MapEvents:
@@ -967,9 +966,8 @@ IlexForest_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  4,  7, BGEVENT_READ, QuestFind48 ; quest
-	bg_event  4, 24, BGEVENT_READ, QuestFind47 ; quest
-	bg_event 27, 12, BGEVENT_READ, QuestFind46 ; quest
+	bg_event  6, 17, BGEVENT_READ, QuestFind49 ; quest
+	bg_event 27,  4, BGEVENT_READ, QuestFind47 ; quest
 	bg_event  3, 17, BGEVENT_READ, IlexForestSignpost
 	bg_event 11,  7, BGEVENT_ITEM, IlexForestHiddenEther
 	bg_event 22, 14, BGEVENT_ITEM, IlexForestHiddenSuperPotion

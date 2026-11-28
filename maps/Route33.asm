@@ -205,8 +205,13 @@ Route33TMChargeBeam:
 
 
 
-QuestFind45:
-	setval FIND_45
+
+QuestFind46:
+	setval FIND_46
+	jumpstd QuestFindScript
+
+QuestFind48:
+	setval FIND_48
 	jumpstd QuestFindScript
 
 Route33_MapEvents:
@@ -218,7 +223,8 @@ Route33_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 13, BGEVENT_READ, QuestFind45 ; quest
+	bg_event 11, 16, BGEVENT_READ, QuestFind48 ; quest
+	bg_event  5, 14, BGEVENT_READ, QuestFind46 ; quest
 	bg_event 11, 11, BGEVENT_READ, Route33Sign
 
 	def_object_events
