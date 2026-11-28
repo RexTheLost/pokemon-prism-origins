@@ -6,7 +6,7 @@
 	db GRASS, POISON ; type
 	db 150 ; catch rate
 	db 140 ; base exp
-	db NO_ITEM, POISON_BARB ; items
+	db MIRACLEBERRY, POISON_BARB ; items
 	db GENDER_F50 ; gender ratio
 	db 100 ; unknown 1
 	db 20 ; step cycles to hatch

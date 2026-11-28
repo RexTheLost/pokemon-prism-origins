@@ -6,7 +6,7 @@
 	db FAIRY, FAIRY ; type
 	db 45 ; catch rate
 	db 184 ; base exp
-	db NO_ITEM, NO_ITEM ; items
+	db MINT_BERRY, FAIRY_FEATHER ; items
 	db GENDER_F12_5 ; gender ratio
 	db 100 ; unknown 1
 	db 35 ; step cycles to hatch

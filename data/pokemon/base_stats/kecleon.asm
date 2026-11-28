@@ -6,7 +6,7 @@
 	db NORMAL, NORMAL ; type
 	db 200 ; catch rate
 	db 154 ; base exp
-	db NO_ITEM, BITTER_BERRY ; items
+	db BERRY, BITTER_BERRY ; items
 	db GENDER_F50 ; gender ratio
 	db 100 ; unknown 1
 	db 20 ; step cycles to hatch

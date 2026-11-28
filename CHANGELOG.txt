@@ -165,6 +165,16 @@ NEW FEATURES
   front of you, so you can avoid wild Pokémon (no badge or Pokémon needed).
 - Fairy Feather: a held item that powers up Fairy-type moves.
 - A Nurse Joy poster next to the PC in every Pokémon Center; read it to see the full picture.
+- Rumour boards: a corkboard in every Pokémon Center with notes about the area. 4 notes are
+  up at the start and 2 more open with each badge. Rumours are short chains of steps (talk to
+  someone, visit a place at a time, find something, win a battle, nap, fish...); finishing
+  one fills in a hidden Pokémon's Pokédex entry (every regional variant, the rare and
+  special-spot Pokémon, the legendaries). Side jobs pay money and items. Take a note down to
+  start it; emptied spots fill with small generic quests the next day (deliveries, showing a
+  Pokémon, rematches, lost items, clearing out wild Pokémon, odd little requests, Eggs).
+- Pokégear NOTES: press SELECT on the clock to flip through the notes you carry.
+- Wild Pokémon hold an item 1 time in 10, and every species now has items that suit it: a
+  Berry that fits its type, or more rarely its type's power-up item.
 - Pokédex footprints for all the added Pokémon (new prints by foot type; regional variants
   share their base form's, Pokémon without feet have none). They used to show a black square.
 - New items in shops: Sea Incense, Lax Incense, Fairy Feather (Goldenrod Dept. Store), Deep Sea

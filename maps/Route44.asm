@@ -528,6 +528,9 @@ Route44IceStoneBall:
 
 
 
+
+
+
 QuestFind20:
 	setval FIND_20
 	jumpstd QuestFindScript
@@ -549,9 +552,9 @@ Route44_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 47, 17, BGEVENT_READ, QuestFind69 ; quest
-	bg_event 55, 16, BGEVENT_READ, QuestFind67 ; quest
-	bg_event 51,  6, BGEVENT_READ, QuestFind20 ; quest
+	bg_event 47, 14, BGEVENT_READ, QuestFind69 ; quest
+	bg_event 55, 17, BGEVENT_READ, QuestFind67 ; quest
+	bg_event 51,  4, BGEVENT_READ, QuestFind20 ; quest
 	bg_event 53,  7, BGEVENT_READ, Route44Sign1
 	bg_event  6, 10, BGEVENT_READ, Route44Sign2
 	bg_event 32,  9, BGEVENT_ITEM, Route44HiddenElixer

@@ -6,7 +6,7 @@
 	db DARK, DARK ; type
 	db 127 ; catch rate
 	db 147 ; base exp
-	db NO_ITEM, PSNCUREBERRY ; items
+	db BITTER_BERRY, PSNCUREBERRY ; items
 	db GENDER_F50 ; gender ratio
 	db 100 ; unknown 1
 	db 15 ; step cycles to hatch

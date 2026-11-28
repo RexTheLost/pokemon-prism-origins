@@ -684,6 +684,9 @@ Route36DawnStoneBall:
 
 
 
+
+
+
 QuestFind53:
 	setval FIND_53
 	jumpstd QuestFindScript
@@ -710,9 +713,9 @@ Route36_MapEvents:
 	coord_event 22,  7, SCENE_ROUTE36_SUICUNE, Route36SuicuneScript
 
 	def_bg_events
-	bg_event 22,  6, BGEVENT_READ, QuestFind56 ; quest
-	bg_event 59, 10, BGEVENT_READ, QuestFind54 ; quest
-	bg_event 58,  9, BGEVENT_READ, QuestFind53 ; quest
+	bg_event 52,  7, BGEVENT_READ, QuestFind56 ; quest
+	bg_event 55, 17, BGEVENT_READ, QuestFind54 ; quest
+	bg_event 25,  1, BGEVENT_READ, QuestFind53 ; quest
 	bg_event 29,  1, BGEVENT_READ, Route36TrainerTips2
 	bg_event 45, 11, BGEVENT_READ, RuinsOfAlphNorthSign
 	bg_event 55,  7, BGEVENT_READ, Route36Sign

@@ -6,7 +6,7 @@
 	db FIGHTING, PSYCHIC_TYPE ; type
 	db 180 ; catch rate
 	db 56 ; base exp
-	db NO_ITEM, NO_ITEM ; items
+	db BERRY, BLACKBELT_I ; items
 	db GENDER_F50 ; gender ratio
 	db 100 ; unknown 1
 	db 20 ; step cycles to hatch

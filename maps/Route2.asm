@@ -154,6 +154,7 @@ Route2TMElectroweb:
 	tmball ELECTROWEB
 
 
+
 QuestFind79:
 	setval FIND_79
 	jumpstd QuestFindScript
@@ -171,7 +172,7 @@ Route2_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 14, 48, BGEVENT_READ, QuestFind79 ; quest
+	bg_event 14, 46, BGEVENT_READ, QuestFind79 ; quest
 	bg_event  7, 51, BGEVENT_READ, Route2Sign
 	bg_event 11,  9, BGEVENT_READ, Route2DiglettsCaveSign
 	bg_event  7, 23, BGEVENT_ITEM, Route2HiddenMaxEther

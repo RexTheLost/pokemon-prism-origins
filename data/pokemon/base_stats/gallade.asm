@@ -6,7 +6,7 @@
 	db PSYCHIC_TYPE, FIGHTING ; type
 	db 45 ; catch rate
 	db 233 ; base exp
-	db NO_ITEM, NO_ITEM ; items
+	db MINT_BERRY, TWISTEDSPOON ; items
 	db GENDER_F0 ; gender ratio
 	db 100 ; unknown 1
 	db 20 ; step cycles to hatch

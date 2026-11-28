@@ -496,6 +496,11 @@ Route27RazorFangBall:
 
 
 
+
+
+
+
+
 QuestFind70:
 	setval FIND_70
 	jumpstd QuestFindScript
@@ -529,11 +534,11 @@ Route27_MapEvents:
 	coord_event 19, 10, SCENE_ROUTE27_FIRST_STEP_INTO_KANTO, FirstStepIntoKantoRightScene
 
 	def_bg_events
-	bg_event 55,  7, BGEVENT_READ, QuestFind76 ; quest
-	bg_event 74, 11, BGEVENT_READ, QuestFind75 ; quest
-	bg_event 24,  1, BGEVENT_READ, QuestFind74 ; quest
-	bg_event 38,  6, BGEVENT_READ, QuestFind73 ; quest
-	bg_event 29,  3, BGEVENT_READ, QuestFind70 ; quest
+	bg_event 56,  6, BGEVENT_READ, QuestFind76 ; quest
+	bg_event 75,  4, BGEVENT_READ, QuestFind75 ; quest
+	bg_event 23, 12, BGEVENT_READ, QuestFind74 ; quest
+	bg_event 38,  7, BGEVENT_READ, QuestFind73 ; quest
+	bg_event 29,  4, BGEVENT_READ, QuestFind70 ; quest
 	bg_event 25,  7, BGEVENT_READ, TohjoFallsSign
 
 	def_object_events

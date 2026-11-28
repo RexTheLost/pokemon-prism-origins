@@ -498,6 +498,8 @@ Route38OvalStoneBall:
 
 
 
+
+
 QuestFind90:
 	setval FIND_90
 	jumpstd QuestFindScript
@@ -516,8 +518,8 @@ Route38_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 17, 12, BGEVENT_READ, QuestFind91 ; quest
-	bg_event 28,  9, BGEVENT_READ, QuestFind90 ; quest
+	bg_event 17, 10, BGEVENT_READ, QuestFind91 ; quest
+	bg_event 28,  7, BGEVENT_READ, QuestFind90 ; quest
 	bg_event 33,  7, BGEVENT_READ, Route38Sign
 	bg_event  5, 13, BGEVENT_READ, Route38TrainerTips
 

@@ -24,6 +24,8 @@ DiglettsCavePokefanMText:
 
 
 
+
+
 QuestFind89:
 	setval FIND_89
 	jumpstd QuestFindScript
@@ -46,8 +48,8 @@ DiglettsCave_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  2, 22, BGEVENT_READ, QuestFind92 ; quest
-	bg_event 18,  6, BGEVENT_READ, QuestFind89 ; quest
+	bg_event  2, 23, BGEVENT_READ, QuestFind92 ; quest
+	bg_event 18,  7, BGEVENT_READ, QuestFind89 ; quest
 	bg_event  6, 11, BGEVENT_ITEM, DiglettsCaveHiddenMaxRevive
 
 	def_object_events

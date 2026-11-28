@@ -6,7 +6,7 @@
 	db DARK, DARK ; type
 	db 30 ; catch rate
 	db 163 ; base exp
-	db NO_ITEM, NO_ITEM ; items
+	db BITTER_BERRY, BLACKGLASSES ; items
 	db GENDER_F50 ; gender ratio
 	db 100 ; unknown 1
 	db 25 ; step cycles to hatch

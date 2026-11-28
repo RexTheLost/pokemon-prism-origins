@@ -20,6 +20,7 @@ RockTunnel1FHiddenXDefend:
 	hiddenitem X_DEFEND, EVENT_ROCK_TUNNEL_1F_HIDDEN_X_DEFEND
 
 
+
 QuestFind34:
 	setval FIND_34
 	jumpstd QuestFindScript
@@ -38,7 +39,7 @@ RockTunnel1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  2, 10, BGEVENT_READ, QuestFind34 ; quest
+	bg_event  2, 11, BGEVENT_READ, QuestFind34 ; quest
 	bg_event 24,  4, BGEVENT_ITEM, RockTunnel1FHiddenXAccuracy
 	bg_event 21, 15, BGEVENT_ITEM, RockTunnel1FHiddenXDefend
 

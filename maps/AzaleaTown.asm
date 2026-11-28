@@ -472,6 +472,8 @@ AzaleaTownMiraScript: ; hack
 
 
 
+
+
 QuestFind11:
 	setval FIND_11
 	jumpstd QuestFindScript
@@ -499,8 +501,8 @@ AzaleaTown_MapEvents:
 	coord_event  9,  6, SCENE_AZALEATOWN_KURT_RETURNS_GS_BALL, AzaleaTownCelebiScene
 
 	def_bg_events
-	bg_event 25,  9, BGEVENT_READ, QuestFind12 ; quest
-	bg_event 38, 14, BGEVENT_READ, QuestFind11 ; quest
+	bg_event 24, 10, BGEVENT_READ, QuestFind12 ; quest
+	bg_event 38, 13, BGEVENT_READ, QuestFind11 ; quest
 	bg_event 19,  9, BGEVENT_READ, AzaleaTownSign
 	bg_event 10,  9, BGEVENT_READ, KurtsHouseSign
 	bg_event 14, 15, BGEVENT_READ, AzaleaGymSign

@@ -6,7 +6,7 @@
 	db ROCK, PSYCHIC_TYPE ; type
 	db 45 ; catch rate
 	db 161 ; base exp
-	db NO_ITEM, SUN_STONE ; items
+	db BERRY, SUN_STONE ; items
 	db GENDER_UNKNOWN ; gender ratio
 	db 100 ; unknown 1
 	db 25 ; step cycles to hatch

@@ -39,6 +39,7 @@ WhirlIslandB1FHiddenFullRestore:
 	hiddenitem FULL_RESTORE, EVENT_WHIRL_ISLAND_B1F_HIDDEN_FULL_RESTORE
 
 
+
 QuestFind15:
 	setval FIND_15
 	jumpstd QuestFindScript
@@ -60,7 +61,7 @@ WhirlIslandB1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 17, 25, BGEVENT_READ, QuestFind15 ; quest
+	bg_event 17, 26, BGEVENT_READ, QuestFind15 ; quest
 	bg_event 30,  4, BGEVENT_ITEM, WhirlIslandB1FHiddenRareCandy
 	bg_event 36, 18, BGEVENT_ITEM, WhirlIslandB1FHiddenUltraBall
 	bg_event  2, 23, BGEVENT_ITEM, WhirlIslandB1FHiddenFullRestore

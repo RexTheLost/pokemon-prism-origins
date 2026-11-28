@@ -6097,20 +6097,20 @@ LoadEnemyMon:
 	jr z, .UpdateItem
 
 ; Failing that, it's all up to chance
-;  Effective chances:
-;    75% None
-;    23% Item1
+;  Effective chances (hack: 1 in 10 hold an item; tools/hack/wild_items.py fills the slots):
+;    90% None
+;     8% Item1
 ;     2% Item2
 
-; 25% chance of getting an item
+; 10% chance of getting an item
 	call BattleRandom
-	cp 75 percent + 1
+	cp 90 percent + 1
 	ld a, NO_ITEM
 	jr c, .UpdateItem
 
-; From there, an 8% chance for Item2
+; From there, a 20% chance for Item2
 	call BattleRandom
-	cp 8 percent ; 8% of 25% = 2% Item2
+	cp 20 percent ; 20% of 10% = 2% Item2
 	ld a, [wBaseItem1]
 	jr nc, .UpdateItem
 	ld a, [wBaseItem2]

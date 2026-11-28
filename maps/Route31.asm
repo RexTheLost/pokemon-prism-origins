@@ -436,6 +436,10 @@ Route31RazorClawBall:
 
 
 
+
+
+
+
 QuestFind94:
 	setval FIND_94
 	jumpstd QuestFindScript
@@ -463,10 +467,10 @@ Route31_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 15, 15, BGEVENT_READ, QuestFind110 ; quest
-	bg_event 36,  1, BGEVENT_READ, QuestFind106 ; quest
-	bg_event 18,  6, BGEVENT_READ, QuestFind99 ; quest
-	bg_event 18,  8, BGEVENT_READ, QuestFind94 ; quest
+	bg_event 15, 12, BGEVENT_READ, QuestFind110 ; quest
+	bg_event 36,  0, BGEVENT_READ, QuestFind106 ; quest
+	bg_event 17, 14, BGEVENT_READ, QuestFind99 ; quest
+	bg_event 18,  7, BGEVENT_READ, QuestFind94 ; quest
 	bg_event  7,  5, BGEVENT_READ, Route31Sign
 	bg_event 31,  5, BGEVENT_READ, DarkCaveSign
 

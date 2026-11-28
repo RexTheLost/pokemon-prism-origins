@@ -422,6 +422,15 @@ Route30TMFling:
 
 
 
+
+
+
+
+
+
+
+
+
 QuestFind35:
 	setval FIND_35
 	jumpstd QuestFindScript
@@ -468,15 +477,15 @@ Route30_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  8, 42, BGEVENT_READ, QuestFind109 ; quest
-	bg_event 15,  8, BGEVENT_READ, QuestFind107 ; quest
-	bg_event  2, 27, BGEVENT_READ, QuestFind105 ; quest
-	bg_event 10, 33, BGEVENT_READ, QuestFind100 ; quest
-	bg_event  3, 26, BGEVENT_READ, QuestFind98 ; quest
-	bg_event 12, 22, BGEVENT_READ, QuestFind93 ; quest
-	bg_event 12, 34, BGEVENT_READ, QuestFind38 ; quest
-	bg_event 13, 30, BGEVENT_READ, QuestFind36 ; quest
-	bg_event  5, 19, BGEVENT_READ, QuestFind35 ; quest
+	bg_event  8, 33, BGEVENT_READ, QuestFind109 ; quest
+	bg_event 15,  7, BGEVENT_READ, QuestFind107 ; quest
+	bg_event  2, 23, BGEVENT_READ, QuestFind105 ; quest
+	bg_event 10, 23, BGEVENT_READ, QuestFind100 ; quest
+	bg_event  3, 24, BGEVENT_READ, QuestFind98 ; quest
+	bg_event 12, 15, BGEVENT_READ, QuestFind93 ; quest
+	bg_event 12, 32, BGEVENT_READ, QuestFind38 ; quest
+	bg_event 13, 28, BGEVENT_READ, QuestFind36 ; quest
+	bg_event  5, 18, BGEVENT_READ, QuestFind35 ; quest
 	bg_event  9, 43, BGEVENT_READ, Route30Sign
 	bg_event 13, 29, BGEVENT_READ, MrPokemonsHouseDirectionsSign
 	bg_event 15,  5, BGEVENT_READ, MrPokemonsHouseSign

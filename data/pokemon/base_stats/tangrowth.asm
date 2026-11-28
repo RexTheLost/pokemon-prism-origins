@@ -6,7 +6,7 @@
 	db GRASS, GRASS ; type
 	db 30 ; catch rate
 	db 187 ; base exp
-	db NO_ITEM, NO_ITEM ; items
+	db MIRACLEBERRY, MIRACLE_SEED ; items
 	db GENDER_F50 ; gender ratio
 	db 100 ; unknown 1
 	db 20 ; step cycles to hatch

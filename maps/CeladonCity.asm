@@ -238,6 +238,9 @@ CeladonCityTrainerTipsText:
 
 
 
+
+
+
 QuestFind28:
 	setval FIND_28
 	jumpstd QuestFindScript
@@ -267,9 +270,9 @@ CeladonCity_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 28, 30, BGEVENT_READ, QuestFind30 ; quest
-	bg_event  2, 16, BGEVENT_READ, QuestFind29 ; quest
-	bg_event 30, 35, BGEVENT_READ, QuestFind28 ; quest
+	bg_event 28, 24, BGEVENT_READ, QuestFind30 ; quest
+	bg_event  2, 17, BGEVENT_READ, QuestFind29 ; quest
+	bg_event 30, 33, BGEVENT_READ, QuestFind28 ; quest
 	bg_event 23, 21, BGEVENT_READ, CeladonCitySign
 	bg_event 11, 31, BGEVENT_READ, CeladonGymSign
 	bg_event  6,  9, BGEVENT_READ, CeladonCityDeptStoreSign

@@ -6,7 +6,7 @@
 	db ICE, ICE ; type
 	db 190 ; catch rate
 	db 60 ; base exp
-	db NO_ITEM, NO_ITEM ; items
+	db BURNT_BERRY, NEVERMELTICE ; items
 	db GENDER_F75 ; gender ratio
 	db 100 ; unknown 1
 	db 20 ; step cycles to hatch

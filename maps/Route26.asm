@@ -424,6 +424,7 @@ Route26TMSwordsDance:
 	tmball SWORDS_DANCE
 
 
+
 QuestFind72:
 	setval FIND_72
 	jumpstd QuestFindScript
@@ -439,7 +440,7 @@ Route26_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 13,  5, BGEVENT_READ, QuestFind72 ; quest
+	bg_event 13,  4, BGEVENT_READ, QuestFind72 ; quest
 	bg_event  8,  6, BGEVENT_READ, Route26Sign
 
 	def_object_events

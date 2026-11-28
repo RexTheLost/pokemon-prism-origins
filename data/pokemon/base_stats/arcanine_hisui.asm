@@ -6,7 +6,7 @@
 	db FIRE, ROCK ; type
 	db 75 ; catch rate
 	db 194 ; base exp
-	db NO_ITEM, NO_ITEM ; items
+	db ICE_BERRY, CHARCOAL ; items
 	db GENDER_F25 ; gender ratio
 	db 100 ; unknown 1
 	db 20 ; step cycles to hatch

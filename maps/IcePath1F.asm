@@ -20,6 +20,9 @@ IcePath1FProtein:
 
 
 
+
+
+
 QuestFind9:
 	setval FIND_9
 	jumpstd QuestFindScript
@@ -44,9 +47,9 @@ IcePath1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 25, 12, BGEVENT_READ, QuestFind44 ; quest
-	bg_event 34, 33, BGEVENT_READ, QuestFind43 ; quest
-	bg_event  4, 32, BGEVENT_READ, QuestFind9 ; quest
+	bg_event 25, 11, BGEVENT_READ, QuestFind44 ; quest
+	bg_event 34, 32, BGEVENT_READ, QuestFind43 ; quest
+	bg_event  4, 33, BGEVENT_READ, QuestFind9 ; quest
 
 	def_object_events
 	object_event 31,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, IcePath1FHMWaterfall, EVENT_GOT_HM07_WATERFALL

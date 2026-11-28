@@ -75,6 +75,8 @@ IcePathBoulderFellThroughText:
 
 
 
+
+
 QuestFind62:
 	setval FIND_62
 	jumpstd QuestFindScript
@@ -99,8 +101,8 @@ IcePathB1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  6,  2, BGEVENT_READ, QuestFind64 ; quest
-	bg_event 12,  4, BGEVENT_READ, QuestFind62 ; quest
+	bg_event  6,  1, BGEVENT_READ, QuestFind64 ; quest
+	bg_event 12,  5, BGEVENT_READ, QuestFind62 ; quest
 	bg_event 17, 30, BGEVENT_ITEM, IcePathB1FHiddenMaxPotion
 
 	def_object_events

@@ -6,7 +6,7 @@
 	db GROUND, PSYCHIC_TYPE ; type
 	db 255 ; catch rate
 	db 60 ; base exp
-	db NO_ITEM, NO_ITEM ; items
+	db BERRY, SOFT_SAND ; items
 	db GENDER_UNKNOWN ; gender ratio
 	db 100 ; unknown 1
 	db 20 ; step cycles to hatch

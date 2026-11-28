@@ -518,6 +518,7 @@ Route43GalaricaCuffBall:
 	itemball GALARICA_CUFF
 
 
+
 QuestFind65:
 	setval FIND_65
 	jumpstd QuestFindScript
@@ -535,7 +536,7 @@ Route43_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  2, 49, BGEVENT_READ, QuestFind65 ; quest
+	bg_event  2, 50, BGEVENT_READ, QuestFind65 ; quest
 	bg_event 13,  3, BGEVENT_READ, Route43Sign1
 	bg_event 11, 49, BGEVENT_READ, Route43Sign2
 	bg_event 16, 38, BGEVENT_READ, Route43TrainerTips

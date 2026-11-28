@@ -6,7 +6,7 @@
 	db BUG, BUG ; type
 	db 150 ; catch rate
 	db 151 ; base exp
-	db NO_ITEM, NO_ITEM ; items
+	db BERRY, SILVERPOWDER ; items
 	db GENDER_F100 ; gender ratio
 	db 100 ; unknown 1
 	db 15 ; step cycles to hatch

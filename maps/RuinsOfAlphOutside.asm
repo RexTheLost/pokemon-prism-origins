@@ -302,6 +302,7 @@ RuinsOfAlphOutsideChamberGuardText:
 	done
 
 
+
 QuestFind8:
 	setval FIND_8
 	jumpstd QuestFindScript
@@ -331,7 +332,7 @@ RuinsOfAlphOutside_MapEvents:
 	coord_event 10, 15, SCENE_RUINSOFALPHOUTSIDE_GET_UNOWN_DEX, RuinsOfAlphOutsideScientistScene2
 
 	def_bg_events
-	bg_event 10, 33, BGEVENT_READ, QuestFind8 ; quest
+	bg_event 10, 32, BGEVENT_READ, QuestFind8 ; quest
 	bg_event 16,  8, BGEVENT_READ, RuinsOfAlphOutsideMysteryChamberSign
 	bg_event 12, 16, BGEVENT_READ, RuinsOfAlphSign
 	bg_event 18, 12, BGEVENT_READ, RuinsOfAlphResearchCenterSign

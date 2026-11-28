@@ -424,6 +424,7 @@ DragonsDenB1FRayquazaText:
 	done
 
 
+
 QuestFind21:
 	setval FIND_21
 	jumpstd QuestFindScript
@@ -439,7 +440,7 @@ DragonsDenB1F_MapEvents:
 	coord_event 19, 30, SCENE_DRAGONSDENB1F_CLAIR_GIVES_TM, DragonsDenB1F_ClairScene
 
 	def_bg_events
-	bg_event 12, 35, BGEVENT_READ, QuestFind21 ; quest
+	bg_event 12,  7, BGEVENT_READ, QuestFind21 ; quest
 	bg_event 18, 24, BGEVENT_READ, DragonShrineSignpost
 	bg_event 33, 29, BGEVENT_ITEM, DragonsDenB1FHiddenRevive
 	bg_event 21, 17, BGEVENT_ITEM, DragonsDenB1FHiddenMaxPotion

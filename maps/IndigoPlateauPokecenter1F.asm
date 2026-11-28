@@ -309,6 +309,9 @@ AbraText:
 IndigoPlateauPokecenter1FPosterScript: ; hack: the Nurse Joy poster
 	jumpstd NursePosterScript
 
+IndigoPlateauPokecenter1FBoardScript: ; hack: the rumour board
+	jumpstd RumourBoardScript
+
 IndigoPlateauPokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -323,6 +326,8 @@ IndigoPlateauPokecenter1F_MapEvents:
 	coord_event 17,  4, SCENE_INDIGOPLATEAUPOKECENTER1F_RIVAL_BATTLE, PlateauRivalBattle2
 
 	def_bg_events
+	bg_event  8,  6, BGEVENT_UP, IndigoPlateauPokecenter1FBoardScript ; hack: rumour board
+	bg_event  9,  6, BGEVENT_UP, IndigoPlateauPokecenter1FBoardScript ; hack: rumour board
 	bg_event  6,  6, BGEVENT_UP, IndigoPlateauPokecenter1FPosterScript ; hack
 
 	def_object_events

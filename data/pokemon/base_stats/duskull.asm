@@ -6,7 +6,7 @@
 	db GHOST, GHOST ; type
 	db 190 ; catch rate
 	db 59 ; base exp
-	db NO_ITEM, SPELL_TAG ; items
+	db MINT_BERRY, SPELL_TAG ; items
 	db GENDER_F50 ; gender ratio
 	db 100 ; unknown 1
 	db 25 ; step cycles to hatch

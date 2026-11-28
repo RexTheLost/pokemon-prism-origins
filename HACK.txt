@@ -594,6 +594,44 @@ fitted to the picture (k-means, weighted to small vivid details), and up to 40 8
 their own 8 palettes over the tiles the background fits worst (eyes, the cap's cross).
 Test: tools/hacktest/poster_test.py.
 
+RUMOUR BOARDS
+-------------
+
+A corkboard on the wall of every Pokémon Center (block $0d, tools/hack/rumour_board.py tiles
+and maps; Indigo Plateau's placed by hand right of its poster). Reading it runs
+RumourBoardScript: engine/events/rumour_board.asm shows the board full-screen (tiles and
+palettes from tools/hack/board_gfx.py, gfx/rumour_board/), FIRST_OPEN_SLOTS notes plus 2 per
+badge; A reads a note, A again takes it (QuestTakeNote).
+
+Quests: tools/hack/data/quests.txt, quests_johto.txt, quests_kanto.txt (the approved notes,
+review/rumour_boards.txt), turned into data/events/quest_data.asm and
+constants/quest_constants.asm by tools/hack/quests.py, which also hooks the people with a step
+(setval TALKER_n / callstd QuestTalkScript at the top of their script, after
+endifjustbattled for trainers) and places the FIND spots (bg_events, list in
+tools/hack/data/quest_finds.txt). quests.py check reports every problem in the data.
+Step kinds: TALK, BATTLE (a rematch; CLASS ID for people who aren't route trainers), SHOW
+(one Pokémon or any of a list, ShowLists), SHOWITEM, GIVE, EGG, VISIT (time, radio rumour
+day), FIND, KO (wild knock-outs, QuestKnockOut from FaintEnemyPokemon), NAP (outdoor naps, by
+region), GRASS (tall grass anywhere), FISH (with a rod); e4 on a step: after the Elite Four.
+Pay: money or coins, an item or a random TM.
+
+Engine: engine/events/quests.asm. A quest's steps count only while its note is carried. The
+state (wQuestRAM, WRAM bank 2, read through QuestRead/QuestWrite) is saved in SRAM bank 4
+(sQuestRAM). Generic quests: tools/hack/generic_quests.py makes GENERIC_PER_BOARD per board
+from templates around the board's people, routes and wild Pokémon; QuestRefillBoards (the
+daily reset, and the first board read) puts a seed on every emptied slot, and a taken one
+becomes a wGenericNotes entry. Pokégear NOTES (SELECT on the clock card): PokegearNotes, a
+flip-book. Tests: board_test.py, notes_test.py, generic_test.py, quest_kinds_test.py,
+nap_fish_quest_test.py.
+
+WILD HELD ITEMS
+---------------
+
+Wild Pokémon hold an item 10% of the time (.WildItem in engine/battle/core.asm: the first
+slot 8%, the second 2%). tools/hack/wild_items.py filled the empty slots of the base stats by
+first type: a Berry that suits it first, its type's power-up item second (the items species
+already had stayed).
+
 WORLD MAP EXPORT
 ----------------
 
