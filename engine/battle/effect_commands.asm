@@ -2681,6 +2681,7 @@ PlayerAttackDamage:
 	ld hl, wPlayerSpAtk
 
 .lightball
+	call DeepSeaScaleBoost ; hack
 ; Note: Returns player special attack at hl in hl.
 	call LightBallBoost
 	jr .done
@@ -2822,8 +2823,46 @@ LightBallBoost:
 	ld bc, PIKACHU
 	ld d, LIGHT_BALL
 	call SpeciesItemBoost
+; hack: Clamperl holding a Deep Sea Tooth doubles its Special Attack
+	ld bc, CLAMPERL
+	ld d, DEEP_SEA_TOOTH
+	call DoubleStatIfSpeciesHoldingItem
 	pop de
 	pop bc
+	ret
+
+DeepSeaScaleBoost:
+; hack: if the defending monster is Clamperl holding a Deep Sea Scale, double its Special
+; Defense in bc (hl is kept)
+	push hl
+	push bc
+	ld a, MON_SPECIES
+	call BattlePartyAttr
+	ldh a, [hBattleTurn]
+	and a
+	ld a, [hl]
+	jr nz, .got_species
+	ld a, [wTempEnemyMonSpecies]
+.got_species
+	call GetPokemonIndexFromID
+	ld a, l
+	cp LOW(CLAMPERL)
+	jr nz, .no
+	ld a, h
+	cp HIGH(CLAMPERL)
+	jr nz, .no
+	call GetOpponentItem
+	ld a, [hl]
+	cp DEEP_SEA_SCALE
+	jr nz, .no
+	pop bc
+	sla c
+	rl b
+	pop hl
+	ret
+.no
+	pop bc
+	pop hl
 	ret
 
 SpeciesItemBoost:
@@ -2935,6 +2974,7 @@ EnemyAttackDamage:
 	ld hl, wEnemySpAtk
 
 .lightball
+	call DeepSeaScaleBoost ; hack
 	call LightBallBoost
 	jr .done
 

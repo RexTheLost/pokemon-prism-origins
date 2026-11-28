@@ -144,6 +144,10 @@ Starters are rare finds (Treecko in Ilex Forest, Torchic on Route 36, Mudkip on 
 night). Legendaries aren't in the wild yet. New items for sale: Olivine Mart (Deep Sea
 Tooth/Scale), Goldenrod Dept. Store 2F (Sea/Lax Incense), Mahogany Mart (Prism Scale);
 Carvanha/Sharpedo may hold a Deep Sea Tooth and Relicanth a Deep Sea Scale.
+In battle (engine/battle/effect_commands.asm): Clamperl holding a Deep Sea Tooth doubles its
+Special Attack (LightBallBoost), holding a Deep Sea Scale doubles its Special Defense
+(DeepSeaScaleBoost, at .lightball in both damage stat routines). Test:
+tools/hacktest/deep_sea_test.py.
 
 Tests: species_viewer.py (meet given species in battle), evolution_test.py (Wurmple,
 Nincada/Shedinja), wild_check.py (meets Route 29's wild Pokémon).

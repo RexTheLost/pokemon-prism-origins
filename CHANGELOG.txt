@@ -167,6 +167,8 @@ NEW FEATURES
 - A Nurse Joy poster next to the PC in every Pokémon Center; read it to see the full picture.
 - New items in shops: Sea Incense, Lax Incense, Fairy Feather (Goldenrod Dept. Store), Deep Sea
   Tooth and Deep Sea Scale (Olivine), Prism Scale (Mahogany).
+- Deep Sea Tooth and Deep Sea Scale work in battle: held by Clamperl, the Tooth doubles its
+  Special Attack and the Scale doubles its Special Defense.
 
 UNDER THE HOOD
 --------------
@@ -186,4 +188,3 @@ NOT DONE (YET)
 - Pokémon from Generation 4 onward that aren't in a Gen 1-3 family (the later family members
   and the regional variants are in).
 - Gen 3 Pokémon have no footprints in the Pokédex.
-- Deep Sea Tooth/Scale don't have their held battle effects (only used for evolution).
