@@ -58,6 +58,9 @@ StdScripts::
 	add_stdscript HappinessCheckScript
 	add_stdscript NapScript ; hack
 	add_stdscript NursePosterScript ; hack
+	add_stdscript RumourBoardScript ; hack: rumour boards
+	add_stdscript QuestTalkScript ; hack
+	add_stdscript QuestFindScript ; hack
 
 PokecenterNurseScript:
 ; EVENT_WELCOMED_TO_POKECOM_CENTER is never set

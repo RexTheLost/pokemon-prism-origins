@@ -70,6 +70,11 @@ SECTION "Saved move use counts", SRAM
 sMoveUseCounts:: ds PARTY_LENGTH
 sMoveUseCountsMagic:: db
 
+SECTION "Saved quests", SRAM
+; hack: wQuestRAM (rumour boards), and QUEST_RAM_MAGIC once saved
+sQuestRAM:: ds wQuestRAMEnd - wQuestRAM
+sQuestRAMMagic:: db
+
 SECTION "Saved 16-bit conversion tables", SRAM
 ; the Pokémon index table isn't stored here to improve save data packing
 sMoveIndexTable:: ds wMoveIndexTableEnd - wMoveIndexTable

@@ -490,6 +490,7 @@ SaveIndexTables:
 	ld a, SV_TM_COUNTS_MAGIC
 	ld [sSVTMCountsMagic], a
 	call SaveMoveUseCounts ; hack
+	call SaveQuestRAM ; hack
 	pop af
 	ldh [rSVBK], a
 	jp CloseSRAM
@@ -534,6 +535,52 @@ LoadMoveUseCounts:
 	xor a
 	call ByteFill
 .done
+	pop af
+	ldh [rSVBK], a
+	ret
+
+SaveQuestRAM:
+; hack: the rumour boards' state (wQuestRAM, WRAM bank 2)
+	ldh a, [rSVBK]
+	push af
+	ld a, BANK(wQuestRAM)
+	ldh [rSVBK], a
+	ld a, BANK(sQuestRAM)
+	call OpenSRAM
+	ld hl, wQuestRAM
+	ld de, sQuestRAM
+	ld bc, wQuestRAMEnd - wQuestRAM
+	call CopyBytes
+	ld a, QUEST_RAM_MAGIC
+	ld [sQuestRAMMagic], a
+	call CloseSRAM
+	pop af
+	ldh [rSVBK], a
+	ret
+
+LoadQuestRAM:
+; hack: back from the save (empty in saves from before the boards)
+	ldh a, [rSVBK]
+	push af
+	ld a, BANK(wQuestRAM)
+	ldh [rSVBK], a
+	ld a, BANK(sQuestRAM)
+	call OpenSRAM
+	ld hl, wQuestRAM
+	ld bc, wQuestRAMEnd - wQuestRAM
+	ld a, [sQuestRAMMagic]
+	cp QUEST_RAM_MAGIC
+	jr nz, .none
+	ld d, h
+	ld e, l
+	ld hl, sQuestRAM
+	call CopyBytes
+	jr .done
+.none
+	xor a
+	call ByteFill
+.done
+	call CloseSRAM
 	pop af
 	ldh [rSVBK], a
 	ret
@@ -887,6 +934,7 @@ LoadIndexTables:
 	call ByteFill
 .sv_tms_done
 	call LoadMoveUseCounts ; hack
+	call LoadQuestRAM ; hack
 	pop af
 	ldh [rSVBK], a
 	jp CloseSRAM
@@ -1003,6 +1051,7 @@ LoadBackupIndexTables:
 	call ByteFill
 .sv_tms_done
 	call LoadMoveUseCounts ; hack
+	call LoadQuestRAM ; hack
 	pop af
 	ldh [rSVBK], a
 	jp CloseSRAM

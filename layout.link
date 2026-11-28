@@ -352,6 +352,7 @@ WRAMX 2
 	align 8
 	"16-bit WRAM tables"
 	"SV TM Counts"
+	"Quest RAM"
 WRAMX 3
 	"Battle Tower RAM"
 WRAMX 4
@@ -393,6 +394,7 @@ SRAM $03
 	"Boxes 8-14"
 SRAM $04
 	"SRAM Mobile 1"
+	"Saved quests"
 SRAM $05
 	"SRAM Mobile 2"
 SRAM $06

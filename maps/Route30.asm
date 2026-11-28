@@ -222,6 +222,8 @@ Route30YoungsterScript:
 	end
 
 Route30CooltrainerFScript:
+	setval TALKER_1 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer Route30CooltrainerFText
 
 Route30Sign:

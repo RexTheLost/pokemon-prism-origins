@@ -12,6 +12,8 @@ Route32Pokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 Route32Pokecenter1FFishingGuruScript:
+	setval TALKER_7 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_GOT_OLD_ROD
@@ -41,6 +43,8 @@ Route32Pokecenter1FFishingGuruScript:
 	end
 
 Route32Pokecenter1FCooltrainerFScript:
+	setval TALKER_12 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer Route32Pokecenter1FCooltrainerFText
 
 Route32Pokecenter1FFishingGuruText_Question:
@@ -95,6 +99,9 @@ Route32Pokecenter1FCooltrainerFText:
 Route32Pokecenter1FPosterScript: ; hack: the Nurse Joy poster
 	jumpstd NursePosterScript
 
+Route32Pokecenter1FBoardScript: ; hack: the rumour board
+	jumpstd RumourBoardScript
+
 Route32Pokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -106,6 +113,8 @@ Route32Pokecenter1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  6,  0, BGEVENT_UP, Route32Pokecenter1FBoardScript ; hack: rumour board
+	bg_event  7,  0, BGEVENT_UP, Route32Pokecenter1FBoardScript ; hack: rumour board
 	bg_event  8,  0, BGEVENT_UP, Route32Pokecenter1FPosterScript ; hack
 
 	def_object_events

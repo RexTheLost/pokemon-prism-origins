@@ -1059,8 +1059,8 @@ _PokegearAskWhoCallText::
 	done
 
 _PokegearPressButtonText::
-	text "Press any button"
-	line "to exit."
+	text "SELECT: NOTES" ; hack: the rumour board notes
+	line "Others: exit."
 	done
 
 _PokegearAskDeleteText::

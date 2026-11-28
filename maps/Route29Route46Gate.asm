@@ -11,6 +11,8 @@ Route29Route46GateOfficerScript:
 	jumptextfaceplayer Route29Route46GateOfficerText
 
 Route29Route46GateYoungsterScript:
+	setval TALKER_3 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer Route29Route46GateYoungsterText
 
 Route29Route46GateOfficerText:

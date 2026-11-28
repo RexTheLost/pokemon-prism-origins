@@ -19,6 +19,8 @@ CherrygrovePokecenter1FGentlemanScript:
 	jumptextfaceplayer CherrygrovePokecenter1FGentlemanText
 
 CherrygrovePokecenter1FTeacherScript:
+	setval TALKER_5 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_GAVE_MYSTERY_EGG_TO_ELM
@@ -69,6 +71,9 @@ CherrygrovePokecenter1FTeacherText_CommCenterOpen:
 CherrygrovePokecenter1FPosterScript: ; hack: the Nurse Joy poster
 	jumpstd NursePosterScript
 
+CherrygrovePokecenter1FBoardScript: ; hack: the rumour board
+	jumpstd RumourBoardScript
+
 CherrygrovePokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -80,6 +85,8 @@ CherrygrovePokecenter1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  6,  0, BGEVENT_UP, CherrygrovePokecenter1FBoardScript ; hack: rumour board
+	bg_event  7,  0, BGEVENT_UP, CherrygrovePokecenter1FBoardScript ; hack: rumour board
 	bg_event  8,  0, BGEVENT_UP, CherrygrovePokecenter1FPosterScript ; hack
 
 	def_object_events

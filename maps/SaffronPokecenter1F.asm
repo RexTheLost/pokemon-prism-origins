@@ -112,6 +112,9 @@ SaffronPokecenter1FYoungsterText:
 SaffronPokecenter1FPosterScript: ; hack: the Nurse Joy poster
 	jumpstd NursePosterScript
 
+SaffronPokecenter1FBoardScript: ; hack: the rumour board
+	jumpstd RumourBoardScript
+
 SaffronPokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -123,6 +126,8 @@ SaffronPokecenter1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  6,  0, BGEVENT_UP, SaffronPokecenter1FBoardScript ; hack: rumour board
+	bg_event  7,  0, BGEVENT_UP, SaffronPokecenter1FBoardScript ; hack: rumour board
 	bg_event  8,  0, BGEVENT_UP, SaffronPokecenter1FPosterScript ; hack
 
 	def_object_events

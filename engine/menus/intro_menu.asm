@@ -112,6 +112,9 @@ _ResetWRAM:
 	ld hl, wSVTMCounts ; hack: TM51 on (same WRAM bank)
 	ld bc, wSVTMCountsEnd - wSVTMCounts
 	call ByteFill
+	ld hl, wQuestRAM ; hack: rumour boards (same WRAM bank)
+	ld bc, wQuestRAMEnd - wQuestRAM
+	call ByteFill
 
 	ld a, 1
 	ldh [rSVBK], a

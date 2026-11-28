@@ -805,6 +805,9 @@ GoldenrodPokecenter1FPlayerGaveAwayTheEonMailText:
 GoldenrodPokecenter1FPosterScript: ; hack: the Nurse Joy poster
 	jumpstd NursePosterScript
 
+GoldenrodPokecenter1FBoardScript: ; hack: the rumour board
+	jumpstd RumourBoardScript
+
 GoldenrodPokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -819,6 +822,8 @@ GoldenrodPokecenter1F_MapEvents:
 	coord_event  4,  7, SCENE_GOLDENRODPOKECENTER1F_GS_BALL, GoldenrodPokecenter1F_GSBallSceneRight
 
 	def_bg_events
+	bg_event  6,  0, BGEVENT_UP, GoldenrodPokecenter1FBoardScript ; hack: rumour board
+	bg_event  7,  0, BGEVENT_UP, GoldenrodPokecenter1FBoardScript ; hack: rumour board
 	bg_event  8,  0, BGEVENT_UP, GoldenrodPokecenter1FPosterScript ; hack
 
 	def_object_events

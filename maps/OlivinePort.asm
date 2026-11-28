@@ -196,6 +196,8 @@ OlivinePortSailorBeforeHOFScript:
 	jumptextfaceplayer OlivinePortSailorBeforeHOFText
 
 OlivinePortFishingGuru1Script:
+	setval TALKER_10 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	writetext OlivinePortFishingGuru1Text

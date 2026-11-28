@@ -794,3 +794,8 @@ INCLUDE "gfx/pokemon/unown_bitmasks.asm"
 SECTION "Footprints", ROMX ; hack: read through BANK(Footprints)
 
 INCLUDE "gfx/footprints.asm"
+
+; hack: rumour boards (they declare their own sections)
+INCLUDE "engine/events/quests.asm"
+INCLUDE "engine/events/rumour_board.asm"
+INCLUDE "data/events/quest_data.asm"

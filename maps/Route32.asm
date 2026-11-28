@@ -146,6 +146,8 @@ TrainerCamperRoland:
 
 .Script:
 	endifjustbattled
+	setval TALKER_13 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext CamperRolandAfterText
 	waitbutton
@@ -157,6 +159,8 @@ TrainerFisherJustin:
 
 .Script:
 	endifjustbattled
+	setval TALKER_8 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext FisherJustinAfterText
 	waitbutton
@@ -167,6 +171,8 @@ TrainerFisherRalph1:
 	trainer FISHER, RALPH1, EVENT_BEAT_FISHER_RALPH, FisherRalph1SeenText, FisherRalph1BeatenText, 0, .Script
 
 .Script:
+	setval TALKER_16 ; quest
+	callstd QuestTalkScript ; quest
 	loadvar VAR_CALLERID, PHONE_FISHER_RALPH
 	endifjustbattled
 	opentext
@@ -293,6 +299,8 @@ TrainerFisherHenry:
 
 .Script:
 	endifjustbattled
+	setval TALKER_9 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext FisherHenryAfterText
 	waitbutton

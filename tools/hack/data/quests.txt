@@ -1,0 +1,234 @@
+# Rumour boards (hack): the approved notes (review/rumour_boards.txt), read by
+# tools/hack/quests.py. Text is wrapped by the tool (dialogue 18 letters a line, note
+# lines 15). "|" forces a new paragraph in dialogue.
+#
+# BOARD <id> <POKECENTER_MAP> "<name on the plate>"
+# QUEST <id> RUMOUR <SPECIES>   (finishing it fills in the species' Pokédex entry)
+# QUEST <id> JOB                (pays at its last step)
+#   TITLE "<two lines of 15>"      TEASER "<board box, two lines of 18>"
+#   NEEDS <quest id>               (its steps only work once that one is finished)
+#   PAY <money> [<ITEM> [<count>]]
+#   step lines, each followed by HINT (the note's checklist line) and SAY (what's said or
+#   shown when the step happens):
+#   TALK <Map>:<script label>          talk to that person
+#   BATTLE <Map>:<trainer label>       talk to that (already beaten) trainer: a rematch
+#   SHOW <Map>:<script label> <SPECIES> talk to them with that Pokémon in the party
+#   GIVE <Map>:<script label> <ITEM> [<count>]   talk to them; the items are handed over
+#   VISIT <MAP> [time=MORN,DAY,NITE] [rumor=<SPECIES>] [e4]   be there (then)
+#   FIND <MAP> "<thing>"               search the right spot (placed by the tool)
+#   (e4 on any step: only after the Elite Four)
+
+BOARD CHERRYGROVE CHERRYGROVE_POKECENTER_1F "CHERRYGROVE"
+
+QUEST R1 RUMOUR ZIGZAGOON_GALAR
+  TITLE "A ZIGZAGOON CAME BACK DARK"
+  TEASER "A ZIGZAGOON that came back darker…"
+  TALK Route30:Route30CooltrainerFScript
+    HINT "Ask the non- trainer girl on ROUTE 30."
+    SAY "That note's about me! I used to play with a wild ZIGZAGOON here.|One day it came back with black fur and a punk attitude!|They say more like it turn up in the grass when the radio talks about them."
+  VISIT ROUTE_30 rumor=ZIGZAGOON_GALAR
+    HINT "ROUTE 30 grass on its radio day."
+    SAY "Black and white fur in the grass… A ZIGZAGOON from far away lives here!"
+
+QUEST R2 RUMOUR LINOONE_GALAR
+  TITLE "THE DARK ONE GREW UP"
+  TEASER "The dark ZIGZAGOON grew up!"
+  NEEDS R1
+  TALK Route30:Route30CooltrainerFScript
+    HINT "Ask the ROUTE 30 girl again."
+    SAY "Remember my dark ZIGZAGOON pal? It grew into a dark LINOONE!|It happened when it got to about level 20."
+
+QUEST R3 RUMOUR OBSTAGOON
+  TITLE "ARMS CROSSED, IT ROARS"
+  TEASER "A LINOONE roaring, arms crossed?"
+  NEEDS R2
+  TALK Route46:TrainerCamperTed
+    HINT "CAMPER TED on ROUTE 46 brags about it."
+    SAY "A LINOONE that crosses its arms? Yeah, I've seen one!|Beat me again and I'll tell you how."
+  BATTLE Route46:TrainerCamperTed
+    HINT "Beat CAMPER TED in a rematch."
+    SAY "Okay, okay! A dark LINOONE changes at level 35, but only at night. It roars like a punk band!"
+
+QUEST R4 RUMOUR GEODUDE_ALOLA
+  TITLE "MAGNETIC ROCKS UP NORTH"
+  TEASER "Rocks that stick together up north."
+  TALK Route29Route46Gate:Route29Route46GateYoungsterScript
+    HINT "The boy in the ROUTE 29 gate saw it."
+    SAY "Up on ROUTE 46 I saw a GEODUDE with iron sand stuck in its hair!|It's only there on days the radio says so."
+  VISIT ROUTE_46 rumor=GEODUDE_ALOLA
+    HINT "ROUTE 46 on the day the radio talks about it."
+    SAY "Little rocks cling to a magnet… A GEODUDE from far away lives here!"
+
+QUEST R5 RUMOUR GRAVELER_ALOLA
+  TITLE "THE MAGNET ROCK GETS BIGGER"
+  TEASER "The magnet rock got bigger."
+  NEEDS R4
+  TALK Route46:TrainerHikerBailey
+    HINT "Ask HIKER BAILEY on ROUTE 46."
+    SAY "Those magnet GEODUDE? They grow at level 25. It eats rocks and gets heavier!"
+
+QUEST R6 RUMOUR GOLEM_ALOLA
+  TITLE "A ROCK THAT FIRES ROCKS"
+  TEASER "A boulder that fires rocks!"
+  NEEDS R5
+  FIND ROUTE_46 "rock-rail photo"
+    HINT "Something was dropped on ROUTE 46."
+    SAY "A blurry photo of a huge rock firing a boulder from its back!"
+  TALK Route46:TrainerHikerBailey
+    HINT "Show HIKER BAILEY the photo."
+    SAY "That's it! The big one! It grows from the magnet rock at level 40. Keep the photo!"
+
+QUEST J1 JOB
+  TITLE "SHOW ME A DARK ZIGZAGOON"
+  TEASER "Wanted: a look at a dark ZIGZAGOON."
+  PAY 0 POTION 5
+  SHOW Route30:Route30CooltrainerFScript ZIGZAGOON_GALAR
+    HINT "Show the ROUTE 30 girl a dark ZIGZAGOON."
+    SAY "That's just like my pal! Thank you! Here, these are for your team."
+
+QUEST J2 JOB
+  TITLE "LOST ROPE IN DARK CAVE"
+  TEASER "Lost: an ESCAPE ROPE in DARK CAVE."
+  PAY 1500
+  FIND DARK_CAVE_VIOLET_ENTRANCE "coiled rope"
+    HINT "Look in DARK CAVE for the rope."
+    SAY "A coiled rope with HIKER BAILEY's name on it."
+  TALK Route46:TrainerHikerBailey
+    HINT "Bring it to HIKER BAILEY on ROUTE 46."
+    SAY "My rope! I was stuck for an hour without it. Here, for your trouble!"
+
+QUEST J3 JOB
+  TITLE "PLEASE TAKE A LETTER"
+  TEASER "Wanted: someone to carry a letter."
+  PAY 0 GREAT_BALL 3
+  TALK CherrygrovePokecenter1F:CherrygrovePokecenter1FTeacherScript
+    HINT "Get the letter from the teacher here."
+    SAY "Oh, you took my note! Please give this letter to the girl in the house by the sea. She's my old pupil."
+  TALK CherrygroveEvolutionSpeechHouse:CherrygroveEvolutionSpeechHouseLassScript
+    HINT "Take it to the girl in the sea house."
+    SAY "A letter from my old teacher? How sweet! She asked me to give you these for bringing it."
+
+BOARD ROUTE32 ROUTE_32_POKECENTER_1F "ROUTE 32"
+
+QUEST R7 RUMOUR RATTATA_ALOLA
+  TITLE "BLACK RATS SEEN AT NIGHT!"
+  TEASER "Black rats seen at night!"
+  TALK Route32Pokecenter1F:Route32Pokecenter1FFishingGuruScript
+    HINT "Ask the fishing guru in this CENTER."
+    SAY "Black RATTATA with fat cheeks! I saw a pack of them in the grass at night.|Only on days the radio talks about them, mind you."
+  VISIT ROUTE_32 time=NITE rumor=RATTATA_ALOLA
+    HINT "ROUTE 32 grass at night, radio day."
+    SAY "Little black tails in the moonlight… A RATTATA from far away lives here!"
+
+QUEST R8 RUMOUR RATICATE_ALOLA
+  TITLE "THE BLACK RATS GET FAT"
+  TEASER "The black rats got fat!"
+  NEEDS R7
+  TALK Route32:TrainerFisherJustin
+    HINT "FISHER JUSTIN on ROUTE 32 knows."
+    SAY "Those black RATTATA? They grow big and fat at level 20, but only at night. They boss the others around!"
+
+QUEST R9 RUMOUR QWILFISH_HISUI
+  TITLE "A SPIKY DARK FISH"
+  TEASER "A spiky, dark fish bit my line!"
+  TALK Route32:TrainerFisherHenry
+    HINT "FISHER HENRY on ROUTE 32 hooked one."
+    SAY "I hooked a QWILFISH, but it was dark and covered in spikes!|It only bites here when the radio talks about it."
+  VISIT ROUTE_32 rumor=QWILFISH_HISUI
+    HINT "Fish on ROUTE 32 on the radio's day."
+    SAY "Dark spikes under the water… A QWILFISH from far away lives here!"
+
+QUEST R10 RUMOUR OVERQWIL
+  TITLE "THE SPIKY FISH GROWS UP"
+  TEASER "What does the spiky fish become?"
+  NEEDS R9
+  TALK OlivinePort:OlivinePortFishingGuru1Script
+    HINT "Ask the fishing guru at OLIVINE PORT."
+    SAY "A dark QWILFISH? Sailors say it grows once it knows a move called BARB BARRAGE.|Someone left a sketch of it in UNION CAVE."
+  FIND UNION_CAVE_B1F "BARB BARRAGE sketch"
+    HINT "Look in UNION CAVE B1F for the sketch."
+    SAY "A sketch of a spiky fish firing barbs. 'Learns it, then levels up!'"
+  TALK Route32:TrainerFisherHenry
+    HINT "Show FISHER HENRY the sketch."
+    SAY "So it has to know BARB BARRAGE and gain a level. I'll keep trying!"
+
+QUEST R11 RUMOUR WOOPER_PALDEA
+  TITLE "A BROWN WOOPER IN THE CAVE"
+  TEASER "A brown WOOPER in UNION CAVE?"
+  TALK UnionCave1F:TrainerFirebreatherRay
+    HINT "FIREBREATHER RAY in UNION CAVE saw it."
+    SAY "I saw a brown WOOPER in this cave! Its skin was poisonous!|It's only here when the radio talks about it."
+  VISIT UNION_CAVE_1F rumor=WOOPER_PALDEA
+    HINT "UNION CAVE 1F on the radio's day."
+    SAY "A brown tail in the dark… A WOOPER from far away lives here!"
+
+QUEST R12 RUMOUR CLODSIRE
+  TITLE "THE BROWN WOOPER GROWS"
+  TEASER "The brown WOOPER grew huge!"
+  NEEDS R11
+  TALK UnionCave1F:TrainerFirebreatherRay
+    HINT "Ask FIREBREATHER RAY again."
+    SAY "That brown WOOPER grows into a big round one at level 20. It barely moves!"
+
+QUEST R13 RUMOUR MUDKIP
+  TITLE "A BLUE FIN IN THE NIGHT"
+  TEASER "A blue fin by the pond at night."
+  TALK Route32Pokecenter1F:Route32Pokecenter1FCooltrainerFScript
+    HINT "Ask the girl in this CENTER."
+    SAY "There's a little blue POKéMON with a fin on its head on ROUTE 32! CAMPER ROLAND saw it too."
+  TALK Route32:TrainerCamperRoland
+    HINT "Ask CAMPER ROLAND on ROUTE 32."
+    SAY "The blue one with the fin? Only at night, and it's really shy. You'll see one in a hundred times, if that."
+  VISIT ROUTE_32 time=NITE
+    HINT "ROUTE 32 grass at night. Be patient!"
+    SAY "Fin prints in the mud by the water… MUDKIP lives here!"
+
+QUEST R14 RUMOUR MAKUHITA
+  TITLE "A WRESTLER IN UNION CAVE"
+  TEASER "Who shoves rocks in UNION CAVE?"
+  TALK UnionCave1F:TrainerHikerDaniel
+    HINT "HIKER DANIEL in UNION CAVE knows."
+    SAY "Something's been shoving the rocks around in here! Beat me again and I'll tell you what."
+  BATTLE UnionCave1F:TrainerHikerDaniel
+    HINT "Beat HIKER DANIEL in a rematch."
+    SAY "It's a chubby little wrestler POKéMON! It trains by slapping the cave walls."
+  VISIT UNION_CAVE_1F
+    HINT "Look around UNION CAVE 1F."
+    SAY "Hand prints slapped into the rock… MAKUHITA lives here!"
+
+QUEST R15 RUMOUR NOSEPASS
+  TITLE "A ROCK THAT FACES NORTH"
+  TEASER "A rock that always faces north."
+  TALK UnionCaveB1F:TrainerHikerPhillip
+    HINT "HIKER PHILLIP in UNION CAVE B1F knows."
+    SAY "There's a rock POKéMON down here that always faces north, like a compass!|I dropped my compass down here too. Find it and you'll see."
+  FIND UNION_CAVE_B1F "old compass"
+    HINT "Find the compass in UNION CAVE B1F."
+    SAY "An old compass. Its needle points at a nearby rock… and the rock turns to look back!"
+  VISIT UNION_CAVE_B1F
+    HINT "Look around UNION CAVE B1F."
+    SAY "A big red nose, pointing north… NOSEPASS lives here!"
+
+QUEST J4 JOB
+  TITLE "SHOW ME A BLACK RATTATA"
+  TEASER "Wanted: a look at a black RATTATA."
+  PAY 2000 LURE_BALL 2
+  SHOW Route32Pokecenter1F:Route32Pokecenter1FFishingGuruScript RATTATA_ALOLA
+    HINT "Show the guru here a black RATTATA."
+    SAY "That's the one! Nobody believed me! Here, take these."
+
+QUEST J5 JOB
+  TITLE "MY SISTER WANTS A QWILFISH"
+  TEASER "Wanted: a look at any QWILFISH."
+  PAY 2500
+  SHOW Route32:TrainerFisherRalph1 QWILFISH
+    HINT "Show FISHER RALPH on ROUTE 32 a QWILFISH."
+    SAY "A QWILFISH! My sister draws them. She'll love hearing about it. Here!"
+
+QUEST J6 JOB
+  TITLE "BERRIES FOR A FIRE BREATHER"
+  TEASER "Wanted: 3 BERRIES for a hungry one."
+  PAY 0 MYSTIC_WATER 1
+  GIVE UnionCave1F:TrainerFirebreatherRay BERRY 3
+    HINT "Bring FIREBREATHER RAY 3 BERRIES."
+    SAY "Food! Breathing fire makes you hungry. Take this, it cools my throat."

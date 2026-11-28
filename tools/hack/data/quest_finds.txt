@@ -1,0 +1,4 @@
+FIND_1 R6 rock-rail photo: Route46 (2, 12)
+FIND_2 J2 coiled rope: DarkCaveVioletEntrance (2, 5)
+FIND_3 R10 BARB BARRAGE sketch: UnionCaveB1F (14, 4)
+FIND_4 R15 old compass: UnionCaveB1F (7, 23)

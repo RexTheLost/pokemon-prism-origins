@@ -41,6 +41,8 @@ TrainerHikerDaniel:
 
 .Script:
 	endifjustbattled
+	setval TALKER_14 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext HikerDanielAfterBattleText
 	waitbutton
@@ -63,6 +65,8 @@ TrainerFirebreatherRay:
 
 .Script:
 	endifjustbattled
+	setval TALKER_11 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext FirebreatherRayAfterBattleText
 	waitbutton

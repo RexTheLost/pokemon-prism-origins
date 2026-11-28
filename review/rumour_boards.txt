@@ -1,0 +1,364 @@
+        _______________________________
+       |  .    RUMOUR BOARD    .       |
+       |  [#]  ~~~~~   [#]  ~~~~~  [#] |
+       |  ~~~  [#]  ~~~~~  [#]   ~~~   |
+       |_______________________________|
+
+POKÉMON CENTER RUMOUR BOARDS: DRAFT FOR REVIEW (2)
+==================================================
+
+Nothing here is in the game yet. Mark changes by number (R12, J7).
+
+HOW THE BOARDS WORK (your design)
+- A corkboard in every Pokémon Center, shown full-screen with notes pinned to it.
+- Each town's board has its own local notes. 4 notes are up at the start; 2 more open per
+  badge (any badge, Johto or Kanto). The list below is in opening order.
+- Rumour (R): a chain of steps. Finishing it fills in that Pokémon's Pokédex entry
+  (picture + area); it doesn't give the Pokémon. Reading a started note shows a checklist:
+  done steps ticked, the next step's hint, later steps hidden.
+- Side job (J): a short request that pays money and items.
+- Steps: TALK (someone), VISIT (a place, sometimes at a time of day), FIND (an item lying
+  somewhere), BATTLE (a rematch with a trainer who's already there).
+- Common Pokémon: 1-2 steps. Rare and legendary: 3-5.
+- Legendary rumours can be started early; their last step only works after the Elite Four.
+
+TAKING NOTES (added)
+- Reading a note offers TAKE IT. A taken note leaves the board and goes into a new
+  Pokégear app, NOTES: a flip-book of posted notes, one note per page with the others
+  stacked behind it; left/right flips, a page count shows where you are. No limit on
+  how many you carry. Finished notes drop off the list once you claim the reward (rumours
+  finish on their last step; side jobs and generic quests when you report back).
+- A rumour's or job's steps only count while you carry its note: pulling it down starts it.
+- An empty spot on a board fills with a GENERIC QUEST the next day (game clock). The
+  specific notes still open by badge as before; generics only take spots that have been
+  emptied, so the board never runs dry.
+
+GENERIC QUESTS (added)
+Made up from parts each time, set around the board's town (its routes, people, and the
+Pokémon that live there). Pay: a little money (about ¥300-1500 by badge count) plus a
+common or uncommon item, sometimes a rare ball (Level, Lure, Moon, Friend, Heavy, Love,
+Fast Ball). Kinds:
+- DELIVER: take a parcel to someone in a nearby town.
+- SHOW: someone wants to see a certain Pokémon from the area.
+- BATTLE: a rematch with a trainer on a nearby route.
+- FIND: something was lost on a nearby route (a sparkle to pick up and bring back).
+- EXTERMINATE: knock out a number of one wild Pokémon on a route ("8 Rattata are chewing
+  the fence posts on Route 29"). Counted as you knock them out while carrying the note.
+- SILLY: small odd situations with a simple ask, for example
+    "My Slowpoke has been staring at the sea for three days. Is it okay? Go look."
+    "Someone keeps leaving one Berry on my doorstep. Find out who." (a wild Pokémon nearby)
+    "I named my Magikarp KING. It needs a crown. Any shiny item will do."
+    "My grandpa says he saw a Pokémon do a backflip on Route 36. Prove him wrong."
+    "My Psyduck has a headache and so do I. Bring something that helps." (a Berry)
+  A pool of about 30 of these, mixed with the town's people and places.
+- BREEDING: "I'd like an Egg that hatches into <species>" or "<species> that knows <egg
+  move> from birth". Eggs don't show what's inside: you hand one over and they hatch it
+  later; if it isn't right, they keep it and you breed another. Breeding is cheap, so it's
+  mostly patience.
+
+WHO GIVES THE STEPS
+- Existing people only: townsfolk, house and Pokémon Center visitors, and route trainers
+  (after you've beaten them they get the new lines). Each is named by who and where they
+  stand now, so you can find them.
+- Not used: anyone tied to Crystal's story (Elm and his aide, Kurt and his granddaughter,
+  Mr. Pokémon, the Guide Gent, gym leaders and gym trainers, Clair, Lance, Eusine, Morty,
+  the Kimono Girls, the Moomoo Farm family, the Cianwood Pharmacist, the Mahogany shop
+  granny, the Dragon Shrine elder, the Power Plant manager, Team Rocket, the rival, Blue,
+  the Sprout Tower and Tin Tower sages who guard the story, the Day-Care couple, the
+  Name Rater, Bill, the weekday siblings).
+- The hack's own variant gift and trade people stay as they are (Akira, Rosa, Bolt, Mira,
+  the Cianwood house grandpa, the Celadon Mansion scientist, the Burned Tower sage).
+- Items for FIND steps are new: a sparkle on the ground, like the hidden items.
+
+Which Pokémon get rumours: every regional variant and its evolved forms, every wild
+Pokémon at 5% or less, the special-spot ones (Lake of Rage Feebas, Tin Tower Chimecho,
+Whirl Islands fishing), and the legendaries. 94 rumours, 44 side jobs.
+
+
+JOHTO
+=====
+
+CHERRYGROVE CITY
+R1  Galarian Zigzagoon (common, 2): TALK the cooltrainer on Route 30 ("I'm not a trainer"
+    girl, north of the berry house): her Zigzagoon friend "came back darker" > VISIT Route
+    30 grass on Galarian Zigzagoon's radio rumour day.
+R2  Galarian Linoone (common, 1): R1 done > TALK her again: level 20.
+R3  Obstagoon (rare, 3): R2 done > TALK Camper Ted on Route 46 > BATTLE him > he tells:
+    level 35 at night.
+R4  Alolan Geodude (common, 2): TALK the youngster in the Route 29/46 gate ("magnetic
+    rocks up north") > VISIT Route 46 on Alolan Geodude's radio rumour day.
+R5  Alolan Graveler (common, 1): R4 done > TALK Hiker Bailey on Route 46: level 25.
+R6  Alolan Golem (common, 2): R5 done > FIND a "rock-rail photo" on Route 46 > TALK Hiker
+    Bailey: level 40.
+J1  Zigzagoon line: show the Route 30 cooltrainer a Galarian Zigzagoon. Pays Potion x5.
+J2  Geodude line: Hiker Bailey dropped his Escape Rope in Dark Cave; find it. Pays ¥1500.
+J3  The Cherrygrove Center teacher wants a letter taken to the lass in Cherrygrove's
+    evolution house. Pays Great Ball x3.
+
+ROUTE 32 POKÉMON CENTER
+R7  Alolan Rattata (common, 2): TALK the fishing guru in the Route 32 Center ("black rats
+    at night") > VISIT Route 32 grass at night on its rumour day.
+R8  Alolan Raticate (common, 1): R7 done > TALK Fisher Justin on Route 32: level 20 at night.
+R9  Hisuian Qwilfish (common, 2): TALK Fisher Henry on Route 32 ("spiky dark fish") > VISIT
+    Route 32's water with a rod on its rumour day.
+R10 Overqwil (rare, 3): R9 done > TALK the fishing guru at Olivine Port ("Shellder are easy
+    here") > FIND a "Barb Barrage sketch" in Union Cave B1F > TALK Fisher Henry: level up
+    knowing Barb Barrage.
+R11 Paldean Wooper (common, 2): TALK Firebreather Ray in Union Cave 1F > VISIT Union Cave
+    1F on its rumour day.
+R12 Clodsire (common, 1): R11 done > TALK Firebreather Ray: level 20.
+R13 Mudkip (rare, 3): TALK the cooltrainer in the Route 32 Center ("what should my Pokémon
+    hold?") > TALK Camper Roland on Route 32 > VISIT Route 32 grass at night (1 in 100).
+R14 Makuhita (rare, 3): TALK Hiker Daniel in Union Cave 1F > BATTLE him > VISIT Union Cave
+    1F.
+R15 Nosepass (rare, 3): TALK Hiker Phillip in Union Cave B1F ("a rock that faces north") >
+    FIND a compass in Union Cave B1F > VISIT Union Cave B1F.
+J4  Rattata line: show the Route 32 fishing guru an Alolan Rattata. Pays ¥2000, Net Ball x2.
+J5  Qwilfish line: show Fisher Ralph any Qwilfish. Pays ¥2500.
+J6  Wooper line: bring Firebreather Ray 3 Berries. Pays a Mystic Water.
+
+VIOLET CITY
+R16 Anorith (rare, 3): TALK the scientist by the Ruins research center's door outside > FIND
+    a "claw fossil rubbing" in a Ruins chamber > VISIT the Ruins outside in the day.
+R17 Lileep (rare, 3): TALK the fisher outside the Ruins ("while exploring the ruins") >
+    FIND a "root fossil rubbing" > VISIT the Ruins outside in the morning.
+R18 Sableye (rare, 3): TALK the lass in Violet ("ghosts in Sprout Tower") > FIND a lost gem
+    in Dark Cave (Violet side) > VISIT Dark Cave at night.
+R19 Regirock (legendary, 4): TALK research center scientist 1 ("the Ruins are 1500 years
+    old") > FIND "rock braille notes" in the Ruins > TALK the Regirock Chamber's guard >
+    after the Elite Four VISIT the Regirock Chamber.
+R20 Regice (legendary, 4): TALK research center scientist 2 ("odd patterns") > FIND "ice
+    braille notes" in Ice Path > TALK the Regice Chamber's guard > after the Elite Four
+    VISIT the Regice Chamber.
+R21 Registeel (legendary, 4): TALK research center scientist 3 > FIND "steel braille notes"
+    in Mt. Mortar > TALK the Registeel Chamber's guard > after the Elite Four VISIT the
+    Registeel Chamber.
+J7  Show the outside Ruins scientist any fossil Pokémon. Pays ¥3000 and a Rare Candy.
+J8  Show the Violet nickname-house lass a Pidgey. Pays Escape Rope x3.
+
+AZALEA TOWN
+R22 Treecko (rare, 3): TALK the teacher in Azalea > TALK the lass in Ilex Forest ("did
+    something happen to the shrine?") > VISIT Ilex Forest grass in the morning or day
+    (1 in 100).
+R23 Slakoth (rare, 2): TALK the headbutt guy in Ilex Forest ("something hangs from the trees
+    and never moves") > VISIT Ilex Forest in the morning or day.
+R24 Nincada (rare, 2): TALK the lass on Route 33 ("pant, pant") > VISIT Route 33 grass in
+    the morning or day.
+R25 Galarian Farfetch'd (common, 1): TALK Mira, the Azalea lass who trades it.
+R26 Sirfetch'd (rare, 3): R25 done > TALK the gentleman in the Azalea Center > BATTLE Bug
+    Catcher Wayne in Ilex Forest > he tells: land 3 critical hits in one battle.
+R27 Galarian Slowpoke (common, 2): TALK the gramps in Azalea ("the Slowpoke have
+    disappeared") > nap on any Johto bench or Sleeping Bag (it can be an Egg).
+R28 Galarian Slowbro (common, 2): R27 done > TALK the youngster in Azalea > FIND a
+    "Galarica Cuff note" by the Slowpoke Well: use a Galarica Cuff.
+R29 Galarian Slowking (common, 2): R27 done > TALK the youngster again > FIND a "Galarica
+    Wreath note" by the Slowpoke Well: use a Galarica Wreath.
+J9  Farfetch'd line: show Mira a Galarian Farfetch'd. Pays ¥2000 and a Charcoal.
+J10 Slowpoke line: show the Azalea gramps a Galarian Slowpoke. Pays Super Potion x3.
+J11 The Azalea Center pokéfan ("Apricorns") wants an Apricorn of each colour shown to her.
+    Pays a Level Ball.
+
+GOLDENROD CITY
+R30 Alolan Vulpix (common, 1): TALK the Game Corner prize clerk: it's a prize.
+R31 Alolan Ninetales (common, 1): R30 done > TALK the gentleman in the Game Corner ("I taught
+    Blizzard"): Ice Stone.
+R32 Alolan Meowth (common, 1): TALK Akira, the Dept. Store 6F trader.
+R33 Alolan Persian (common, 1): R32 done > TALK the 6F lass ("Lucky Channel"): friendship.
+R34 Galarian Corsola (common, 2): TALK Picnicker Gina on Route 34 > VISIT Route 34's water
+    (surfing) on its rumour day.
+R35 Cursola (rare, 3): R34 done > TALK the gramps in Goldenrod ("one big town") > VISIT the
+    Burned Tower > TALK Picnicker Gina: level 38.
+R36 Latias (legendary, 5): TALK the Radio Tower 1F lass ("Ben is a fabulous DJ") > TALK the
+    Radio Tower 1F youngster > TALK the Goldenrod Center lass > FIND an "Eon Ticket stub"
+    in the National Park > after the Elite Four VISIT any grass (it roams).
+J12 Vulpix line: buy the Game Corner pharmacist a Lemonade. Pays 200 coins.
+J13 Meowth line: show Akira an Alolan Persian. Pays ¥3000.
+J14 Corsola line: bring Picnicker Gina a Pearl. Pays Max Repel x2.
+J15 The Goldenrod Center pokéfan ("your pack looks heavy") wants a package taken to the
+    Radio Tower receptionist. Pays a random TM.
+
+ECRUTEAK CITY
+R37 Torchic (rare, 3): TALK the Ecruteak Center cooltrainer > TALK Schoolboy Alan on Route
+    36 > VISIT Route 36 grass (1 in 100).
+R38 Spinda (rare, 2): TALK the Route 36 rock-smash guy ("Wa-hey!") > VISIT Route 36 in the
+    morning or day.
+R39 Chimecho (rare, 3): TALK gramps 3 in Ecruteak ("in the distant past") > TALK the gramps
+    in the Tin Tower entrance ("two towers") > VISIT Tin Tower in the morning or day.
+R40 Hisuian Typhlosion (rare, 3): after the Elite Four TALK the Ecruteak fisher ("a rumor
+    about Olivine") > FIND an "old Hisui scroll" in the Burned Tower > TALK the Burned
+    Tower sage (the hack's gift sage): he gives it.
+R41 Galarian Ponyta (common, 2): TALK Lass Dana on Route 38 > VISIT Route 38 on its rumour day.
+R42 Galarian Rapidash (common, 1): R41 done > TALK Beauty Valerie on Route 38: level 40.
+R43 Plusle (rare, 2): TALK Beauty Olivia on Route 38 > VISIT Route 38 in the morning.
+R44 Minun (rare, 2): TALK Bird Keeper Toby on Route 38 > VISIT Route 38 in the day.
+J16 Ponyta line: show Lass Dana a Galarian Ponyta. Pays ¥2500.
+J17 Typhlosion line: show the Burned Tower sage a Cyndaquil, Quilava or Typhlosion. Pays a
+    Fire Stone.
+J18 The Ecruteak lass who practises at the Dance Theater wants a Pecha Berry. Pays a Silk
+    Scarf.
+
+OLIVINE CITY
+R45 Paldean Tauros, Combat (common, 2): TALK Pokéfan Derek on Route 39 > VISIT Route 39 on
+    its rumour day.
+R46 Paldean Tauros, Blaze (common, 2): TALK Pokéfan Ruth on Route 39 > the farm's gift after
+    Miltank is well (the farm family's lines stay as they are).
+R47 Paldean Tauros, Aqua (common, 1): TALK Rosa, the Route 39 trader.
+J19 Tauros line: show Pokéfan Derek a Paldean Tauros. Pays Moomoo Milk x6.
+J20 The Olivine Center teacher wants a Berry taken to the sailor at the Olivine dock. Pays
+    ¥2000.
+
+CIANWOOD CITY
+R48 Alolan Exeggutor (common, 1): TALK the grandpa in the Lugia-story house (the hack's gift).
+R49 Clamperl (rare, 3): TALK the Cianwood pokéfan ("boulders to the north") > VISIT Whirl
+    Islands > VISIT Whirl Islands water with a Good Rod or better.
+R50 Relicanth (rare, 4): R49 done > FIND an "ancient scale" in Whirl Islands B1F > TALK the
+    Cianwood Center super nerd > VISIT Whirl Islands water with a rod.
+R51 Kyogre (legendary, 5): TALK the twin in the Lugia-story house ("the whirlpools") > FIND
+    a "blue orb sketch" in Whirl Islands > TALK the teacher in the same house > VISIT the
+    Whirl Islands waterfall > after the Elite Four VISIT the Kyogre Chamber.
+J21 Exeggutor line: show the Lugia-story house lass an Alolan Exeggutor. Pays a Leaf Stone.
+J22 The Cianwood Center lass wants a Berry Juice. Pays Full Heal x5.
+
+MAHOGANY TOWN
+R52 Feebas (rare, 4): TALK Fisher Raymond at the Lake of Rage ("all I catch is...") > FIND a
+    "Feebas spot map" at the lake > TALK Fisher Andre > VISIT the Lake of Rage with a Good
+    Rod or better.
+R53 Jirachi (legendary, 5): TALK the Mahogany lass > VISIT the Lake of Rage at night > FIND
+    a "wish tag" by the lake > TALK the Lake of Rage cooltrainer ("did my eyes deceive
+    me?") > after the Elite Four VISIT the Lake of Rage at night.
+R54 Swablu (rare, 2): TALK Pokémaniac Shane on Route 42 > VISIT Route 42 in the morning or day.
+R55 Zangoose (rare, 3): TALK Camper Spencer on Route 43 > BATTLE him > VISIT Route 43 in the
+    morning or day.
+R56 Alolan Sandshrew (common, 2): TALK the Mahogany Center youngster > VISIT Ice Path B1F on
+    its rumour day.
+R57 Alolan Sandslash (common, 1): R56 done > TALK the Mahogany Center cooltrainer: Ice Stone.
+R58 Galarian Articuno (legendary, 4): TALK the Mahogany gramps > FIND a "blue feather" in Ice
+    Path B2F > TALK the Lake of Rage super nerd ("this lake was made by...") > after the
+    Elite Four VISIT Ice Path B3F.
+J23 Sandshrew line: show the Mahogany Center youngster an Alolan Sandshrew. Pays a
+    Never-Melt Ice.
+J24 Articuno line: bring the Mahogany gramps 3 Rage Candy Bars. Pays a Max Revive.
+J25 Show Fisher Raymond a Magikarp. Pays ¥3000.
+
+BLACKTHORN CITY
+R59 Wynaut (rare, 2): TALK the Blackthorn Center twin > VISIT Dark Cave (Blackthorn side) at
+    night.
+R60 Absol (rare, 3): TALK cooltrainer 2 in Blackthorn ("you came through the Ice Path") >
+    VISIT Route 45 at night > TALK Hiker Erik on Route 45.
+R61 Tropius (rare, 3): TALK Bird Keeper Vance on Route 44 > FIND a "Tropius fruit" on
+    Route 44 > VISIT Route 44 in the morning or day.
+R62 Roselia (rare, 2): TALK cooltrainer 1 in Blackthorn > VISIT Route 44 or the National
+    Park in the day.
+R63 Rayquaza (legendary, 5): TALK the Blackthorn black belt ("my radio's busted") > FIND a
+    "green orb sketch" in Dragon's Den > TALK the Blackthorn Center gentleman > BATTLE
+    Cooltrainer Ryan on Route 45 > after the Elite Four VISIT Dragon's Den B1F.
+J26 Show the Blackthorn youngster ("dragon masters") a Dratini. Pays a Dragon Fang.
+J27 The Blackthorn Center cooltrainer lost a Dragon Scale in Ice Path; find it. Pays ¥4000.
+
+INDIGO PLATEAU
+R64 Bagon (rare, 3): TALK the Indigo Center cooltrainer > BATTLE Cooltrainer Blake on
+    Route 27 > VISIT Victory Road in the morning or day.
+R65 Camerupt (rare, 2): TALK Cooltrainer Jake on Route 26 > VISIT Victory Road at night.
+R66 Hariyama (rare, 2): TALK the Route 27 fisher ("do you know what you just did?") > VISIT
+    Route 27 in the morning or day.
+R67 Trapinch (rare, 2): TALK Cooltrainer Joyce on Route 26 > VISIT Route 26 or Route 3
+    grass in the morning or day.
+J28 Battle the Indigo Center cooltrainer (once a day). Pays ¥3000.
+J29 Take a parcel from the Indigo teleport gramps to Fisher Scott on Route 26. Pays a Full
+    Restore.
+
+SILVER CAVE POKÉMON CENTER
+R68 Beldum (rare, 4): TALK the Silver Cave Center granny > FIND a "steel cell" in Silver
+    Cave > TALK Cooltrainer Reena on Route 27 > VISIT Silver Cave's item rooms.
+R69 Altaria (rare, 2): TALK Bird Keeper Jose on Route 27 > VISIT outside Silver Cave in the
+    morning or day.
+R70 Galarian Moltres (legendary, 4): TALK the Silver Cave Center granny again > FIND a
+    "dark feather" on Route 28 > TALK Cooltrainer Megan on Route 27 > after the Elite
+    Four VISIT outside Silver Cave.
+J30 Moltres line: show the granny any Moltres. Pays a Max Elixir.
+
+
+KANTO
+=====
+
+VIRIDIAN CITY
+R71 Latios (legendary, 5): TALK the coffee gramps in Viridian > TALK Bug Catcher Rob on
+    Route 2 > TALK the Viridian Center cooltrainer (male) > FIND an "Eon Ticket stub" on
+    Route 22 > after the Elite Four VISIT any grass (it roams).
+J31 The Viridian youngster ("many items on...") wants a parcel taken to the Pewter Center
+    teacher. Pays Potion x10.
+
+PEWTER CITY
+R72 Solrock (rare, 2): TALK the Pewter gramps ("you came all the way out here") > VISIT Mt.
+    Moon in the morning or day.
+R73 Lunatone (rare, 2): TALK the Pewter bug catcher ("Clefairy come out at night") > VISIT
+    Mt. Moon at night.
+R74 Deoxys (legendary, 5): TALK the Pewter cooltrainer > FIND a "meteorite chip" in Mt. Moon
+    > TALK the Pewter Center bug catcher > VISIT Mt. Moon Square at night > after the Elite
+    Four VISIT Mt. Moon Square.
+J32 Bring the Pewter gramps a Moon Stone. Pays ¥3000.
+
+CERULEAN CITY
+R75 Cacnea (rare, 2): TALK Picnicker Hope on Route 4 > VISIT Route 4 in the morning or day.
+J33 The Cerulean super nerd ("the Cape in the north") lost a Poké Doll at the Cape; find it.
+    Pays a Water Stone.
+
+VERMILION CITY
+R76 Alolan Raichu (common, 2): TALK the Vermilion teacher > after beating Lt. Surge TALK the
+    swimmer on the beach (the hack's gift).
+R77 Galarian Meowth (common, 1): TALK Bolt, the Vermilion Port sailor who trades it.
+R78 Perrserker (rare, 3): R77 done > TALK the Vermilion Port super nerd > BATTLE Sailor
+    Harry on Route 38 > he tells: level 28.
+R79 Alolan Diglett (common, 2): TALK the pokéfan in Diglett's Cave > VISIT Diglett's Cave on
+    its rumour day.
+R80 Alolan Dugtrio (common, 1): R79 done > TALK the Vermilion Center bug catcher: level 26.
+J34 Raichu line: show the beach swimmer a Pikachu. Pays a Thunderstone.
+J35 Meowth line: show Bolt a Perrserker. Pays a Metal Coat.
+J36 Diglett line: bring the Diglett's Cave pokéfan a Soft Sand. Pays ¥2500.
+
+LAVENDER TOWN
+R81 Alolan Marowak (common, 2): TALK the Lavender gramps ("people come to pay respects") >
+    TALK the gift resident in the house next to the Name Rater (the hack's gift).
+J37 Marowak line: leave a Berry at the Soul House for the Lavender teacher. Pays a Thick Club.
+
+CELADON CITY
+R82 Galarian Weezing (common, 2): TALK Celadon gramps 1 ("Grimer have been appearing") >
+    after the Elite Four TALK the Celadon Mansion scientist (the hack's gift).
+R83 Hisuian Growlithe (common, 1): TALK the Celadon Game Corner receptionist: a prize.
+R84 Hisuian Arcanine (common, 1): R83 done > TALK the Game Corner gramps ("the odds are
+    better"): Fire Stone.
+R85 Alolan Grimer (common, 2): TALK the Celadon fisher (with Poliwrath) > nap on any Kanto
+    bench or Sleeping Bag (it can be an Egg).
+R86 Alolan Muk (common, 1): R85 done > TALK the Celadon Dept. Store 1F gentleman: level 38.
+J38 Weezing line: bring the Celadon Center gentleman a Smoke Ball. Pays a Rare Candy.
+J39 Growlithe line: show the Game Corner receptionist a Hisuian Arcanine. Pays 500 coins.
+J40 Grimer line: pick up 3 pieces of litter in Celadon for Celadon gramps 1. Pays ¥1500.
+
+SAFFRON CITY
+R87 Galarian Mr. Mime (common, 1): TALK the Mr. Psychic house trader (the hack's trade).
+R88 Mr. Rime (rare, 3): R87 done > TALK Saffron lass 2 ("our city was featured") > BATTLE
+    Psychic Fidel on Route 11 > he tells: level 42.
+J41 Mr. Mime line: show Saffron lass 1 a Galarian Mr. Mime. Pays a Twisted Spoon.
+
+FUCHSIA CITY
+R89 Hisuian Sneasel (common, 2): TALK the Fuchsia teacher ("the Safari Zone is closed") >
+    nap on any Kanto bench or Sleeping Bag (it can be an Egg).
+R90 Sneasler (rare, 3): R89 done > FIND a "Razor Claw sketch" by the Safari Zone gate >
+    TALK the Fuchsia Center cooltrainer (male): level up holding a Razor Claw in the day.
+J42 Sneasel line: show the Fuchsia youngster a Razor Claw. Pays a Quick Claw.
+
+CINNABAR ISLAND
+R91 Groudon (legendary, 5): TALK the Cinnabar Center fisher ("since the volcano") > FIND a
+    "red orb sketch" in the mansion ruins > TALK the Cinnabar Center cooltrainer > TALK the
+    volcano guard (the hack's guard) > after the Elite Four VISIT Cinnabar Volcano.
+
+ROUTE 10 POKÉMON CENTER
+R92 Hisuian Voltorb (common, 2): TALK the Route 10 Center gentleman ("a Center near a cave")
+    > VISIT Route 10 North on its rumour day.
+R93 Hisuian Electrode (common, 1): R92 done > TALK the Route 10 Center cooltrainer: Leaf Stone.
+R94 Galarian Zapdos (legendary, 4): TALK the Power Plant guide at the entrance ("this plant
+    had been abandoned") > FIND an "orange feather" on Route 9 > TALK Hiker Sidney on Route
+    9 > after the Elite Four VISIT Route 10 North.
+J43 Voltorb line: find the Power Plant's spare fuse in Rock Tunnel for the guide by the
+    generators. Pays a Magnet.
+J44 Zapdos line: show Hiker Sidney any Zapdos. Pays a Max Elixir.

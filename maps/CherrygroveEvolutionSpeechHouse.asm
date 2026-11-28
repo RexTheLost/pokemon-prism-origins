@@ -15,6 +15,8 @@ CherrygroveEvolutionSpeechHouseYoungsterScript:
 	end
 
 CherrygroveEvolutionSpeechHouseLassScript:
+	setval TALKER_6 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext CherrygroveEvolutionSpeechHouseLassText
 	waitbutton

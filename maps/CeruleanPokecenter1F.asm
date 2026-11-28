@@ -63,6 +63,9 @@ CeruleanPokecenter1FGymGuideText:
 CeruleanPokecenter1FPosterScript: ; hack: the Nurse Joy poster
 	jumpstd NursePosterScript
 
+CeruleanPokecenter1FBoardScript: ; hack: the rumour board
+	jumpstd RumourBoardScript
+
 CeruleanPokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -74,6 +77,8 @@ CeruleanPokecenter1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  6,  0, BGEVENT_UP, CeruleanPokecenter1FBoardScript ; hack: rumour board
+	bg_event  7,  0, BGEVENT_UP, CeruleanPokecenter1FBoardScript ; hack: rumour board
 	bg_event  8,  0, BGEVENT_UP, CeruleanPokecenter1FPosterScript ; hack
 
 	def_object_events

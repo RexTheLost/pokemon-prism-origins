@@ -124,6 +124,11 @@ SpecialsPointers::
 	add_special NapFindTM ; hack: Scarlet/Violet TMs found while napping
 	add_special NapFindEgg ; hack: regional variant Eggs found after napping
 	add_special NapIsOutdoors ; hack: outdoor naps
+	add_special RumourBoard ; hack: rumour boards
+	add_special QuestTalkCheck ; hack
+	add_special QuestDoStep ; hack
+	add_special QuestLoadTrainer ; hack
+	add_special QuestFindCheck ; hack
 	add_special NapNameMon ; hack: outdoor naps
 	add_special NapChooseGuard ; hack: outdoor naps
 	add_special NapNoGuard ; hack: outdoor naps

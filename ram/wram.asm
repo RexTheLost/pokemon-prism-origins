@@ -3611,6 +3611,11 @@ wNapLootAmount:: dw
 wNapMonSpecies:: db ; this place's wild Pokemon picked for the nap event
 wNapMonLevel:: db
 
+wQuestIter:: db ; hack: rumour boards (engine/events/quests.asm): the quest being looked at
+wQuestPending:: db ; the quest whose step is happening
+wQuestFound:: db ; the talker or find being checked
+wQuestStepNo:: db ; the step being looked at
+
 
 SECTION "SV TM Counts", WRAMX
 ; hack: how many of each TM from TM51 on the player has (GetTMCount/SetTMCount);
@@ -3618,6 +3623,19 @@ SECTION "SV TM Counts", WRAMX
 wSVTMCounts:: ds NUM_TMS - NUM_TM_ITEMS
 wUnownDex:: ds NUM_UNOWN ; hack: moved here from the party data (UnownDexByte reads it)
 wSVTMCountsEnd::
+
+
+SECTION "Quest RAM", WRAMX
+; hack: rumour boards (engine/events/quests.asm), saved to sQuestRAM. Read and written
+; through QuestRead/QuestWrite (WRAM bank 2).
+wQuestRAM::
+wQuestFlags:: db ; bit 0: the boards' generic slots were filled once
+wQuestState:: ds NUM_QUESTS ; QUEST_STEPS_DONE, QUEST_TAKEN_F, QUEST_DONE_F
+wBoardGeneric:: ds NUM_BOARDS * BOARD_SLOTS ; the generic quest on each slot (its seed, 0: none)
+wGenericNotes:: ds MAX_GENERIC_NOTES * GENERIC_NOTE_SIZE ; carried generic quests
+wCarriedCount:: db
+wCarriedNotes:: ds NUM_QUESTS + MAX_GENERIC_NOTES ; in the order taken: a quest, or $80 + a generic note
+wQuestRAMEnd::
 
 
 SECTION "Battle Tower RAM", WRAMX

@@ -48,6 +48,9 @@ OlivinePokecenter1FTeacherText:
 OlivinePokecenter1FPosterScript: ; hack: the Nurse Joy poster
 	jumpstd NursePosterScript
 
+OlivinePokecenter1FBoardScript: ; hack: the rumour board
+	jumpstd RumourBoardScript
+
 OlivinePokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -59,6 +62,8 @@ OlivinePokecenter1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  6,  0, BGEVENT_UP, OlivinePokecenter1FBoardScript ; hack: rumour board
+	bg_event  7,  0, BGEVENT_UP, OlivinePokecenter1FBoardScript ; hack: rumour board
 	bg_event  8,  0, BGEVENT_UP, OlivinePokecenter1FPosterScript ; hack
 
 	def_object_events

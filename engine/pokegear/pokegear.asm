@@ -463,6 +463,9 @@ PokegearClock_Joypad:
 	call .UpdateClock
 	ld hl, hJoyLast
 	ld a, [hl]
+	and PAD_SELECT ; hack: SELECT opens the rumour board notes
+	jr nz, .notes
+	ld a, [hl]
 	and PAD_BUTTONS
 	jr nz, .quit
 	ld a, [hl]
@@ -497,6 +500,11 @@ PokegearClock_Joypad:
 	ld hl, wJumptableIndex
 	set JUMPTABLE_EXIT_F, [hl]
 	ret
+
+.notes
+	call ClearSprites
+	farcall PokegearNotes
+	jp PokeGear.InitTilemap
 
 .UpdateClock:
 	xor a

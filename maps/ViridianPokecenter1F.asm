@@ -72,6 +72,9 @@ ViridianPokecenter1FBugCatcherText:
 ViridianPokecenter1FPosterScript: ; hack: the Nurse Joy poster
 	jumpstd NursePosterScript
 
+ViridianPokecenter1FBoardScript: ; hack: the rumour board
+	jumpstd RumourBoardScript
+
 ViridianPokecenter1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -83,6 +86,8 @@ ViridianPokecenter1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  6,  0, BGEVENT_UP, ViridianPokecenter1FBoardScript ; hack: rumour board
+	bg_event  7,  0, BGEVENT_UP, ViridianPokecenter1FBoardScript ; hack: rumour board
 	bg_event  8,  0, BGEVENT_UP, ViridianPokecenter1FPosterScript ; hack
 
 	def_object_events

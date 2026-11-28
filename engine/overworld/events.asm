@@ -874,6 +874,10 @@ CountStep:
 	call DoRepelStep
 	jr c, .doscript
 
+	; hack: a carried rumour board note's VISIT step here?
+	farcall QuestStepCheck
+	jr c, .doscript
+
 	; Count the step for poison and total steps
 	ld hl, wPoisonStepCount
 	inc [hl]
