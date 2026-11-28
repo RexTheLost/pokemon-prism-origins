@@ -50,6 +50,34 @@ def main():
             check(back and p.pos() == (x, y + 1), '%s: B goes back to the map (at %s, then walks to %s)' % (mp, (x, y), p.pos()))
         finally:
             p.close()
+
+    # walked up to the poster (the map is scrolled, as in play) vs. warped next to it: the
+    # picture and the map after closing it look the same (they were shifted by the scroll)
+    def frames(walk):
+        mp, x, y = 'CHERRYGROVE_POKECENTER_1F', 8, 1
+        p = tp.teleport(rom, sym, out, mp, x, y + 3 if walk else y)
+        try:
+            if walk:
+                for _ in range(3):
+                    p.walk('up')
+                    p.step((), 10)
+            p.step(('up',), 2)
+            p.step((), 10)
+            p.step(('a',), 4)
+            p.step((), 400)
+            pic = p.emu.frame.copy()
+            p.shot('poster_scroll_%s' % ('walked' if walk else 'warped'))
+            p.step(('b',), 4)
+            p.step((), 150)
+            room = p.emu.frame.copy()
+            p.shot('poster_scroll_back_%s' % ('walked' if walk else 'warped'))
+            return pic, room, p.pos()
+        finally:
+            p.close()
+    pic0, room0, pos0 = frames(False)
+    pic1, room1, pos1 = frames(True)
+    check((pic0 == pic1).all(), 'walked to the poster: the picture is not shifted')
+    check(pos0 == pos1 and (room0 == room1).all(), 'walked to the poster: the room is drawn right after closing it')
     return 0 if all(results) else 1
 
 

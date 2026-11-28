@@ -7,14 +7,22 @@ NursePosterScript::
 	end
 
 NursePoster:
+; the poster is drawn at the top left of the BG map, so the map's scroll is reset first
+; (as opentext does); without it the picture showed up shifted, and the map was drawn
+; at the wrong scroll after closing it
+	farcall ReanchorBGMap_NoOAMUpdate
 	call FadeToMenu
 	call _NursePoster
-	jp ExitAllMenus
+	call ExitAllMenus
+	jp CloseText
 
 
 _NursePoster:
 	call ClearSprites
 	call DisableLCD
+; the reanchored map shows through the window (as under a textbox); hide it
+	ld a, SCREEN_HEIGHT_PX
+	ldh [hWY], a
 ; background tiles: 0-255 in VRAM bank 0, 256+ in bank 1 (tiles 0-127 at vTiles2, 128-255 at
 ; vTiles1, as the BG reads them)
 	xor a
