@@ -158,7 +158,9 @@ NEW FEATURES
 ------------
 - Naps: beds, sofas, armchairs, seats and benches let you take a nap. It heals your Pokémon to
   75% HP (status problems stay) and lets you set the time of day when you wake up.
-- Benches along the routes to nap on (Route 32's is just inside Union Cave).
+- Benches along the routes to nap on (Route 32's is just inside Union Cave). Benches that
+  would block a path are side-view benches, turned with their backs to trees, walls or
+  barriers.
 - Wooden Sword: Mom gives it to you when she starts saving your money. It cuts tall grass in
   front of you, so you can avoid wild Pokémon (no badge or Pokémon needed).
 - Fairy Feather: a held item that powers up Fairy-type moves.
@@ -173,13 +175,15 @@ UNDER THE HOOD
   generations still to come.
 - Faster saving, and many fixes and clean-ups from pokecrystal16.
 - Fixed bugs: a map graphics glitch with more than 128 map blocks, outdoor maps showing the wrong
-  sprite for some characters, and others.
+  sprite for some characters, the Pokémon Center poster showing shifted (and the room
+  scrambled after closing it) once you had walked around, and others.
 - Automatic tests that play the game to check the changes work (battles, evolutions, eggs, PC,
   naps, legendaries, cries, shops, the new TMs and moves...).
-- Saves from before the Scarlet/Violet TMs still load (they start with none of the new TMs).
+- Saves from before the 87 new Pokémon (#388-474) don't load: start a new game.
 
 NOT DONE (YET)
 --------------
-- Pokémon from Generation 4 onward.
+- Pokémon from Generation 4 onward that aren't in a Gen 1-3 family (the later family members
+  and the regional variants are in).
 - Gen 3 Pokémon have no footprints in the Pokédex.
 - Deep Sea Tooth/Scale don't have their held battle effects (only used for evolution).
