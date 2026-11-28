@@ -227,6 +227,12 @@ CheckTrainerFlag:: ; unreferenced
 	pop bc
 	ret
 
+QuestRematchBeatenText::
+; hack: a rumour board rematch's win text (PrintWinLossText reads it from the map's script
+; bank, so it's here in ROM0, which every bank sees)
+	text "Okay, you win!"
+	done
+
 PrintWinLossText::
 	ld a, [wBattleResult]
 	ld hl, wWinTextPointer

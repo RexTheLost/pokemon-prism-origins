@@ -1168,10 +1168,6 @@ QuestRematchText:
 	cont "again!"
 	done
 
-QuestRematchBeatenText:
-	text "Okay, you win!"
-	done
-
 QuestEggWrongText:
 	text "Thanks, but this"
 	line "EGG isn't the one"
