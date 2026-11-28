@@ -23,7 +23,7 @@ Route10North_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 11, BGEVENT_READ, PowerPlantSign
+	bg_event  2, 10, BGEVENT_READ, PowerPlantSign ; hack: left of the door (the bench is on the right)
 	bg_event 12,  1, BGEVENT_READ, Route10PokecenterSign
 
 	def_object_events

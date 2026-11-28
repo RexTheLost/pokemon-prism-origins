@@ -132,3 +132,5 @@
 	tilecoll NAP, NAP, FLOOR, FLOOR ; 83 (hack: bench on block 2c, tools/hack/route_benches.py)
 	tilecoll NAP, NAP, FLOOR, FLOOR ; 84 (hack: bench on block 55, tools/hack/route_benches.py)
 	tilecoll NAP, NAP, FLOOR, FLOOR ; 85 (hack: bench on block 05, tools/hack/route_benches.py)
+	tilecoll NAP, NAP, FLOOR, FLOOR ; 86 (hack: bench on block 7b, tools/hack/route_benches.py)
+	tilecoll WALL, FLOOR, FLOOR, FLOOR ; 87 (hack: pale ground, a sign at the top left: Power Plant)

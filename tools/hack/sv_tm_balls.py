@@ -5,14 +5,17 @@ TM balls (tmball) with TMs that the route's wild Pokémon can learn, a little ah
 the player has when reaching it (shop set <= badges + 3), each TM on at most one route
 and none of the Game Corner prizes.
 
-A ball goes on a walkable square away from warps, signs, triggers and people, that the player can
+A ball goes on a square the player walks to from the route's entrances (ledges one way; if a route
+has no room on foot, on land reached by surfing), never on raised brown ground (plateaus, cliff
+tops) or a spot in tools/hack/data/sv_tm_balls_rejected.txt, away from warps, signs, triggers and people, that the player can
 reach and stand next to, and only where blocking that square cuts nothing off (the same check
 route_benches.py uses): mostly nooks and corners. Not on map edges (connections), grass or water.
 
 Usage: sv_tm_balls.py [--dry]
 Rewrites its own lines in maps/Route*.asm (object events and scripts marked "sv_tm_balls") and the
 event flags between its markers in constants/event_flags.asm; tools/hack/data/sv_tm_balls.txt lists
-them. Run it again after changing a route (the same TMs go back if nothing changed).
+them. Run it again after changing a route: balls keep their TMs, and their spots unless a spot is no
+longer fine (rejected, on a plateau, out of reach).
 """
 import os
 import re
@@ -84,7 +87,108 @@ def strip_old(s):
     return re.sub(r'\n; hack: TM balls \(tools/hack/sv_tm_balls\.py\)\n(?:\w+:\n\ttmball \w+\n\n?)*', '\n', s)
 
 
-def choose_spots(label, n):
+HOPS = {'HOP_DOWN': ((0, 1),), 'HOP_UP': ((0, -1),), 'HOP_LEFT': ((-1, 0),), 'HOP_RIGHT': ((1, 0),),
+        'HOP_DOWN_LEFT': ((0, 1), (-1, 0)), 'HOP_DOWN_RIGHT': ((0, 1), (1, 0))}
+PLATEAU = None   # (block render cache)
+
+
+def rejected():
+    """Spots the user turned down: {label: {(x, y)}} (tools/hack/data/sv_tm_balls_rejected.txt)"""
+    out = {}
+    path = os.path.join(ROOT, 'tools', 'hack', 'data', 'sv_tm_balls_rejected.txt')
+    if os.path.exists(path):
+        for l in open(path, encoding='utf-8'):
+            m = re.match(r'(Route\d+) (\d+) (\d+)', l)
+            if m:
+                out.setdefault(m.group(1), set()).add((int(m.group(2)), int(m.group(3))))
+    return out
+
+
+def plateau_squares(m):
+    """Squares of raised brown ground (cliff tops, plateaus), from the rendered blocks."""
+    import export_maps as em
+    global PLATEAU
+    if PLATEAU is None:
+        PLATEAU = (em.tileset_files(), em.bg_palettes()['day'], {})
+    files, colours, cache = PLATEAU
+    const = 'TILESET_' + m.ts.upper()
+    out = set()
+    t = None
+    for by in range(m.h):
+        for bx in range(m.w):
+            blk = m.blk[by * m.w + bx]
+            key = (const, blk)
+            if key not in cache:
+                if t is None:
+                    t = em.Tileset(const, files[const])
+                im = t.render_block(blk, colours).convert('RGB')
+                quads = []
+                for k in range(4):
+                    q = im.crop(((k % 2) * 16, (k // 2) * 16, (k % 2) * 16 + 16, (k // 2) * 16 + 16))
+                    px = list(q.getdata())
+                    r, g, b = (sum(p[i] for p in px) / len(px) for i in range(3))
+                    quads.append(r > 170 and 125 < g < 185 and b < 105)
+                cache[key] = quads
+            for k in range(4):
+                if cache[key][k]:
+                    out.add((bx * 2 + k % 2, by * 2 + k // 2))
+    return out
+
+
+def walk_reachable(m):
+    """Squares the player can walk to from the map's warps and edges. Ledges (HOP_*) are floor;
+    standing on one and moving its way jumps over the next square (one way only). Cut trees count
+    as passable (the player gets Cut)."""
+    names = {}
+    for by in range(m.h):
+        for bx in range(m.w):
+            c = m.coll[m.blk[by * m.w + bx]]
+            for k in range(4):
+                names[(bx * 2 + k % 2, by * 2 + k // 2)] = c[k]
+    W, H = m.w * 2, m.h * 2
+
+    def floor(q):
+        return q in names and (rb.walkable(names[q]) or names[q] == 'CUT_TREE')
+    start = [(x, y) for x, y, _ in m.warps]
+    start += [q for q in names if floor(q) and (q[0] in (0, W - 1) or q[1] in (0, H - 1))]
+    seen = set()
+    stack = []
+    for q in start:
+        for d in ((0, 0), (1, 0), (-1, 0), (0, 1), (0, -1)):
+            r = (q[0] + d[0], q[1] + d[1])
+            if floor(r) and r not in seen:
+                seen.add(r)
+                stack.append(r)
+    while stack:
+        x, y = stack.pop()
+        hop = HOPS.get(names[(x, y)], ())
+        for d in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            q = (x + d[0], y + d[1])
+            if d in hop:
+                q2 = (x + 2 * d[0], y + 2 * d[1])
+                if floor(q2) and q2 not in seen:
+                    seen.add(q2)
+                    stack.append(q2)
+            if floor(q) and q not in seen:
+                seen.add(q)
+                stack.append(q)
+    return seen
+
+
+def pinned():
+    """Spots the user picked by hand: {(label, move): (x, y)} (tools/hack/data/sv_tm_balls_pinned.txt)"""
+    out = {}
+    path = os.path.join(ROOT, 'tools', 'hack', 'data', 'sv_tm_balls_pinned.txt')
+    if os.path.exists(path):
+        for l in open(path, encoding='utf-8'):
+            m = re.match(r'(Route\d+) (\w+) (\d+) (\d+)', l)
+            if m:
+                out[(m.group(1), m.group(2))] = (int(m.group(3)), int(m.group(4)))
+    return out
+
+
+def choose_spots(label, n, keep=(), force=()):
+    """n spots for TM balls on route LABEL: the spots in KEEP that are still fine first."""
     m = rb.MapData(label)
     sq = m.squares(m.blk)
     grass = set()
@@ -95,13 +199,12 @@ def choose_spots(label, n):
                 if 'GRASS' in c[k] or 'LEDGE' in c[k] or c[k] in ('NAP',):
                     grass.add((bx * 2 + k % 2, by * 2 + k // 2))
     W, H = m.w * 2, m.h * 2
-    # the part of the map the player walks in: the biggest piece
     pieces, seen = [], set()
-    for s in sq:
-        if s in seen:
+    for s0 in sq:
+        if s0 in seen:
             continue
-        comp, stack = {s}, [s]
-        seen.add(s)
+        comp, stack = {s0}, [s0]
+        seen.add(s0)
         while stack:
             x, y = stack.pop()
             for q in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
@@ -112,28 +215,64 @@ def choose_spots(label, n):
         pieces.append(comp)
     main = max(pieces, key=len)
     n0 = rb.components(sq)
+    # (the balls this tool placed before aren't in the way)
+    for mm in re.finditer(r'object_event\s+(\d+),\s*(\d+),[^\n]*sv_tm_balls', read('maps', label + '.asm')):
+        m.busy.discard((int(mm.group(1)), int(mm.group(2))))
     near_busy = {(x + dx, y + dy) for x, y in m.busy for dx in (-1, 0, 1) for dy in (-1, 0, 1)}
     near_warp = {(x + dx, y + dy) for x, y, _ in m.warps for dx in range(-2, 3) for dy in range(-2, 3)}
-    opts = []
-    for (x, y) in main:
+    bad = plateau_squares(m) | rejected().get(label, set())
+    reach = walk_reachable(m)
+
+    def ok(x, y, region, chosen):
         if x < 2 or y < 2 or x >= W - 2 or y >= H - 2:
-            continue
-        if (x, y) in grass or (x, y) in near_busy or (x, y) in near_warp:
-            continue
-        nb = [q for q in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)) if q in main]
-        if not nb or rb.components(sq - {(x, y)}) != n0:
-            continue
-        # prefer nooks (one way in), then squares by a wall
-        opts.append((len(nb), x, y))
-    opts.sort()
-    chosen = []
-    for _, x, y in opts:
-        if all(abs(x - a) + abs(y - b) >= 10 for a, b in chosen):
-            chosen.append((x, y))
-            sq = sq - {(x, y)}
+            return False
+        if (x, y) in grass or (x, y) in near_busy or (x, y) in near_warp or (x, y) in bad or (x, y) in chosen:
+            return False
+        nb = [q for q in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)) if q in region]
+        if not nb or not any(q in reach for q in nb) and region is not land_region[0]:
+            return False
+        return rb.components(sq - {(x, y)}) == n0
+
+    land_region = [None]
+
+    def pick(region, chosen):
+        opts = []
+        for (x, y) in region:
+            if ok(x, y, region, chosen):
+                nb = [q for q in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)) if q in region]
+                # prefer nooks (one way in), then squares by a wall
+                opts.append((len(nb), x, y))
+        opts.sort()
+        for _, x, y in opts:
             if len(chosen) == n:
                 break
-    return chosen
+            if all(abs(x - a) + abs(y - b) >= 10 for a, b in chosen):
+                chosen.append((x, y))
+        return chosen
+
+    # balls already placed stay where they are, if the spot is still fine
+    walk = main & reach
+    chosen = list(force) + [(x, y) for x, y in keep if (x, y) not in force and ok(x, y, walk, list(force))]
+    chosen = chosen[:n]
+    chosen = pick(walk, chosen)
+    if len(chosen) < n:
+        # not enough room on foot: land the player reaches by surfing (Route 21's islands)
+        water = set()
+        for by in range(m.h):
+            for bx in range(m.w):
+                c = m.coll[m.blk[by * m.w + bx]]
+                for k in range(4):
+                    if 'WATER' in c[k]:
+                        water.add((bx * 2 + k % 2, by * 2 + k // 2))
+        near_water = {(x + dx, y + dy) for x, y in water for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))}
+        land = set()
+        for piece in pieces:
+            if piece is not main and len(piece) >= 6 and piece & near_water:
+                land |= piece
+        land_region[0] = land
+        chosen = [c for c in chosen] + [(x, y) for x, y in keep if (x, y) not in chosen and ok(x, y, land, chosen)]
+        chosen = pick(land, chosen[:n])
+    return chosen[:n]
 
 
 def main():
@@ -151,16 +290,38 @@ def main():
     used, flags, report = set(prizes), [], []
     for num, label in routes:
         path = os.path.join('maps', label + '.asm')
-        s = strip_old(read(path))
+        text = read(path)
+        # balls placed before keep their TM; their spots stay unless no longer fine
+        before = [(int(m_.group(1)), int(m_.group(2)), m_.group(3)) for m_ in
+                  re.finditer(r'object_event\s+(\d+),\s*(\d+),[^\n]*EVENT_\w+?_TM_(\w+) ' + re.escape(TAG), text)]
+        s = strip_old(text)
         nobj = len(re.findall(r'^\tobject_event', s, re.M))
         room = min(PER_ROUTE, MAX_OBJECTS - nobj)
         const = consts[label]
-        spots = choose_spots(label, room) if room > 0 else []
+        pins = {mv: xy for (lb, mv), xy in pinned().items() if lb == label}
+        before = [(pins.get(mv, (x, y))[0], pins.get(mv, (x, y))[1], mv) for x, y, mv in before]
+        spots = choose_spots(label, room, [(x, y) for x, y, _ in before],
+                             [xy for mv, xy in pins.items()]) if room > 0 else []
         species = wild.get(const, set())
         badges = BADGES.get(num, 16)
-        cands = [(t, mv, st) for t, mv, st in tms if mv not in used and st <= badges + 3]
-        cands.sort(key=lambda c: (-sum(c[1] in LEARNS.get(sp, ()) for sp in species), -c[2], c[0]))
-        picks = cands[:len(spots)]
+        by_move = {mv: (t, mv, st) for t, mv, st in tms}
+        if before:
+            kept = {(x, y): mv for x, y, mv in before}
+            leftover = [mv for x, y, mv in before if (x, y) not in spots]
+            extra = [c for c in sorted(tms, key=lambda c: (-sum(c[1] in LEARNS.get(sp, ()) for sp in species), -c[2]))
+                     if c[1] not in used and c[1] not in kept.values() and c[2] <= badges + 3]
+            picks = []
+            for sp in spots:
+                if sp in kept:
+                    picks.append(by_move[kept[sp]])
+                elif leftover:
+                    picks.append(by_move[leftover.pop(0)])
+                else:
+                    picks.append(extra.pop(0))
+        else:
+            cands = [(t, mv, st) for t, mv, st in tms if mv not in used and st <= badges + 3]
+            cands.sort(key=lambda c: (-sum(c[1] in LEARNS.get(sp, ()) for sp in species), -c[2], c[0]))
+            picks = cands[:len(spots)]
         objs, scripts = [], []
         for (x, y), (t, mv, st) in zip(spots, picks):
             used.add(mv)
@@ -170,9 +331,10 @@ def main():
             objs.append('\tobject_event %2d, %2d, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, '
                         'OBJECTTYPE_ITEMBALL, 0, %s, %s %s' % (x, y, lab, ev, TAG))
             scripts.append('%s:\n\ttmball %s\n' % (lab, mv))
-            report.append('%-8s TM%-3d %-16s set %2d (%d of %d wild Pokémon learn it) at (%d, %d)'
+            moved = '' if not before or (x, y) in {(a_, b_) for a_, b_, _ in before} else '  (moved)'
+            report.append('%-8s TM%-3d %-16s set %2d (%d of %d wild Pokémon learn it) at (%d, %d)%s'
                           % (label, t, mv, st, sum(mv in LEARNS.get(sp, ()) for sp in species),
-                             len(species), x, y))
+                             len(species), x, y, moved))
         if len(spots) < PER_ROUTE:
             report.append('%-8s only %d ball(s): %s' % (label, len(spots), 'objects full' if room < PER_ROUTE else 'no room'))
         if objs:

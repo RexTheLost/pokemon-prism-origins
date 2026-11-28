@@ -28,7 +28,7 @@ BENCH_TILES = [0x07, 0x08, 0x09, 0x0a, 0x17, 0x18, 0x19, 0x1a, 0x27, 0x28, 0x29,
 # tileset: (first new tile id, [ground blocks a bench can stand on], first bench block)
 TILESETS = {
     'johto': (0xc0, [0x01, 0x02, 0x71], 0x80),               # gray ground, green ground, brown path
-    'kanto': (0x80, [0x31, 0x01, 0x0a, 0x2c, 0x55, 0x05], 0x80),   # gray, gray, green, brown, brown, dock
+    'kanto': (0x80, [0x31, 0x01, 0x0a, 0x2c, 0x55, 0x05, 0x7b], 0x80),   # gray, gray, green, brown, brown, dock, pale (Power Plant)
     'cave': (0x80, [0x02, 0x09], 0x40),                      # cave floors
 }
 
@@ -201,8 +201,9 @@ class MapData:
         _, grounds, first_block = TILESETS[self.ts]
         return range(first_block, first_block + len(grounds))
 
-    def choose_spot(self, targets):
-        """(bx, by) of the best ground block for a bench, near the targets; or None"""
+    def choose_spot(self, targets, good=None):
+        """(bx, by) of the best ground block for a bench, near the targets; or None. good(bx, by),
+        if given, must also hold (fix: the player can reach it)."""
         _, grounds, first_block = TILESETS[self.ts]
         w, h, blk = self.w, self.h, self.blk
         before = self.squares(blk)
@@ -224,6 +225,8 @@ class MapData:
                     continue
                 if not {(bx * 2, by * 2 + 2), (bx * 2 + 1, by * 2 + 2)} & after:
                     continue            # (room to stand below it, facing up)
+                if good and not good(bx, by):
+                    continue
                 cx, cy = bx * 2 + 1, by * 2 + 1
                 dist = min(((cx - x) ** 2 + (cy - y) ** 2) ** 0.5 for x, y in targets)
                 backed = not ({(bx * 2, by * 2 - 1), (bx * 2 + 1, by * 2 - 1)} & before)
@@ -259,6 +262,63 @@ def place(dry):
             m.save()
         report.append('%-22s bench at (%d, %d)%s' % (label, spot[0] * 2, spot[1] * 2, ' by a cave entrance' if caves else ''))
     print('\n'.join(report))
+
+
+# placed by hand at the user's request (Route 21: the dock, reached by Surf; Route 10 North:
+# right of the Power Plant's door, the sign moved to its left)
+KEEP_BENCHES = {'Route21', 'Route10North'}  # (Route 10 North: by the Power Plant door)
+
+
+def reach_info(m):
+    """(squares the player walks to from the map's entrances, raised brown squares) - see sv_tm_balls.py"""
+    import sv_tm_balls as tb
+    return tb.walk_reachable(m), tb.plateau_squares(m)
+
+
+def bench_ok(m, bx, by, reach, plateau):
+    """A bench at block (bx, by) works if the player can walk to its lower half (the legs row is
+    floor: the player stands there facing the seat) and it isn't on raised ground (a plateau or
+    cliff top)."""
+    front = {(bx * 2, by * 2 + 1), (bx * 2 + 1, by * 2 + 1)}
+    seat = {(bx * 2 + dx, by * 2 + dy) for dx in (0, 1) for dy in (0, 1)}
+    return bool(front & reach) and not (front | seat) & plateau
+
+
+def fix(dry):
+    """Move the benches the player can't reach (on plateaus, cliff tops, behind walls) to ground
+    by a path it can: near the map's warps (cave entrances first), else near its middle."""
+    maps, _, _ = map_info()
+    report = []
+    for label, (tileset, env) in sorted(maps.items()):
+        if tileset.lower() not in TILESETS:
+            continue
+        m = MapData(label)
+        benches = [(i % m.w, i // m.w) for i, b in enumerate(m.blk) if b in m.bench_blocks()]
+        if not benches:
+            continue
+        if label in KEEP_BENCHES:
+            continue
+        reach, plateau = reach_info(m)
+        if m.ts == 'cave':
+            plateau = set()   # (cave floors are brown too)
+        for bx, by in benches:
+            if bench_ok(m, bx, by, reach, plateau):
+                continue
+            _, grounds, first_block = TILESETS[m.ts]
+            m.blk[by * m.w + bx] = grounds[m.blk[by * m.w + bx] - first_block]
+            caves = [(x, y) for x, y, dest in m.warps
+                     if m.maps.get(m.by_const.get(dest), ('', ''))[1] in ('CAVE', 'DUNGEON')]
+            targets = caves or [(x, y) for x, y, _ in m.warps] or None
+            spot = m.choose_spot(targets, lambda cbx, cby: bench_ok(m, cbx, cby, reach, plateau))
+            if spot:
+                m.put(*spot)
+                report.append('%-20s bench (%d, %d) -> (%d, %d)' % (label, bx * 2, by * 2, spot[0] * 2, spot[1] * 2))
+            else:
+                m.put(bx, by)   # nowhere better: it stays
+                report.append('%-20s bench (%d, %d) stays: no other reachable spot off the plateaus' % (label, bx * 2, by * 2))
+        if not dry:
+            m.save()
+    print('\n'.join(report) or 'all benches can be reached')
 
 
 def put(label, near):
@@ -309,3 +369,5 @@ if __name__ == '__main__':
         at(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]))
     elif cmd == 'remove':
         remove(sys.argv[2])
+    elif cmd == 'fix':
+        fix('--dry' in sys.argv)

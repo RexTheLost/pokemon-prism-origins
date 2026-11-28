@@ -6512,6 +6512,11 @@ BattleCommand_CheckSafeguard:
 	jr nz, .protected
 	farcall HackMistyTerrainProtects ; hack
 	ret z
+	ld a, 1
+	ld [wAttackMissed], a
+	call BattleCommand_MoveDelay
+	farcall HackMistyTerrainText
+	jp EndMoveEffect
 .protected
 	ld a, 1
 	ld [wAttackMissed], a

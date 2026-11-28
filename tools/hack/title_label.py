@@ -23,6 +23,7 @@ LETTER, OUTLINE, CLEAR = 170, 0, 255    # grays for colours 1, 3, 0
 GLYPHS = {
     'A': ['.XXX.', 'XX.XX', 'XX.XX', 'XXXXX', 'XX.XX', 'XX.XX'],
     'C': ['.XXX.', 'XX.XX', 'XX...', 'XX...', 'XX.XX', '.XXX.'],
+    'G': ['.XXX.', 'XX.XX', 'XX...', 'XX.XX', 'XX.XX', '.XXXX'],  # (drawn to match C: PRISM ORIGINS)
     'E': ['XXXX', 'XX..', 'XX..', 'XXXX', 'XX..', 'XXXX'],
     'I': ['XX'] * 6,
     'L': ['XX..', 'XX..', 'XX..', 'XX..', 'XX..', 'XXXX'],

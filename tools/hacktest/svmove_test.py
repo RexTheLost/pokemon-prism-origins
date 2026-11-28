@@ -450,8 +450,53 @@ def t_switch():
         verify=lambda lab, p, c: (p.ram('wEnemyHazards') & 3 == 1, 'foe side %02x' % p.ram('wEnemyHazards')))
 
 
+def ai_turns(lab, enemy, setup=None, turns=6):
+    """Pryce's trainer AI (Mahogany Gym) picks between ENEMY's moves for some turns; returns
+    the moves used. Both Pokémon get plenty of HP; the player uses Leer."""
+    import teleport as tp
+    p = tp.teleport(lab.rom, lab.sym, lab.out, 'MAHOGANY_GYM', 5, 4)
+    used = []
+    try:
+        p.step(('up',), 2)
+        p.step((), 10)
+        for _ in range(200):
+            p.step(('a',), 4)
+            p.step((), 20)
+            if p.in_battle() and 'FIGHT' in p.screen_text():
+                break
+        enemy_moves(lab, p, enemy)
+        ids = {lab.alloc(p, lab.moves[m]): m for m in enemy}
+        for _ in range(turns):
+            for side in ('wEnemyMon', 'wBattleMon'):
+                put16(p, side + 'HP', 999)
+                put16(p, side + 'MaxHP', 999)
+            if setup:
+                setup(lab, p)
+            rs.use_move(p, 1)       # Leer
+            settle(p)
+            used.append(ids.get(p.ram('wCurEnemyMove'), '?'))
+    finally:
+        p.close()
+    return used
+
+
+def t_ai():
+    used = ai_turns(lab_, ['PSYCHIC_TERRAIN', 'TACKLE'])
+    check('AI terrain no use', 'PSYCHIC_TERRAIN' not in used, 'no Psychic moves: used %s' % used)
+    used = ai_turns(lab_, ['PSYCHIC_TERRAIN', 'CONFUSION'])
+    check('AI terrain helps', 'PSYCHIC_TERRAIN' in used, 'knows Confusion: used %s' % used)
+    used = ai_turns(lab_, ['SNOWSCAPE', 'TACKLE'])
+    check('AI no snow', 'SNOWSCAPE' not in used, 'no Ice: used %s' % used)
+
+    def psychic(lab, p):
+        put8(p, 'wTerrain', 1)
+        put8(p, 'wTerrainCount', 5)
+    used = ai_turns(lab_, ['QUICK_ATTACK', 'TACKLE'], psychic, turns=4)
+    check('AI no priority', 'QUICK_ATTACK' not in used, 'Psychic Terrain: used %s' % used)
+
+
 lab_ = None
-GROUPS = {'stats': t_stats, 'power': t_power, 'field': t_field, 'block': t_block, 'items': t_items,
+GROUPS = {'ai': t_ai, 'stats': t_stats, 'power': t_power, 'field': t_field, 'block': t_block, 'items': t_items,
           'hits': t_hits, 'switch': t_switch}
 
 

@@ -1,0 +1,13 @@
+TM ball spots the user turned down (2026-11-27: on plateaus/cliff tops or looking unreachable); sv_tm_balls.py never uses them
+Route46 5 10
+Route38 6 10
+Route44 2 11
+Route44 6 4
+Route45 2 83
+Route45 13 35
+Route27 17 2
+Route21 2 5
+Route28 8 15
+Route28 11 2
+Route22 11 14
+Route22 17 2

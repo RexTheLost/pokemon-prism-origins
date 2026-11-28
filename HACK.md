@@ -147,8 +147,9 @@ lists; Crystal's TMs keep the "learnable in Gen 3+" rule; `modern_learnsets.py` 
 * The pocket shows three-digit numbers (from column 4). Names: `GetTMHMName` ("TM100").
 * Getting them: `MARTTYPE_TM` (engine/items/mart.asm, TMShop: the menu data per badge count
   points at `SVTMShopListN`; the clerks at Goldenrod 5F / Celadon 3F ask "USUAL TMs / NEWEST TMs");
-  Game Corner pages "NEW TMs 1/2" (6 each); `tools/hack/sv_tm_balls.py` placed 86 TM balls (two per
-  route, where blocking the square cuts nothing off; TMs the route's Pokémon learn, set <= badges
+  Game Corner pages "NEW TMs 1/2" (6 each); `tools/hack/sv_tm_balls.py` placed 88 TM balls (two per
+  route, where blocking the square cuts nothing off; on land reached by surfing when a route has no
+  room on foot (Route 21's islands; Route 23 has one; reruns don't move them); TMs the route's Pokémon learn, set <= badges
   + 3; list in `tools/hack/data/sv_tm_balls.txt`; Olivine/Azalea/Cianwood sprite groups got
   `SPRITE_POKE_BALL` in an unused slot); `WildTMDrop` (1 in 20, a TM the species learns);
   `NapFindTM` (1 in 50 per hour slept, `NapHoursSlept`).
@@ -164,7 +165,10 @@ Heal Block, Gravity, Imprison, Focus Punch, Psychic Terrain), `HackTurnStart`, `
 `HackGravityAccuracy` (CheckHit), `HackSwitchIn` (SpikesDamage: hazards, clears volatile state),
 `HackSwitchPrep`/`HackSwitchDone` (Baton Pass's switch reused by U-turn, Coaching, Helping Hand),
 `HackItemUsedUp` (GetUserItem/GetOpponentItem: Fling, Bug Bite), `HackHealBlocked` (RestoreHP),
-`HackMistyTerrainProtects` (Safeguard checks), `HackSleepBlocked`, `HackFieldResidual`. Snow
+`HackMistyTerrainProtects`/`HackMistyTerrainText` (Safeguard checks), `HackSleepBlocked`,
+`HackFieldResidual`, `HackAIRedundant` (the enemy AI skips terrains, Trick Room, Gravity, Tailwind,
+hazards, Taunt, Imprison, Poltergeist, Fling, Helping Hand and Upper Hand when they'd do nothing).
+Uproar counts 3, 2, 1: sleep is blocked for all three turns, and it ends between turns. Snow
 replaced hail (no damage; Ice x1.5 Defense against physical moves; Blizzard can't miss).
 
 Tests: `tools/hacktest/svtm_test.py ROM SYM OUT_DIR [rom shop pocket teach drop nap corner save]`
@@ -368,8 +372,8 @@ Gen 1 held item $87 into a Berry. Test: `tools/hacktest/sword_test.py`.
 The hack is called Pokémon Prism. `make crystal` builds `pokemon_prism.gbc` (+ .sym/.map);
 its header title is `POKEMON_PRISM` (no maker code, so 15 characters fit), so emulators keep
 its saves apart from Crystal's. Tests take the ROM and .sym paths as arguments.
-Title screen (user's choice from mockups): the label under the logo reads PRISM VERSION
-(`tools/hack/title_label.py "PRISM VERSION"` redraws it in `gfx/title/logo.png`, letters in
+Title screen (user's choice from mockups): the label under the logo reads PRISM ORIGINS
+(`tools/hack/title_label.py "PRISM ORIGINS"` redraws it in `gfx/title/logo.png`, letters in
 the original label's style; violet outline: BG palette 1 colour 3); Suicune is lavender (BG
 palette 0); the crystal behind the logo shimmers in six opal pastels, 20% translucent (OBJ
 palettes 0-5 in `gfx/title/title.pal`): its 30 sprites get palette (column + row + phase)

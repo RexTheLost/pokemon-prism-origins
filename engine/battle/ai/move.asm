@@ -88,7 +88,7 @@ AIChooseMove:
 
 	ld a, c
 	cp 16 ; up to 16 scoring layers
-	jr z, .DecrementScores
+	jr z, .HackAdjust
 
 	push bc
 	ld d, BANK(TrainerClassAttributes)
@@ -116,6 +116,9 @@ AIChooseMove:
 	call FarCall_hl
 
 	jr .CheckLayer
+
+.HackAdjust:
+	farcall HackAIAdjustScores ; hack: terrains and snow (hack_commands_3.asm)
 
 ; Decrement the scores of all moves one by one until one reaches 0.
 .DecrementScores:

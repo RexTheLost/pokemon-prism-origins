@@ -34,5 +34,5 @@ Route28_MapEvents:
 	bg_event 25,  2, BGEVENT_ITEM, Route28HiddenRareCandy
 
 	def_object_events
-	object_event  8, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route28TMLowKick, EVENT_ROUTE_28_TM_LOW_KICK ; sv_tm_balls
-	object_event 11,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route28TMBraveBird, EVENT_ROUTE_28_TM_BRAVE_BIRD ; sv_tm_balls
+	object_event  8, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route28TMLowKick, EVENT_ROUTE_28_TM_LOW_KICK ; sv_tm_balls
+	object_event 15,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route28TMBraveBird, EVENT_ROUTE_28_TM_BRAVE_BIRD ; sv_tm_balls

@@ -1,0 +1,2 @@
+TM ball spots the user picked by hand (sv_tm_balls.py uses them as they are)
+Route21 GRASSY_TERRAIN 13 5

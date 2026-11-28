@@ -1357,6 +1357,20 @@ HackFieldResidual:
 	call HackUserByte
 	ld de, .HealBlockEndText
 	call .Count
+	; the uproar ends after its last turn
+	ld hl, wPlayerUproarCount
+	call HackUserByte
+	ld a, [hl]
+	cp 1
+	jr nz, .uproar_done
+	ld a, BATTLE_VARS_SUBSTATUS3
+	call GetBattleVar
+	bit SUBSTATUS_RAMPAGE, a
+	jr nz, .uproar_done
+	ld [hl], 0
+	ld hl, .CalmedText
+	call BattleTextbox
+.uproar_done
 	ld hl, wPlayerThroatChopCount
 	call HackUserByte
 	ld a, [hl]
@@ -1364,6 +1378,11 @@ HackFieldResidual:
 	ret z
 	dec [hl]
 	ret
+
+.CalmedText:
+	text "<USER>"
+	line "calmed down."
+	prompt
 
 .Count:
 ; count down [hl]; text de when it runs out
@@ -2100,7 +2119,10 @@ BattleCommand_CheckUproar:
 	ret
 .going
 	dec [hl]
+	ld a, [hl]
+	cp 1
 	jr nz, .continue
+	; the last turn: not locked in after it (the count ends between turns)
 	ld a, BATTLE_VARS_SUBSTATUS3
 	call GetBattleVarAddr
 	res SUBSTATUS_RAMPAGE, [hl]
@@ -2122,7 +2144,7 @@ BattleCommand_Uproar:
 .start
 	ld hl, wPlayerUproarCount
 	call HackUserByte
-	ld [hl], UPROAR_TURNS - 1
+	ld [hl], UPROAR_TURNS
 	ld a, BATTLE_VARS_SUBSTATUS3
 	call GetBattleVarAddr
 	set SUBSTATUS_RAMPAGE, [hl]
@@ -2528,3 +2550,398 @@ HackVariablePower:
 	db FOCUS_BAND,    10
 	db FAIRY_FEATHER, 10
 	db -1
+
+HackMistyTerrainText::
+; BattleCommand_CheckSafeguard: Misty Terrain stopped a status move
+	ld hl, .ProtectedText
+	jp BattleTextbox
+
+.ProtectedText:
+	text "<TARGET>"
+	line "is protected by"
+	cont "MISTY TERRAIN!"
+	prompt
+
+HackAIRedundant::
+; ai/redundant.asm, AI_Redundant: nz if the enemy's move with effect c would do nothing now
+; (the Scarlet/Violet TM moves). Preserves bc.
+	push bc
+	ldh a, [hBattleTurn]
+	push af
+	ld a, 1
+	ldh [hBattleTurn], a
+	ld a, c
+	call .Check
+	pop bc ; (the flags stay)
+	ld a, b
+	ldh [hBattleTurn], a
+	pop bc
+	ret
+
+.Check:
+	cp EFFECT_TERRAIN
+	jp z, .terrain
+	cp EFFECT_TRICK_ROOM
+	jp z, .trick_room
+	cp EFFECT_GRAVITY
+	jp z, .gravity
+	cp EFFECT_TAILWIND
+	jp z, .tailwind
+	cp EFFECT_STEALTH_ROCK
+	jp z, .stealth_rock
+	cp EFFECT_TOXIC_SPIKES
+	jp z, .toxic_spikes
+	cp EFFECT_TAUNT
+	jp z, .taunt
+	cp EFFECT_IMPRISON
+	jp z, .imprison
+	cp EFFECT_POLTERGEIST
+	jp z, .poltergeist
+	cp EFFECT_FLING
+	jp z, .fling
+	cp EFFECT_HELPING_HAND
+	jp z, .helping_hand
+	cp EFFECT_UPPER_HAND
+	jp z, .upper_hand
+	cp EFFECT_HAIL
+	jp z, .snow
+.good
+	xor a
+	ret
+.bad
+	or 1
+	ret
+
+.terrain
+	ld a, [wEnemyMoveStruct + MOVE_ANIM]
+	call HackAITerrainOf
+	ld a, [wTerrain]
+	cp b
+	jp z, .bad
+	call HackAITerrainHelps
+	jp nc, .bad
+	jp .good
+
+.trick_room
+	ld a, [wTrickRoomCount] ; (using it again would end it)
+	jr .bad_if_nonzero
+.gravity
+	ld a, [wGravityCount]
+	jr .bad_if_nonzero
+.tailwind
+	ld a, [wEnemyTailwindCount]
+	jr .bad_if_nonzero
+.taunt
+	ld a, [wPlayerTauntCount]
+.bad_if_nonzero
+	and a
+	jp nz, .bad
+	jp .good
+
+.stealth_rock
+	ld a, [wPlayerHazards]
+	bit HAZARD_STEALTH_ROCK_F, a
+	jp nz, .bad
+	jp .good
+
+.toxic_spikes
+	ld a, [wPlayerHazards]
+	and HAZARD_TOXIC_SPIKES_MASK
+	cp 2
+	jp nc, .bad
+	jp .good
+
+.imprison
+	ld a, [wEnemyHackStatus]
+	bit HACKSTAT_IMPRISON, a
+	jp nz, .bad
+	jp .good
+
+.poltergeist
+	call HackFoeItem
+	and a
+	jp z, .bad
+	jp .good
+
+.fling
+	call HackUserItem
+	and a
+	jp z, .bad
+	jp .good
+
+.helping_hand
+	ld a, [wBattleMode]
+	dec a
+	jp z, .bad ; (wild)
+	farcall CheckAnyOtherAliveEnemyMons
+	jp z, .bad
+	jp .good
+
+.snow
+	ld a, [wBattleWeather]
+	cp WEATHER_HAIL
+	jp z, .bad
+	call HackAISnowHelps
+	jp nc, .bad
+	jp .good
+
+.upper_hand
+; only worth it if the player knows a priority move
+	ld hl, wBattleMonMoves
+	ld c, NUM_MOVES
+.upper_loop
+	ld a, [hli]
+	and a
+	jp z, .bad
+	push hl
+	push bc
+	call HackGetMovePriority
+	pop bc
+	pop hl
+	cp BASE_PRIORITY + 1
+	jp nc, .good
+	dec c
+	jr nz, .upper_loop
+	jp .bad
+
+HackAITerrainOf:
+; b = the terrain move a sets
+	call GetMoveIndexFromID
+	ld b, TERRAIN_PSYCHIC
+	ld de, PSYCHIC_TERRAIN
+	call CpHLDE
+	ret z
+	ld b, TERRAIN_GRASSY
+	ld de, GRASSY_TERRAIN
+	call CpHLDE
+	ret z
+	ld b, TERRAIN_MISTY
+	ld de, MISTY_TERRAIN
+	call CpHLDE
+	ret z
+	ld b, TERRAIN_ELECTRIC
+	ret
+
+HackAITerrainHelps:
+; carry if terrain b helps the enemy: it knows a damaging move the terrain boosts, or (Misty
+; Terrain) the player knows a status move. Preserves b.
+	ld a, b
+	cp TERRAIN_MISTY
+	jr z, .misty
+	ld c, PSYCHIC_TYPE
+	cp TERRAIN_PSYCHIC
+	jr z, .got_type
+	ld c, GRASS
+	cp TERRAIN_GRASSY
+	jr z, .got_type
+	ld c, ELECTRIC
+.got_type
+	ld hl, wEnemyMonMoves
+	ld e, NUM_MOVES
+.type_loop
+	ld a, [hli]
+	and a
+	jr z, .no
+	push hl
+	push bc
+	push de
+	ld d, a
+	ld l, d
+	ld a, MOVE_POWER
+	call GetMoveAttribute
+	and a
+	jr z, .type_next
+	ld l, d
+	ld a, MOVE_TYPE
+	call GetMoveAttribute
+	pop de
+	pop bc
+	pop hl
+	cp c
+	jr z, .yes
+	jr .type_continue
+.type_next
+	pop de
+	pop bc
+	pop hl
+.type_continue
+	dec e
+	jr nz, .type_loop
+.no
+	and a
+	ret
+.yes
+	scf
+	ret
+
+.misty
+	ld hl, wBattleMonMoves
+	ld e, NUM_MOVES
+.status_loop
+	ld a, [hli]
+	and a
+	jr z, .no
+	push hl
+	push bc
+	push de
+	ld l, a
+	ld a, MOVE_CATEGORY
+	call GetMoveAttribute
+	pop de
+	pop bc
+	pop hl
+	cp STATUS
+	jr z, .yes
+	dec e
+	jr nz, .status_loop
+	jr .no
+
+HackAISnowHelps:
+; carry if snow helps the enemy: it is ICE-type or knows Blizzard or Aurora Veil
+	ld a, [wEnemyMonType1]
+	cp ICE
+	jr z, .yes
+	ld a, [wEnemyMonType2]
+	cp ICE
+	jr z, .yes
+	ld hl, wEnemyMonMoves
+	ld c, NUM_MOVES
+.loop
+	ld a, [hli]
+	and a
+	jr z, .no
+	ld b, a
+	push hl
+	ld hl, SnowMoves
+	call HackMoveInList
+	pop hl
+	jr c, .yes
+	dec c
+	jr nz, .loop
+.no
+	and a
+	ret
+.yes
+	scf
+	ret
+
+SnowMoves:
+	dw BLIZZARD
+	dw AURORA_VEIL
+	dw -1
+
+HackAIAdjustScores::
+; ai/move.asm, AIChooseMove, after the scoring layers (lower is better): a terrain that helps
+; and Snowscape when snow helps get -1; Blizzard and Aurora Veil while it snows -2; priority
+; moves into Psychic Terrain against a grounded player are ruled out (80).
+	ldh a, [hBattleTurn]
+	push af
+	ld a, 1
+	ldh [hBattleTurn], a
+	ld hl, wEnemyMonMoves
+	ld de, wEnemyAIMoveScores
+	ld c, NUM_MOVES
+.loop
+	ld a, [hli]
+	and a
+	jr z, .done
+	push hl
+	push de
+	push bc
+	ld b, a
+	call .Adjust
+	pop bc
+	pop de
+	pop hl
+	inc de
+	dec c
+	jr nz, .loop
+.done
+	pop af
+	ldh [hBattleTurn], a
+	ret
+
+.Adjust:
+; move b, its score at de
+	ld a, [de]
+	cp 80
+	ret nc ; can't be used anyway
+	push de
+	ld l, b
+	ld a, MOVE_EFFECT
+	call GetMoveAttribute
+	pop de
+	cp EFFECT_TERRAIN
+	jr z, .terrain
+	cp EFFECT_HAIL
+	jr z, .snowscape
+	; Psychic Terrain: priority moves fail against a grounded player
+	ld a, [wTerrain]
+	cp TERRAIN_PSYCHIC
+	jr nz, .snow
+	push de
+	push bc
+	ld a, b
+	call HackGetMovePriority
+	pop bc
+	pop de
+	cp BASE_PRIORITY + 1
+	jr c, .snow
+	push de
+	push bc
+	call FoeIsGrounded
+	pop bc
+	pop de
+	jr nc, .snow
+	ld a, 80
+	ld [de], a
+	ret
+
+.snow
+	ld a, [wBattleWeather]
+	cp WEATHER_HAIL
+	ret nz
+	push de
+	ld hl, SnowMoves
+	call HackMoveInList
+	pop de
+	ret nc
+	ld a, [de]
+	sub 2
+	jr .store
+
+.terrain
+	push de
+	ld a, b
+	call HackAITerrainOf
+	ld a, [wTerrain]
+	cp b
+	jr z, .no_help
+	call HackAITerrainHelps
+	jr nc, .no_help
+	pop de
+	jr .favour
+.no_help
+	pop de
+	ret
+
+.snowscape
+	ld a, [wBattleWeather]
+	cp WEATHER_HAIL
+	ret z
+	push de
+	call HackAISnowHelps
+	pop de
+	ret nc
+.favour
+	ld a, [de]
+	dec a
+.store
+	jr z, .min
+	jr c, .min
+	ld [de], a
+	ret
+.min
+	ld a, 1
+	ld [de], a
+	ret

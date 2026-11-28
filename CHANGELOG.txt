@@ -8,7 +8,7 @@ technical notes are in HACK.md.
 NAME AND PRESENTATION
 ---------------------
 - The game is called Pokémon Prism (ROM file pokemon_prism.gbc, its own save file).
-- New title screen: "PRISM VERSION", a shimmering opal crystal behind the logo, a lavender Suicune.
+- New title screen: "PRISM ORIGINS", a shimmering opal crystal behind the logo, a lavender Suicune.
 
 POKÉMON
 -------
@@ -57,7 +57,7 @@ SCARLET/VIOLET TMs
 - They are used up when taught and stack up to 99. The TM pocket holds them all.
 - Who learns them follows Scarlet/Violet's TM lists.
 - Where: the TM clerks at Goldenrod Dept. Store 5F and Celadon Dept. Store 3F ("NEWEST TMs":
-  12 more with each badge), two TM balls on almost every route, 6 Game Corner prizes each at
+  12 more with each badge), two TM balls on almost every route (88 in all; Route 21's are on its islands), 6 Game Corner prizes each at
   Goldenrod and Celadon, sometimes left behind by beaten wild Pokémon (1 in 20), and found while
   napping (1 in 50 per hour).
 - 42 new moves for them, with their effects: Trailblaze, Pounce, Chilling Water, Avalanche, Volt

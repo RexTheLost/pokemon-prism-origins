@@ -87,6 +87,13 @@ FisherArnoldAfterBattleText:
 	line "to fishing…"
 	done
 
+; hack: TM balls (tools/hack/sv_tm_balls.py)
+Route21TMGrassyTerrain:
+	tmball GRASSY_TERRAIN
+
+Route21TMLeafStorm:
+	tmball LEAF_STORM
+
 Route21_MapEvents:
 	db 0, 0 ; filler
 
@@ -100,3 +107,5 @@ Route21_MapEvents:
 	object_event 11, 16, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerSwimmerfNikki, -1
 	object_event  2, 30, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerSwimmermSeth, -1
 	object_event 14, 22, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 1, TrainerFisherArnold, -1
+	object_event 13,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route21TMGrassyTerrain, EVENT_ROUTE_21_TM_GRASSY_TERRAIN ; sv_tm_balls
+	object_event  4, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route21TMLeafStorm, EVENT_ROUTE_21_TM_LEAF_STORM ; sv_tm_balls

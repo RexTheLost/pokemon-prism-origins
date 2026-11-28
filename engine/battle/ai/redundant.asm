@@ -2,6 +2,8 @@ AI_Redundant:
 ; Check if move effect c will fail because it's already been used.
 ; Return z if the move is a good choice.
 ; Return nz if the move is a bad choice.
+	farcall HackAIRedundant ; hack: the Scarlet/Violet TM moves (hack_commands_3.asm)
+	ret nz
 	ld a, c
 	ld de, 3
 	ld hl, .Moves
