@@ -17,6 +17,8 @@ TrainerBirdKeeperToby:
 
 .Script
 	endifjustbattled
+	setval TALKER_57 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext BirdKeeperTobyAfterBattleText
 	waitbutton
@@ -28,6 +30,8 @@ TrainerSailorHarry:
 
 .Script
 	endifjustbattled
+	setval TALKER_118 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext SailorHarryAfterBattleText
 	waitbutton
@@ -40,6 +44,8 @@ TrainerLassDana1:
 .Script
 	loadvar VAR_CALLERID, PHONE_LASS_DANA
 	endifjustbattled
+	setval TALKER_54 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	checkflag ENGINE_DANA_READY_FOR_REMATCH
 	iftrue .DanaRematch
@@ -294,6 +300,8 @@ TrainerBeautyValerie:
 
 .Script
 	endifjustbattled
+	setval TALKER_55 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext BeautyValerieAfterBattleText
 	waitbutton
@@ -305,6 +313,8 @@ TrainerBeautyOlivia:
 
 .Script
 	endifjustbattled
+	setval TALKER_56 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext BeautyOliviaAfterBattleText
 	waitbutton
@@ -486,6 +496,16 @@ Route38TMEndeavor:
 Route38OvalStoneBall:
 	itemball OVAL_STONE
 
+
+
+QuestFind90:
+	setval FIND_90
+	jumpstd QuestFindScript
+
+QuestFind91:
+	setval FIND_91
+	jumpstd QuestFindScript
+
 Route38_MapEvents:
 	db 0, 0 ; filler
 
@@ -496,6 +516,8 @@ Route38_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 17, 12, BGEVENT_READ, QuestFind91 ; quest
+	bg_event 28,  9, BGEVENT_READ, QuestFind90 ; quest
 	bg_event 33,  7, BGEVENT_READ, Route38Sign
 	bg_event  5, 13, BGEVENT_READ, Route38TrainerTips
 

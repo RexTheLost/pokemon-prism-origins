@@ -129,6 +129,8 @@ SpecialsPointers::
 	add_special QuestDoStep ; hack
 	add_special QuestLoadTrainer ; hack
 	add_special QuestFindCheck ; hack
+	add_special QuestNapCheck ; hack
+	add_special QuestFishStep ; hack
 	add_special NapNameMon ; hack: outdoor naps
 	add_special NapChooseGuard ; hack: outdoor naps
 	add_special NapNoGuard ; hack: outdoor naps

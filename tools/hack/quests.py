@@ -23,11 +23,17 @@ import textwrap
 
 sys.path.insert(0, os.path.dirname(__file__))
 import route_benches as rb  # noqa: E402
+import generic_quests  # noqa: E402
 
 ROOT = rb.ROOT
 SLOTS = 12
-STEP_TYPES = ['TALK', 'BATTLE', 'SHOW', 'GIVE', 'VISIT', 'FIND']
+STEP_TYPES = ['TALK', 'BATTLE', 'SHOW', 'GIVE', 'EGG', 'VISIT', 'FIND', 'KO', 'NAP', 'GRASS', 'FISH']
+RODS = {'OLD': 0, 'GOOD': 1, 'SUPER': 2}
+REGIONS = {'JOHTO': 1, 'KANTO': 2}
+MAX_STEPS = 7   # (people first, VISIT on: the engine's order)
+PEOPLE_STEPS = ('TALK', 'BATTLE', 'SHOW', 'GIVE', 'EGG')
 TIMES = {'MORN': 1, 'DAY': 2, 'NITE': 4}
+QUEST_FILES = ['quests.txt', 'quests_johto.txt', 'quests_kanto.txt']   # read in this order
 
 
 def read(*p):
@@ -46,13 +52,21 @@ class Quest:
         self.title = self.teaser = ''
         self.needs = None
         self.pay = (0, None, 0)
+        self.coins = False
         self.steps = []
 
 
 def parse():
+    files = QUEST_FILES
+    if len(sys.argv) > 2 and sys.argv[1] == 'check':     # check one file (and quests.txt)
+        files = ['quests.txt', sys.argv[2]]
     boards, quests = [], []
     board = quest = step = None
-    for n, raw in enumerate(read('tools', 'hack', 'data', 'quests.txt').split('\n'), 1):
+    lines = []
+    for name in files:
+        if os.path.exists(os.path.join(ROOT, 'tools', 'hack', 'data', name)):
+            lines += [(name, i, ln) for i, ln in enumerate(read('tools', 'hack', 'data', name).split('\n'), 1)]
+    for fname, n, raw in lines:
         line = raw.strip()
         if not line or line.startswith('#'):
             continue
@@ -77,7 +91,17 @@ def parse():
             quest.needs = rest.strip()
         elif word == 'PAY':
             p = rest.split()
-            quest.pay = (int(p[0]), p[1] if len(p) > 1 else None, int(p[2]) if len(p) > 2 else (1 if len(p) > 1 else 0))
+            quest.coins = p[0] == 'COINS'
+            if quest.coins:
+                p = p[1:]
+            item = p[1] if len(p) > 1 else None
+            if item == 'RANDOM_TM':
+                item = 'TM_EXT'
+            quest.pay = (int(p[0]), item, int(p[2]) if len(p) > 2 else (1 if len(p) > 1 else 0))
+        elif word == 'SHOWITEM':                 # show an item (a GIVE that takes nothing)
+            args = rest.split()[:2] + ['0']
+            step = Step('GIVE', args, 0)
+            quest.steps.append(step)
         elif word in STEP_TYPES:
             flags = 1 if re.search(r'\be4\b', rest) else 0
             rest = re.sub(r'\s*\be4\b', '', rest)
@@ -89,7 +113,7 @@ def parse():
             step = Step(word, args, flags)
             quest.steps.append(step)
         else:
-            raise SystemExit('quests.txt line %d: %r?' % (n, line))
+            raise SystemExit('%s line %d: %r?' % (fname, n, line))
     return boards, quests
 
 
@@ -160,11 +184,11 @@ def hook(s, map_label, label, talker):
     if m:                                   # a trainer: its after-battle script
         after = m.group(1)
         start = m.end()
-        lm = re.search(r'^%s:\s*$' % re.escape(after), s[start:] if after.startswith('.') else s, re.M)
+        lm = re.search(r'^%s:?[ \t]*(;[^\n]*)?$' % re.escape(after), s[start:] if after.startswith('.') else s, re.M)
         if not lm:
             raise SystemExit('%s: %s after-script %s?' % (map_label, label, after))
         pos = (start if after.startswith('.') else 0) + lm.end()
-        em = re.match(r'(\s*\n\tendifjustbattled[^\n]*)', s[pos:])
+        em = re.match(r'((?:\s*\n\t(?!endifjustbattled)[^\n]*){0,3}\s*\n\tendifjustbattled[^\n]*)', s[pos:])
         if em:
             pos += em.end()
         return s[:pos] + '\n' + lines.rstrip('\n') + s[pos:]
@@ -188,6 +212,132 @@ def find_spot(map_label, seed, taken):
     return options[h % len(options)]
 
 
+def validate(boards, quests, talkers, finds, by_const):
+    """everything the build or the map patches would trip on, all reported at once"""
+    errors = []
+    consts = set(re.findall(r'\tconst (\w+)', read('constants', 'pokemon_constants.asm')))
+    items = set(re.findall(r'\tconst (\w+)', read('constants', 'item_constants.asm')))
+    rumors = re.findall(r'\tdw (\w+)\n\tmap_id', read('engine', 'events', 'rumors.asm'))
+    ids = [q.id for q in quests]
+    for dup in sorted({i for i in ids if ids.count(i) > 1}):
+        errors.append('quest id %s used twice' % dup)
+    for b in boards:
+        if b['map'] not in by_const:
+            errors.append('board %s: map %s?' % (b['id'], b['map']))
+        if len(b['quests']) > SLOTS:
+            errors.append('board %s: %d quests (at most %d)' % (b['id'], len(b['quests']), SLOTS))
+        try:
+            string('x', b['name'], 11, 1, '', 'board %s name' % b['id'])
+        except SystemExit as e:
+            errors.append(str(e))
+    for q in quests:
+        where = q.id
+        if q.kind == 'RUMOUR' and q.species not in consts:
+            errors.append('%s: species %s?' % (where, q.species))
+        if q.kind not in ('RUMOUR', 'JOB'):
+            errors.append('%s: RUMOUR or JOB, not %s' % (where, q.kind))
+        if q.needs and q.needs not in ids:
+            errors.append('%s: needs %s?' % (where, q.needs))
+        if q.pay[1] and q.pay[1] not in items:
+            errors.append('%s: pay item %s?' % (where, q.pay[1]))
+        for what, text, w, m in (('title', q.title, 15, 2), ('teaser', q.teaser, 18, 2)):
+            try:
+                string('x', text, w, m, '', '%s %s' % (where, what))
+            except SystemExit as e:
+                errors.append(str(e))
+        if not q.steps:
+            errors.append('%s: no steps' % where)
+        if len(q.steps) > MAX_STEPS:
+            errors.append('%s: %d steps (at most %d)' % (where, len(q.steps), MAX_STEPS))
+        for i, st in enumerate(q.steps):
+            sw = '%s step %d (%s)' % (where, i + 1, st.kind)
+            if not st.hint or not st.say:
+                errors.append('%s: HINT and SAY needed' % sw)
+                continue
+            try:
+                string('x', st.hint, 15, 3, '', sw + ' hint')
+            except SystemExit as e:
+                errors.append(str(e))
+            try:
+                dialogue('x', st.say, sw)
+            except SystemExit as e:
+                errors.append(str(e))
+            if st.kind in PEOPLE_STEPS:
+                if ':' not in st.args[0]:
+                    errors.append('%s: Map:label expected, not %s' % (sw, st.args[0]))
+                    continue
+                mlabel, slabel = st.args[0].split(':')
+                if not os.path.exists(os.path.join(ROOT, 'maps', mlabel + '.asm')):
+                    errors.append('%s: map file %s?' % (sw, mlabel))
+                    continue
+                ms = read('maps', mlabel + '.asm')
+                if not re.search(r'^%s:' % re.escape(slabel), ms, re.M):
+                    errors.append('%s: no label %s in %s' % (sw, slabel, mlabel))
+                    continue
+                if st.kind == 'BATTLE' and len(st.args) < 3:
+                    try:
+                        trainer_info(mlabel, slabel)
+                    except SystemExit as e:
+                        errors.append('%s: %s (BATTLE needs a trainer header label, or CLASS ID after the person)' % (sw, e))
+                if st.kind == 'SHOW' and (len(st.args) < 2 or any(x not in consts for x in st.args[1:])
+                                          or len(st.args) > 11):
+                    errors.append('%s: species %s? (1-10)' % (sw, st.args[1:]))
+                if st.kind == 'GIVE' and (len(st.args) < 2 or st.args[1] not in items):
+                    errors.append('%s: item %s?' % (sw, st.args[1:2]))
+            elif st.kind == 'NAP':
+                if st.args and st.args[0] not in REGIONS:
+                    errors.append('%s: region %s? (JOHTO, KANTO or nothing)' % (sw, st.args[0]))
+            elif st.kind == 'FISH':
+                if st.args[0] not in by_const:
+                    errors.append('%s: map %s?' % (sw, st.args[0]))
+                rod = dict(o.partition('=')[::2] for o in st.args[1:]).get('rod', 'OLD')
+                if rod not in RODS:
+                    errors.append('%s: rod %s? (OLD, GOOD, SUPER)' % (sw, rod))
+            elif st.kind in ('VISIT', 'FIND'):
+                if st.args[0] not in by_const:
+                    errors.append('%s: map %s?' % (sw, st.args[0]))
+                for opt in (st.args[1:] if st.kind == 'VISIT' else []):
+                    k, _, v = opt.partition('=')
+                    if k == 'time' and not all(t in TIMES for t in v.split(',')):
+                        errors.append('%s: time %s?' % (sw, v))
+                    elif k == 'rumor' and v not in rumors:
+                        errors.append('%s: %s has no radio rumour (%s)' % (sw, v, ', '.join(rumors)))
+                    elif k not in ('time', 'rumor'):
+                        errors.append('%s: option %s?' % (sw, opt))
+    if errors:
+        raise SystemExit('\n'.join(errors))
+
+
+def make_generic(boards, quests, by_const):
+    """the generic quests of every board, and the people and FIND steps they add"""
+    hidden = {q.species for q in quests if q.kind == 'RUMOUR'}
+    hidden |= {c for c in re.findall(r'\tconst (\w+)', read('constants', 'pokemon_constants.asm'))
+               if re.search(r'_(ALOLA|GALAR|HISUI|PALDEA)', c)}
+    hidden |= {'NIDORAN_F', 'NIDORAN_M', 'UNOWN', 'EGG'}
+    by_board = {b['id']: b['quests'] for b in boards}
+
+    def fits(q):
+        try:
+            string('x', q.title, 15, 2, '', 'g')
+            string('x', q.teaser, 18, 2, '', 'g')
+            for st in q.steps:
+                string('x', st.hint, 15, 3, '', 'g')
+                dialogue('x', st.say, 'g')
+        except SystemExit:
+            return False
+        return True
+    generic = generic_quests.make(boards, by_board, hidden, by_const, Quest, Step, fits)
+    gtalkers, gfinds = [], []
+    for b in boards:
+        for q in generic[b['id']]:
+            for st in q.steps:
+                if st.kind in PEOPLE_STEPS and st.args[0] not in gtalkers:
+                    gtalkers.append(st.args[0])
+                if st.kind == 'FIND':
+                    gfinds.append((q, st))
+    return generic, gtalkers, gfinds
+
+
 # ---- main -------------------------------------------------------------------------------
 
 def main():
@@ -201,15 +351,21 @@ def main():
             assert q.needs in qids, (q.id, q.needs)
         for st in q.steps:
             assert st.hint and st.say, (q.id, st.kind)
-            if st.kind in ('TALK', 'BATTLE', 'SHOW', 'GIVE'):
+            if st.kind in PEOPLE_STEPS:
                 key = st.args[0]
                 talkers.setdefault(key, 'TALKER_%d' % (len(talkers) + 1))
             if st.kind == 'FIND':
                 finds.append((q, st))
     for b in boards:
         assert len(b['quests']) <= SLOTS, b['id']
+    validate(boards, quests, talkers, finds, by_const)
+    generic, gtalkers, gfinds = make_generic(boards, quests, by_const)
+    for key in gtalkers:
+        talkers.setdefault(key, 'TALKER_%d' % (len(talkers) + 1))
+    finds += gfinds
     if len(sys.argv) > 1 and sys.argv[1] == 'check':
-        print('%d boards, %d quests, %d people, %d finds' % (len(boards), len(quests), len(talkers), len(finds)))
+        print('%d boards, %d quests, %d people, %d finds, %d generic quests'
+              % (len(boards), len(quests), len(talkers), len(finds), sum(len(v) for v in generic.values())))
         return
 
     # constants
@@ -245,26 +401,58 @@ def main():
         money, item, count = q.pay
         d += ['\tdw %s' % (q.species if q.kind == 'RUMOUR' else 0),
               '\tdb BOARD_%s, %s' % (q.board, 'QUEST_%s' % q.needs if q.needs else 0),
-              '\tdw %d' % money, '\tdb %s, %d' % (item or 'NO_ITEM', count),
+              '\tdw %d' % money, '\tdb %s, %d' % (item or 'NO_ITEM', count | (0x80 if q.coins else 0)),
               '\tdba QuestTitle_%s' % q.id, '\tdba QuestTeaser_%s' % q.id,
               '\tdba QuestSteps_%s' % q.id, '\tdb %d' % len(q.steps)]
+    d += ['', 'SECTION "Generic Quests", ROMX', '', 'GenericTable::',
+          '; GENERIC_PER_BOARD a board, as QuestTable']
+    for b in boards:
+        for q in generic[b['id']]:
+            money, item, count = q.pay
+            d += ['\tdw 0', '\tdb BOARD_%s, 0' % b['id'], '\tdw %d' % money, '\tdb %s, %d' % (item, count),
+                  '\tdba QuestTitle_%s' % q.id, '\tdba QuestTeaser_%s' % q.id,
+                  '\tdba QuestSteps_%s' % q.id, '\tdb %d' % len(q.steps)]
     text = []
+    show_lists = []
     steps = ['', 'SECTION "Quest Steps", ROMX', '']
     find_n = 0
-    for q in quests:
+    all_quests = quests + [q for b in boards for q in generic[b['id']]]
+    for qn, q in enumerate(all_quests):
+        if qn >= len(quests) and (qn - len(quests)) % 200 == 0:
+            steps += ['', 'SECTION "Generic Quest Steps %d", ROMX' % ((qn - len(quests)) // 200 + 1), '']
         steps.append('QuestSteps_%s:' % q.id)
         for i, st in enumerate(q.steps):
             a = [0, 0, 0, 0]
-            if st.kind in ('TALK', 'BATTLE', 'SHOW', 'GIVE'):
+            flags = st.flags
+            if st.kind in PEOPLE_STEPS:
                 a[0] = talkers[st.args[0]]
                 if st.kind == 'BATTLE':
-                    mlabel, tlabel = st.args[0].split(':')
-                    cls, tid, _ = trainer_info(mlabel, tlabel)
+                    if len(st.args) >= 3:          # someone who isn't a route trainer: a team given
+                        cls, tid = st.args[1], st.args[2]
+                    else:
+                        mlabel, tlabel = st.args[0].split(':')
+                        cls, tid, _ = trainer_info(mlabel, tlabel)
                     a[1], a[2] = cls, tid
+                elif st.kind == 'SHOW' and len(st.args) > 2:   # any of these
+                    show_lists.append(st.args[1:])
+                    a[1], a[2] = len(show_lists) - 1, '$ff'
                 elif st.kind == 'SHOW':
                     a[1], a[2] = 'LOW(%s)' % st.args[1], 'HIGH(%s)' % st.args[1]
                 elif st.kind == 'GIVE':
                     a[1], a[2] = st.args[1], st.args[2] if len(st.args) > 2 else 1
+                elif st.kind == 'EGG':
+                    a[1], a[2] = 'LOW(%s)' % st.args[1], 'HIGH(%s)' % st.args[1]
+                    if len(st.args) > 2:   # the move: low byte, high byte in the flags
+                        a[3] = 'LOW(%s)' % st.args[2]
+                        flags = '%d | (HIGH(%s) << 1)' % (st.flags, st.args[2])
+            elif st.kind == 'NAP':
+                a[0] = REGIONS.get(st.args[0], 0) if st.args else 0
+            elif st.kind == 'FISH':
+                a[0], a[1] = 'GROUP_%s' % st.args[0], 'MAP_%s' % st.args[0]
+                a[2] = RODS[dict(o.partition('=')[::2] for o in st.args[1:]).get('rod', 'OLD')]
+            elif st.kind == 'KO':
+                a = ['LOW(%s)' % st.args[0], 'HIGH(%s)' % st.args[0], 'GROUP_%s' % st.args[1], 'MAP_%s' % st.args[1]]
+                flags = '%d | (%s << 1)' % (st.flags, st.args[2])
             elif st.kind == 'VISIT':
                 a[0], a[1] = 'GROUP_%s' % st.args[0], 'MAP_%s' % st.args[0]
                 for opt in st.args[1:]:
@@ -277,12 +465,12 @@ def main():
                 find_n += 1
                 a[0] = 'FIND_%d' % find_n
             lab = '%s_%d' % (q.id, i + 1)
-            steps += ['\tdb QSTEP_%s, %s, %d' % (st.kind, ', '.join(str(x) for x in a), st.flags),
+            steps += ['\tdb QSTEP_%s, %s, %s' % (st.kind, ', '.join(str(x) for x in a), flags),
                       '\tdba QuestHint_%s, QuestSay_%s' % (lab, lab)]
             text += string('QuestHint_%s' % lab, st.hint, 15, 3, '<LF>', '%s step %d hint' % (q.id, i + 1))
             text += dialogue('QuestSay_%s' % lab, st.say, '%s step %d' % (q.id, i + 1))
         text += string('QuestTitle_%s' % q.id, q.title, 15, 2, '<LF>', '%s title' % q.id)
-        text += string('QuestTeaser_%s' % q.id, q.teaser, 18, 2, '<NEXT>', '%s teaser' % q.id)
+        text += string('QuestTeaser_%s' % q.id, q.teaser, 18, 2, '<LF>', '%s teaser' % q.id)
         text.append('')
     for b in boards:
         text += string('QuestBoardName_%s' % b['id'], b['name'], 11, 1, '', '%s name' % b['id'])
@@ -297,8 +485,12 @@ def main():
     chunks.append(cur)
     for i, ch in enumerate(chunks):
         d += ['', 'SECTION "Quest Text %d", ROMX' % (i + 1), ''] + ch
+    lists = ['', 'SECTION "Quest Show Lists", ROMX', '', 'ShowLists::',
+             '; SHOW_LIST_SIZE each: how many, then the Pokémon (any of them will do)']
+    for sl in show_lists:
+        lists += ['\tdb %d' % len(sl)] + ['\tdw %s' % x for x in sl] + ['\tdw 0'] * (10 - len(sl))
     open(os.path.join(ROOT, 'data', 'events', 'quest_data.asm'), 'w', encoding='utf-8', newline='\n').write(
-        '\n'.join(d + steps) + '\n')
+        '\n'.join(d + steps + lists) + '\n')
 
     # maps: talkers and finds
     patched = {}

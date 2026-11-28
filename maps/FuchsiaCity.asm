@@ -15,12 +15,16 @@ FuchsiaCityFlypointCallback:
 	endcallback
 
 FuchsiaCityYoungster:
+	setval TALKER_138 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer FuchsiaCityYoungsterText
 
 FuchsiaCityPokefanM:
 	jumptextfaceplayer FuchsiaCityPokefanMText
 
 FuchsiaCityTeacher:
+	setval TALKER_136 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer FuchsiaCityTeacherText
 
 FuchsiaCitySign:
@@ -122,6 +126,11 @@ NoLitteringSignText:
 	line "waste with you."
 	done
 
+
+QuestFind31:
+	setval FIND_31
+	jumpstd QuestFindScript
+
 FuchsiaCity_MapEvents:
 	db 0, 0 ; filler
 
@@ -141,6 +150,7 @@ FuchsiaCity_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  2, 12, BGEVENT_READ, QuestFind31 ; quest
 	bg_event 21, 15, BGEVENT_READ, FuchsiaCitySign
 	bg_event  5, 29, BGEVENT_READ, FuchsiaGymSign
 	bg_event 25, 15, BGEVENT_READ, SafariZoneOfficeSign

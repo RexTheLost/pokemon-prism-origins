@@ -75,6 +75,8 @@ CeladonMansionManagersSuiteSignText:
 
 
 CeladonMansion1FScientistScript: ; hack
+	setval TALKER_126 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_GOT_WEEZING_GALAR

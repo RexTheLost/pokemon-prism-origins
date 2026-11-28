@@ -17,12 +17,18 @@ FuchsiaPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 FuchsiaPokecenter1FCooltrainerMScript:
+	setval TALKER_137 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer FuchsiaPokecenter1FCooltrainerMText
 
 FuchsiaPokecenter1FCooltrainerFScript:
+	setval TALKER_166 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer FuchsiaPokecenter1FCooltrainerFText
 
 FuchsiaPokecenter1FJanineImpersonatorScript:
+	setval TALKER_167 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	writetext FuchsiaPokecenter1FJanineImpersonatorText1

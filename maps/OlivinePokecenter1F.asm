@@ -13,12 +13,18 @@ OlivinePokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 OlivinePokecenter1FFishingGuruScript:
+	setval TALKER_156 ; quest
+	callstd QuestTalkScript ; quest
 	jumpstd HappinessCheckScript
 
 OlivinePokecenter1FFisherScript:
+	setval TALKER_152 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer OlivinePokecenter1FFisherText
 
 OlivinePokecenter1FTeacherScript:
+	setval TALKER_63 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer OlivinePokecenter1FTeacherText
 
 OlivinePokecenter1FFisherText:

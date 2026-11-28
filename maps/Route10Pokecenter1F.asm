@@ -13,9 +13,13 @@ Route10Pokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 Route10Pokecenter1FGentlemanScript:
+	setval TALKER_142 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer Route10Pokecenter1FGentlemanText
 
 Route10Pokecenter1FGymGuideScript:
+	setval TALKER_168 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_RETURNED_MACHINE_PART
@@ -32,6 +36,8 @@ Route10Pokecenter1FGymGuideScript:
 	end
 
 Route10Pokecenter1FCooltrainerFScript:
+	setval TALKER_143 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer Route10Pokecenter1FCooltrainerFText
 
 Route10Pokecenter1FGentlemanText:

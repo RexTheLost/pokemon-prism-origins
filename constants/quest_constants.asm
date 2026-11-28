@@ -22,11 +22,148 @@
 	const QUEST_J4
 	const QUEST_J5
 	const QUEST_J6
+	const QUEST_R16
+	const QUEST_R17
+	const QUEST_R18
+	const QUEST_R19
+	const QUEST_R20
+	const QUEST_R21
+	const QUEST_J7
+	const QUEST_J8
+	const QUEST_R22
+	const QUEST_R23
+	const QUEST_R24
+	const QUEST_R25
+	const QUEST_R26
+	const QUEST_R27
+	const QUEST_R28
+	const QUEST_R29
+	const QUEST_J9
+	const QUEST_J10
+	const QUEST_J11
+	const QUEST_R30
+	const QUEST_R31
+	const QUEST_R32
+	const QUEST_R33
+	const QUEST_R34
+	const QUEST_R35
+	const QUEST_R36
+	const QUEST_J12
+	const QUEST_J13
+	const QUEST_J14
+	const QUEST_J15
+	const QUEST_R37
+	const QUEST_R38
+	const QUEST_R39
+	const QUEST_R40
+	const QUEST_R41
+	const QUEST_R42
+	const QUEST_R43
+	const QUEST_R44
+	const QUEST_J16
+	const QUEST_J17
+	const QUEST_J18
+	const QUEST_R45
+	const QUEST_R46
+	const QUEST_R47
+	const QUEST_J19
+	const QUEST_J20
+	const QUEST_R48
+	const QUEST_R49
+	const QUEST_R50
+	const QUEST_R51
+	const QUEST_J21
+	const QUEST_J22
+	const QUEST_R52
+	const QUEST_R53
+	const QUEST_R54
+	const QUEST_R55
+	const QUEST_R56
+	const QUEST_R57
+	const QUEST_R58
+	const QUEST_J23
+	const QUEST_J24
+	const QUEST_J25
+	const QUEST_R59
+	const QUEST_R60
+	const QUEST_R61
+	const QUEST_R62
+	const QUEST_R63
+	const QUEST_J26
+	const QUEST_J27
+	const QUEST_R64
+	const QUEST_R65
+	const QUEST_R66
+	const QUEST_R67
+	const QUEST_J28
+	const QUEST_J29
+	const QUEST_R68
+	const QUEST_R69
+	const QUEST_R70
+	const QUEST_J30
+	const QUEST_R71
+	const QUEST_J31
+	const QUEST_R72
+	const QUEST_R73
+	const QUEST_R74
+	const QUEST_J32
+	const QUEST_R75
+	const QUEST_J33
+	const QUEST_R76
+	const QUEST_R77
+	const QUEST_R78
+	const QUEST_R79
+	const QUEST_R80
+	const QUEST_J34
+	const QUEST_J35
+	const QUEST_J36
+	const QUEST_R81
+	const QUEST_J37
+	const QUEST_R82
+	const QUEST_R83
+	const QUEST_R84
+	const QUEST_R85
+	const QUEST_R86
+	const QUEST_J38
+	const QUEST_J39
+	const QUEST_J40
+	const QUEST_R87
+	const QUEST_R88
+	const QUEST_J41
+	const QUEST_R89
+	const QUEST_R90
+	const QUEST_J42
+	const QUEST_R91
+	const QUEST_R92
+	const QUEST_R93
+	const QUEST_R94
+	const QUEST_J43
+	const QUEST_J44
 DEF NUM_QUESTS EQU const_value - 1
 
 	const_def
 	const BOARD_CHERRYGROVE
 	const BOARD_ROUTE32
+	const BOARD_VIOLET
+	const BOARD_AZALEA
+	const BOARD_GOLDENROD
+	const BOARD_ECRUTEAK
+	const BOARD_OLIVINE
+	const BOARD_CIANWOOD
+	const BOARD_MAHOGANY
+	const BOARD_BLACKTHORN
+	const BOARD_INDIGO
+	const BOARD_SILVERCAVE
+	const BOARD_VIRIDIAN
+	const BOARD_PEWTER
+	const BOARD_CERULEAN
+	const BOARD_VERMILION
+	const BOARD_LAVENDER
+	const BOARD_CELADON
+	const BOARD_SAFFRON
+	const BOARD_FUCHSIA
+	const BOARD_CINNABAR
+	const BOARD_ROUTE10
 DEF NUM_BOARDS EQU const_value
 DEF BOARD_SLOTS EQU 12
 
@@ -35,8 +172,13 @@ DEF BOARD_SLOTS EQU 12
 	const QSTEP_BATTLE
 	const QSTEP_SHOW
 	const QSTEP_GIVE
+	const QSTEP_EGG
 	const QSTEP_VISIT
 	const QSTEP_FIND
+	const QSTEP_KO
+	const QSTEP_NAP
+	const QSTEP_GRASS
+	const QSTEP_FISH
 
 	const_def 1
 	const TALKER_1 ; Route30:Route30CooltrainerFScript
@@ -55,6 +197,158 @@ DEF BOARD_SLOTS EQU 12
 	const TALKER_14 ; UnionCave1F:TrainerHikerDaniel
 	const TALKER_15 ; UnionCaveB1F:TrainerHikerPhillip
 	const TALKER_16 ; Route32:TrainerFisherRalph1
+	const TALKER_17 ; RuinsOfAlphOutside:RuinsOfAlphOutsideScientistScript
+	const TALKER_18 ; RuinsOfAlphOutside:RuinsOfAlphOutsideFisherScript
+	const TALKER_19 ; VioletCity:VioletCityLassScript
+	const TALKER_20 ; RuinsOfAlphResearchCenter:RuinsOfAlphResearchCenterScientist1Script
+	const TALKER_21 ; RuinsOfAlphOutside:RuinsOfAlphOutsideChamberGuardScript
+	const TALKER_22 ; RuinsOfAlphResearchCenter:RuinsOfAlphResearchCenterScientist2Script
+	const TALKER_23 ; RuinsOfAlphResearchCenter:RuinsOfAlphResearchCenterScientist3Script
+	const TALKER_24 ; VioletNicknameSpeechHouse:VioletNicknameSpeechHouseLassScript
+	const TALKER_25 ; AzaleaTown:AzaleaTownTeacherScript
+	const TALKER_26 ; IlexForest:IlexForestLassScript
+	const TALKER_27 ; IlexForest:IlexForestHeadbuttGuyScript
+	const TALKER_28 ; Route33:Route33LassScript
+	const TALKER_29 ; AzaleaTown:AzaleaTownMiraScript
+	const TALKER_30 ; AzaleaPokecenter1F:AzaleaPokecenter1FGentlemanScript
+	const TALKER_31 ; IlexForest:TrainerBugCatcherWayne
+	const TALKER_32 ; AzaleaTown:AzaleaTownGrampsScript
+	const TALKER_33 ; AzaleaTown:AzaleaTownYoungsterScript
+	const TALKER_34 ; AzaleaPokecenter1F:AzaleaPokecenter1FPokefanFScript
+	const TALKER_35 ; GoldenrodGameCorner:GoldenrodGameCornerPrizeMonVendorScript
+	const TALKER_36 ; GoldenrodGameCorner:GoldenrodGameCornerGentlemanScript
+	const TALKER_37 ; GoldenrodDeptStore6F:GoldenrodDeptStore6FAkiraScript
+	const TALKER_38 ; GoldenrodDeptStore6F:GoldenrodDeptStore6FLassScript
+	const TALKER_39 ; Route34:TrainerPicnickerGina1
+	const TALKER_40 ; GoldenrodCity:GoldenrodCityGrampsScript
+	const TALKER_41 ; RadioTower1F:RadioTower1FLassScript
+	const TALKER_42 ; RadioTower1F:RadioTower1FYoungsterScript
+	const TALKER_43 ; GoldenrodPokecenter1F:GoldenrodPokecenter1FLassScript
+	const TALKER_44 ; GoldenrodGameCorner:GoldenrodGameCornerPharmacistScript
+	const TALKER_45 ; GoldenrodPokecenter1F:GoldenrodPokecenter1FPokefanF
+	const TALKER_46 ; RadioTower1F:RadioTower1FReceptionistScript
+	const TALKER_47 ; EcruteakPokecenter1F:EcruteakPokecenter1FCooltrainerFScript
+	const TALKER_48 ; Route36:TrainerSchoolboyAlan1
+	const TALKER_49 ; Route36:Route36RockSmashGuyScript
+	const TALKER_50 ; EcruteakCity:EcruteakCityGramps3Script
+	const TALKER_51 ; EcruteakTinTowerEntrance:EcruteakTinTowerEntranceGrampsScript
+	const TALKER_52 ; EcruteakCity:EcruteakCityFisherScript
+	const TALKER_53 ; BurnedTower1F:BurnedTower1FSageScript
+	const TALKER_54 ; Route38:TrainerLassDana1
+	const TALKER_55 ; Route38:TrainerBeautyValerie
+	const TALKER_56 ; Route38:TrainerBeautyOlivia
+	const TALKER_57 ; Route38:TrainerBirdKeeperToby
+	const TALKER_58 ; EcruteakCity:EcruteakCityLass1Script
+	const TALKER_59 ; Route39:TrainerPokefanmDerek
+	const TALKER_60 ; Route39:TrainerPokefanfRuth
+	const TALKER_61 ; Route39Farmhouse:Route39FarmhouseTwinScript
+	const TALKER_62 ; Route39:Route39RosaScript
+	const TALKER_63 ; OlivinePokecenter1F:OlivinePokecenter1FTeacherScript
+	const TALKER_64 ; OlivineCity:OlivineCitySailor2Script
+	const TALKER_65 ; CianwoodLugiaSpeechHouse:CianwoodLugiaSpeechHouseGrampsScript
+	const TALKER_66 ; CianwoodCity:CianwoodCityPokefanM
+	const TALKER_67 ; CianwoodPokecenter1F:CianwoodPokecenter1FSuperNerdScript
+	const TALKER_68 ; CianwoodLugiaSpeechHouse:CianwoodLugiaSpeechHouseTwinScript
+	const TALKER_69 ; CianwoodLugiaSpeechHouse:CianwoodLugiaSpeechHouseTeacherScript
+	const TALKER_70 ; CianwoodLugiaSpeechHouse:CianwoodLugiaSpeechHouseLassScript
+	const TALKER_71 ; CianwoodPokecenter1F:CianwoodPokecenter1FLassScript
+	const TALKER_72 ; LakeOfRage:TrainerFisherRaymond
+	const TALKER_73 ; LakeOfRage:TrainerFisherAndre
+	const TALKER_74 ; MahoganyTown:MahoganyTownLassScript
+	const TALKER_75 ; LakeOfRage:LakeOfRageCooltrainerFScript
+	const TALKER_76 ; Route42:TrainerPokemaniacShane
+	const TALKER_77 ; Route43:TrainerCamperSpencer
+	const TALKER_78 ; MahoganyPokecenter1F:MahoganyPokecenter1FYoungsterScript
+	const TALKER_79 ; MahoganyPokecenter1F:MahoganyPokecenter1FCooltrainerFScript
+	const TALKER_80 ; MahoganyTown:MahoganyTownGrampsScript
+	const TALKER_81 ; LakeOfRage:LakeOfRageSuperNerdScript
+	const TALKER_82 ; BlackthornPokecenter1F:BlackthornPokecenter1FTwinScript
+	const TALKER_83 ; BlackthornCity:BlackthornCooltrainerF2Script
+	const TALKER_84 ; Route45:TrainerHikerErik
+	const TALKER_85 ; Route44:TrainerBirdKeeperVance1
+	const TALKER_86 ; BlackthornCity:BlackthornCooltrainerF1Script
+	const TALKER_87 ; BlackthornCity:BlackthornBlackBeltScript
+	const TALKER_88 ; BlackthornPokecenter1F:BlackthornPokecenter1FGentlemanScript
+	const TALKER_89 ; Route45:TrainerCooltrainermRyan
+	const TALKER_90 ; BlackthornCity:BlackthornYoungsterScript
+	const TALKER_91 ; BlackthornPokecenter1F:BlackthornPokecenter1FCooltrainerMScript
+	const TALKER_92 ; IndigoPlateauPokecenter1F:IndigoPlateauPokecenter1FCooltrainerMScript
+	const TALKER_93 ; Route27:TrainerCooltrainermBlake
+	const TALKER_94 ; Route26:TrainerCooltrainermJake
+	const TALKER_95 ; Route27:Route27FisherScript
+	const TALKER_96 ; Route26:TrainerCooltrainerfJoyce
+	const TALKER_97 ; IndigoPlateauPokecenter1F:TeleportGuyScript
+	const TALKER_98 ; Route26:TrainerFisherScott
+	const TALKER_99 ; SilverCavePokecenter1F:SilverCavePokecenter1FGrannyScript
+	const TALKER_100 ; Route27:TrainerCooltrainerfReena
+	const TALKER_101 ; Route27:TrainerBirdKeeperJose2
+	const TALKER_102 ; Route27:TrainerCooltrainerfMegan
+	const TALKER_103 ; ViridianCity:ViridianCityCoffeeGramps
+	const TALKER_104 ; Route2:TrainerBugCatcherRob
+	const TALKER_105 ; ViridianPokecenter1F:ViridianPokecenter1FCooltrainerMScript
+	const TALKER_106 ; ViridianCity:ViridianCityYoungsterScript
+	const TALKER_107 ; PewterPokecenter1F:PewterPokecenter1FTeacherScript
+	const TALKER_108 ; PewterCity:PewterCityGrampsScript
+	const TALKER_109 ; PewterCity:PewterCityBugCatcherScript
+	const TALKER_110 ; PewterCity:PewterCityCooltrainerFScript
+	const TALKER_111 ; PewterPokecenter1F:PewterPokecenter1FBugCatcherScript
+	const TALKER_112 ; Route4:TrainerPicnickerHope
+	const TALKER_113 ; CeruleanCity:CeruleanCitySuperNerdScript
+	const TALKER_114 ; VermilionCity:VermilionCityTeacherScript
+	const TALKER_115 ; VermilionCity:VermilionCitySurferScript
+	const TALKER_116 ; VermilionPort:VermilionPortBoltScript
+	const TALKER_117 ; VermilionPort:VermilionPortSuperNerdScript
+	const TALKER_118 ; Route38:TrainerSailorHarry
+	const TALKER_119 ; DiglettsCave:DiglettsCavePokefanMScript
+	const TALKER_120 ; VermilionPokecenter1F:VermilionPokecenter1FBugCatcherScript
+	const TALKER_121 ; LavenderTown:LavenderTownGrampsScript
+	const TALKER_122 ; LavenderSpeechHouse:LavenderSpeechHouseChannelerScript
+	const TALKER_123 ; LavenderTown:LavenderTownTeacherScript
+	const TALKER_124 ; SoulHouse:SoulHouseGrannyScript
+	const TALKER_125 ; CeladonCity:CeladonCityGramps1Script
+	const TALKER_126 ; CeladonMansion1F:CeladonMansion1FScientistScript
+	const TALKER_127 ; CeladonGameCorner:CeladonGameCornerReceptionistScript
+	const TALKER_128 ; CeladonGameCorner:CeladonGameCornerGrampsScript
+	const TALKER_129 ; CeladonCity:CeladonCityFisherScript
+	const TALKER_130 ; CeladonDeptStore1F:CeladonDeptStore1FGentlemanScript
+	const TALKER_131 ; CeladonPokecenter1F:CeladonPokecenter1FGentlemanScript
+	const TALKER_132 ; MrPsychicsHouse:MrPsychicsHousePierreScript
+	const TALKER_133 ; SaffronCity:SaffronCityLass2Script
+	const TALKER_134 ; Route11:TrainerPsychicFidel
+	const TALKER_135 ; SaffronCity:SaffronCityLass1Script
+	const TALKER_136 ; FuchsiaCity:FuchsiaCityTeacher
+	const TALKER_137 ; FuchsiaPokecenter1F:FuchsiaPokecenter1FCooltrainerMScript
+	const TALKER_138 ; FuchsiaCity:FuchsiaCityYoungster
+	const TALKER_139 ; CinnabarPokecenter1F:CinnabarPokecenter1FFisherScript
+	const TALKER_140 ; CinnabarPokecenter1F:CinnabarPokecenter1FCooltrainerFScript
+	const TALKER_141 ; CinnabarIsland:CinnabarIslandGroudonGuardScript
+	const TALKER_142 ; Route10Pokecenter1F:Route10Pokecenter1FGentlemanScript
+	const TALKER_143 ; Route10Pokecenter1F:Route10Pokecenter1FCooltrainerFScript
+	const TALKER_144 ; PowerPlant:PowerPlantGymGuide2Script
+	const TALKER_145 ; Route9:TrainerHikerSidney
+	const TALKER_146 ; PowerPlant:PowerPlantGymGuide1Script
+	const TALKER_147 ; VioletPokecenter1F:VioletPokecenter1FGentlemanScript
+	const TALKER_148 ; VioletPokecenter1F:VioletPokecenter1FGameboyKidScript
+	const TALKER_149 ; VioletPokecenter1F:VioletPokecenter1FYoungsterScript
+	const TALKER_150 ; AzaleaPokecenter1F:AzaleaPokecenter1FFishingGuruScript
+	const TALKER_151 ; GoldenrodPokecenter1F:GoldenrodPokecenter1FGameboyKidScript
+	const TALKER_152 ; OlivinePokecenter1F:OlivinePokecenter1FFisherScript
+	const TALKER_153 ; EcruteakPokecenter1F:EcruteakPokecenter1FPokefanMScript
+	const TALKER_154 ; EcruteakPokecenter1F:EcruteakPokecenter1FGymGuideScript
+	const TALKER_155 ; CianwoodPokecenter1F:CianwoodGymGuideScript
+	const TALKER_156 ; OlivinePokecenter1F:OlivinePokecenter1FFishingGuruScript
+	const TALKER_157 ; MahoganyPokecenter1F:MahoganyPokecenter1FPokefanMScript
+	const TALKER_158 ; IndigoPlateauPokecenter1F:IndigoPlateauPokecenter1FClerkScript
+	const TALKER_159 ; CeruleanPokecenter1F:CeruleanPokecenter1FGymGuideScript
+	const TALKER_160 ; LavenderPokecenter1F:LavenderPokecenter1FYoungsterScript
+	const TALKER_161 ; CeladonPokecenter1F:CeladonPokecenter1FPharmacistScript
+	const TALKER_162 ; SaffronPokecenter1F:SaffronPokecenter1FFisherScript
+	const TALKER_163 ; CeladonPokecenter1F:CeladonPokecenter1FCooltrainerFScript
+	const TALKER_164 ; SaffronPokecenter1F:SaffronPokecenter1FYoungsterScript
+	const TALKER_165 ; SaffronPokecenter1F:SaffronPokecenter1FTeacherScript
+	const TALKER_166 ; FuchsiaPokecenter1F:FuchsiaPokecenter1FCooltrainerFScript
+	const TALKER_167 ; FuchsiaPokecenter1F:FuchsiaPokecenter1FJanineImpersonatorScript
+	const TALKER_168 ; Route10Pokecenter1F:Route10Pokecenter1FGymGuideScript
 DEF NUM_TALKERS EQU const_value - 1
 
 	const_def 1
@@ -62,6 +356,118 @@ DEF NUM_TALKERS EQU const_value - 1
 	const FIND_2 ; J2 DARK_CAVE_VIOLET_ENTRANCE
 	const FIND_3 ; R10 UNION_CAVE_B1F
 	const FIND_4 ; R15 UNION_CAVE_B1F
+	const FIND_5 ; R16 RUINS_OF_ALPH_KABUTO_CHAMBER
+	const FIND_6 ; R17 RUINS_OF_ALPH_OMANYTE_CHAMBER
+	const FIND_7 ; R18 DARK_CAVE_VIOLET_ENTRANCE
+	const FIND_8 ; R19 RUINS_OF_ALPH_OUTSIDE
+	const FIND_9 ; R20 ICE_PATH_1F
+	const FIND_10 ; R21 MOUNT_MORTAR_1F_INSIDE
+	const FIND_11 ; R28 AZALEA_TOWN
+	const FIND_12 ; R29 AZALEA_TOWN
+	const FIND_13 ; R36 NATIONAL_PARK
+	const FIND_14 ; R40 BURNED_TOWER_1F
+	const FIND_15 ; R50 WHIRL_ISLAND_B1F
+	const FIND_16 ; R51 WHIRL_ISLAND_SE
+	const FIND_17 ; R52 LAKE_OF_RAGE
+	const FIND_18 ; R53 LAKE_OF_RAGE
+	const FIND_19 ; R58 ICE_PATH_B2F_MAHOGANY_SIDE
+	const FIND_20 ; R61 ROUTE_44
+	const FIND_21 ; R63 DRAGONS_DEN_B1F
+	const FIND_22 ; J27 ICE_PATH_B2F_BLACKTHORN_SIDE
+	const FIND_23 ; R68 SILVER_CAVE_ROOM_1
+	const FIND_24 ; R70 ROUTE_28
+	const FIND_25 ; R71 ROUTE_22
+	const FIND_26 ; R74 MOUNT_MOON
+	const FIND_27 ; J33 ROUTE_25
+	const FIND_28 ; J40 CELADON_CITY
+	const FIND_29 ; J40 CELADON_CITY
+	const FIND_30 ; J40 CELADON_CITY
+	const FIND_31 ; R90 FUCHSIA_CITY
+	const FIND_32 ; R91 CINNABAR_ISLAND
+	const FIND_33 ; R94 ROUTE_9
+	const FIND_34 ; J43 ROCK_TUNNEL_1F
+	const FIND_35 ; G_CHERRYGROVE_3 ROUTE_30
+	const FIND_36 ; G_CHERRYGROVE_9 ROUTE_30
+	const FIND_37 ; G_CHERRYGROVE_14 ROUTE_46
+	const FIND_38 ; G_CHERRYGROVE_18 ROUTE_30
+	const FIND_39 ; G_ROUTE32_9 ROUTE_32
+	const FIND_40 ; G_ROUTE32_14 UNION_CAVE_1F
+	const FIND_41 ; G_ROUTE32_15 UNION_CAVE_1F
+	const FIND_42 ; G_ROUTE32_31 UNION_CAVE_1F
+	const FIND_43 ; G_VIOLET_13 ICE_PATH_1F
+	const FIND_44 ; G_VIOLET_26 ICE_PATH_1F
+	const FIND_45 ; G_AZALEA_1 ROUTE_33
+	const FIND_46 ; G_AZALEA_2 ILEX_FOREST
+	const FIND_47 ; G_AZALEA_4 ILEX_FOREST
+	const FIND_48 ; G_AZALEA_11 ILEX_FOREST
+	const FIND_49 ; G_GOLDENROD_4 NATIONAL_PARK
+	const FIND_50 ; G_GOLDENROD_6 NATIONAL_PARK
+	const FIND_51 ; G_GOLDENROD_17 NATIONAL_PARK
+	const FIND_52 ; G_GOLDENROD_31 BURNED_TOWER_1F
+	const FIND_53 ; G_ECRUTEAK_14 ROUTE_36
+	const FIND_54 ; G_ECRUTEAK_21 ROUTE_36
+	const FIND_55 ; G_ECRUTEAK_24 BURNED_TOWER_1F
+	const FIND_56 ; G_ECRUTEAK_28 ROUTE_36
+	const FIND_57 ; G_OLIVINE_1 ROUTE_39
+	const FIND_58 ; G_OLIVINE_5 ROUTE_39
+	const FIND_59 ; G_OLIVINE_10 ROUTE_39
+	const FIND_60 ; G_OLIVINE_21 ROUTE_39
+	const FIND_61 ; G_CIANWOOD_15 WHIRL_ISLAND_SE
+	const FIND_62 ; G_MAHOGANY_5 ICE_PATH_B1F
+	const FIND_63 ; G_MAHOGANY_14 ROUTE_42
+	const FIND_64 ; G_MAHOGANY_17 ICE_PATH_B1F
+	const FIND_65 ; G_MAHOGANY_28 ROUTE_43
+	const FIND_66 ; G_BLACKTHORN_1 ROUTE_45
+	const FIND_67 ; G_BLACKTHORN_6 ROUTE_44
+	const FIND_68 ; G_BLACKTHORN_18 ROUTE_45
+	const FIND_69 ; G_BLACKTHORN_22 ROUTE_44
+	const FIND_70 ; G_INDIGO_13 ROUTE_27
+	const FIND_71 ; G_INDIGO_23 VICTORY_ROAD
+	const FIND_72 ; G_INDIGO_30 ROUTE_26
+	const FIND_73 ; G_INDIGO_31 ROUTE_27
+	const FIND_74 ; G_SILVERCAVE_5 ROUTE_27
+	const FIND_75 ; G_SILVERCAVE_12 ROUTE_27
+	const FIND_76 ; G_SILVERCAVE_31 ROUTE_27
+	const FIND_77 ; G_VIRIDIAN_4 ROUTE_22
+	const FIND_78 ; G_VIRIDIAN_5 ROUTE_22
+	const FIND_79 ; G_VIRIDIAN_24 ROUTE_2
+	const FIND_80 ; G_VIRIDIAN_27 ROUTE_22
+	const FIND_81 ; G_PEWTER_1 MOUNT_MOON
+	const FIND_82 ; G_PEWTER_12 MOUNT_MOON
+	const FIND_83 ; G_PEWTER_25 MOUNT_MOON
+	const FIND_84 ; G_PEWTER_29 MOUNT_MOON
+	const FIND_85 ; G_CERULEAN_8 ROUTE_25
+	const FIND_86 ; G_CERULEAN_19 ROUTE_25
+	const FIND_87 ; G_CERULEAN_22 ROUTE_4
+	const FIND_88 ; G_CERULEAN_25 ROUTE_25
+	const FIND_89 ; G_VERMILION_0 DIGLETTS_CAVE
+	const FIND_90 ; G_VERMILION_20 ROUTE_38
+	const FIND_91 ; G_VERMILION_25 ROUTE_38
+	const FIND_92 ; G_VERMILION_27 DIGLETTS_CAVE
+	const FIND_93 ; G_LAVENDER_9 ROUTE_30
+	const FIND_94 ; G_LAVENDER_10 ROUTE_31
+	const FIND_95 ; G_LAVENDER_13 ROUTE_29
+	const FIND_96 ; G_LAVENDER_14 ROUTE_29
+	const FIND_97 ; G_CELADON_3 ROUTE_29
+	const FIND_98 ; G_CELADON_4 ROUTE_30
+	const FIND_99 ; G_CELADON_5 ROUTE_31
+	const FIND_100 ; G_CELADON_16 ROUTE_30
+	const FIND_101 ; G_SAFFRON_7 ROUTE_11
+	const FIND_102 ; G_SAFFRON_11 ROUTE_11
+	const FIND_103 ; G_SAFFRON_15 ROUTE_11
+	const FIND_104 ; G_SAFFRON_29 ROUTE_11
+	const FIND_105 ; G_FUCHSIA_4 ROUTE_30
+	const FIND_106 ; G_FUCHSIA_7 ROUTE_31
+	const FIND_107 ; G_FUCHSIA_8 ROUTE_30
+	const FIND_108 ; G_FUCHSIA_19 ROUTE_29
+	const FIND_109 ; G_CINNABAR_8 ROUTE_30
+	const FIND_110 ; G_CINNABAR_18 ROUTE_31
+	const FIND_111 ; G_CINNABAR_26 ROUTE_29
+	const FIND_112 ; G_CINNABAR_27 ROUTE_29
+	const FIND_113 ; G_ROUTE10_7 ROUTE_10_NORTH
+	const FIND_114 ; G_ROUTE10_9 ROUTE_9
+	const FIND_115 ; G_ROUTE10_12 ROUTE_10_NORTH
+	const FIND_116 ; G_ROUTE10_26 ROUTE_9
 DEF NUM_FINDS EQU const_value - 1
 
 DEF QUEST_STEPS_DONE EQU %1111 ; quest state: steps done

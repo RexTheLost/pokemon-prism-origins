@@ -1,0 +1,896 @@
+# Rumour boards (hack): Johto, Violet City to Silver Cave (R16-R70, J7-J30).
+# Same format as quests.txt (see its header).
+
+BOARD VIOLET VIOLET_POKECENTER_1F "VIOLET"
+
+QUEST R16 RUMOUR ANORITH
+  TITLE "CLAWS CARVED IN THE RUINS"
+  TEASER "Claw marks in the RUINS of ALPH?"
+  TALK RuinsOfAlphOutside:RuinsOfAlphOutsideScientistScript
+    HINT "Ask the RUINS scientist outside."
+    SAY "Claws? Yes! One chamber wall shows an old bug with two huge claws.|A student made a rubbing of it in the KABUTO chamber, then lost it in there."
+  FIND RUINS_OF_ALPH_KABUTO_CHAMBER "claw fossil rubbing"
+    HINT "Search the KABUTO chamber."
+    SAY "A rubbing of a bug with two big claws. A note on it says: seen outside, in the day."
+  VISIT RUINS_OF_ALPH_OUTSIDE time=DAY
+    HINT "RUINS grass in the day."
+    SAY "Little claw scratches in the dirt… ANORITH lives here!"
+
+QUEST R17 RUMOUR LILEEP
+  TITLE "A FLOWER THAT IS A FOSSIL"
+  TEASER "A stone flower that waves at you."
+  TALK RuinsOfAlphOutside:RuinsOfAlphOutsideFisherScript
+    HINT "Ask the fisher outside the RUINS."
+    SAY "While exploring, I saw a flower in the grass. Then it waved at me!|There's a rubbing of it in the OMANYTE chamber, I think."
+  FIND RUINS_OF_ALPH_OMANYTE_CHAMBER "root fossil rubbing"
+    HINT "Search the OMANYTE chamber."
+    SAY "A rubbing of a flower with sticky arms. A note says: it opens in the morning."
+  VISIT RUINS_OF_ALPH_OUTSIDE time=MORN
+    HINT "RUINS grass in the morning."
+    SAY "Petals swaying with no wind… LILEEP lives here!"
+
+QUEST R18 RUMOUR SABLEYE
+  TITLE "GEM EYES IN THE DARK"
+  TEASER "Two gems shining in a dark cave."
+  TALK VioletCity:VioletCityLassScript
+    HINT "Ask the lass in VIOLET CITY."
+    SAY "It's not just SPROUT TOWER! I saw two glowing gems in DARK CAVE. They blinked!|I dropped my own gem when I ran away. Can you find it?"
+  FIND DARK_CAVE_VIOLET_ENTRANCE "lost gem"
+    HINT "Find her gem in DARK CAVE."
+    SAY "A shiny gem with tiny bite marks on it. Something likes to eat these at night."
+  VISIT DARK_CAVE_VIOLET_ENTRANCE time=NITE
+    HINT "DARK CAVE at night."
+    SAY "Gem eyes glint in the dark… SABLEYE lives here!"
+
+QUEST R19 RUMOUR REGIROCK
+  TITLE "THE SEALED ROCK CHAMBER"
+  TEASER "What sleeps behind the sealed wall?"
+  TALK RuinsOfAlphResearchCenter:RuinsOfAlphResearchCenterScientist1Script
+    HINT "Ask scientist 1 at the lab."
+    SAY "The RUINS are old, but one chamber is older still. Its door is written in dots.|I left my notes on the dots somewhere in the RUINS."
+  FIND RUINS_OF_ALPH_OUTSIDE "rock braille notes"
+    HINT "Find the notes in the RUINS."
+    SAY "Notes on a dot code. It reads: a giant of rock sleeps here. Ask the guard."
+  TALK RuinsOfAlphOutside:RuinsOfAlphOutsideChamberGuardScript
+    HINT "Ask the chamber guard."
+    SAY "You can read the dots? Then you know. Prove yourself at the LEAGUE first, and the rock chamber is yours."
+  VISIT RUINS_OF_ALPH_REGIROCK_CHAMBER e4
+    HINT "Enter the rock chamber."
+    SAY "A body of stacked boulders stands still… REGIROCK sleeps here!"
+
+QUEST R20 RUMOUR REGICE
+  TITLE "THE SEALED ICE CHAMBER"
+  TEASER "A chamber colder than ICE PATH."
+  TALK RuinsOfAlphResearchCenter:RuinsOfAlphResearchCenterScientist2Script
+    HINT "Ask scientist 2 at the lab."
+    SAY "Those odd patterns match dots I saw in ICE PATH! I wrote them down, then lost the page there."
+  FIND ICE_PATH_1F "ice braille notes"
+    HINT "Find the notes in ICE PATH."
+    SAY "Frozen notes on a dot code. It reads: a giant of ice sleeps here. Ask the guard."
+  TALK RuinsOfAlphOutside:RuinsOfAlphOutsideChamberGuardScript
+    HINT "Ask the chamber guard."
+    SAY "The ice chamber? It stays shut until you've beaten the LEAGUE. Come back as CHAMPION."
+  VISIT RUINS_OF_ALPH_REGICE_CHAMBER e4
+    HINT "Enter the ice chamber."
+    SAY "A body of ancient ice glows faintly… REGICE sleeps here!"
+
+QUEST R21 RUMOUR REGISTEEL
+  TITLE "THE SEALED STEEL CHAMBER"
+  TEASER "A chamber that rings like a bell."
+  TALK RuinsOfAlphResearchCenter:RuinsOfAlphResearchCenterScientist3Script
+    HINT "Ask scientist 3 at the lab."
+    SAY "There's more than UNOWN here. I found dots carved in MT. MORTAR too, but my notes fell in there."
+  FIND MOUNT_MORTAR_1F_INSIDE "steel braille notes"
+    HINT "Find the notes in MT. MORTAR."
+    SAY "Notes on a dot code. It reads: a giant of steel sleeps here. Ask the guard."
+  TALK RuinsOfAlphOutside:RuinsOfAlphOutsideChamberGuardScript
+    HINT "Ask the chamber guard."
+    SAY "The steel chamber hums at night. Only a CHAMPION may go in. Beat the LEAGUE first."
+  VISIT RUINS_OF_ALPH_REGISTEEL_CHAMBER e4
+    HINT "Enter the steel chamber."
+    SAY "A body of strange metal, hard as diamond… REGISTEEL sleeps here!"
+
+QUEST J7 JOB
+  TITLE "SHOW ME A FOSSIL POKéMON"
+  TEASER "Wanted: a look at a fossil POKéMON."
+  PAY 3000 RARE_CANDY 1
+  SHOW RuinsOfAlphOutside:RuinsOfAlphOutsideScientistScript ANORITH ARMALDO LILEEP CRADILY OMANYTE OMASTAR KABUTO KABUTOPS AERODACTYL
+    HINT "Show the RUINS scientist a fossil POKéMON."
+    SAY "A living fossil! It looks just like the carvings! Thank you, take these!"
+
+QUEST J8 JOB
+  TITLE "I WANT TO SEE A PIDGEY"
+  TEASER "Wanted: a PIDGEY to say hello to."
+  PAY 0 ESCAPE_ROPE 3
+  SHOW VioletNicknameSpeechHouse:VioletNicknameSpeechHouseLassScript PIDGEY
+    HINT "Show the lass in the name house a PIDGEY."
+    SAY "A PIDGEY! It can play with STRAWBERRY! Here, these always help me get home."
+
+BOARD AZALEA AZALEA_POKECENTER_1F "AZALEA"
+
+QUEST R22 RUMOUR TREECKO
+  TITLE "A GECKO IN ILEX FOREST"
+  TEASER "A green gecko by the forest shrine."
+  TALK AzaleaTown:AzaleaTownTeacherScript
+    HINT "Ask the teacher in AZALEA."
+    SAY "My class saw a little green gecko in ILEX FOREST! It ran up a tree.|The girl in the forest saw it too."
+  TALK IlexForest:IlexForestLassScript
+    HINT "Ask the lass in ILEX FOREST."
+    SAY "The gecko? It hides near the shrine in the day. It's so rare, you may look a hundred times."
+  VISIT ILEX_FOREST time=MORN,DAY
+    HINT "ILEX FOREST grass by day. Be patient!"
+    SAY "Tiny claw marks up a tree trunk… TREECKO lives here!"
+
+QUEST R23 RUMOUR SLAKOTH
+  TITLE "IT HANGS AND NEVER MOVES"
+  TEASER "Something hangs in the trees all day."
+  TALK IlexForest:IlexForestHeadbuttGuyScript
+    HINT "Ask the HEADBUTT guy in ILEX."
+    SAY "I headbutt trees all day, but one thing hanging up there never even woke up!|It hangs around in the morning and day."
+  VISIT ILEX_FOREST time=MORN,DAY
+    HINT "ILEX FOREST in the morning or day."
+    SAY "A lazy yawn from the grass… SLAKOTH lives here!"
+
+QUEST R24 RUMOUR NINCADA
+  TITLE "A BUG UNDER ROUTE 33"
+  TEASER "Something digs under ROUTE 33."
+  TALK Route33:Route33LassScript
+    HINT "Ask the lass on ROUTE 33."
+    SAY "Pant, pant… I tripped on a hole! A little bug was digging in the grass.|It only comes up when the sun is out."
+  VISIT ROUTE_33 time=MORN,DAY
+    HINT "ROUTE 33 grass in the morning or day."
+    SAY "Tiny holes all over the grass… NINCADA lives here!"
+
+QUEST R25 RUMOUR FARFETCHD_GALAR
+  TITLE "A DUCK WITH A BIG LEEK"
+  TEASER "A FARFETCH'D with a giant leek!"
+  TALK AzaleaTown:AzaleaTownMiraScript
+    HINT "Ask MIRA in AZALEA TOWN."
+    SAY "My FARFETCH'D comes from far away. Its leek is as big as a sword!"
+
+QUEST R26 RUMOUR SIRFETCHD
+  TITLE "THE KNIGHT WITH A LEEK"
+  TEASER "A duck knight with a leek lance?"
+  NEEDS R25
+  TALK AzaleaPokecenter1F:AzaleaPokecenter1FGentlemanScript
+    HINT "Ask the gentleman in this CENTER."
+    SAY "A FARFETCH'D knight? BUG CATCHER WAYNE in ILEX FOREST says he saw one change.|Battle him and he may tell you."
+  BATTLE IlexForest:TrainerBugCatcherWayne
+    HINT "Beat BUG CATCHER WAYNE in ILEX."
+    SAY "Okay! A far-off FARFETCH'D changes after it lands 3 critical hits in one battle!"
+
+QUEST R27 RUMOUR SLOWPOKE_GALAR
+  TITLE "A SLOWPOKE WITH A YELLOW HEAD"
+  TEASER "A SLOWPOKE with a yellow head?"
+  TALK AzaleaTown:AzaleaTownGrampsScript
+    HINT "Ask the gramps in AZALEA."
+    SAY "The SLOWPOKE vanished once, but one came back with a yellow head!|My nap on a bench ended with an Egg by my feet. Have a look by the well."
+  NAP JOHTO
+    HINT "Nap on a JOHTO bench or a SLEEPING BAG."
+    SAY "A yellow-tipped tail by the water… A SLOWPOKE from far away was here! A nap may turn up its Egg."
+
+QUEST R28 RUMOUR SLOWBRO_GALAR
+  TITLE "A SHELL ON ITS ARM"
+  TEASER "A SLOWBRO with a shell on its arm!"
+  NEEDS R27
+  TALK AzaleaTown:AzaleaTownYoungsterScript
+    HINT "Ask the youngster in AZALEA."
+    SAY "The yellow SLOWPOKE grows with a GALARICA CUFF! I left a note about it by the well."
+  FIND AZALEA_TOWN "Galarica Cuff note"
+    HINT "Look in AZALEA for the note."
+    SAY "Use a GALARICA CUFF on it, and a shell grabs its arm!"
+
+QUEST R29 RUMOUR SLOWKING_GALAR
+  TITLE "A CROWN THAT THINKS"
+  TEASER "A SLOWKING crowned with a wreath?"
+  NEEDS R27
+  TALK AzaleaTown:AzaleaTownYoungsterScript
+    HINT "Ask the AZALEA youngster again."
+    SAY "There's another way it grows, with a GALARICA WREATH! I wrote that one down too."
+  FIND AZALEA_TOWN "Galarica Wreath note"
+    HINT "Look in AZALEA for the note."
+    SAY "Use a GALARICA WREATH on it, and a shell crowns its head!"
+
+QUEST J9 JOB
+  TITLE "SHOW ME A FARFETCH'D"
+  TEASER "Wanted: a far-off FARFETCH'D."
+  PAY 2000 CHARCOAL 1
+  SHOW AzaleaTown:AzaleaTownMiraScript FARFETCHD_GALAR
+    HINT "Show MIRA a far-off FARFETCH'D."
+    SAY "What a fine leek! You raise it well. The CHARCOAL man gave me this, please take it."
+
+QUEST J10 JOB
+  TITLE "SHOW ME A YELLOW SLOWPOKE"
+  TEASER "Wanted: a yellow- headed SLOWPOKE."
+  PAY 0 SUPER_POTION 3
+  SHOW AzaleaTown:AzaleaTownGrampsScript SLOWPOKE_GALAR
+    HINT "Show the gramps a yellow SLOWPOKE."
+    SAY "So I wasn't dreaming! It's just as slow as ours. Here, for your trouble."
+
+QUEST J11 JOB
+  TITLE "ONE OF EACH APRICORN"
+  TEASER "Wanted: APRICORNS of every colour."
+  PAY 0 LEVEL_BALL 1
+  GIVE AzaleaPokecenter1F:AzaleaPokecenter1FPokefanFScript RED_APRICORN 1
+    HINT "Bring her a RED APRICORN."
+    SAY "Red! Lovely. I'm making a book of every colour. Next, a blue one!"
+  GIVE AzaleaPokecenter1F:AzaleaPokecenter1FPokefanFScript BLU_APRICORN 1
+    HINT "Bring her a BLU APRICORN."
+    SAY "Blue! Now a yellow one, please."
+  GIVE AzaleaPokecenter1F:AzaleaPokecenter1FPokefanFScript YLW_APRICORN 1
+    HINT "Bring her a YLW APRICORN."
+    SAY "Yellow! Next, a green one."
+  GIVE AzaleaPokecenter1F:AzaleaPokecenter1FPokefanFScript GRN_APRICORN 1
+    HINT "Bring her a GRN APRICORN."
+    SAY "Green! Now I need a white one."
+  GIVE AzaleaPokecenter1F:AzaleaPokecenter1FPokefanFScript WHT_APRICORN 1
+    HINT "Bring her a WHT APRICORN."
+    SAY "White! Just a black one left."
+  GIVE AzaleaPokecenter1F:AzaleaPokecenter1FPokefanFScript PNK_APRICORN 1
+    HINT "Bring her a PNK APRICORN."
+    SAY "Pink, so pretty! Just one colour left now."
+  GIVE AzaleaPokecenter1F:AzaleaPokecenter1FPokefanFScript BLK_APRICORN 1
+    HINT "Bring her a BLK APRICORN."
+    SAY "Black! My book is done! KURT made this ball for me, but you should have it."
+
+BOARD GOLDENROD GOLDENROD_POKECENTER_1F "GOLDENROD"
+
+QUEST R30 RUMOUR VULPIX_ALOLA
+  TITLE "A SNOW-WHITE VULPIX"
+  TEASER "A white VULPIX at the GAME CORNER?"
+  TALK GoldenrodGameCorner:GoldenrodGameCornerPrizeMonVendorScript
+    HINT "Ask the GAME CORNER prize clerk."
+    SAY "The snowy VULPIX? It's one of our prizes! It comes from a land of ice and sun."
+
+QUEST R31 RUMOUR NINETALES_ALOLA
+  TITLE "THE SNOW FOX GROWS UP"
+  TEASER "The white VULPIX grew nine tails!"
+  NEEDS R30
+  TALK GoldenrodGameCorner:GoldenrodGameCornerGentlemanScript
+    HINT "Ask the GAME CORNER gentleman."
+    SAY "I taught BLIZZARD to mine, but it grew with an ICE STONE. Nine tails of snow!"
+
+QUEST R32 RUMOUR MEOWTH_ALOLA
+  TITLE "A GREY CAT WITH A SMUG FACE"
+  TEASER "A grey MEOWTH with a smug face."
+  TALK GoldenrodDeptStore6F:GoldenrodDeptStore6FAkiraScript
+    HINT "Ask AKIRA on DEPT. STORE 6F."
+    SAY "My grey MEOWTH comes from a sunny land far away. It's very proud of its coin!"
+
+QUEST R33 RUMOUR PERSIAN_ALOLA
+  TITLE "THE ROUND-FACED CAT"
+  TEASER "A PERSIAN with a big round face!"
+  NEEDS R32
+  TALK GoldenrodDeptStore6F:GoldenrodDeptStore6FLassScript
+    HINT "Ask the lass on DEPT. STORE 6F."
+    SAY "That grey MEOWTH? It grows when it loves you a lot. Its face gets so round!"
+
+QUEST R34 RUMOUR CORSOLA_GALAR
+  TITLE "A PALE CORAL IN THE SEA"
+  TEASER "A white coral in ROUTE 34 water."
+  TALK Route34:TrainerPicnickerGina1
+    HINT "Ask PICNICKER GINA on ROUTE 34."
+    SAY "I saw a pale CORSOLA while surfing! It looked so spooky.|It only floats by when the radio talks about it."
+  VISIT ROUTE_34 rumor=CORSOLA_GALAR
+    HINT "Surf ROUTE 34 on its radio day."
+    SAY "A pale branch drifts in the water… A CORSOLA from far away lives here!"
+
+QUEST R35 RUMOUR CURSOLA
+  TITLE "THE CORAL GHOST"
+  TEASER "What does the pale coral become?"
+  NEEDS R34
+  TALK GoldenrodCity:GoldenrodCityGrampsScript
+    HINT "Ask the gramps in GOLDENROD."
+    SAY "One big town, and I hear ghost stories all over it! Pale coral spirits, they say.|Go and feel the chill in the BURNED TOWER."
+  VISIT BURNED_TOWER_1F
+    HINT "Go to the BURNED TOWER."
+    SAY "A chill runs down your back… Old souls linger in here."
+  TALK Route34:TrainerPicnickerGina1
+    HINT "Tell PICNICKER GINA about it."
+    SAY "A ghost in the coral? Then I bet it grows at level 38. Spooky!"
+
+QUEST R36 RUMOUR LATIAS
+  TITLE "A RED JET OVER JOHTO"
+  TEASER "A red jet that turns invisible!"
+  TALK RadioTower1F:RadioTower1FLassScript
+    HINT "Ask the lass at RADIO TOWER 1F."
+    SAY "A caller told BEN she saw a red jet over the routes! Then it just vanished.|The boy here heard more."
+  TALK RadioTower1F:RadioTower1FYoungsterScript
+    HINT "Ask the boy at RADIO TOWER 1F."
+    SAY "The red jet? It folds its arms and flies faster than a plane!|A girl at the POKéMON CENTER has a ticket about it."
+  TALK GoldenrodPokecenter1F:GoldenrodPokecenter1FLassScript
+    HINT "Ask the lass in this CENTER."
+    SAY "There was an EON TICKET, but I tore it! Half of it blew away in the NATIONAL PARK."
+  FIND NATIONAL_PARK "Eon Ticket stub"
+    HINT "Find the stub in NATIONAL PARK."
+    SAY "Half a ticket with a red jet on it. It says: it roams the grass, but only for a CHAMPION."
+  GRASS e4
+    HINT "Walk any grass after the LEAGUE."
+    SAY "A red streak flashes over the grass… LATIAS roams the routes!"
+
+QUEST J12 JOB
+  TITLE "A DRINK FOR THE PLAYER"
+  TEASER "Wanted: a LEMONADE at the slots."
+  PAY COINS 200
+  GIVE GoldenrodGameCorner:GoldenrodGameCornerPharmacistScript LEMONADE 1
+    HINT "Bring the slots player a LEMONADE."
+    SAY "Ahh, just what I needed! I can't leave this machine. Here, take this!"
+
+QUEST J13 JOB
+  TITLE "SHOW ME A ROUND PERSIAN"
+  TEASER "Wanted: a look at a grey PERSIAN."
+  PAY 3000
+  SHOW GoldenrodDeptStore6F:GoldenrodDeptStore6FAkiraScript PERSIAN_ALOLA
+    HINT "Show AKIRA a grey PERSIAN."
+    SAY "Oh, how round! You must really love it. Thank you, please take this."
+
+QUEST J14 JOB
+  TITLE "A PEARL FOR GINA"
+  TEASER "Wanted: a PEARL for a picnic girl."
+  PAY 0 MAX_REPEL 2
+  GIVE Route34:TrainerPicnickerGina1 PEARL 1
+    HINT "Bring PICNICKER GINA a PEARL."
+    SAY "A PEARL! It's as pale as that CORSOLA. Take these, they keep wild ones away."
+
+QUEST J15 JOB
+  TITLE "A PARCEL FOR THE RADIO"
+  TEASER "Wanted: someone to carry a parcel."
+  PAY 0 RANDOM_TM 1
+  TALK GoldenrodPokecenter1F:GoldenrodPokecenter1FPokefanF
+    HINT "Get the parcel from the lady here."
+    SAY "Your pack looks heavy, but could it hold one more? Please take this to the RADIO TOWER desk."
+  TALK RadioTower1F:RadioTower1FReceptionistScript
+    HINT "Take it to the RADIO TOWER desk."
+    SAY "A parcel for the station? Thank you! She asked me to give you this."
+
+BOARD ECRUTEAK ECRUTEAK_POKECENTER_1F "ECRUTEAK"
+
+QUEST R37 RUMOUR TORCHIC
+  TITLE "A WARM CHICK ON ROUTE 36"
+  TEASER "A little chick, warm as a stove."
+  TALK EcruteakPokecenter1F:EcruteakPokecenter1FCooltrainerFScript
+    HINT "Ask the girl in this CENTER."
+    SAY "I saw a tiny orange chick on ROUTE 36! It was so warm.|SCHOOLBOY ALAN was chasing it."
+  TALK Route36:TrainerSchoolboyAlan1
+    HINT "Ask SCHOOLBOY ALAN on ROUTE 36."
+    SAY "The fire chick? I see one maybe once in a hundred tries. Keep looking!"
+  VISIT ROUTE_36
+    HINT "ROUTE 36 grass. Be patient!"
+    SAY "A warm spot in the grass, and a tiny peep… TORCHIC lives here!"
+
+QUEST R38 RUMOUR SPINDA
+  TITLE "THE DIZZY DANCER"
+  TEASER "Who wobbles about on ROUTE 36?"
+  TALK Route36:Route36RockSmashGuyScript
+    HINT "Ask the ROCK SMASH man on ROUTE 36."
+    SAY "Wa-hey! I saw a POKéMON spin and wobble till it fell over! It only comes out in the day."
+  VISIT ROUTE_36 time=MORN,DAY
+    HINT "ROUTE 36 in the morning or day."
+    SAY "Dizzy footprints going in circles… SPINDA lives here!"
+
+QUEST R39 RUMOUR CHIMECHO
+  TITLE "BELLS IN THE TIN TOWER"
+  TEASER "Chimes ringing in the TIN TOWER."
+  TALK EcruteakCity:EcruteakCityGramps3Script
+    HINT "Ask the gramps by the TIN TOWER."
+    SAY "In the distant past, a bell POKéMON rang in the tower. Some say it still does.|The old man at the tower gate knows more."
+  TALK EcruteakTinTowerEntrance:EcruteakTinTowerEntranceGrampsScript
+    HINT "Ask the gramps at the tower gate."
+    SAY "Two towers, two bells! I hear chimes upstairs in the morning and day."
+  VISIT TIN_TOWER_2F time=MORN,DAY
+    HINT "TIN TOWER 2F in the morning or day."
+    SAY "A soft chime with no bell in sight… CHIMECHO lives here!"
+
+QUEST R40 RUMOUR TYPHLOSION_HISUI
+  TITLE "A GHOST FIRE FROM HISUI"
+  TEASER "A TYPHLOSION with ghostly flames?"
+  TALK EcruteakCity:EcruteakCityFisherScript e4
+    HINT "Ask the fisher in ECRUTEAK."
+    SAY "Forget OLIVINE, here's a new rumor! An old scroll about a ghost TYPHLOSION is in the BURNED TOWER."
+  FIND BURNED_TOWER_1F "old Hisui scroll"
+    HINT "Find the scroll in BURNED TOWER."
+    SAY "An old scroll: a TYPHLOSION with purple flames, from a land called HISUI."
+  TALK BurnedTower1F:BurnedTower1FSageScript
+    HINT "Show the sage in BURNED TOWER."
+    SAY "That scroll! Then you should meet the one I look after. Let's talk."
+
+QUEST R41 RUMOUR PONYTA_GALAR
+  TITLE "A PONY WITH A RAINBOW MANE"
+  TEASER "A white pony with a rainbow mane!"
+  TALK Route38:TrainerLassDana1
+    HINT "Ask LASS DANA on ROUTE 38."
+    SAY "I saw a white PONYTA with a pastel mane! So pretty!|It only shows up on days the radio talks about it."
+  VISIT ROUTE_38 rumor=PONYTA_GALAR
+    HINT "ROUTE 38 grass on its radio day."
+    SAY "Sparkly hoof prints in the grass… A PONYTA from far away lives here!"
+
+QUEST R42 RUMOUR RAPIDASH_GALAR
+  TITLE "THE UNICORN GROWS UP"
+  TEASER "The pastel PONYTA grew a horn!"
+  NEEDS R41
+  TALK Route38:TrainerBeautyValerie
+    HINT "Ask BEAUTY VALERIE on ROUTE 38."
+    SAY "The pastel PONYTA? At level 40 it grows into a tall unicorn. Lovely!"
+
+QUEST R43 RUMOUR PLUSLE
+  TITLE "A CHEER IN THE MORNING"
+  TEASER "Something cheers on ROUTE 38."
+  TALK Route38:TrainerBeautyOlivia
+    HINT "Ask BEAUTY OLIVIA on ROUTE 38."
+    SAY "A little red POKéMON cheered me on during my morning walk! Sparks flew from its paws."
+  VISIT ROUTE_38 time=MORN
+    HINT "ROUTE 38 in the morning."
+    SAY "A tiny red spark and a cheer… PLUSLE lives here!"
+
+QUEST R44 RUMOUR MINUN
+  TITLE "A CHEER IN THE DAY"
+  TEASER "A blue cheerleader on ROUTE 38."
+  TALK Route38:TrainerBirdKeeperToby
+    HINT "Ask BIRD KEEPER TOBY on ROUTE 38."
+    SAY "My birds keep watching a blue POKéMON that cheers in the day. Is it the red one's pal?"
+  VISIT ROUTE_38 time=DAY
+    HINT "ROUTE 38 in the day."
+    SAY "A tiny blue spark and a cheer… MINUN lives here!"
+
+QUEST J16 JOB
+  TITLE "SHOW ME THE PASTEL PONY"
+  TEASER "Wanted: a look at a pastel PONYTA."
+  PAY 2500
+  SHOW Route38:TrainerLassDana1 PONYTA_GALAR
+    HINT "Show LASS DANA a pastel PONYTA."
+    SAY "That's it! The mane is even softer up close. Here, thank you!"
+
+QUEST J17 JOB
+  TITLE "THE SAGE WANTS A FIRE MOUSE"
+  TEASER "Wanted: a visit from CYNDAQUIL."
+  PAY 0 FIRE_STONE 1
+  SHOW BurnedTower1F:BurnedTower1FSageScript CYNDAQUIL QUILAVA TYPHLOSION TYPHLOSION_HISUI
+    HINT "Show the sage CYNDAQUIL or its kin."
+    SAY "What a bright little flame. It warms this old tower. Take this stone."
+
+QUEST J18 JOB
+  TITLE "A BERRY FOR THE DANCER"
+  TEASER "Wanted: a BERRY for a dancer."
+  PAY 0 PINK_BOW 1
+  GIVE EcruteakCity:EcruteakCityLass1Script PSNCUREBERRY 1
+    HINT "Bring the dancing lass a PSNCUREBERRY."
+    SAY "Thank you! Practice wears me out. Take this bow, it's good for a NORMAL POKéMON."
+
+BOARD OLIVINE OLIVINE_POKECENTER_1F "OLIVINE"
+
+QUEST R45 RUMOUR TAUROS_PALDEA_COMBAT
+  TITLE "A BLACK BULL ON ROUTE 39"
+  TEASER "A black TAUROS on the farm road."
+  TALK Route39:TrainerPokefanmDerek
+    HINT "Ask POKéFAN DEREK on ROUTE 39."
+    SAY "A black TAUROS charged past me! Not one of the farm's.|It only roams here on days the radio talks about it."
+  VISIT ROUTE_39 rumor=TAUROS_PALDEA_COMBAT
+    HINT "ROUTE 39 grass on its radio day."
+    SAY "Deep hoof marks in the grass… A TAUROS from far away lives here!"
+
+QUEST R46 RUMOUR TAUROS_PALDEA_BLAZE
+  TITLE "A FIERY BULL ON THE FARM"
+  TEASER "A TAUROS with fire in its horns."
+  TALK Route39:TrainerPokefanfRuth
+    HINT "Ask POKéFAN RUTH on ROUTE 39."
+    SAY "The farm girl has a TAUROS with flaming horns! She shares it once the MILTANK is well."
+  TALK Route39Farmhouse:Route39FarmhouseTwinScript
+    HINT "Ask the girl in the farmhouse."
+    SAY "You heard about my fire TAUROS? It's hot-headed, but it's a sweetie!"
+
+QUEST R47 RUMOUR TAUROS_PALDEA_AQUA
+  TITLE "A BULL THAT SPRAYS WATER"
+  TEASER "A TAUROS that sprays water!"
+  TALK Route39:Route39RosaScript
+    HINT "Ask ROSA on ROUTE 39."
+    SAY "My TAUROS sprays water from its horns! It's from a far-off land."
+
+QUEST J19 JOB
+  TITLE "SHOW ME A FAR- OFF TAUROS"
+  TEASER "Wanted: a look at a far-off TAUROS."
+  PAY 0 MOOMOO_MILK 6
+  SHOW Route39:TrainerPokefanmDerek TAUROS_PALDEA_COMBAT TAUROS_PALDEA_BLAZE TAUROS_PALDEA_AQUA
+    HINT "Show POKéFAN DEREK a far-off TAUROS."
+    SAY "That's the one that charged me! Here, have some fresh milk."
+
+QUEST J20 JOB
+  TITLE "A BERRY FOR A SAILOR"
+  TEASER "Wanted: someone to take a BERRY."
+  PAY 2000
+  TALK OlivinePokecenter1F:OlivinePokecenter1FTeacherScript
+    HINT "Get the BERRY from the teacher here."
+    SAY "My son is a sailor. He forgets to eat! Please take this BERRY to him by the docks."
+  TALK OlivineCity:OlivineCitySailor2Script
+    HINT "Take it to the singing sailor."
+    SAY "A BERRY from Mom? Ha! Tell her thanks. Here, for the walk!"
+
+BOARD CIANWOOD CIANWOOD_POKECENTER_1F "CIANWOOD"
+
+QUEST R48 RUMOUR EXEGGUTOR_ALOLA
+  TITLE "THE TALLEST PALM TREE"
+  TEASER "An EXEGGUTOR as tall as a palm!"
+  TALK CianwoodLugiaSpeechHouse:CianwoodLugiaSpeechHouseGrampsScript
+    HINT "Ask the gramps in the house here."
+    SAY "My EXEGGUTOR grew tall in the sun of a far-off island. Its neck never stops!"
+
+QUEST R49 RUMOUR CLAMPERL
+  TITLE "A PEARL IN A CLAM"
+  TEASER "A clam that guards a pearl."
+  TALK CianwoodCity:CianwoodCityPokefanM
+    HINT "Ask the POKéFAN in CIANWOOD."
+    SAY "Past the boulders north of here, the sea gets rough. A clam with a pearl lives near WHIRL ISLANDS."
+  VISIT WHIRL_ISLAND_NW
+    HINT "Go to WHIRL ISLANDS."
+    SAY "Pearl shards on the rocks. Something lives in the water here."
+  FISH WHIRL_ISLAND_SW rod=GOOD
+    HINT "Fish WHIRL ISLANDS with a GOOD ROD."
+    SAY "A clam snaps shut on the line… CLAMPERL lives here!"
+
+QUEST R50 RUMOUR RELICANTH
+  TITLE "AN ANCIENT FISH"
+  TEASER "A fish older than the RUINS."
+  NEEDS R49
+  FIND WHIRL_ISLAND_B1F "ancient scale"
+    HINT "Look in WHIRL ISLANDS B1F."
+    SAY "A hard, rocky scale. It feels very old."
+  TALK CianwoodPokecenter1F:CianwoodPokecenter1FSuperNerdScript
+    HINT "Show the super nerd in this CENTER."
+    SAY "That scale is from a fish that hasn't changed in ages! Fish deep in the islands with a SUPER ROD."
+  FISH WHIRL_ISLAND_SW rod=SUPER
+    HINT "Fish WHIRL ISLANDS with a SUPER ROD."
+    SAY "A stony fish rises from the deep… RELICANTH lives here!"
+
+QUEST R51 RUMOUR KYOGRE
+  TITLE "THE SEA BELOW THE WHIRLPOOLS"
+  TEASER "A giant under the whirlpools."
+  TALK CianwoodLugiaSpeechHouse:CianwoodLugiaSpeechHouseTwinScript
+    HINT "Ask the twin in the house here."
+    SAY "The whirlpools hide more than one sea giant! A blue one that makes it rain.|Someone drew it on the islands."
+  FIND WHIRL_ISLAND_SE "blue orb sketch"
+    HINT "Search WHIRL ISLANDS for a sketch."
+    SAY "A blue orb drawn with ocean lines. It says: ask a teacher of the old tales."
+  TALK CianwoodLugiaSpeechHouse:CianwoodLugiaSpeechHouseTeacherScript
+    HINT "Show the teacher in that house."
+    SAY "The blue orb! The old tales say the sea giant sleeps beyond the waterfall."
+  VISIT WHIRL_ISLAND_B2F
+    HINT "Find the WHIRL ISLANDS waterfall."
+    SAY "The roar of the falls… and a deeper rumble under it."
+  VISIT WHIRL_ISLAND_KYOGRE_CHAMBER e4
+    HINT "Enter the sea chamber after the LEAGUE."
+    SAY "Rain falls inside the cave… KYOGRE sleeps here!"
+
+QUEST J21 JOB
+  TITLE "SHOW ME A TALL EXEGGUTOR"
+  TEASER "Wanted: a look at a tall EXEGGUTOR."
+  PAY 0 LEAF_STONE 1
+  SHOW CianwoodLugiaSpeechHouse:CianwoodLugiaSpeechHouseLassScript EXEGGUTOR_ALOLA
+    HINT "Show the lass in that house a tall EXEGGUTOR."
+    SAY "Wow! I have to look up to see its face! Take this leaf stone."
+
+QUEST J22 JOB
+  TITLE "THIRSTY AFTER TRAINING"
+  TEASER "Wanted: a BERRY JUICE, please!"
+  PAY 0 FULL_HEAL 5
+  GIVE CianwoodPokecenter1F:CianwoodPokecenter1FLassScript BERRY_JUICE 1
+    HINT "Bring the lass here a BERRY JUICE."
+    SAY "Sweet juice! Watching the GYM made me thirsty. Here, take these."
+
+BOARD MAHOGANY MAHOGANY_POKECENTER_1F "MAHOGANY"
+
+QUEST R52 RUMOUR FEEBAS
+  TITLE "THE PLAINEST FISH"
+  TEASER "A dull fish hiding in the lake."
+  TALK LakeOfRage:TrainerFisherRaymond
+    HINT "Ask FISHER RAYMOND at the LAKE."
+    SAY "All I catch is MAGIKARP… except once, a plain brown fish! I marked the spot on a map, then lost it."
+  FIND LAKE_OF_RAGE "FEEBAS spot map"
+    HINT "Find the map at the LAKE."
+    SAY "A soggy map with an X on it: GOOD ROD or better."
+  TALK LakeOfRage:TrainerFisherAndre
+    HINT "Show FISHER ANDRE the map."
+    SAY "That X? I've hooked plain fish there too. Use a GOOD ROD and you'll see!"
+  VISIT LAKE_OF_RAGE
+    HINT "Fish the LAKE with a GOOD ROD."
+    SAY "A dull fin flicks in the water… FEEBAS lives here!"
+
+QUEST R53 RUMOUR JIRACHI
+  TITLE "A WISH ON A STAR"
+  TEASER "A star fell into the LAKE OF RAGE?"
+  TALK MahoganyTown:MahoganyTownLassScript
+    HINT "Ask the lass in MAHOGANY."
+    SAY "I saw a star fall into LAKE OF RAGE! You have to see it at night."
+  VISIT LAKE_OF_RAGE time=NITE
+    HINT "Go to the LAKE at night."
+    SAY "A faint twinkle over the water. Something was left by the shore."
+  FIND LAKE_OF_RAGE "wish tag"
+    HINT "Find something by the LAKE."
+    SAY "A paper tag with a wish written on it. It's warm."
+  TALK LakeOfRage:LakeOfRageCooltrainerFScript
+    HINT "Ask the girl at the LAKE."
+    SAY "Did my eyes deceive me? A star with paper tags woke up here! Only a CHAMPION will find it, I bet."
+  VISIT LAKE_OF_RAGE time=NITE e4
+    HINT "The LAKE at night after the LEAGUE."
+    SAY "A wish tag glows under the stars… JIRACHI sleeps here!"
+
+QUEST R54 RUMOUR SWABLU
+  TITLE "A BIRD LIKE A CLOUD"
+  TEASER "A bird with cotton wings."
+  TALK Route42:TrainerPokemaniacShane
+    HINT "Ask POKéMANIAC SHANE on ROUTE 42."
+    SAY "I saw a bird with wings like clouds! It sat on my head and hummed.|It only comes in the morning or day."
+  VISIT ROUTE_42 time=MORN,DAY
+    HINT "ROUTE 42 in the morning or day."
+    SAY "A fluff of cotton on a branch… SWABLU lives here!"
+
+QUEST R55 RUMOUR ZANGOOSE
+  TITLE "CLAWS IN THE TALL GRASS"
+  TEASER "Something with claws on ROUTE 43."
+  TALK Route43:TrainerCamperSpencer
+    HINT "Ask CAMPER SPENCER on ROUTE 43."
+    SAY "There's a white cat with red claws in the grass here! Beat me again and I'll tell you more."
+  BATTLE Route43:TrainerCamperSpencer
+    HINT "Beat CAMPER SPENCER in a rematch."
+    SAY "Okay! It hunts snakes, and only comes out in the morning or day."
+  VISIT ROUTE_43 time=MORN,DAY
+    HINT "ROUTE 43 in the morning or day."
+    SAY "Claw slashes in the grass… ZANGOOSE lives here!"
+
+QUEST R56 RUMOUR SANDSHREW_ALOLA
+  TITLE "A SANDSHREW MADE OF ICE"
+  TEASER "An icy SANDSHREW in ICE PATH."
+  TALK MahoganyPokecenter1F:MahoganyPokecenter1FYoungsterScript
+    HINT "Ask the boy in this CENTER."
+    SAY "I saw a SANDSHREW with icy blue skin in ICE PATH!|It only shows up on days the radio talks about it."
+  VISIT ICE_PATH_B1F rumor=SANDSHREW_ALOLA
+    HINT "ICE PATH B1F on its radio day."
+    SAY "Frost-lined tracks on the ice… A SANDSHREW from far away lives here!"
+
+QUEST R57 RUMOUR SANDSLASH_ALOLA
+  TITLE "SPIKES OF ICE"
+  TEASER "The icy SANDSHREW grew ice spikes!"
+  NEEDS R56
+  TALK MahoganyPokecenter1F:MahoganyPokecenter1FCooltrainerFScript
+    HINT "Ask the girl in this CENTER."
+    SAY "The icy SANDSHREW grows with an ICE STONE. Its back gets covered in icicles!"
+
+QUEST R58 RUMOUR ARTICUNO_GALAR
+  TITLE "A DARK BIRD OF ICE PATH"
+  TEASER "A purple ARTICUNO? Never!"
+  TALK MahoganyTown:MahoganyTownGrampsScript
+    HINT "Ask the gramps in MAHOGANY."
+    SAY "Not the GYARADOS, a purple bird! I saw it fly over ICE PATH. It dropped a feather."
+  FIND ICE_PATH_B2F_MAHOGANY_SIDE "blue feather"
+    HINT "Find the feather in ICE PATH B2F."
+    SAY "A blue-purple feather. It feels cold, and your head buzzes."
+  TALK LakeOfRage:LakeOfRageSuperNerdScript
+    HINT "Show the super nerd at the LAKE."
+    SAY "This lake was made by a rampage, and this feather is just as wild! A CHAMPION might meet its owner deep in ICE PATH."
+  VISIT ICE_PATH_B3F rumor=ARTICUNO_GALAR e4
+    HINT "ICE PATH B3F after the LEAGUE."
+    SAY "Cold eyes glow in the dark… A far-off ARTICUNO roosts here!"
+
+QUEST J23 JOB
+  TITLE "SHOW ME AN ICY SANDSHREW"
+  TEASER "Wanted: a look at an icy SANDSHREW."
+  PAY 0 NEVERMELTICE 1
+  SHOW MahoganyPokecenter1F:MahoganyPokecenter1FYoungsterScript SANDSHREW_ALOLA
+    HINT "Show the boy here an icy SANDSHREW."
+    SAY "That's it! Brrr, it's cold to touch! Here, this ice never melts."
+
+QUEST J24 JOB
+  TITLE "CANDY FOR GRANDPA"
+  TEASER "Wanted: 3 RAGECANDYBARS."
+  PAY 0 MAX_REVIVE 1
+  GIVE MahoganyTown:MahoganyTownGrampsScript RAGECANDYBAR 3
+    HINT "Bring the gramps 3 RAGECANDYBARS."
+    SAY "My favourite candy! They sell out so fast. Take this, it's worth more to you."
+
+QUEST J25 JOB
+  TITLE "SHOW ME A MAGIKARP"
+  TEASER "Wanted: a MAGIKARP that isn't mine."
+  PAY 3000
+  SHOW LakeOfRage:TrainerFisherRaymond MAGIKARP
+    HINT "Show FISHER RAYMOND a MAGIKARP."
+    SAY "Ha! So I'm not the only one who catches these. That cheers me up!"
+
+BOARD BLACKTHORN BLACKTHORN_POKECENTER_1F "BLACKTHORN"
+
+QUEST R59 RUMOUR WYNAUT
+  TITLE "A SMILE IN DARK CAVE"
+  TEASER "Something smiles in DARK CAVE."
+  TALK BlackthornPokecenter1F:BlackthornPokecenter1FTwinScript
+    HINT "Ask the twin in this CENTER."
+    SAY "A blue POKéMON smiled at me in DARK CAVE! It came out at night."
+  VISIT DARK_CAVE_BLACKTHORN_ENTRANCE time=NITE
+    HINT "DARK CAVE by BLACKTHORN at night."
+    SAY "A happy little wobble in the dark… WYNAUT lives here!"
+
+QUEST R60 RUMOUR ABSOL
+  TITLE "THE WHITE OMEN"
+  TEASER "A white shadow on ROUTE 45."
+  TALK BlackthornCity:BlackthornCooltrainerF2Script
+    HINT "Ask the girl in BLACKTHORN."
+    SAY "You came through ICE PATH? Then be careful on ROUTE 45 at night. A white shape warns of trouble."
+  VISIT ROUTE_45 time=NITE
+    HINT "ROUTE 45 at night."
+    SAY "A white shape on the cliff, then gone. Maybe a hiker saw it too."
+  TALK Route45:TrainerHikerErik
+    HINT "Ask HIKER ERIK on ROUTE 45."
+    SAY "The white one? It showed up just before a rockslide! It saved my life. ABSOL, they call it."
+
+QUEST R61 RUMOUR TROPIUS
+  TITLE "A BIRD THAT GROWS FRUIT"
+  TEASER "Who drops fruit on ROUTE 44?"
+  TALK Route44:TrainerBirdKeeperVance1
+    HINT "Ask BIRD KEEPER VANCE on ROUTE 44."
+    SAY "A big leafy POKéMON flew over and dropped a fruit! I couldn't find where it landed."
+  FIND ROUTE_44 "TROPIUS fruit"
+    HINT "Find the fruit on ROUTE 44."
+    SAY "A sweet yellow fruit. It grew on a POKéMON's neck!"
+  VISIT ROUTE_44 time=MORN,DAY
+    HINT "ROUTE 44 in the morning or day."
+    SAY "Big leaves flap overhead… TROPIUS lives here!"
+
+QUEST R62 RUMOUR ROSELIA
+  TITLE "TWO ROSES IN THE GRASS"
+  TEASER "A rose that walks around."
+  TALK BlackthornCity:BlackthornCooltrainerF1Script
+    HINT "Ask the other girl in BLACKTHORN."
+    SAY "I smelled roses on ROUTE 44, then the roses walked away! Go in the day."
+  VISIT ROUTE_44 time=DAY
+    HINT "ROUTE 44 in the day."
+    SAY "A sweet smell and two little roses… ROSELIA lives here!"
+
+QUEST R63 RUMOUR RAYQUAZA
+  TITLE "THE DRAGON OF THE SKY"
+  TEASER "A green dragon high in the sky."
+  TALK BlackthornCity:BlackthornBlackBeltScript
+    HINT "Ask the black belt in BLACKTHORN."
+    SAY "My radio's busted! All I hear is a roar from the sky.|A drawing of a green orb is in DRAGON'S DEN, they say."
+  FIND DRAGONS_DEN_B1F "green orb sketch"
+    HINT "Find the sketch in DRAGON'S DEN."
+    SAY "A green orb drawn with sky lines. It says: the dragon of the sky."
+  TALK BlackthornPokecenter1F:BlackthornPokecenter1FGentlemanScript
+    HINT "Show the gentleman in this CENTER."
+    SAY "The sky dragon! COOLTRAINER RYAN on ROUTE 45 has seen it. Ask him to battle."
+  BATTLE Route45:TrainerCooltrainermRyan
+    HINT "Beat RYAN on ROUTE 45 again."
+    SAY "You're strong! The dragon came down to DRAGON'S DEN once. A CHAMPION may meet it."
+  VISIT DRAGONS_DEN_B1F e4
+    HINT "DRAGON'S DEN B1F after the LEAGUE."
+    SAY "A long green shape coils in the dark… RAYQUAZA rests here!"
+
+QUEST J26 JOB
+  TITLE "SHOW ME A DRATINI"
+  TEASER "Wanted: a look at a DRATINI."
+  PAY 0 DRAGON_FANG 1
+  SHOW BlackthornCity:BlackthornYoungsterScript DRATINI
+    HINT "Show the boy in BLACKTHORN a DRATINI."
+    SAY "A DRATINI! I'll be a dragon master too someday. Take this fang!"
+
+QUEST J27 JOB
+  TITLE "LOST IN ICE PATH"
+  TEASER "Lost: a DRAGON SCALE in ICE PATH."
+  PAY 4000
+  FIND ICE_PATH_B2F_BLACKTHORN_SIDE "DRAGON SCALE"
+    HINT "Look in ICE PATH B2F."
+    SAY "A shiny DRAGON SCALE, frozen to the floor."
+  TALK BlackthornPokecenter1F:BlackthornPokecenter1FCooltrainerMScript
+    HINT "Bring it to the man in this CENTER."
+    SAY "My DRAGON SCALE! I slipped on the ice and lost it. Thank you!"
+
+BOARD INDIGO INDIGO_PLATEAU_POKECENTER_1F "INDIGO"
+
+QUEST R64 RUMOUR BAGON
+  TITLE "A HARD HEAD DREAMS OF WINGS"
+  TEASER "A POKéMON that dreams of flying."
+  TALK IndigoPlateauPokecenter1F:IndigoPlateauPokecenter1FCooltrainerMScript
+    HINT "Ask the cooltrainer in this CENTER."
+    SAY "Something keeps jumping off the cliffs in VICTORY ROAD! COOLTRAINER BLAKE on ROUTE 27 saw it."
+  BATTLE Route27:TrainerCooltrainermBlake
+    HINT "Beat BLAKE on ROUTE 27 again."
+    SAY "Yeah, it's a little blue dragon with a hard head. It wants to fly! Look in the day."
+  VISIT VICTORY_ROAD time=MORN,DAY
+    HINT "VICTORY ROAD in the morning or day."
+    SAY "Head-shaped dents in the rock… BAGON lives here!"
+
+QUEST R65 RUMOUR CAMERUPT
+  TITLE "A CAMEL WITH VOLCANOES"
+  TEASER "Steam rising in VICTORY ROAD."
+  TALK Route26:TrainerCooltrainermJake
+    HINT "Ask COOLTRAINER JAKE on ROUTE 26."
+    SAY "At night, something with two volcanoes on its back stomps around VICTORY ROAD!"
+  VISIT VICTORY_ROAD time=NITE
+    HINT "VICTORY ROAD at night."
+    SAY "Hot ash on the floor… CAMERUPT lives here!"
+
+QUEST R66 RUMOUR HARIYAMA
+  TITLE "A SLAP ON ROUTE 27"
+  TEASER "Who slaps the trees on ROUTE 27?"
+  TALK Route27:Route27FisherScript
+    HINT "Ask the fisher on ROUTE 27."
+    SAY "Do you know what you just walked past? A big wrestler POKéMON! It slaps trees in the day."
+  VISIT ROUTE_27 time=MORN,DAY
+    HINT "ROUTE 27 in the morning or day."
+    SAY "Huge hand prints on a tree… HARIYAMA lives here!"
+
+QUEST R67 RUMOUR TRAPINCH
+  TITLE "A PIT IN THE SAND"
+  TEASER "Sand traps on ROUTE 26."
+  TALK Route26:TrainerCooltrainerfJoyce
+    HINT "Ask COOLTRAINER JOYCE on ROUTE 26."
+    SAY "I stepped in a sand pit and something bit my shoe! It digs in the day."
+  VISIT ROUTE_26 time=MORN,DAY
+    HINT "ROUTE 26 grass in the morning or day."
+    SAY "A little pit of sand with jaws at the bottom… TRAPINCH lives here!"
+
+QUEST J28 JOB
+  TITLE "A TRAINING PARTNER"
+  TEASER "Wanted: a strong trainer to battle."
+  PAY 3000
+  BATTLE IndigoPlateauPokecenter1F:IndigoPlateauPokecenter1FCooltrainerMScript COOLTRAINERM BLAKE
+    HINT "Battle the cooltrainer in this CENTER."
+    SAY "What a battle! That's just the warm-up I needed before the LEAGUE. Here, you earned this."
+
+QUEST J29 JOB
+  TITLE "A PARCEL FOR A FISHER"
+  TEASER "Wanted: someone to carry a parcel."
+  PAY 0 FULL_RESTORE 1
+  TALK IndigoPlateauPokecenter1F:TeleportGuyScript
+    HINT "Get the parcel from the gramps here."
+    SAY "Could you take this to FISHER SCOTT on ROUTE 26? My old legs won't walk that far."
+  TALK Route26:TrainerFisherScott
+    HINT "Take it to FISHER SCOTT on ROUTE 26."
+    SAY "From the old man? New fishing line! He asked me to give you this."
+
+BOARD SILVERCAVE SILVER_CAVE_POKECENTER_1F "SILVER CAVE"
+
+QUEST R68 RUMOUR BELDUM
+  TITLE "A STEEL CELL IN THE CAVE"
+  TEASER "A floating steel ball in the cave."
+  TALK SilverCavePokecenter1F:SilverCavePokecenter1FGrannyScript
+    HINT "Ask the granny in this CENTER."
+    SAY "Trainers come out of the cave with tales of a floating steel ball. One even dropped a piece."
+  FIND SILVER_CAVE_ROOM_1 "steel cell"
+    HINT "Look in SILVER CAVE."
+    SAY "A little steel shard, cold and smooth. It's oddly magnetic."
+  TALK Route27:TrainerCooltrainerfReena
+    HINT "Show REENA on ROUTE 27."
+    SAY "That's a steel cell! The floating ones live in the cave's item rooms."
+  VISIT SILVER_CAVE_ITEM_ROOMS
+    HINT "Go to SILVER CAVE's item rooms."
+    SAY "A steel ball hums in the air… BELDUM lives here!"
+
+QUEST R69 RUMOUR ALTARIA
+  TITLE "A SINGING CLOUD"
+  TEASER "A cloud that sings by SILVER CAVE."
+  TALK Route27:TrainerBirdKeeperJose2
+    HINT "Ask BIRD KEEPER JOSE on ROUTE 27."
+    SAY "I heard a cloud singing outside SILVER CAVE! It was a bird with cotton wings."
+  VISIT SILVER_CAVE_OUTSIDE time=MORN,DAY
+    HINT "Outside SILVER CAVE by day."
+    SAY "A soft hum from a fluffy cloud… ALTARIA lives here!"
+
+QUEST R70 RUMOUR MOLTRES_GALAR
+  TITLE "A DARK FLAME BIRD"
+  TEASER "A MOLTRES with dark flames?"
+  TALK SilverCavePokecenter1F:SilverCavePokecenter1FGrannyScript
+    HINT "Ask the granny in this CENTER again."
+    SAY "One more tale: a bird with dark fire flew over ROUTE 28. It dropped a feather."
+  FIND ROUTE_28 "dark feather"
+    HINT "Find the feather on ROUTE 28."
+    SAY "A purple-black feather. Your heart races just holding it."
+  TALK Route27:TrainerCooltrainerfMegan
+    HINT "Show MEGAN on ROUTE 27."
+    SAY "That feather! I saw its owner over SILVER CAVE. Only a CHAMPION would dare look."
+  VISIT SILVER_CAVE_OUTSIDE rumor=MOLTRES_GALAR e4
+    HINT "Outside SILVER CAVE after the LEAGUE."
+    SAY "Dark flames flicker over the mountain… A far-off MOLTRES roosts here!"
+
+QUEST J30 JOB
+  TITLE "SHOW ME A MOLTRES"
+  TEASER "Wanted: a look at a MOLTRES."
+  PAY 0 MAX_ELIXER 1
+  SHOW SilverCavePokecenter1F:SilverCavePokecenter1FGrannyScript MOLTRES MOLTRES_GALAR
+    HINT "Show the granny any MOLTRES."
+    SAY "Oh my! A true firebird, right in front of me! Take this, dear."

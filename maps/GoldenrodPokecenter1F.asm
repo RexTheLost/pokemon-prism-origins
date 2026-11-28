@@ -79,12 +79,18 @@ GoldenrodPokecenter1F_GSBallSceneRight:
 	end
 
 GoldenrodPokecenter1FGameboyKidScript:
+	setval TALKER_151 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer GoldenrodPokecenter1FGameboyKidText
 
 GoldenrodPokecenter1FLassScript:
+	setval TALKER_43 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer GoldenrodPokecenter1FLassText
 
 GoldenrodPokecenter1FPokefanF:
+	setval TALKER_45 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	writetext GoldenrodPokecenter1FPokefanFDoYouHaveEonMailText

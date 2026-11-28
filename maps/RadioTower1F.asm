@@ -12,6 +12,8 @@ RadioTower1F_MapScripts:
 	def_callbacks
 
 RadioTower1FReceptionistScript:
+	setval TALKER_46 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkflag ENGINE_ROCKETS_IN_RADIO_TOWER
@@ -178,9 +180,13 @@ RadioTower1FRadioCardWomanScript:
 	end
 
 RadioTower1FLassScript:
+	setval TALKER_41 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer RadioTower1FLassText
 
 RadioTower1FYoungsterScript:
+	setval TALKER_42 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer RadioTower1FYoungsterText
 
 TrainerGruntM3:

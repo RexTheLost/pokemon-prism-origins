@@ -308,6 +308,8 @@ GoldenrodGameCornerTMVendorMenuHeader:
 	db "CANCEL@"
 
 GoldenrodGameCornerPrizeMonVendorScript:
+	setval TALKER_35 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	writetext GoldenrodGameCornerPrizeVendorIntroText
@@ -414,6 +416,8 @@ GoldenrodGameCornerPrizeMonVendorScript:
 	db "CANCEL@"
 
 GoldenrodGameCornerPharmacistScript:
+	setval TALKER_44 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	writetext GoldenrodGameCornerPharmacistText
@@ -453,6 +457,8 @@ GoldenrodGameCornerCooltrainerFScript:
 	jumptextfaceplayer GoldenrodGameCornerCooltrainerFText
 
 GoldenrodGameCornerGentlemanScript:
+	setval TALKER_36 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	writetext GoldenrodGameCornerGentlemanText

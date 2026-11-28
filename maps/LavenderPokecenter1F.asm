@@ -19,6 +19,8 @@ LavenderPokecenter1FTeacherScript:
 	jumptextfaceplayer LavenderPokecenter1FTeacherText
 
 LavenderPokecenter1FYoungsterScript:
+	setval TALKER_160 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_RETURNED_MACHINE_PART

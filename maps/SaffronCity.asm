@@ -19,6 +19,8 @@ SaffronCityFlypointCallback:
 	endcallback
 
 SaffronCityLass1Script:
+	setval TALKER_135 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_RETURNED_MACHINE_PART
@@ -79,6 +81,8 @@ SaffronCityYoungster2Script:
 	jumptextfaceplayer SaffronCityYoungster2Text
 
 SaffronCityLass2Script:
+	setval TALKER_133 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer SaffronCityLass2Text
 
 SaffronCitySign:

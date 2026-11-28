@@ -20,6 +20,8 @@ CeruleanPokecenter1FSuperNerdScript:
 	jumptextfaceplayer CeruleanPokecenter1FSuperNerdText_Mobile
 
 CeruleanPokecenter1FGymGuideScript:
+	setval TALKER_159 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CeruleanPokecenter1FGymGuideText
 
 CeruleanPokecenter1FSuperNerdText:

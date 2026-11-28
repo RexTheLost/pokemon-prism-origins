@@ -24,9 +24,13 @@ EcruteakCityGramps2Script:
 	jumptextfaceplayer EcruteakCityGramps2Text
 
 EcruteakCityGramps3Script:
+	setval TALKER_50 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer EcruteakCityGramps3Text
 
 EcruteakCityLass1Script:
+	setval TALKER_58 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer EcruteakCityLass1Text
 
 EcruteakCityLass2Script:
@@ -46,6 +50,8 @@ EcruteakCityLass2Script:
 	end
 
 EcruteakCityFisherScript:
+	setval TALKER_52 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_JASMINE_RETURNED_TO_GYM

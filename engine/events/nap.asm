@@ -123,6 +123,10 @@ NapOutdoorScript:
 	writetext NapWokeUpText
 	waitbutton
 	special NapSetClock
+	special QuestNapCheck ; hack: a rumour board note's NAP step
+	iffalse .no_quest
+	special QuestDoStep
+.no_quest
 	special NapGuardReward
 	iffalse .event
 	writetext NapGuardWatchedText

@@ -22,6 +22,8 @@ TrainerBirdKeeperVance1:
 .Script:
 	loadvar VAR_CALLERID, PHONE_BIRDKEEPER_VANCE
 	endifjustbattled
+	setval TALKER_85 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	checkflag ENGINE_VANCE_READY_FOR_REMATCH
 	iftrue .WantsBattle
@@ -523,6 +525,21 @@ Route44TMBrickBreak:
 Route44IceStoneBall:
 	itemball ICE_STONE
 
+
+
+
+QuestFind20:
+	setval FIND_20
+	jumpstd QuestFindScript
+
+QuestFind67:
+	setval FIND_67
+	jumpstd QuestFindScript
+
+QuestFind69:
+	setval FIND_69
+	jumpstd QuestFindScript
+
 Route44_MapEvents:
 	db 0, 0 ; filler
 
@@ -532,6 +549,9 @@ Route44_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 47, 17, BGEVENT_READ, QuestFind69 ; quest
+	bg_event 55, 16, BGEVENT_READ, QuestFind67 ; quest
+	bg_event 51,  6, BGEVENT_READ, QuestFind20 ; quest
 	bg_event 53,  7, BGEVENT_READ, Route44Sign1
 	bg_event  6, 10, BGEVENT_READ, Route44Sign2
 	bg_event 32,  9, BGEVENT_ITEM, Route44HiddenElixer

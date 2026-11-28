@@ -44,6 +44,8 @@ FirstStepIntoKantoScene_Continue:
 	end
 
 Route27FisherScript:
+	setval TALKER_95 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer Route27FisherText
 
 TrainerPsychicGilbert:
@@ -63,6 +65,8 @@ TrainerBirdKeeperJose2:
 .Script:
 	loadvar VAR_CALLERID, PHONE_BIRDKEEPER_JOSE
 	endifjustbattled
+	setval TALKER_101 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	checkflag ENGINE_JOSE_READY_FOR_REMATCH
 	iftrue .WantsBattle
@@ -175,6 +179,8 @@ TrainerCooltrainermBlake:
 
 .Script:
 	endifjustbattled
+	setval TALKER_93 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext CooltrainermBlakeAfterBattleText
 	waitbutton
@@ -198,6 +204,8 @@ TrainerCooltrainerfReena:
 .Script:
 	loadvar VAR_CALLERID, PHONE_COOLTRAINERF_REENA
 	endifjustbattled
+	setval TALKER_100 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	checkflag ENGINE_REENA_READY_FOR_REMATCH
 	iftrue .WantsBattle
@@ -290,6 +298,8 @@ TrainerCooltrainerfMegan:
 
 .Script:
 	endifjustbattled
+	setval TALKER_102 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext CooltrainerfMeganAfterBattleText
 	waitbutton
@@ -481,6 +491,31 @@ Route27TMScaryFace:
 Route27RazorFangBall:
 	itemball RAZOR_FANG
 
+
+
+
+
+
+QuestFind70:
+	setval FIND_70
+	jumpstd QuestFindScript
+
+QuestFind73:
+	setval FIND_73
+	jumpstd QuestFindScript
+
+QuestFind74:
+	setval FIND_74
+	jumpstd QuestFindScript
+
+QuestFind75:
+	setval FIND_75
+	jumpstd QuestFindScript
+
+QuestFind76:
+	setval FIND_76
+	jumpstd QuestFindScript
+
 Route27_MapEvents:
 	db 0, 0 ; filler
 
@@ -494,6 +529,11 @@ Route27_MapEvents:
 	coord_event 19, 10, SCENE_ROUTE27_FIRST_STEP_INTO_KANTO, FirstStepIntoKantoRightScene
 
 	def_bg_events
+	bg_event 55,  7, BGEVENT_READ, QuestFind76 ; quest
+	bg_event 74, 11, BGEVENT_READ, QuestFind75 ; quest
+	bg_event 24,  1, BGEVENT_READ, QuestFind74 ; quest
+	bg_event 38,  6, BGEVENT_READ, QuestFind73 ; quest
+	bg_event 29,  3, BGEVENT_READ, QuestFind70 ; quest
 	bg_event 25,  7, BGEVENT_READ, TohjoFallsSign
 
 	def_object_events

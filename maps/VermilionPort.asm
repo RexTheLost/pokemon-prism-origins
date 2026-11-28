@@ -186,6 +186,8 @@ VermilionPortSailorScript:
 	end
 
 VermilionPortSuperNerdScript:
+	setval TALKER_117 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	writetext VermilionPortSuperNerdText
@@ -299,6 +301,8 @@ VermilionPortSuperNerdText:
 
 
 VermilionPortBoltScript: ; hack
+	setval TALKER_116 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	trade NPC_TRADE_BOLT

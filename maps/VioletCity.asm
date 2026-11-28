@@ -57,6 +57,8 @@ VioletCityEarlScript:
 	end
 
 VioletCityLassScript:
+	setval TALKER_19 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer VioletCityLassText
 
 VioletCitySuperNerdScript:

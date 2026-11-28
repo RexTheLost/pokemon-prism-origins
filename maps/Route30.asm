@@ -413,6 +413,51 @@ Route30TMChillingWater:
 Route30TMFling:
 	tmball FLING
 
+
+
+
+
+
+
+
+
+
+QuestFind35:
+	setval FIND_35
+	jumpstd QuestFindScript
+
+QuestFind36:
+	setval FIND_36
+	jumpstd QuestFindScript
+
+QuestFind38:
+	setval FIND_38
+	jumpstd QuestFindScript
+
+QuestFind93:
+	setval FIND_93
+	jumpstd QuestFindScript
+
+QuestFind98:
+	setval FIND_98
+	jumpstd QuestFindScript
+
+QuestFind100:
+	setval FIND_100
+	jumpstd QuestFindScript
+
+QuestFind105:
+	setval FIND_105
+	jumpstd QuestFindScript
+
+QuestFind107:
+	setval FIND_107
+	jumpstd QuestFindScript
+
+QuestFind109:
+	setval FIND_109
+	jumpstd QuestFindScript
+
 Route30_MapEvents:
 	db 0, 0 ; filler
 
@@ -423,6 +468,15 @@ Route30_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  8, 42, BGEVENT_READ, QuestFind109 ; quest
+	bg_event 15,  8, BGEVENT_READ, QuestFind107 ; quest
+	bg_event  2, 27, BGEVENT_READ, QuestFind105 ; quest
+	bg_event 10, 33, BGEVENT_READ, QuestFind100 ; quest
+	bg_event  3, 26, BGEVENT_READ, QuestFind98 ; quest
+	bg_event 12, 22, BGEVENT_READ, QuestFind93 ; quest
+	bg_event 12, 34, BGEVENT_READ, QuestFind38 ; quest
+	bg_event 13, 30, BGEVENT_READ, QuestFind36 ; quest
+	bg_event  5, 19, BGEVENT_READ, QuestFind35 ; quest
 	bg_event  9, 43, BGEVENT_READ, Route30Sign
 	bg_event 13, 29, BGEVENT_READ, MrPokemonsHouseDirectionsSign
 	bg_event 15,  5, BGEVENT_READ, MrPokemonsHouseSign

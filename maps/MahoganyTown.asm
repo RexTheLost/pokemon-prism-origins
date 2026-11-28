@@ -88,6 +88,8 @@ RageCandyBarMerchantScript:
 	end
 
 MahoganyTownGrampsScript:
+	setval TALKER_80 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_CLEARED_ROCKET_HIDEOUT
@@ -107,6 +109,8 @@ MahoganyTownFisherScript:
 	jumptextfaceplayer MahoganyTownFisherText
 
 MahoganyTownLassScript:
+	setval TALKER_74 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer MahoganyTownLassText
 
 MahoganyTownSign:

@@ -2313,6 +2313,11 @@ FaintYourPokemon:
 	jp StdBattleTextbox
 
 FaintEnemyPokemon:
+	ld a, [wBattleMode] ; hack: rumour board extermination quests count wild knock-outs
+	dec a
+	jr nz, .not_wild
+	farcall QuestKnockOut
+.not_wild
 	call WaitSFX
 	ld de, SFX_KINESIS
 	call PlaySFX

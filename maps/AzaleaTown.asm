@@ -113,6 +113,8 @@ AzaleaTownRocket2Script:
 	jumptextfaceplayer AzaleaTownRocket2Text
 
 AzaleaTownGrampsScript:
+	setval TALKER_32 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_CLEARED_SLOWPOKE_WELL
@@ -129,9 +131,13 @@ AzaleaTownGrampsScript:
 	end
 
 AzaleaTownTeacherScript:
+	setval TALKER_25 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer AzaleaTownTeacherText
 
 AzaleaTownYoungsterScript:
+	setval TALKER_33 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer AzaleaTownYoungsterText
 
 AzaleaTownSlowpokeScript:
@@ -455,12 +461,24 @@ AzaleaTownIlexForestSignText:
 
 
 AzaleaTownMiraScript: ; hack
+	setval TALKER_29 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	trade NPC_TRADE_MIRA
 	waitbutton
 	closetext
 	end
+
+
+
+QuestFind11:
+	setval FIND_11
+	jumpstd QuestFindScript
+
+QuestFind12:
+	setval FIND_12
+	jumpstd QuestFindScript
 
 AzaleaTown_MapEvents:
 	db 0, 0 ; filler
@@ -481,6 +499,8 @@ AzaleaTown_MapEvents:
 	coord_event  9,  6, SCENE_AZALEATOWN_KURT_RETURNS_GS_BALL, AzaleaTownCelebiScene
 
 	def_bg_events
+	bg_event 25,  9, BGEVENT_READ, QuestFind12 ; quest
+	bg_event 38, 14, BGEVENT_READ, QuestFind11 ; quest
 	bg_event 19,  9, BGEVENT_READ, AzaleaTownSign
 	bg_event 10,  9, BGEVENT_READ, KurtsHouseSign
 	bg_event 14, 15, BGEVENT_READ, AzaleaGymSign

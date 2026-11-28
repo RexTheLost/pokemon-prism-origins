@@ -6,3 +6,7 @@ DEF MAX_GENERIC_NOTES EQU 64 ; carried generic quests
 DEF GENERIC_NOTE_SIZE EQU 4 ; board, seed, progress, unused
 DEF FIRST_OPEN_SLOTS EQU 4 ; slots open with no badges (+2 per badge)
 DEF CARRIED_GENERIC_F EQU 7 ; in wCarriedNotes: a generic note (the rest: its index)
+DEF BOARD_ENTRY_SIZE EQU 17 ; map group, map number, plate name (dba), BOARD_SLOTS quests
+DEF PAY_COINS_F EQU 7 ; in a quest's pay count: its money is coins
+DEF SHOW_LIST_SIZE EQU 21 ; ShowLists: a count, then up to 10 species
+DEF GENERIC_PER_BOARD EQU 32 ; generic quests made for each board (a slot's seed picks one)

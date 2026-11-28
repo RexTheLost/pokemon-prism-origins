@@ -86,6 +86,8 @@ GoldenrodVendingMachine:
 	db "CANCEL@"
 
 GoldenrodDeptStore6FLassScript:
+	setval TALKER_38 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer GoldenrodDeptStore6FLassText
 
 GoldenrodDeptStore6FSuperNerdScript:
@@ -152,6 +154,8 @@ GoldenrodDeptStore6FDirectoryText:
 
 
 GoldenrodDeptStore6FAkiraScript: ; hack
+	setval TALKER_37 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	trade NPC_TRADE_AKIRA

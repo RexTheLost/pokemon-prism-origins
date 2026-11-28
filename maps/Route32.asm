@@ -171,10 +171,10 @@ TrainerFisherRalph1:
 	trainer FISHER, RALPH1, EVENT_BEAT_FISHER_RALPH, FisherRalph1SeenText, FisherRalph1BeatenText, 0, .Script
 
 .Script:
-	setval TALKER_16 ; quest
-	callstd QuestTalkScript ; quest
 	loadvar VAR_CALLERID, PHONE_FISHER_RALPH
 	endifjustbattled
+	setval TALKER_16 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	checkflag ENGINE_RALPH_READY_FOR_REMATCH
 	iftrue .Rematch
@@ -932,6 +932,11 @@ Route32UnionCaveSignText:
 Route32TMWaterPulse:
 	tmball WATER_PULSE
 
+
+QuestFind39:
+	setval FIND_39
+	jumpstd QuestFindScript
+
 Route32_MapEvents:
 	db 0, 0 ; filler
 
@@ -946,6 +951,7 @@ Route32_MapEvents:
 	coord_event  7, 71, SCENE_ROUTE32_OFFER_SLOWPOKETAIL, Route32WannaBuyASlowpokeTailScript
 
 	def_bg_events
+	bg_event 19, 11, BGEVENT_READ, QuestFind39 ; quest
 	bg_event 13,  5, BGEVENT_READ, Route32Sign
 	bg_event  9,  1, BGEVENT_READ, Route32RuinsSign
 	bg_event 10, 84, BGEVENT_READ, Route32UnionCaveSign

@@ -141,6 +141,11 @@ RuinsOfAlphOmanyteChamberDescriptionText:
 	line "its ten tentacles."
 	done
 
+
+QuestFind6:
+	setval FIND_6
+	jumpstd QuestFindScript
+
 RuinsOfAlphOmanyteChamber_MapEvents:
 	db 0, 0 ; filler
 
@@ -154,6 +159,7 @@ RuinsOfAlphOmanyteChamber_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  4,  7, BGEVENT_READ, QuestFind6 ; quest
 	bg_event  2,  3, BGEVENT_READ, RuinsOfAlphOmanyteChamberAncientReplica
 	bg_event  5,  3, BGEVENT_READ, RuinsOfAlphOmanyteChamberAncientReplica
 	bg_event  3,  2, BGEVENT_UP, RuinsOfAlphOmanyteChamberPuzzle

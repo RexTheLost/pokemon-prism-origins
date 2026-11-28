@@ -20,6 +20,26 @@ Route22TMFlareBlitz:
 Route22TMSolarBlade:
 	tmball SOLAR_BLADE
 
+
+
+
+
+QuestFind25:
+	setval FIND_25
+	jumpstd QuestFindScript
+
+QuestFind77:
+	setval FIND_77
+	jumpstd QuestFindScript
+
+QuestFind78:
+	setval FIND_78
+	jumpstd QuestFindScript
+
+QuestFind80:
+	setval FIND_80
+	jumpstd QuestFindScript
+
 Route22_MapEvents:
 	db 0, 0 ; filler
 
@@ -29,6 +49,10 @@ Route22_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  5,  7, BGEVENT_READ, QuestFind80 ; quest
+	bg_event 38,  1, BGEVENT_READ, QuestFind78 ; quest
+	bg_event 37, 17, BGEVENT_READ, QuestFind77 ; quest
+	bg_event 15,  8, BGEVENT_READ, QuestFind25 ; quest
 	bg_event 15,  7, BGEVENT_READ, VictoryRoadEntranceSign
 
 	def_object_events

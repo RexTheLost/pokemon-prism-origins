@@ -16,12 +16,18 @@ PewterCityFlypointCallback:
 	endcallback
 
 PewterCityCooltrainerFScript:
+	setval TALKER_110 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer PewterCityCooltrainerFText
 
 PewterCityBugCatcherScript:
+	setval TALKER_109 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer PewterCityBugCatcherText
 
 PewterCityGrampsScript:
+	setval TALKER_108 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_GOT_SILVER_WING

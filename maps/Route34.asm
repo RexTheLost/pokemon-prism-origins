@@ -216,6 +216,8 @@ TrainerPicnickerGina1:
 .Script:
 	loadvar VAR_CALLERID, PHONE_PICNICKER_GINA
 	endifjustbattled
+	setval TALKER_39 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	checkflag ENGINE_GINA_READY_FOR_REMATCH
 	iftrue .Rematch
@@ -764,6 +766,7 @@ Route34TMKnockOff:
 
 Route34TMMetronome:
 	tmball METRONOME
+
 
 Route34_MapEvents:
 	db 0, 0 ; filler

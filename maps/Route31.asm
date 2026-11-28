@@ -432,6 +432,26 @@ Route31TMHaze:
 Route31RazorClawBall:
 	itemball RAZOR_CLAW
 
+
+
+
+
+QuestFind94:
+	setval FIND_94
+	jumpstd QuestFindScript
+
+QuestFind99:
+	setval FIND_99
+	jumpstd QuestFindScript
+
+QuestFind106:
+	setval FIND_106
+	jumpstd QuestFindScript
+
+QuestFind110:
+	setval FIND_110
+	jumpstd QuestFindScript
+
 Route31_MapEvents:
 	db 0, 0 ; filler
 
@@ -443,6 +463,10 @@ Route31_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 15, 15, BGEVENT_READ, QuestFind110 ; quest
+	bg_event 36,  1, BGEVENT_READ, QuestFind106 ; quest
+	bg_event 18,  6, BGEVENT_READ, QuestFind99 ; quest
+	bg_event 18,  8, BGEVENT_READ, QuestFind94 ; quest
 	bg_event  7,  5, BGEVENT_READ, Route31Sign
 	bg_event 31,  5, BGEVENT_READ, DarkCaveSign
 

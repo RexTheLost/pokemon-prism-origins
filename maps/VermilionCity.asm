@@ -18,6 +18,8 @@ VermilionCityFlypointCallback:
 	endcallback
 
 VermilionCityTeacherScript:
+	setval TALKER_114 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer VermilionCityTeacherText
 
 VermilionMachopOwner:
@@ -268,6 +270,8 @@ VermilionCityPortSignText:
 
 
 VermilionCitySurferScript: ; hack
+	setval TALKER_115 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_GOT_RAICHU_ALOLA

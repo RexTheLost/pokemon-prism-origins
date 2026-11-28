@@ -48,6 +48,8 @@ TrainerPsychicFidel:
 
 .Script:
 	endifjustbattled
+	setval TALKER_134 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext PsychicFidelAfterBattleText
 	waitbutton
@@ -150,6 +152,26 @@ Route11TMLightScreen:
 Route11TMEncore:
 	tmball ENCORE
 
+
+
+
+
+QuestFind101:
+	setval FIND_101
+	jumpstd QuestFindScript
+
+QuestFind102:
+	setval FIND_102
+	jumpstd QuestFindScript
+
+QuestFind103:
+	setval FIND_103
+	jumpstd QuestFindScript
+
+QuestFind104:
+	setval FIND_104
+	jumpstd QuestFindScript
+
 Route11_MapEvents:
 	db 0, 0 ; filler
 
@@ -158,6 +180,10 @@ Route11_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 12,  5, BGEVENT_READ, QuestFind104 ; quest
+	bg_event 21,  7, BGEVENT_READ, QuestFind103 ; quest
+	bg_event 21,  1, BGEVENT_READ, QuestFind102 ; quest
+	bg_event 25, 15, BGEVENT_READ, QuestFind101 ; quest
 	bg_event  3,  7, BGEVENT_READ, Route11Sign
 	bg_event 32,  5, BGEVENT_ITEM, Route11HiddenRevive
 

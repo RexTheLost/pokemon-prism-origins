@@ -113,6 +113,8 @@ CianwoodCityYoungster:
 	jumptextfaceplayer CianwoodCityYoungsterText
 
 CianwoodCityPokefanM:
+	setval TALKER_66 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CianwoodCityPokefanMText
 
 CianwoodCityLass:

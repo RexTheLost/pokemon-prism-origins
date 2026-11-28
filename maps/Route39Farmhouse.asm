@@ -195,6 +195,8 @@ FarmerFText_SnoreSpeech:
 
 
 Route39FarmhouseTwinScript: ; hack
+	setval TALKER_61 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_GOT_TAUROS_BLAZE

@@ -278,6 +278,8 @@ BurnedTower1FMortyText:
 
 
 BurnedTower1FSageScript: ; hack
+	setval TALKER_53 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_GOT_TYPHLOSION_HISUI
@@ -364,6 +366,22 @@ BurnedTower1FSageScript: ; hack
 	cont "the CHAMPION."
 	done
 
+
+
+
+
+QuestFind14:
+	setval FIND_14
+	jumpstd QuestFindScript
+
+QuestFind52:
+	setval FIND_52
+	jumpstd QuestFindScript
+
+QuestFind55:
+	setval FIND_55
+	jumpstd QuestFindScript
+
 BurnedTower1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -387,6 +405,9 @@ BurnedTower1F_MapEvents:
 	coord_event 11,  9, SCENE_BURNEDTOWER1F_RIVAL_BATTLE, BurnedTowerRivalBattleScript
 
 	def_bg_events
+	bg_event 14,  8, BGEVENT_READ, QuestFind55 ; quest
+	bg_event  2,  4, BGEVENT_READ, QuestFind52 ; quest
+	bg_event 17,  9, BGEVENT_READ, QuestFind14 ; quest
 	bg_event  8,  7, BGEVENT_ITEM, BurnedTower1FHiddenEther
 	bg_event 13, 11, BGEVENT_ITEM, BurnedTower1FHiddenUltraBall
 

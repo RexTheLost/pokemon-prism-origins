@@ -9,6 +9,8 @@ Route33_MapScripts:
 	def_callbacks
 
 Route33LassScript:
+	setval TALKER_28 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer Route33LassText
 
 TrainerHikerAnthony:
@@ -199,6 +201,13 @@ Route33TMAerialAce:
 Route33TMChargeBeam:
 	tmball CHARGE_BEAM
 
+
+
+
+QuestFind45:
+	setval FIND_45
+	jumpstd QuestFindScript
+
 Route33_MapEvents:
 	db 0, 0 ; filler
 
@@ -208,6 +217,7 @@ Route33_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 11,  2, BGEVENT_READ, QuestFind45 ; quest
 	bg_event 11, 11, BGEVENT_READ, Route33Sign
 
 	def_object_events

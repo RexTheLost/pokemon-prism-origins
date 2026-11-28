@@ -32,6 +32,8 @@ VermilionPokecenter1FSailorScript:
 	jumptextfaceplayer VermilionPokecenter1FSailorText
 
 VermilionPokecenter1FBugCatcherScript:
+	setval TALKER_120 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer VermilionPokecenter1FBugCatcherText
 
 VermilionPokecenter1FFishingGuruText:

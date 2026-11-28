@@ -11,6 +11,8 @@ SilverCavePokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 SilverCavePokecenter1FGrannyScript:
+	setval TALKER_99 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer SilverCavePokecenter1FGrannyText
 
 SilverCavePokecenter1FGrannyText:

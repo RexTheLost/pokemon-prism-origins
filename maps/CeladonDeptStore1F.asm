@@ -12,6 +12,8 @@ CeladonDeptStore1FReceptionistScript:
 	jumptextfaceplayer CeladonDeptStore1FReceptionistText
 
 CeladonDeptStore1FGentlemanScript:
+	setval TALKER_130 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CeladonDeptStore1FGentlemanText
 
 CeladonDeptStore1FTeacherScript:

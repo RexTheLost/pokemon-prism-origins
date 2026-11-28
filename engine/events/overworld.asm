@@ -1471,6 +1471,9 @@ FishFunction:
 	ld d, a
 	ld a, [wFishingRodUsed]
 	ld e, a
+	push de
+	farcall QuestFishCheck ; hack: a rumour board note's FISH step
+	pop de
 	farcall Fish
 	ld a, d
 	and a
@@ -1523,8 +1526,10 @@ Script_NotEvenANibble:
 Script_NotEvenANibble2:
 	scall Script_FishCastRod
 	writetext RodNothingText
+	sjump Script_NotEvenANibble_FallThrough ; (hack)
 
 Script_NotEvenANibble_FallThrough:
+	special QuestFishStep ; hack: a rumour board note's FISH step
 	loademote EMOTE_SHADOW
 	callasm PutTheRodAway
 	closetext
@@ -1544,6 +1549,7 @@ Script_GotABite:
 	pause 40
 	applymovement PLAYER, .Movement_RestoreRod
 	writetext RodBiteText
+	special QuestFishStep ; hack: a rumour board note's FISH step
 	callasm PutTheRodAway
 	closetext
 	randomwildmon

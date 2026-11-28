@@ -77,12 +77,18 @@ VioletPokecenter1F_ElmsAideScript:
 	sjump .AskTakeEgg
 
 VioletPokecenter1FGameboyKidScript:
+	setval TALKER_148 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer VioletPokecenter1FGameboyKidText
 
 VioletPokecenter1FGentlemanScript:
+	setval TALKER_147 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer VioletPokecenter1FGentlemanText
 
 VioletPokecenter1FYoungsterScript:
+	setval TALKER_149 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer VioletPokecenter1FYoungsterText
 
 MovementData_AideWalksStraightOutOfPokecenter:

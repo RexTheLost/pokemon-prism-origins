@@ -165,6 +165,8 @@ TrainerPokemaniacShane:
 
 .Script:
 	endifjustbattled
+	setval TALKER_76 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext PokemaniacShaneAfterBattleText
 	waitbutton
@@ -333,6 +335,11 @@ Route42TMMudShot:
 Route42GalaricaWreathBall:
 	itemball GALARICA_WREATH
 
+
+QuestFind63:
+	setval FIND_63
+	jumpstd QuestFindScript
+
 Route42_MapEvents:
 	db 0, 0 ; filler
 
@@ -347,6 +354,7 @@ Route42_MapEvents:
 	coord_event 24, 14, SCENE_ROUTE42_SUICUNE, Route42SuicuneScript
 
 	def_bg_events
+	bg_event 13,  1, BGEVENT_READ, QuestFind63 ; quest
 	bg_event  4, 10, BGEVENT_READ, Route42Sign1
 	bg_event  7,  5, BGEVENT_READ, MtMortarSign1
 	bg_event 45,  9, BGEVENT_READ, MtMortarSign2

@@ -55,6 +55,8 @@ RuinsOfAlphOutsideScientistScene2:
 	sjump RuinsOfAlphOutsideScientistSceneContinue
 
 RuinsOfAlphOutsideScientistScript:
+	setval TALKER_17 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 RuinsOfAlphOutsideScientistSceneContinue:
 	opentext
@@ -72,6 +74,8 @@ RuinsOfAlphOutsideScientistSceneContinue:
 	end
 
 RuinsOfAlphOutsideFisherScript:
+	setval TALKER_18 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_TALKED_TO_RUINS_COWARD
@@ -282,6 +286,8 @@ RuinsOfAlphOutsideYoungster2Text:
 	done
 
 RuinsOfAlphOutsideChamberGuardScript:
+	setval TALKER_21 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer RuinsOfAlphOutsideChamberGuardText
 
 RuinsOfAlphOutsideChamberGuardText:
@@ -294,6 +300,11 @@ RuinsOfAlphOutsideChamberGuardText:
 	cont "ELITE FOUR may"
 	cont "enter."
 	done
+
+
+QuestFind8:
+	setval FIND_8
+	jumpstd QuestFindScript
 
 RuinsOfAlphOutside_MapEvents:
 	db 0, 0 ; filler
@@ -320,6 +331,7 @@ RuinsOfAlphOutside_MapEvents:
 	coord_event 10, 15, SCENE_RUINSOFALPHOUTSIDE_GET_UNOWN_DEX, RuinsOfAlphOutsideScientistScene2
 
 	def_bg_events
+	bg_event 10, 33, BGEVENT_READ, QuestFind8 ; quest
 	bg_event 16,  8, BGEVENT_READ, RuinsOfAlphOutsideMysteryChamberSign
 	bg_event 12, 16, BGEVENT_READ, RuinsOfAlphSign
 	bg_event 18, 12, BGEVENT_READ, RuinsOfAlphResearchCenterSign

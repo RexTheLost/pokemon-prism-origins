@@ -68,6 +68,8 @@ PowerPlantOfficerScript:
 	end
 
 PowerPlantGymGuide1Script:
+	setval TALKER_146 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_RETURNED_MACHINE_PART
@@ -84,6 +86,8 @@ PowerPlantGymGuide1Script:
 	end
 
 PowerPlantGymGuide2Script:
+	setval TALKER_144 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_RETURNED_MACHINE_PART

@@ -12,6 +12,11 @@ IcePathB2FBlackthornSideTMRest:
 IcePathB2FBlackthornSideHiddenIceHeal:
 	hiddenitem ICE_HEAL, EVENT_ICE_PATH_B2F_BLACKTHORN_SIDE_HIDDEN_ICE_HEAL
 
+
+QuestFind22:
+	setval FIND_22
+	jumpstd QuestFindScript
+
 IcePathB2FBlackthornSide_MapEvents:
 	db 0, 0 ; filler
 
@@ -22,6 +27,7 @@ IcePathB2FBlackthornSide_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  0, 17, BGEVENT_READ, QuestFind22 ; quest
 	bg_event  2, 10, BGEVENT_ITEM, IcePathB2FBlackthornSideHiddenIceHeal
 
 	def_object_events

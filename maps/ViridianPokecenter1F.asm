@@ -13,6 +13,8 @@ ViridianPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 ViridianPokecenter1FCooltrainerMScript:
+	setval TALKER_105 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_BLUE_IN_CINNABAR

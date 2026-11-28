@@ -18,6 +18,8 @@ CeladonGameCornerClerkScript:
 	jumpstd GameCornerCoinVendorScript
 
 CeladonGameCornerReceptionistScript:
+	setval TALKER_127 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CeladonGameCornerReceptionistText
 
 CeladonGameCornerPokefanMScript:
@@ -94,6 +96,8 @@ CeladonGymGuideScript:
 	jumptextfaceplayer CeladonGymGuideText
 
 CeladonGameCornerGrampsScript:
+	setval TALKER_128 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	writetext CeladonGameCornerGrampsText

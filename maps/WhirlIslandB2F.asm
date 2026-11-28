@@ -31,6 +31,7 @@ WhirlIslandB2FKyogreGuardText:
 	cont "pass."
 	done
 
+
 WhirlIslandB2F_MapEvents:
 	db 0, 0 ; filler
 

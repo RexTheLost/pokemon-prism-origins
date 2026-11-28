@@ -127,6 +127,8 @@ TrainerHikerErik:
 
 .Script:
 	endifjustbattled
+	setval TALKER_84 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext HikerErikAfterBattleText
 	waitbutton
@@ -246,6 +248,8 @@ TrainerCooltrainermRyan:
 
 .Script:
 	endifjustbattled
+	setval TALKER_89 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext CooltrainermRyanAfterBattleText
 	waitbutton
@@ -536,6 +540,16 @@ Route45TMRockSlide:
 Route45TMIronHead:
 	tmball IRON_HEAD
 
+
+
+QuestFind66:
+	setval FIND_66
+	jumpstd QuestFindScript
+
+QuestFind68:
+	setval FIND_68
+	jumpstd QuestFindScript
+
 Route45_MapEvents:
 	db 0, 0 ; filler
 
@@ -545,6 +559,8 @@ Route45_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  3, 61, BGEVENT_READ, QuestFind68 ; quest
+	bg_event 10, 19, BGEVENT_READ, QuestFind66 ; quest
 	bg_event 10,  4, BGEVENT_READ, Route45Sign
 	bg_event 13, 80, BGEVENT_ITEM, Route45HiddenPpUp
 

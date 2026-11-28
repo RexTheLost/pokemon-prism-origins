@@ -434,6 +434,26 @@ Route25TMSkillSwap:
 Route25TMReflect:
 	tmball REFLECT
 
+
+
+
+
+QuestFind27:
+	setval FIND_27
+	jumpstd QuestFindScript
+
+QuestFind85:
+	setval FIND_85
+	jumpstd QuestFindScript
+
+QuestFind86:
+	setval FIND_86
+	jumpstd QuestFindScript
+
+QuestFind88:
+	setval FIND_88
+	jumpstd QuestFindScript
+
 Route25_MapEvents:
 	db 0, 0 ; filler
 
@@ -445,6 +465,10 @@ Route25_MapEvents:
 	coord_event 42,  7, SCENE_ROUTE25_MISTYS_DATE, Route25MistyDate2Script
 
 	def_bg_events
+	bg_event 12, 16, BGEVENT_READ, QuestFind88 ; quest
+	bg_event 23,  1, BGEVENT_READ, QuestFind86 ; quest
+	bg_event 16, 13, BGEVENT_READ, QuestFind85 ; quest
+	bg_event  5,  8, BGEVENT_READ, QuestFind27 ; quest
 	bg_event 45,  5, BGEVENT_READ, BillsHouseSign
 	bg_event  4,  5, BGEVENT_ITEM, Route25HiddenPotion
 

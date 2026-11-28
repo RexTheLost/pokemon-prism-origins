@@ -271,8 +271,15 @@ Route46BlackAuguriteBall:
 
 
 
+
+
+
 QuestFind1:
 	setval FIND_1
+	jumpstd QuestFindScript
+
+QuestFind37:
+	setval FIND_37
 	jumpstd QuestFindScript
 
 Route46_MapEvents:
@@ -286,7 +293,8 @@ Route46_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  2, 12, BGEVENT_READ, QuestFind1 ; quest
+	bg_event  3, 21, BGEVENT_READ, QuestFind37 ; quest
+	bg_event 14,  2, BGEVENT_READ, QuestFind1 ; quest
 	bg_event  9, 27, BGEVENT_READ, Route46Sign
 
 	def_object_events

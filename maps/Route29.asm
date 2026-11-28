@@ -419,6 +419,36 @@ Route29TMCharm:
 Route29TMTrailblaze:
 	tmball TRAILBLAZE
 
+
+
+
+
+
+
+QuestFind95:
+	setval FIND_95
+	jumpstd QuestFindScript
+
+QuestFind96:
+	setval FIND_96
+	jumpstd QuestFindScript
+
+QuestFind97:
+	setval FIND_97
+	jumpstd QuestFindScript
+
+QuestFind108:
+	setval FIND_108
+	jumpstd QuestFindScript
+
+QuestFind111:
+	setval FIND_111
+	jumpstd QuestFindScript
+
+QuestFind112:
+	setval FIND_112
+	jumpstd QuestFindScript
+
 Route29_MapEvents:
 	db 0, 0 ; filler
 
@@ -430,6 +460,12 @@ Route29_MapEvents:
 	coord_event 53,  9, SCENE_ROUTE29_CATCH_TUTORIAL, Route29Tutorial2
 
 	def_bg_events
+	bg_event 40,  6, BGEVENT_READ, QuestFind112 ; quest
+	bg_event 37,  5, BGEVENT_READ, QuestFind111 ; quest
+	bg_event 31, 12, BGEVENT_READ, QuestFind108 ; quest
+	bg_event 33, 16, BGEVENT_READ, QuestFind97 ; quest
+	bg_event  3,  7, BGEVENT_READ, QuestFind96 ; quest
+	bg_event 52, 10, BGEVENT_READ, QuestFind95 ; quest
 	bg_event 51,  7, BGEVENT_READ, Route29Sign1
 	bg_event  3,  5, BGEVENT_READ, Route29Sign2
 

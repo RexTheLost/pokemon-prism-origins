@@ -236,6 +236,11 @@ VictoryRoadRivalVictoryText:
 	line "thing else."
 	done
 
+
+QuestFind71:
+	setval FIND_71
+	jumpstd QuestFindScript
+
 VictoryRoad_MapEvents:
 	db 0, 0 ; filler
 
@@ -256,6 +261,7 @@ VictoryRoad_MapEvents:
 	coord_event 13,  8, SCENE_VICTORYROAD_RIVAL_BATTLE, VictoryRoadRivalRight
 
 	def_bg_events
+	bg_event 10, 65, BGEVENT_READ, QuestFind71 ; quest
 	bg_event  3, 29, BGEVENT_ITEM, VictoryRoadHiddenMaxPotion
 	bg_event  3, 65, BGEVENT_ITEM, VictoryRoadHiddenFullHeal
 

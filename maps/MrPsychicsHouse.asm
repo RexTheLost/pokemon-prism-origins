@@ -48,6 +48,8 @@ MrPsychicText2:
 
 
 MrPsychicsHousePierreScript: ; hack
+	setval TALKER_132 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	trade NPC_TRADE_PIERRE

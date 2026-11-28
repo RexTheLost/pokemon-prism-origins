@@ -58,6 +58,8 @@ RuinsOfAlphResearchCenterGetUnownDexScript:
 	end
 
 RuinsOfAlphResearchCenterScientist3Script:
+	setval TALKER_23 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	readvar VAR_UNOWNCOUNT
@@ -74,6 +76,8 @@ RuinsOfAlphResearchCenterScientist3Script:
 	end
 
 RuinsOfAlphResearchCenterScientist1Script:
+	setval TALKER_20 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	readvar VAR_UNOWNCOUNT
@@ -107,6 +111,8 @@ RuinsOfAlphResearchCenterScientist1Script:
 	end
 
 RuinsOfAlphResearchCenterScientist2Script:
+	setval TALKER_22 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	readvar VAR_UNOWNCOUNT

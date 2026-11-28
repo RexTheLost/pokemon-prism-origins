@@ -12,9 +12,13 @@ CinnabarPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 CinnabarPokecenter1FCooltrainerFScript:
+	setval TALKER_140 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CinnabarPokecenter1FCooltrainerFText
 
 CinnabarPokecenter1FFisherScript:
+	setval TALKER_139 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CinnabarPokecenter1FFisherText
 
 CinnabarPokecenter1FCooltrainerFText:

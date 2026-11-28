@@ -138,15 +138,21 @@ IndigoPlateauPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 IndigoPlateauPokecenter1FClerkScript:
+	setval TALKER_158 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	pokemart MARTTYPE_STANDARD, MART_INDIGO_PLATEAU
 	closetext
 	end
 
 IndigoPlateauPokecenter1FCooltrainerMScript:
+	setval TALKER_92 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer IndigoPlateauPokecenter1FCooltrainerMText
 
 TeleportGuyScript:
+	setval TALKER_97 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	writetext TeleportGuyText1

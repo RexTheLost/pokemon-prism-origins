@@ -156,6 +156,10 @@ PokemaniacCalvinAfterBattleText:
 
 
 
+
+
+
+
 QuestFind3:
 	setval FIND_3
 	jumpstd QuestFindScript

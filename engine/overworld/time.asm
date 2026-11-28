@@ -122,6 +122,7 @@ endr
 rept 4
 	ld [hli], a
 endr
+	farcall QuestRefillBoards ; hack: empty rumour board slots get generic quests
 	ld hl, wKenjiBreakTimer
 	ld a, [hl]
 	and a

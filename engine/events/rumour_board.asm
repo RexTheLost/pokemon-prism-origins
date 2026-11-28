@@ -3,7 +3,6 @@
 ; per badge); A on a note reads it, A again pulls it down (QuestTakeNote) to carry in the
 ; Pokégear. Quest data: data/events/quest_data.asm (tools/hack/quests.py).
 
-DEF BOARD_ENTRY_SIZE EQU 17 ; map group, map number, plate name (dba), BOARD_SLOTS quests
 DEF wBoardEntry EQUS "wStringBuffer2"
 DEF wBoardIndex EQUS "wStringBuffer1"
 DEF wBoardCursor EQUS "wStringBuffer1 + 1"
@@ -43,6 +42,7 @@ RumourBoardScript::
 RumourBoard::
 	call FindBoard
 	ret nc
+	call QuestBoardsInit
 ; the board is drawn at the top left of the BG map: reset the map's scroll first (see
 ; NursePoster)
 	farcall ReanchorBGMap_NoOAMUpdate
@@ -60,9 +60,9 @@ RumourBoard::
 	call GetJoypad
 	ldh a, [hJoyPressed]
 	bit B_PAD_B, a
-	jr nz, .exit
+	jp nz, .exit
 	bit B_PAD_A, a
-	jr nz, .read
+	jp nz, .read
 	ld hl, wBoardCursor
 	ld c, [hl]
 	bit B_PAD_RIGHT, a
@@ -114,15 +114,36 @@ RumourBoard::
 .read
 	call BoardCursorSlot
 	ld a, [hl]
+	cp SLOT_GENERIC
+	jr z, .read_generic
 	cp SLOT_QUEST
-	jr nz, .loop
+	jp nz, .loop
 	call BoardCursorQuest
 	ld [wQuestIter], a
 	ld a, TRUE ; from the board: A takes it
 	call ReadNoteScreen
-	jr nc, .redraw
+	jp nc, .redraw
 	ld a, [wQuestIter]
 	call QuestTakeNote
+	jr .took
+.read_generic
+	call BoardCursorPreview
+	ld a, NOTE_PREVIEW
+	ld [wQuestIter], a
+	ld a, TRUE
+	call ReadNoteScreen
+	jp nc, .redraw
+	ld a, NOTE_PREVIEW
+	call QuestTakeNote
+	jp c, .redraw ; (no room: MAX_GENERIC_NOTES carried)
+	ld a, [wBoardCursor]
+	ld b, a
+	ld a, [wBoardIndex]
+	ld c, a
+	call BoardSlotAddr
+	xor a
+	call QuestWrite
+.took
 	call BoardComputeSlots
 	call BoardDraw
 	ld de, BoardTookNoteString
@@ -233,6 +254,16 @@ BoardComputeSlots:
 	ld a, SLOT_QUEST
 	jr z, .got
 .free
+	push de
+	ld b, e
+	ld a, [wBoardIndex]
+	ld c, a
+	call BoardSlotAddr
+	call QuestRead
+	pop de
+	and a
+	ld a, SLOT_GENERIC
+	jr nz, .got
 	ld a, SLOT_EMPTY
 .got
 	ld hl, wBoardSlots
@@ -253,6 +284,18 @@ BoardCursorSlot:
 	ld c, a
 	ld b, 0
 	add hl, bc
+	ret
+
+BoardCursorPreview:
+; wPreviewBoard/wPreviewGeneric = the generic quest on the cursor's slot
+	ld a, [wBoardCursor]
+	ld b, a
+	ld a, [wBoardIndex]
+	ld c, a
+	call BoardSlotAddr
+	call QuestRead
+	and GENERIC_PER_BOARD - 1
+	ld [wPreviewGeneric], a
 	ret
 
 BoardCursorQuest:
@@ -479,10 +522,18 @@ BoardDraw:
 	cp SLOT_LOCKED
 	jr z, .place
 	ld de, BoardEmptyString
-	cp SLOT_QUEST
-	jr nz, .place
+	cp SLOT_EMPTY
+	jr z, .place
+	cp SLOT_GENERIC
+	jr z, .generic_teaser
 	call BoardCursorQuest
 	call LoadQuestEntry
+	jr .got_teaser
+.generic_teaser
+	call BoardCursorPreview
+	ld a, NOTE_PREVIEW
+	call LoadNoteEntry
+.got_teaser
 	ld a, [wQuestEntry + 11]
 	ld hl, wQuestEntry + 12
 	ld e, [hl]
@@ -533,7 +584,7 @@ ReadNoteScreen::
 	jr nz, .paper
 ; the title and a dotted line under it
 	ld a, [wQuestIter]
-	call LoadQuestEntry
+	call LoadNoteEntry
 	ld a, [wQuestEntry + 8]
 	ld hl, wQuestEntry + 9
 	ld e, [hl]
@@ -547,9 +598,7 @@ ReadNoteScreen::
 	call ByteFill
 ; the steps
 	ld a, [wQuestIter]
-	call QuestStateAddr
-	call QuestRead
-	and QUEST_STEPS_DONE
+	call NoteStepsDone
 	ld [wQuestStepNo], a
 	hlcoord 2, 6
 	ld c, 0
@@ -598,6 +647,9 @@ ReadNoteScreen::
 	ld d, [hl]
 	pop hl
 	call PlaceFarString
+	pop hl
+	push hl
+	call .ko_count
 	pop hl
 	ld bc, SCREEN_WIDTH * 3
 	add hl, bc
@@ -653,6 +705,39 @@ ReadNoteScreen::
 	hlcoord 2, 16
 	ld de, NoteFlipString
 	jp PlaceString
+
+.ko_count
+; a carried generic note's KO step: "count/goal" at the end of the step's third line
+	ld a, [wQuestStep]
+	cp QSTEP_KO
+	ret nz
+	ld a, [wQuestIter]
+	cp NOTE_PREVIEW
+	ret z
+	cp NOTE_GENERIC
+	ret c
+	push hl
+	sub NOTE_GENERIC
+	call GenericNoteAddr
+	inc hl
+	inc hl
+	inc hl
+	call QuestRead
+	ld [wStringBuffer3], a
+	ld a, [wQuestStep + 5]
+	srl a
+	ld [wStringBuffer3 + 1], a
+	pop hl
+	ld bc, SCREEN_WIDTH * 2 + 11
+	add hl, bc
+	ld de, wStringBuffer3
+	lb bc, 1, 2
+	call PrintNum
+	ld [hl], '/'
+	inc hl
+	ld de, wStringBuffer3 + 1
+	lb bc, 1, 2
+	jp PrintNum
 
 .hint_first_line
 ; wStringBuffer3 = the step's hint up to its first line break

@@ -18,6 +18,8 @@ TrainerCooltrainermJake:
 
 .Script:
 	endifjustbattled
+	setval TALKER_94 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext CooltrainermJakeAfterBattleText
 	waitbutton
@@ -122,6 +124,8 @@ TrainerCooltrainerfJoyce:
 
 .Script:
 	endifjustbattled
+	setval TALKER_96 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext CooltrainerfJoyceAfterBattleText
 	waitbutton
@@ -237,6 +241,8 @@ TrainerFisherScott:
 
 .Script:
 	endifjustbattled
+	setval TALKER_98 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext FisherScottAfterBattleText
 	waitbutton
@@ -417,6 +423,11 @@ Route26TMBodySlam:
 Route26TMSwordsDance:
 	tmball SWORDS_DANCE
 
+
+QuestFind72:
+	setval FIND_72
+	jumpstd QuestFindScript
+
 Route26_MapEvents:
 	db 0, 0 ; filler
 
@@ -428,6 +439,7 @@ Route26_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 13,  5, BGEVENT_READ, QuestFind72 ; quest
 	bg_event  8,  6, BGEVENT_READ, Route26Sign
 
 	def_object_events

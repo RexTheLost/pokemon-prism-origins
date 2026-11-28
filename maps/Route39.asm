@@ -29,6 +29,8 @@ TrainerPokefanmDerek:
 .Script:
 	loadvar VAR_CALLERID, PHONE_POKEFANM_DEREK
 	endifjustbattled
+	setval TALKER_59 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	checkflag ENGINE_DEREK_HAS_NUGGET
 	iftrue .HasNugget
@@ -107,6 +109,8 @@ TrainerPokefanfRuth:
 
 .Script:
 	endifjustbattled
+	setval TALKER_60 ; quest
+	callstd QuestTalkScript ; quest
 	opentext
 	writetext PokefanfRuthAfterBattleText
 	waitbutton
@@ -350,6 +354,8 @@ Route39TMHeavySlam:
 
 
 Route39RosaScript: ; hack
+	setval TALKER_62 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	trade NPC_TRADE_ROSA
@@ -367,6 +373,26 @@ Route39RosaScript: ; hack
 Route39PeatBlockBall:
 	itemball PEAT_BLOCK
 
+
+
+
+
+QuestFind57:
+	setval FIND_57
+	jumpstd QuestFindScript
+
+QuestFind58:
+	setval FIND_58
+	jumpstd QuestFindScript
+
+QuestFind59:
+	setval FIND_59
+	jumpstd QuestFindScript
+
+QuestFind60:
+	setval FIND_60
+	jumpstd QuestFindScript
+
 Route39_MapEvents:
 	db 0, 0 ; filler
 
@@ -377,6 +403,10 @@ Route39_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 15, 17, BGEVENT_READ, QuestFind60 ; quest
+	bg_event  9, 21, BGEVENT_READ, QuestFind59 ; quest
+	bg_event  8, 22, BGEVENT_READ, QuestFind58 ; quest
+	bg_event  8,  4, BGEVENT_READ, QuestFind57 ; quest
 	bg_event  5, 31, BGEVENT_READ, Route39TrainerTips
 	bg_event  9,  5, BGEVENT_READ, MoomooFarmSign
 	bg_event 15,  7, BGEVENT_READ, Route39Sign

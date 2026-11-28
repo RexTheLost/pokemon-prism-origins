@@ -1,0 +1,426 @@
+# Rumour boards (hack): the KANTO boards (R71-R94, J31-J44) from review/rumour_boards.txt.
+# Same format as quests.txt (see its header).
+
+BOARD VIRIDIAN VIRIDIAN_POKECENTER_1F "VIRIDIAN"
+
+QUEST R71 RUMOUR LATIOS
+  TITLE "A BLUE JET OVER THE ROUTES"
+  TEASER "A blue jet that flies too fast!"
+  TALK ViridianCity:ViridianCityCoffeeGramps
+    HINT "Ask the coffee gramps in VIRIDIAN."
+    SAY "Back in my day, I saw a blue jet streak over the grass. It wasn't a plane, it was a POKéMON!|The bug boys on ROUTE 2 say they've seen it too."
+  TALK Route2:TrainerBugCatcherRob
+    HINT "BUG CATCHER ROB on ROUTE 2."
+    SAY "The blue jet? It flew right over my net! It never stops in one place.|A trainer in the VIRIDIAN CENTER knows more."
+  TALK ViridianPokecenter1F:ViridianPokecenter1FCooltrainerMScript
+    HINT "Ask the man in the VIRIDIAN CENTER."
+    SAY "That's LATIOS. It flies faster than a jet and can bend light to hide.|Someone dropped a ticket stub about it on ROUTE 22."
+  FIND ROUTE_22 "Eon Ticket stub"
+    HINT "Look on ROUTE 22 for a ticket stub."
+    SAY "A torn ticket stub. It shows a blue jet over the sea: 'It roams the land.'"
+  GRASS e4
+    HINT "Walk any grass after the ELITE FOUR."
+    SAY "A blue blur shoots past overhead and is gone… LATIOS roams these lands!"
+
+QUEST J31 JOB
+  TITLE "A PARCEL FOR PEWTER"
+  TEASER "Wanted: someone to carry a parcel."
+  PAY 0 POTION 10
+  TALK ViridianCity:ViridianCityYoungsterScript
+    HINT "Get the parcel from the VIRIDIAN boy."
+    SAY "You took my note! Please take this parcel to the teacher in the PEWTER CENTER.|It's a present for her. Don't peek!"
+  TALK PewterPokecenter1F:PewterPokecenter1FTeacherScript
+    HINT "Take it to the PEWTER CENTER teacher."
+    SAY "A parcel for me? Oh, it's from my little cousin in VIRIDIAN! Thank you for bringing it all this way."
+
+BOARD PEWTER PEWTER_POKECENTER_1F "PEWTER"
+
+QUEST R72 RUMOUR SOLROCK
+  TITLE "A SUN IN THE CAVE"
+  TEASER "A little sun in MT. MOON?"
+  TALK PewterCity:PewterCityGrampsScript
+    HINT "Ask the gramps in PEWTER CITY."
+    SAY "In MT. MOON I once saw a rock shaped like the sun, floating in the air!|It only shows up in the morning and during the day."
+  VISIT MOUNT_MOON time=MORN,DAY
+    HINT "MT. MOON in the morning or day."
+    SAY "A warm glow spins in the dark… SOLROCK lives here!"
+
+QUEST R73 RUMOUR LUNATONE
+  TITLE "A MOON IN THE CAVE"
+  TEASER "A moon rock in MT. MOON at night."
+  TALK PewterCity:PewterCityBugCatcherScript
+    HINT "Ask the bug boy in PEWTER CITY."
+    SAY "There's a rock shaped like the moon in MT. MOON! It glows like the real one.|I only ever see it at night."
+  VISIT MOUNT_MOON time=NITE
+    HINT "MT. MOON at night."
+    SAY "A pale crescent hovers in the dark… LUNATONE lives here!"
+
+QUEST R74 RUMOUR DEOXYS
+  TITLE "SOMETHING FELL FROM SPACE"
+  TEASER "Something fell from space!"
+  TALK PewterCity:PewterCityCooltrainerFScript
+    HINT "Ask the girl in PEWTER CITY."
+    SAY "Did you see the shooting star last week? I think it landed in MT. MOON!|Bits of it might still be lying around in there."
+  FIND MOUNT_MOON "meteorite chip"
+    HINT "Look in MT. MOON for a strange chip."
+    SAY "A chip of rock that hums and glows faintly. It doesn't look like it's from here."
+  TALK PewterPokecenter1F:PewterPokecenter1FBugCatcherScript
+    HINT "Show it to the bug boy in this CENTER."
+    SAY "Whoa, it's humming! My dad says a POKéMON came down inside a meteor long ago.|Try MT. MOON SQUARE at night. That's where the stars fall."
+  VISIT MOUNT_MOON_SQUARE time=NITE
+    HINT "MT. MOON SQUARE at night."
+    SAY "The chip hums louder here… but nothing comes. Not yet. Maybe when you're stronger."
+  VISIT MOUNT_MOON_SQUARE e4
+    HINT "MT. MOON SQUARE after the ELITE FOUR."
+    SAY "The sky flashes and a shape of crystal and light drifts down… DEOXYS is here!"
+
+QUEST J32 JOB
+  TITLE "A MOON STONE FOR GRAMPS"
+  TEASER "Wanted: one MOON STONE."
+  PAY 3000
+  GIVE PewterCity:PewterCityGrampsScript MOON_STONE 1
+    HINT "Bring the PEWTER gramps a MOON STONE."
+    SAY "A MOON STONE! I've wanted one for my rock garden for years. Here, take this for it!"
+
+BOARD CERULEAN CERULEAN_POKECENTER_1F "CERULEAN"
+
+QUEST R75 RUMOUR CACNEA
+  TITLE "A CACTUS THAT WALKS"
+  TEASER "A cactus walking on ROUTE 4?"
+  TALK Route4:TrainerPicnickerHope
+    HINT "PICNICKER HOPE on ROUTE 4 saw it."
+    SAY "I sat on a cactus at my picnic! Then it got up and walked away!|It's only out in the morning and day, when it's sunny."
+  VISIT ROUTE_4 time=MORN,DAY
+    HINT "ROUTE 4 grass in the morning or day."
+    SAY "Little prickly footprints in the dirt… CACNEA lives here!"
+
+QUEST J33 JOB
+  TITLE "A DOLL LOST AT THE CAPE"
+  TEASER "Lost: a POKé DOLL at the CAPE."
+  PAY 0 WATER_STONE 1
+  TALK CeruleanCity:CeruleanCitySuperNerdScript
+    HINT "Ask the nerd in CERULEAN CITY."
+    SAY "I was going to give my date a POKé DOLL at the CAPE, but I dropped it!|It's somewhere on ROUTE 25. Please find it!"
+  FIND ROUTE_25 "POKé DOLL"
+    HINT "Look on ROUTE 25 for the doll."
+    SAY "A cute POKé DOLL, a little damp from the sea air."
+  TALK CeruleanCity:CeruleanCitySuperNerdScript
+    HINT "Bring it to the CERULEAN nerd."
+    SAY "My doll! Now I can try again. Take this stone, it's the colour of the sea at the CAPE!"
+
+BOARD VERMILION VERMILION_POKECENTER_1F "VERMILION"
+
+QUEST R76 RUMOUR RAICHU_ALOLA
+  TITLE "A RAICHU THAT SURFS"
+  TEASER "A RAICHU riding its own tail!"
+  TALK VermilionCity:VermilionCityTeacherScript
+    HINT "Ask the teacher in VERMILION."
+    SAY "I saw a RAICHU float on its tail like a surfboard! It came from a sunny land far away.|The swimmer on the beach has one. He likes trainers who beat LT. SURGE."
+  TALK VermilionCity:VermilionCitySurferScript
+    HINT "Ask the swimmer on the beach."
+    SAY "Yeah, that's my buddy! A RAICHU from far away. It rides its tail on psychic power!"
+
+QUEST R77 RUMOUR MEOWTH_GALAR
+  TITLE "A MEOWTH WITH A BEARD"
+  TEASER "A MEOWTH with a beard at the port!"
+  TALK VermilionPort:VermilionPortBoltScript
+    HINT "Ask BOLT, the sailor at the PORT."
+    SAY "Aye, that's my MEOWTH! It comes from a cold land of iron and steel.|It's a tough one, with a beard to prove it."
+
+QUEST R78 RUMOUR PERRSERKER
+  TITLE "THE STEEL CAT GROWS UP"
+  TEASER "A steel cat with a viking helm!"
+  NEEDS R77
+  TALK VermilionPort:VermilionPortSuperNerdScript
+    HINT "Ask the nerd at VERMILION PORT."
+    SAY "BOLT's MEOWTH grows into a steel viking! I read it on a ship's notice.|SAILOR HARRY on ROUTE 38 has seen one. He's tough, though."
+  TALK Route38:TrainerSailorHarry
+    HINT "SAILOR HARRY on ROUTE 38 knows."
+    SAY "The viking cat? Sure, I know! But you'll have to beat me again first."
+  BATTLE Route38:TrainerSailorHarry
+    HINT "Beat SAILOR HARRY in a rematch."
+    SAY "Fair enough! That bearded MEOWTH grows into PERRSERKER at level 28. Its whiskers turn to blades!"
+
+QUEST R79 RUMOUR DIGLETT_ALOLA
+  TITLE "A DIGLETT WITH HAIR"
+  TEASER "A DIGLETT with golden hair?"
+  TALK DiglettsCave:DiglettsCavePokefanMScript
+    HINT "Ask the man in DIGLETT'S CAVE."
+    SAY "I saw a DIGLETT with shiny gold hair poke up in here!|It only comes out on days the radio talks about it."
+  VISIT DIGLETTS_CAVE rumor=DIGLETT_ALOLA
+    HINT "DIGLETT'S CAVE on its radio day."
+    SAY "Golden whiskers glint in the dirt… A DIGLETT from far away lives here!"
+
+QUEST R80 RUMOUR DUGTRIO_ALOLA
+  TITLE "THREE GOLDEN HEADS"
+  TEASER "Three heads, all with gold hair!"
+  NEEDS R79
+  TALK VermilionPokecenter1F:VermilionPokecenter1FBugCatcherScript
+    HINT "Ask the bug boy in this CENTER."
+    SAY "The gold-haired DIGLETT? It turns into a DUGTRIO with three heads of hair at level 26!|Their hair is made of metal!"
+
+QUEST J34 JOB
+  TITLE "SHOW ME A PIKACHU"
+  TEASER "Wanted: a look at a PIKACHU."
+  PAY 0 THUNDERSTONE 1
+  SHOW VermilionCity:VermilionCitySurferScript PIKACHU
+    HINT "Show the beach swimmer a PIKACHU."
+    SAY "A PIKACHU! That's where my buddy started out. Here, use this stone when it's ready!"
+
+QUEST J35 JOB
+  TITLE "SHOW BOLT A PERRSERKER"
+  TEASER "Wanted: a look at a PERRSERKER."
+  PAY 0 METAL_COAT 1
+  SHOW VermilionPort:VermilionPortBoltScript PERRSERKER
+    HINT "Show BOLT at the PORT a PERRSERKER."
+    SAY "Ha! The viking cat, all grown up! You raised it right. Take this, it suits a steel type."
+
+QUEST J36 JOB
+  TITLE "SOFT SAND FOR THE CAVE"
+  TEASER "Wanted: one SOFT SAND."
+  PAY 2500
+  GIVE DiglettsCave:DiglettsCavePokefanMScript SOFT_SAND 1
+    HINT "Bring the DIGLETT'S CAVE man SOFT SAND."
+    SAY "SOFT SAND! The DIGLETT here love to dig in it. Thank you, here's your pay!"
+
+BOARD LAVENDER LAVENDER_POKECENTER_1F "LAVENDER"
+
+QUEST R81 RUMOUR MAROWAK_ALOLA
+  TITLE "A BONE THAT BURNS"
+  TEASER "A MAROWAK with a burning bone."
+  TALK LavenderTown:LavenderTownGrampsScript
+    HINT "Ask the gramps in LAVENDER TOWN."
+    SAY "Some say a MAROWAK from far away dances with a burning bone to honour the lost.|The granny in the house by the NAME RATER knows."
+  TALK LavenderSpeechHouse:LavenderSpeechHouseChannelerScript
+    HINT "Ask the granny in the house nearby."
+    SAY "Yes, I care for one. Its bone burns with a green flame, and it dances for the departed."
+
+QUEST J37 JOB
+  TITLE "A BERRY FOR THE SOUL HOUSE"
+  TEASER "Wanted: a BERRY for the departed."
+  PAY 0 THICK_CLUB 1
+  TALK LavenderTown:LavenderTownTeacherScript
+    HINT "Ask the teacher in LAVENDER TOWN."
+    SAY "I'd like to leave a BERRY at the SOUL HOUSE for my old CUBONE, but I'm too sad to go.|Would you take one there for me?"
+  GIVE SoulHouse:SoulHouseGrannyScript BERRY 1
+    HINT "Leave a BERRY at the SOUL HOUSE."
+    SAY "A BERRY from the teacher? I'll set it out with the others.|She left this for whoever brought it. It was her CUBONE's."
+
+BOARD CELADON CELADON_POKECENTER_1F "CELADON"
+
+QUEST R82 RUMOUR WEEZING_GALAR
+  TITLE "A WEEZING IN A TOP HAT"
+  TEASER "A WEEZING that cleans the air?"
+  TALK CeladonCity:CeladonCityGramps1Script
+    HINT "Ask the gramps by the pond."
+    SAY "With all these GRIMER around, we need that WEEZING from far away. It breathes in dirty air and puffs out clean!|A scientist in CELADON MANSION has one."
+  TALK CeladonMansion1F:CeladonMansion1FScientistScript e4
+    HINT "Ask the MANSION scientist after the ELITE FOUR."
+    SAY "Yes, my WEEZING wears its smoke like a top hat! It eats pollution and makes fresh air."
+
+QUEST R83 RUMOUR GROWLITHE_HISUI
+  TITLE "A GROWLITHE WITH A ROCK HAT"
+  TEASER "A GROWLITHE with a rocky crest!"
+  TALK CeladonGameCorner:CeladonGameCornerReceptionistScript
+    HINT "Ask the GAME CORNER receptionist."
+    SAY "A GROWLITHE from an old, far land with a rock on its head? It's a prize now!|Win enough coins and swap them in the prize room next door."
+
+QUEST R84 RUMOUR ARCANINE_HISUI
+  TITLE "THE ROCKY DOG GROWS UP"
+  TEASER "The rocky dog grows up big!"
+  NEEDS R83
+  TALK CeladonGameCorner:CeladonGameCornerGrampsScript
+    HINT "Ask the gramps in the GAME CORNER."
+    SAY "Hmm, that rocky GROWLITHE prize? It grows with a FIRE STONE, like any GROWLITHE.|It becomes a huge dog with a rock mane. The odds are good on that!"
+
+QUEST R85 RUMOUR GRIMER_ALOLA
+  TITLE "A GRIMER WITH COLOURS"
+  TEASER "A GRIMER in bright colours!"
+  TALK CeladonCity:CeladonCityFisherScript
+    HINT "Ask the fisher with POLIWRATH."
+    SAY "My POLIWRATH saw a GRIMER in green and yellow, with sharp teeth!|Rest a while at night and you might dream of where to find one."
+  NAP KANTO
+    HINT "Nap on a KANTO bench or a SLEEPING BAG."
+    SAY "You sit down and doze off… In your dream, a bright GRIMER curls up inside an EGG."
+
+QUEST R86 RUMOUR MUK_ALOLA
+  TITLE "THE BRIGHT GRIMER GROWS"
+  TEASER "The bright GRIMER grew huge!"
+  NEEDS R85
+  TALK CeladonDeptStore1F:CeladonDeptStore1FGentlemanScript
+    HINT "Ask the man in the DEPT. STORE."
+    SAY "Ah, the colourful GRIMER! It grows into a MUK of many colours at level 38.|The colours are toxins it eats. Don't touch!"
+
+QUEST J38 JOB
+  TITLE "A SMOKE BALL FOR A GENT"
+  TEASER "Wanted: one SMOKE BALL."
+  PAY 0 RARE_CANDY 1
+  GIVE CeladonPokecenter1F:CeladonPokecenter1FGentlemanScript SMOKE_BALL 1
+    HINT "Bring the gent here a SMOKE BALL."
+    SAY "A SMOKE BALL! My KOFFING will love holding it. Please take this as thanks!"
+
+QUEST J39 JOB
+  TITLE "SHOW ME THE ROCKY DOG"
+  TEASER "Wanted: a look at a rocky ARCANINE."
+  PAY COINS 500
+  SHOW CeladonGameCorner:CeladonGameCornerReceptionistScript ARCANINE_HISUI
+    HINT "Show the receptionist a rocky ARCANINE."
+    SAY "You raised our prize all the way up! The manager will be thrilled. Here's a bonus!"
+
+QUEST J40 JOB
+  TITLE "LITTER IN CELADON"
+  TEASER "Wanted: help picking up litter."
+  PAY 1500
+  FIND CELADON_CITY "soda can"
+    HINT "Pick up litter in CELADON CITY."
+    SAY "An empty soda can. That's one."
+  FIND CELADON_CITY "candy wrapper"
+    HINT "Pick up more litter in CELADON."
+    SAY "A sticky candy wrapper. That's two."
+  FIND CELADON_CITY "old paper bag"
+    HINT "Find the last bit of litter."
+    SAY "A soggy paper bag. That's three!"
+  TALK CeladonCity:CeladonCityGramps1Script
+    HINT "Report to the gramps by the pond."
+    SAY "All cleaned up! Fewer GRIMER will come around now. Thank you, here!"
+
+BOARD SAFFRON SAFFRON_POKECENTER_1F "SAFFRON"
+
+QUEST R87 RUMOUR MR_MIME_GALAR
+  TITLE "A MR. MIME THAT TAP DANCES"
+  TEASER "A MR. MIME tap dancing on ice!"
+  TALK MrPsychicsHouse:MrPsychicsHousePierreScript
+    HINT "Ask the gent in MR. PSYCHIC's house."
+    SAY "My MR. MIME comes from a cold land. It tap dances on ice it makes with its feet!"
+
+QUEST R88 RUMOUR MR_RIME
+  TITLE "THE ICE DANCER GROWS UP"
+  TEASER "An ice dancer with a top hat."
+  NEEDS R87
+  TALK SaffronCity:SaffronCityLass2Script
+    HINT "Ask the SAFFRON girl who heard the radio."
+    SAY "That icy MR. MIME was on the radio! It grows into a dancer with a cane and top hat.|PSYCHIC FIDEL on ROUTE 11 knows when."
+  TALK Route11:TrainerPsychicFidel
+    HINT "PSYCHIC FIDEL on ROUTE 11 knows."
+    SAY "I foresaw you'd ask. But my mind only opens after a battle."
+  BATTLE Route11:TrainerPsychicFidel
+    HINT "Beat PSYCHIC FIDEL in a rematch."
+    SAY "As I foresaw! The icy MR. MIME becomes MR. RIME at level 42. It taps out a dance with its cane."
+
+QUEST J41 JOB
+  TITLE "SHOW ME AN ICY MR. MIME"
+  TEASER "Wanted: a look at an icy MR. MIME."
+  PAY 0 TWISTEDSPOON 1
+  SHOW SaffronCity:SaffronCityLass1Script MR_MIME_GALAR
+    HINT "Show the SAFFRON girl an icy MR. MIME."
+    SAY "It's tap dancing! That's so cute! Here, a psychic spoon for your team."
+
+BOARD FUCHSIA FUCHSIA_POKECENTER_1F "FUCHSIA"
+
+QUEST R89 RUMOUR SNEASEL_HISUI
+  TITLE "A SNEASEL WITH POISON CLAWS"
+  TEASER "A SNEASEL that climbs cliffs."
+  TALK FuchsiaCity:FuchsiaCityTeacher
+    HINT "Ask the teacher in FUCHSIA CITY."
+    SAY "The SAFARI ZONE once had a SNEASEL from an old land, with poison claws.|They say if you rest at night, you might dream of one."
+  NAP KANTO
+    HINT "Nap on a KANTO bench or a SLEEPING BAG."
+    SAY "You sit down and doze off… In your dream, a purple SNEASEL climbs out of an EGG."
+
+QUEST R90 RUMOUR SNEASLER
+  TITLE "THE CLIFF CLIMBER GROWS"
+  TEASER "The poison SNEASEL grew up!"
+  NEEDS R89
+  FIND FUCHSIA_CITY "Razor Claw sketch"
+    HINT "Look in FUCHSIA near the old SAFARI gate."
+    SAY "A sketch of a sharp claw and a tall, clawed POKéMON. 'Hold it by day.'"
+  TALK FuchsiaPokecenter1F:FuchsiaPokecenter1FCooltrainerMScript
+    HINT "Show the man in this CENTER."
+    SAY "That's SNEASLER! The poison SNEASEL grows into it if it levels up holding a RAZOR CLAW during the day."
+
+QUEST J42 JOB
+  TITLE "A RAZOR CLAW FOR A BOY"
+  TEASER "Wanted: one RAZOR CLAW."
+  PAY 0 QUICK_CLAW 1
+  SHOWITEM FuchsiaCity:FuchsiaCityYoungster RAZOR_CLAW
+    HINT "Show the FUCHSIA boy a RAZOR CLAW."
+    SAY "A real RAZOR CLAW! I'll trade you my QUICK CLAW for it. Deal!"
+
+BOARD CINNABAR CINNABAR_POKECENTER_1F "CINNABAR"
+
+QUEST R91 RUMOUR GROUDON
+  TITLE "THE VOLCANO IS AWAKE"
+  TEASER "Something wakes under the volcano."
+  TALK CinnabarPokecenter1F:CinnabarPokecenter1FFisherScript
+    HINT "Ask the fisher in this CENTER."
+    SAY "Ever since the volcano blew, the ground's been warm. Something big is down there.|Look around the old mansion ruins. Someone was studying it."
+  FIND CINNABAR_ISLAND "red orb sketch"
+    HINT "Look in the ruins on CINNABAR."
+    SAY "A burnt sketch of a red orb and a huge beast that raised the land."
+  TALK CinnabarPokecenter1F:CinnabarPokecenter1FCooltrainerFScript
+    HINT "Show the girl in this CENTER."
+    SAY "That's GROUDON! It made the land itself, the old stories say.|The guard at the volcano might let you look."
+  TALK CinnabarIsland:CinnabarIslandGroudonGuardScript
+    HINT "Ask the guard by the volcano."
+    SAY "You know about GROUDON? It's too dangerous right now.|Beat the ELITE FOUR and I'll let you in."
+  VISIT CINNABAR_VOLCANO e4
+    HINT "CINNABAR VOLCANO after the ELITE FOUR."
+    SAY "The rock glows red and the ground shakes… GROUDON sleeps here!"
+
+BOARD ROUTE10 ROUTE_10_POKECENTER_1F "ROUTE 10"
+
+QUEST R92 RUMOUR VOLTORB_HISUI
+  TITLE "A WOODEN VOLTORB"
+  TEASER "A VOLTORB made of wood?"
+  TALK Route10Pokecenter1F:Route10Pokecenter1FGentlemanScript
+    HINT "Ask the gent in this CENTER."
+    SAY "I saw a VOLTORB that looked like an old wooden POKé BALL up north!|It's only out on days the radio talks about it."
+  VISIT ROUTE_10_NORTH rumor=VOLTORB_HISUI
+    HINT "ROUTE 10 NORTH on its radio day."
+    SAY "A wooden ball rolls in the grass… A VOLTORB from far away lives here!"
+
+QUEST R93 RUMOUR ELECTRODE_HISUI
+  TITLE "THE WOODEN BALL GROWS"
+  TEASER "The wooden VOLTORB grew up!"
+  NEEDS R92
+  TALK Route10Pokecenter1F:Route10Pokecenter1FCooltrainerFScript
+    HINT "Ask the girl in this CENTER."
+    SAY "The wooden VOLTORB? It grows with a LEAF STONE, not by level!|It has a little plant on top."
+
+QUEST R94 RUMOUR ZAPDOS_GALAR
+  TITLE "A BIRD THAT RUNS"
+  TEASER "A fast orange bird that runs!"
+  TALK PowerPlant:PowerPlantGymGuide2Script
+    HINT "Ask the guide at the POWER PLANT door."
+    SAY "When this plant was abandoned, people saw an orange bird racing on foot outside.|One of its feathers was found on ROUTE 9."
+  FIND ROUTE_9 "orange feather"
+    HINT "Look on ROUTE 9 for a feather."
+    SAY "A bright orange feather that crackles with fighting spirit."
+  TALK Route9:TrainerHikerSidney
+    HINT "Show HIKER SIDNEY on ROUTE 9."
+    SAY "That's from the running ZAPDOS! It kicks so hard the ground shakes.|It runs up north on ROUTE 10, but only for strong trainers."
+  VISIT ROUTE_10_NORTH rumor=ZAPDOS_GALAR e4
+    HINT "ROUTE 10 NORTH after the ELITE FOUR."
+    SAY "Something races past in a blur of orange… ZAPDOS from far away runs here!"
+
+QUEST J43 JOB
+  TITLE "A SPARE FUSE"
+  TEASER "Lost: a spare fuse in ROCK TUNNEL."
+  PAY 0 MAGNET 1
+  TALK PowerPlant:PowerPlantGymGuide1Script
+    HINT "Ask the guide by the generators."
+    SAY "We keep a spare fuse in case the generator blows, but it fell out of a crate in ROCK TUNNEL!|Could you find it?"
+  FIND ROCK_TUNNEL_1F "spare fuse"
+    HINT "Look in ROCK TUNNEL for the fuse."
+    SAY "A heavy spare fuse with POWER PLANT stamped on it."
+  TALK PowerPlant:PowerPlantGymGuide1Script
+    HINT "Bring it to the POWER PLANT guide."
+    SAY "That's our fuse! The generator is safe now. Take this, it's from an old part."
+
+QUEST J44 JOB
+  TITLE "SHOW ME A ZAPDOS"
+  TEASER "Wanted: a look at a ZAPDOS."
+  PAY 0 MAX_ELIXER 1
+  SHOW Route9:TrainerHikerSidney ZAPDOS ZAPDOS_GALAR
+    HINT "Show HIKER SIDNEY on ROUTE 9 any ZAPDOS."
+    SAY "A real ZAPDOS! I've waited my whole life to see one up close. Take this!"

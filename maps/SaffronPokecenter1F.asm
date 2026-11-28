@@ -13,6 +13,8 @@ SaffronPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 SaffronPokecenter1FTeacherScript:
+	setval TALKER_165 ; quest
+	callstd QuestTalkScript ; quest
 	special CheckMobileAdapterStatusSpecial
 	iftrue .mobile
 	jumptextfaceplayer SaffronPokecenter1FTeacherText
@@ -21,6 +23,8 @@ SaffronPokecenter1FTeacherScript:
 	jumptextfaceplayer SaffronPokecenter1FTeacherMobileText
 
 SaffronPokecenter1FFisherScript:
+	setval TALKER_162 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_RETURNED_MACHINE_PART
@@ -37,6 +41,8 @@ SaffronPokecenter1FFisherScript:
 	end
 
 SaffronPokecenter1FYoungsterScript:
+	setval TALKER_164 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer SaffronPokecenter1FYoungsterText
 
 SaffronPokecenter1FTeacherText:

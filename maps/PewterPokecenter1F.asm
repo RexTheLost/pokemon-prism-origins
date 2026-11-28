@@ -14,6 +14,8 @@ PewterPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 PewterPokecenter1FTeacherScript:
+	setval TALKER_107 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer PewterPokecenter1FTeacherText
 
 PewterJigglypuff:
@@ -25,6 +27,8 @@ PewterJigglypuff:
 	end
 
 PewterPokecenter1FBugCatcherScript:
+	setval TALKER_111 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer PewterPokecenter1FBugCatcherText
 
 Chris:

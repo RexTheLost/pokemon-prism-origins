@@ -29,6 +29,8 @@ LavenderSpeechHousePokefanFText:
 
 
 LavenderSpeechHouseChannelerScript: ; hack
+	setval TALKER_122 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_GOT_MAROWAK_ALOLA

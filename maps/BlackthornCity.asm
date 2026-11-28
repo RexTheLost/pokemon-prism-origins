@@ -61,6 +61,8 @@ BlackthornGramps2Script:
 	jumptextfaceplayer BlackthornGrampsGrantsEntryText
 
 BlackthornBlackBeltScript:
+	setval TALKER_87 ; quest
+	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
 	checkevent EVENT_CLEARED_RADIO_TOWER
@@ -77,12 +79,18 @@ BlackthornBlackBeltScript:
 	end
 
 BlackthornCooltrainerF1Script:
+	setval TALKER_86 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer BlackthornCooltrainerF1Text
 
 BlackthornYoungsterScript:
+	setval TALKER_90 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer BlackthornYoungsterText
 
 BlackthornCooltrainerF2Script:
+	setval TALKER_83 ; quest
+	callstd QuestTalkScript ; quest
 	jumptextfaceplayer BlackthornCooltrainerF2Text
 
 SantosScript:
