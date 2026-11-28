@@ -137,6 +137,15 @@ Route3TMDoubleEdge:
 Route3TMStealthRock:
 	tmball STEALTH_ROCK
 
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route3MagmarizerBall:
+	itemball MAGMARIZER
+
 Route3_MapEvents:
 	db 0, 0 ; filler
 
@@ -155,3 +164,4 @@ Route3_MapEvents:
 	object_event 49,  5, SPRITE_FISHER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerFirebreatherBurt, -1
 	object_event  3,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route3TMDoubleEdge, EVENT_ROUTE_3_TM_DOUBLE_EDGE ; sv_tm_balls
 	object_event 12,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route3TMStealthRock, EVENT_ROUTE_3_TM_STEALTH_ROCK ; sv_tm_balls
+	object_event  3,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route3MagmarizerBall, EVENT_ROUTE_3_MAGMARIZER ; evo_item_balls

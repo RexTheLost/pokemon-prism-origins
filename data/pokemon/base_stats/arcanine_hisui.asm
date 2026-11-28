@@ -1,0 +1,21 @@
+	db 0 ; species ID placeholder
+
+	db  95, 115,  80,  90,  95,  80
+	;   hp  atk  def  spd  sat  sdf
+
+	db FIRE, ROCK ; type
+	db 75 ; catch rate
+	db 194 ; base exp
+	db NO_ITEM, NO_ITEM ; items
+	db GENDER_F25 ; gender ratio
+	db 100 ; unknown 1
+	db 20 ; step cycles to hatch
+	db 5 ; unknown 2
+	INCBIN "gfx/pokemon/arcanine_hisui/front.dimensions"
+	dw NULL, NULL ; unused (beta front/back pics)
+	db GROWTH_SLOW ; growth rate
+	dn EGG_GROUND, EGG_GROUND ; egg groups
+
+	; tm/hm learnset
+	tmhm ROAR, SUNNY_DAY, HYPER_BEAM, PROTECT, ENDURE, SOLARBEAM, DIG, SLEEP_TALK, SANDSTORM, FIRE_BLAST, REST, THIEF, TAKE_DOWN, AGILITY, SCARY_FACE, FIRE_FANG, THUNDER_FANG, FIRE_SPIN, FACADE, AERIAL_ACE, BULLDOZE, SNARL, ROCK_TOMB, FLAME_CHARGE, SMART_STRIKE, PSYCHIC_FANGS, BODY_SLAM, ROCK_BLAST, ROCK_SLIDE, IRON_HEAD, POWER_GEM, SUBSTITUTE, WILL_O_WISP, CRUNCH, DRAGON_PULSE, STEALTH_ROCK, HYPER_VOICE, HEAT_WAVE, FLAMETHROWER, HELPING_HAND, REVERSAL, WILD_CHARGE, STONE_EDGE, GIGA_IMPACT, OUTRAGE, OVERHEAT, FLARE_BLITZ, CLOSE_COMBAT, SMACK_DOWN, HEAT_CRASH, DOUBLE_EDGE, TEMPER_FLARE, SCORCHING_SANDS
+	; end

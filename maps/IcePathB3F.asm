@@ -13,6 +13,25 @@ IcePathB3FNevermeltice:
 IcePathB3FRock:
 	jumpstd SmashRockScript
 
+IcePathB3FArticunoGalar:
+; hack: a Galarian bird, after the Elite Four (engine/events/gen3_legendaries.asm)
+	faceplayer
+	opentext
+	writetext IcePathB3FArticunoGalarText
+	cry ARTICUNO_GALAR
+	pause 15
+	closetext
+	loadvar VAR_BATTLETYPE, BATTLETYPE_FORCEITEM
+	loadwildmon ARTICUNO_GALAR, 60
+	startbattle
+	disappear LAST_TALKED
+	reloadmapafterbattle
+	end
+
+IcePathB3FArticunoGalarText:
+	text "Kyaaa!"
+	done
+
 IcePathB3F_MapEvents:
 	db 0, 0 ; filler
 
@@ -27,3 +46,4 @@ IcePathB3F_MapEvents:
 	def_object_events
 	object_event  5,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, IcePathB3FNevermeltice, EVENT_ICE_PATH_B3F_NEVERMELTICE
 	object_event  6,  6, SPRITE_ROCK, SPRITEMOVEDATA_SMASHABLE_ROCK, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, IcePathB3FRock, -1
+	object_event 10,  1, SPRITE_MOLTRES, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, IcePathB3FArticunoGalar, EVENT_ICE_PATH_B3F_ARTICUNO_GALAR ; hack

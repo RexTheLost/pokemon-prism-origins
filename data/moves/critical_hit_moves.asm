@@ -19,5 +19,8 @@ CriticalHitMoves:
 	dw STORM_THROW
 	dw FROST_BREATH
 	dw DRILL_RUN
+	dw DIRE_CLAW
+	dw STONE_AXE
+	dw AQUA_CUTTER
 ; hack: end of generated moves
 	dw -1

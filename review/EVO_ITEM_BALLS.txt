@@ -1,0 +1,38 @@
+              _.-"""""""""-._
+           .-'               '-.
+         .'                     '.
+        /                         \
+       |                           |
+       |___________.---.___________|
+       |           ( o )           |
+       |           '---'           |
+        \                         /
+         '.                     .'
+           '-.               .-'
+              '-..._____...-'
+
+POKEMON PRISM ORIGINS: EVOLUTION ITEM BALLS
+One ball for each new evolution item (tools/hack/evo_item_balls.py)
+===================================================================
+
+Coordinates are steps (squares) from the top left of the route. The items are also sold:
+Goldenrod Dept. Store 2F (Oval Stone) and 4F (stones), Mahogany Mart (Razor Claw/Fang),
+Celadon Dept. Store 2F (trade items, Razor Claw/Fang, Reaper Cloth) and 4F (stones and
+the Legends/Galar items).
+
+ 1. Dusk Stone       Route 37       step (9, 6)
+ 2. Dawn Stone       Route 36       step (26, 7)
+ 3. Shiny Stone      Route 35       step (5, 15)
+ 4. Ice Stone        Route 44       step (10, 13)
+ 5. Black Augurite   Route 46       step (12, 9)
+ 6. Peat Block       Route 39       step (13, 24)
+ 7. Galarica Cuff    Route 43       step (6, 45)
+ 8. Galarica Wreath  Route 42       step (4, 13)
+ 9. Razor Claw       Route 31       step (12, 8)
+10. Razor Fang       Route 27       step (29, 9)
+11. Protector        Route 9        step (6, 6)
+12. Electirizer      Route 10 South step (2, 2)
+13. Magmarizer       Route 3        step (3, 9)
+14. Dubious Disc     Celadon Game Corner step (18, 1)
+15. Reaper Cloth     Route 12       step (4, 17)
+16. Oval Stone       Route 38       step (24, 12)

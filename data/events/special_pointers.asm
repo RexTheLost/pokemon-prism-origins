@@ -122,6 +122,7 @@ SpecialsPointers::
 	add_special NapHealParty ; hack
 	add_special NapSetClock ; hack
 	add_special NapFindTM ; hack: Scarlet/Violet TMs found while napping
+	add_special NapFindEgg ; hack: regional variant Eggs found after napping
 	add_special NursePoster ; hack
 	add_special FadeOutMusic
 	add_special Diploma

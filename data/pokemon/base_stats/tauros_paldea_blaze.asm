@@ -1,0 +1,21 @@
+	db 0 ; species ID placeholder
+
+	db  75, 110, 105, 100,  30,  70
+	;   hp  atk  def  spd  sat  sdf
+
+	db FIGHTING, FIRE ; type
+	db 45 ; catch rate
+	db 172 ; base exp
+	db NO_ITEM, NO_ITEM ; items
+	db GENDER_F0 ; gender ratio
+	db 100 ; unknown 1
+	db 20 ; step cycles to hatch
+	db 5 ; unknown 2
+	INCBIN "gfx/pokemon/tauros_paldea_blaze/front.dimensions"
+	dw NULL, NULL ; unused (beta front/back pics)
+	db GROWTH_SLOW ; growth rate
+	dn EGG_GROUND, EGG_GROUND ; egg groups
+
+	; tm/hm learnset
+	tmhm HEADBUTT, CURSE, SUNNY_DAY, HYPER_BEAM, PROTECT, RAIN_DANCE, ENDURE, EARTHQUAKE, DIG, SWAGGER, SLEEP_TALK, SANDSTORM, FIRE_BLAST, REST, THIEF, TAKE_DOWN, SCARY_FACE, TRAILBLAZE, FIRE_SPIN, FACADE, BULLDOZE, ROCK_TOMB, FLAME_CHARGE, SMART_STRIKE, ZEN_HEADBUTT, BULK_UP, BODY_SLAM, STOMPING_TANTRUM, ROCK_SLIDE, BODY_PRESS, IRON_HEAD, SUBSTITUTE, DRILL_RUN, WILL_O_WISP, FLAMETHROWER, REVERSAL, WILD_CHARGE, STONE_EDGE, GIGA_IMPACT, OUTRAGE, OVERHEAT, FLARE_BLITZ, CLOSE_COMBAT, HIGH_HORSEPOWER, LASH_OUT, DOUBLE_EDGE, ENDEAVOR, TEMPER_FLARE
+	; end

@@ -13,6 +13,18 @@ Benches (hack): the National Park bench, for napping (COLL_NAP), on the routes a
   at MAP X Y    puts a bench on map MAP with its top left corner at (X, Y) (even numbers),
                 if that's ground and walking stays the same.
   remove MAP    takes the bench off map MAP (back to the ground it stood on).
+  sidegfx NAME...  adds the side-view bench (one square wide, two tall; the user's approved
+                design, tools/hack/data/side_bench.png) to tilesets: 8 tiles (GRAY) and, for each
+                ground, four blocks: the bench in the left or right column, backrest left or
+                right, the ground in the other column (bench squares: COLL_NAP). Run again to
+                rewrite them.
+  sideat MAP X Y BACK  puts a side-view bench on squares (X, Y) and (X, Y+1) of map MAP,
+                backrest BACK (left/right), anywhere (not only on a block's column): the blocks
+                it covers are copied (a new block each, reused if the same) with the bench tiles
+                and COLL_NAP on those squares. Listed in tools/hack/data/side_benches.txt.
+  side MAP BX BY [COLUMN [BACK]]  turns the bench (or ground) block at block (BX, BY) of map
+                MAP into a side-view bench in that column (left/right) with its backrest on that
+                side (left/right), on the same ground.
 
 A spot is only chosen on plain ground, away from events and objects, and only where walking
 stays the same (every place that could be reached still can).
@@ -198,8 +210,18 @@ class MapData:
         return out
 
     def bench_blocks(self):
+        """the wide bench blocks and the side-view ones"""
         _, grounds, first_block = TILESETS[self.ts]
-        return range(first_block, first_block + len(grounds))
+        return list(range(first_block, first_block + len(grounds))) + list(side_blocks(self.ts))
+
+    def ground_of(self, block):
+        """the ground block a bench block stands on (the block itself if it's ground)"""
+        _, grounds, first_block = TILESETS[self.ts]
+        if first_block <= block < first_block + len(grounds):
+            return grounds[block - first_block]
+        if block in side_blocks(self.ts):
+            return grounds[(block - side_first_block(self.ts)) // len(SIDE_VARIANTS)]
+        return block
 
     def choose_spot(self, targets, good=None):
         """(bx, by) of the best ground block for a bench, near the targets; or None. good(bx, by),
@@ -345,13 +367,168 @@ def at(label, x, y):
     print('%s: bench at (%d, %d)' % (label, x, y))
 
 
+SIDE_ART = path('tools', 'hack', 'data', 'side_bench.png')
+SIDE_FIRST_BLOCK = {'kanto': 0x88}   # (kanto's $87 is the Power Plant sign block)
+# tile slots for the side-view bench (both backrest sides: 12 different tiles)
+SIDE_TILES = {'johto': list(range(0xd4, 0xe0)), 'kanto': list(range(0xa4, 0xb0)), 'cave': list(range(0x90, 0x9c))}
+# the 4 side-view blocks of each ground, in this order: (bench column, backrest side)
+SIDE_VARIANTS = [('left', 'left'), ('right', 'left'), ('left', 'right'), ('right', 'right')]
+
+
+def side_first_block(name):
+    _, grounds, first_block = TILESETS[name]
+    return SIDE_FIRST_BLOCK.get(name, first_block + len(grounds))
+
+
+def side_blocks(name):
+    """the side-view bench blocks of tileset NAME (none until sidegfx ran)"""
+    n = len(open(path('data', 'tilesets', name + '_metatiles.bin'), 'rb').read()) // 16
+    first = side_first_block(name)
+    return range(first, min(n, first + len(SIDE_VARIANTS) * len(TILESETS[name][1])))
+
+
+def side_gfx(names):
+    """(Re)writes the side-view bench: its tiles (deduplicated, both backrest sides) and 4
+    blocks per ground (SIDE_VARIANTS), replacing earlier side-view blocks."""
+    art = Image.open(SIDE_ART).convert('L')
+    arts = {'left': tiles_of(art), 'right': tiles_of(art.transpose(Image.FLIP_LEFT_RIGHT))}   # 2 x 4 tiles
+    for name in names:
+        _, grounds, _ = TILESETS[name]
+        fb = side_first_block(name)
+        meta_path = path('data', 'tilesets', name + '_metatiles.bin')
+        meta = open(meta_path, 'rb').read()
+        assert len(meta) // 16 >= fb, (name, len(meta) // 16, fb)
+        meta = meta[:fb * 16]
+        png = path('gfx', 'tilesets', name + '.png')
+        im = Image.open(png).convert('L')
+        pal_path = path('gfx', 'tilesets', name + '_palette_map.asm')
+        lines = open(pal_path, encoding='utf-8', newline='').read().split('\n')
+        bank1 = [i for i, l in enumerate(lines) if l.strip().startswith('tilepal 1,')]
+        slots = list(SIDE_TILES[name])
+        ids = {}   # tile bytes -> tile id
+        ids_of = {}
+        for back, ts in arts.items():
+            ids_of[back] = []
+            for t in ts:
+                key = t.tobytes()
+                if key not in ids:
+                    tid = slots.pop(0)
+                    ids[key] = tid
+                    idx = png_index(tid)
+                    im.paste(t, ((idx % 16) * 8, (idx // 16) * 8))
+                    i = bank1[(tid - 0x80) // 8]
+                    head, cols = lines[i].split('tilepal 1,')
+                    cols = [c.strip() for c in cols.split(',')]
+                    cols[(tid - 0x80) % 8] = 'GRAY'
+                    lines[i] = head + 'tilepal 1, ' + ', '.join(cols)
+                ids_of[back].append(ids[key])
+        coll = collision(name)
+        blocks, colls = b'', ''
+        for g, ground in enumerate(grounds):
+            gt = meta[ground * 16:ground * 16 + 16]
+            c = coll[ground]
+            for v, (column, back) in enumerate(SIDE_VARIANTS):
+                t = ids_of[back]
+                blk = b''
+                for r in range(4):
+                    bench = bytes((t[r * 2], t[r * 2 + 1]))
+                    blk += bench + gt[r * 4 + 2:r * 4 + 4] if column == 'left' else gt[r * 4:r * 4 + 2] + bench
+                blocks += blk
+                cc = ['NAP', c[1], 'NAP', c[3]] if column == 'left' else [c[0], 'NAP', c[2], 'NAP']
+                colls += '\ttilecoll %s ; %02x (hack: side-view bench in the %s column, backrest %s, on block %02x)\n' % (
+                    ', '.join(cc), fb + 4 * g + v, column, back, ground)
+        im.save(png)
+        open(pal_path, 'w', encoding='utf-8', newline='').write('\n'.join(lines))
+        open(meta_path, 'wb').write(meta + blocks)
+        coll_path = path('data', 'tilesets', name + '_collision.asm')
+        cl = [l for l in open(coll_path, encoding='utf-8', newline='').read().split('\n') if 'side-view bench' not in l]
+        open(coll_path, 'w', encoding='utf-8', newline='').write('\n'.join(cl).rstrip('\n') + '\n' + colls)
+        print('%s: side-view bench tiles %s, blocks $%02x-$%02x' % (
+            name, ' '.join('$%02x' % i for i in sorted(ids.values())), fb, fb + 4 * len(grounds) - 1))
+
+
+def side(label, bx, by, column='left', back='left'):
+    """the bench (or ground) block at block (BX, BY) of map LABEL becomes a side-view bench in
+    that column with its backrest on that side"""
+    m = MapData(label)
+    _, grounds, _ = TILESETS[m.ts]
+    i = by * m.w + bx
+    ground = m.ground_of(m.blk[i])
+    assert ground in grounds, (label, bx, by, hex(m.blk[i]), 'not a bench or ground block')
+    m.blk[i] = side_first_block(m.ts) + 4 * grounds.index(ground) + SIDE_VARIANTS.index((column, back))
+    m.save()
+    x = bx * 2 + (column == 'right')
+    print('%s: side-view bench at squares (%d, %d)-(%d, %d), backrest %s' % (label, x, by * 2, x, by * 2 + 1, back))
+
+
+SIDE_LIST = path('tools', 'hack', 'data', 'side_benches.txt')
+
+
+def side_tile_ids(name, back):
+    """the 8 tile ids (2 x 4) of the side-view bench with its backrest on side BACK"""
+    art = Image.open(SIDE_ART).convert('L')
+    if back == 'right':
+        art = art.transpose(Image.FLIP_LEFT_RIGHT)
+    tiles = tiles_of(Image.open(path('gfx', 'tilesets', name + '.png')).convert('L'))
+    out = []
+    for t in tiles_of(art):
+        tid = next(i for i in SIDE_TILES[name] if tiles[png_index(i)].tobytes() == t.tobytes())
+        out.append(tid)
+    return out
+
+
+def side_at(label, x, y, back, note=True):
+    m = MapData(label)
+    name = m.ts
+    ids = side_tile_ids(name, back)
+    meta_path = path('data', 'tilesets', name + '_metatiles.bin')
+    meta = bytearray(open(meta_path, 'rb').read())
+    coll = collision(name)
+    coll_path = path('data', 'tilesets', name + '_collision.asm')
+    coll_text = open(coll_path, encoding='utf-8', newline='').read().rstrip('\n') + '\n'
+    walk = m.squares(m.blk)
+    assert (x, y) in walk and (x, y + 1) in walk, (label, x, y, 'not ground the player walks on')
+    by_block = {}
+    for k in (0, 1):
+        sx, sy = x, y + k
+        by_block.setdefault((sx // 2, sy // 2), []).append((sx % 2, sy % 2, k))
+    for (bx, by), squares in by_block.items():
+        i = by * m.w + bx
+        old = m.blk[i]
+        blk = bytearray(meta[old * 16:old * 16 + 16])
+        cl = list(coll[old])
+        for qx, qy, k in squares:
+            for r in range(2):
+                for c in range(2):
+                    blk[(qy * 2 + r) * 4 + qx * 2 + c] = ids[(k * 2 + r) * 2 + c]
+            cl[qy * 2 + qx] = 'NAP'
+        n = len(meta) // 16
+        same = next((b for b in range(n) if bytes(meta[b * 16:b * 16 + 16]) == bytes(blk) and list(coll[b]) == cl), None)
+        if same is None:
+            meta += blk
+            coll_text += '\ttilecoll %s ; %02x (hack: side-view bench on %s, block %02x copied)\n' % (
+                ', '.join(cl), n, label, old)
+            coll.append(tuple(cl))
+            same = n
+        m.blk[i] = same
+    open(meta_path, 'wb').write(bytes(meta))
+    open(coll_path, 'w', encoding='utf-8', newline='').write(coll_text)
+    m.save()
+    if note:
+        lines = [l for l in (open(SIDE_LIST, encoding='utf-8').read().split('\n') if os.path.exists(SIDE_LIST) else [])
+                 if l.strip() and not l.startswith('%s ' % label)]
+        lines.append('%s %d %d %s' % (label, x, y, back))
+        open(SIDE_LIST, 'w', encoding='utf-8', newline='\n').write(
+            '\n'.join(l for l in lines if l.strip()) + '\n')
+    print('%s: side-view bench at squares (%d, %d)-(%d, %d), backrest %s' % (label, x, y, x, y + 1, back))
+
+
 def remove(label):
     m = MapData(label)
-    _, grounds, first_block = TILESETS[m.ts]
     n = 0
     for i, b in enumerate(m.blk):
         if b in m.bench_blocks():
-            m.blk[i] = grounds[b - first_block]
+            m.blk[i] = m.ground_of(b)
             n += 1
     m.save()
     print('%s: %d bench(es) removed' % (label, n))
@@ -367,6 +544,12 @@ if __name__ == '__main__':
         put(sys.argv[2], sys.argv[3])
     elif cmd == 'at':
         at(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]))
+    elif cmd == 'sidegfx':
+        side_gfx(sys.argv[2:])
+    elif cmd == 'sideat':
+        side_at(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), sys.argv[5])
+    elif cmd == 'side':
+        side(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), *sys.argv[5:7])
     elif cmd == 'remove':
         remove(sys.argv[2])
     elif cmd == 'fix':

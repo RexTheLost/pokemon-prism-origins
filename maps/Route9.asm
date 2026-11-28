@@ -210,6 +210,15 @@ Route9TMMuddyWater:
 Route9TMFalseSwipe:
 	tmball FALSE_SWIPE
 
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route9ProtectorBall:
+	itemball PROTECTOR
+
 Route9_MapEvents:
 	db 0, 0 ; filler
 
@@ -231,3 +240,4 @@ Route9_MapEvents:
 	object_event 36, 15, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, TrainerHikerSidney, -1
 	object_event  8, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route9TMMuddyWater, EVENT_ROUTE_9_TM_MUDDY_WATER ; sv_tm_balls
 	object_event 29, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route9TMFalseSwipe, EVENT_ROUTE_9_TM_FALSE_SWIPE ; sv_tm_balls
+	object_event  6,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route9ProtectorBall, EVENT_ROUTE_9_PROTECTOR ; evo_item_balls

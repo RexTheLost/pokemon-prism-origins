@@ -13,6 +13,25 @@ PowerPlantSignText:
 	text "KANTO POWER PLANT"
 	done
 
+Route10NorthZapdosGalar:
+; hack: a Galarian bird, after the Elite Four (engine/events/gen3_legendaries.asm)
+	faceplayer
+	opentext
+	writetext Route10NorthZapdosGalarText
+	cry ZAPDOS_GALAR
+	pause 15
+	closetext
+	loadvar VAR_BATTLETYPE, BATTLETYPE_FORCEITEM
+	loadwildmon ZAPDOS_GALAR, 60
+	startbattle
+	disappear LAST_TALKED
+	reloadmapafterbattle
+	end
+
+Route10NorthZapdosGalarText:
+	text "Gyaoo!"
+	done
+
 Route10North_MapEvents:
 	db 0, 0 ; filler
 
@@ -27,3 +46,4 @@ Route10North_MapEvents:
 	bg_event 12,  1, BGEVENT_READ, Route10PokecenterSign
 
 	def_object_events
+	object_event  7,  3, SPRITE_MOLTRES, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, Route10NorthZapdosGalar, EVENT_ROUTE_10_NORTH_ZAPDOS_GALAR ; hack

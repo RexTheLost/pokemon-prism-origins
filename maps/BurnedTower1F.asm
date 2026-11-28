@@ -4,6 +4,7 @@
 	const BURNEDTOWER1F_RIVAL
 	const BURNEDTOWER1F_MORTY
 	const BURNEDTOWER1F_POKE_BALL
+	const BURNEDTOWER1F_SAGE ; hack: regional variant gift
 
 BurnedTower1F_MapScripts:
 	def_scene_scripts
@@ -275,6 +276,94 @@ BurnedTower1FMortyText:
 	line "TOWER with him."
 	done
 
+
+BurnedTower1FSageScript: ; hack
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_TYPHLOSION_HISUI
+	iftrue .Given
+	checkevent EVENT_BEAT_ELITE_FOUR
+	iffalse .NotYet
+	writetext .IntroText
+	yesorno
+	iffalse .Refused
+	readvar VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, .PartyFull
+	writetext .GiveText
+	promptbutton
+	waitsfx
+	getmonname STRING_BUFFER_3, TYPHLOSION_HISUI
+	writetext .ReceivedText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	givepoke TYPHLOSION_HISUI, 50
+	setevent EVENT_GOT_TYPHLOSION_HISUI
+.Given:
+	writetext .AfterText
+	waitbutton
+	closetext
+	end
+
+.Refused:
+	writetext .RefusedText
+	waitbutton
+	closetext
+	end
+
+.PartyFull:
+	writetext .PartyFullText
+	waitbutton
+	closetext
+	end
+
+.NotYet:
+	writetext .NotYetText
+	waitbutton
+	closetext
+	end
+
+.IntroText:
+	text "A TYPHLOSION from"
+	line "ancient times. Its"
+	cont "flames guide lost"
+	cont "souls. Take it."
+	done
+
+.GiveText:
+	text "Here you go!"
+	done
+
+.ReceivedText:
+	text "<PLAYER> received"
+	line "@"
+	text_ram wStringBuffer3
+	text "!"
+	done
+
+.AfterText:
+	text "Its flames burn"
+	line "a ghostly purple."
+	done
+
+.RefusedText:
+	text "Oh… Come back if"
+	line "you change your"
+	cont "mind."
+	done
+
+.PartyFullText:
+	text "You have no room"
+	line "for it in your"
+	cont "party."
+	done
+
+.NotYetText:
+	text "This tower holds"
+	line "old spirits. Come"
+	cont "back when you are"
+	cont "the CHAMPION."
+	done
+
 BurnedTower1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -307,3 +396,4 @@ BurnedTower1F_MapEvents:
 	object_event  8,  9, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, ObjectEvent, EVENT_RIVAL_BURNED_TOWER
 	object_event 14, 14, SPRITE_MORTY, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, BurnedTower1FMortyScript, EVENT_BURNED_TOWER_MORTY
 	object_event 14,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, BurnedTower1FHPUp, EVENT_BURNED_TOWER_1F_HP_UP
+	object_event  5, 13, SPRITE_SAGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, BurnedTower1FSageScript, -1 ; hack

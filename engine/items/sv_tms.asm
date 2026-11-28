@@ -1,5 +1,5 @@
 ; hack: Scarlet/Violet TMs (TM51 on): TM shops, TMs found after battles and naps.
-; See tools/hack/sv_tms.py and HACK.md.
+; See tools/hack/sv_tms.py and HACK.txt.
 
 TMShop_PlaceMenuTM:
 ; The TM shop's list (TMShop): the move's name, with "TMnn" under it (the price is on its right).

@@ -422,6 +422,16 @@ Route31TMAcrobatics:
 Route31TMHaze:
 	tmball HAZE
 
+
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route31RazorClawBall:
+	itemball RAZOR_CLAW
+
 Route31_MapEvents:
 	db 0, 0 ; filler
 
@@ -446,3 +456,4 @@ Route31_MapEvents:
 	object_event 19, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route31PokeBall, EVENT_ROUTE_31_POKE_BALL
 	object_event 12,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route31TMAcrobatics, EVENT_ROUTE_31_TM_ACROBATICS ; sv_tm_balls
 	object_event 16, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route31TMHaze, EVENT_ROUTE_31_TM_HAZE ; sv_tm_balls
+	object_event 12,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route31RazorClawBall, EVENT_ROUTE_31_RAZOR_CLAW ; evo_item_balls

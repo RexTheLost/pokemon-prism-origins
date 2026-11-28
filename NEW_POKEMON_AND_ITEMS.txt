@@ -1,3 +1,13 @@
+                 .-.   .-.
+                /   \ /   \
+               |  .-' '-.  |
+                \/  .-.  \/        *  .
+                |  (o o)  |     .  *
+                 \  \^/  /   * ~~~
+          ~~~~~~~ '-._.-' ~~~~~~
+       ~~~~ ~~ ~~/       \~~ ~~ ~~~~
+         *  ~~  (__/   \__)  ~~  *
+
 POKÉMON PRISM: WHERE TO FIND THE NEW POKÉMON AND ITEMS
 ======================================================
 
@@ -974,18 +984,21 @@ All of them appear only after you beat the Elite Four (the doors to the new area
 guarded until then). If you faint one or run away, it comes back after your next Elite
 Four win.
 
-Pokémon    Where                            When        Level
----------  -------------------------------  ----------  -----
-Groudon    Cinnabar Volcano                 any time    70
-Rayquaza   Dragon's Den B1F                 any time    70
-Jirachi    Lake of Rage                     Night only  30
-Deoxys     Mt. Moon Square                  any time    30
-Regice     Ruins of Alph Regice Chamber     any time    40
-Regirock   Ruins of Alph Regirock Chamber   any time    40
-Registeel  Ruins of Alph Registeel Chamber  any time    40
-Kyogre     Whirl Islands Kyogre Chamber     any time    70
-Latias     Roams Johto and Kanto            any time    40
-Latios     Roams Johto and Kanto            any time    40
+Pokémon         Where                            When        Level
+--------------  -------------------------------  ----------  -----
+Groudon         Cinnabar Volcano                 any time    70
+Rayquaza        Dragon's Den B1F                 any time    70
+Articuno Galar  Ice Path B3F                     any time    60
+Jirachi         Lake of Rage                     Night only  30
+Deoxys          Mt. Moon Square                  any time    30
+Zapdos Galar    Route 10 North                   any time    60
+Regice          Ruins of Alph Regice Chamber     any time    40
+Regirock        Ruins of Alph Regirock Chamber   any time    40
+Registeel       Ruins of Alph Registeel Chamber  any time    40
+Moltres Galar   Silver Cave Outside              any time    60
+Kyogre          Whirl Islands Kyogre Chamber     any time    70
+Latias          Roams Johto and Kanto            any time    40
+Latios          Roams Johto and Kanto            any time    40
 
 Latias and Latios turn up in the grass at random and run away; track them with the
 Pokédex's area map.
@@ -993,50 +1006,146 @@ Pokédex's area map.
 BREEDING
 --------
 
-Pokémon  How
--------  --------------------------------------------------------------------------
-Azurill  Leave Marill or Azumarill holding a Sea Incense at the Day-Care (Route 34)
-Wynaut   Leave Wobbuffet holding a Lax Incense at the Day-Care (Route 34)
+Pokémon    How
+---------  --------------------------------------------------------------------------
+Azurill    Leave Marill or Azumarill holding a Sea Incense at the Day-Care (Route 34)
+Wynaut     Leave Wobbuffet holding a Lax Incense at the Day-Care (Route 34)
+Budew      Eggs of Roselia/Roserade always hatch into it (Day-Care, Route 34)
+Chingling  Eggs of Chimecho always hatch into it (Day-Care, Route 34)
+Bonsly     Eggs of Sudowoodo always hatch into it (Day-Care, Route 34)
+Mime Jr    Eggs of Mr. Mime always hatch into it (Day-Care, Route 34)
+Happiny    Eggs of Chansey/Blissey always hatch into it (Day-Care, Route 34)
+Munchlax   Eggs of Snorlax always hatch into it (Day-Care, Route 34)
+Mantyke    Eggs of Mantine always hatch into it (Day-Care, Route 34)
+
+REGIONAL VARIANTS
+-----------------
+
+They have the same names as the originals, but their own types, moves and looks.
+
+Pokémon                        Where
+-----------------------------  --------------------------------------------------------------------------------------------------------
+Alolan Rattata                 Swarms Route 32 at night on its radio rumor day (Prof. Oak's Pokémon Talk tells which one swarms today)
+Alolan Sandshrew               Swarms Ice Path B1F on its radio rumor day (Prof. Oak's Pokémon Talk tells which one swarms today)
+Alolan Vulpix                  Goldenrod Game Corner prize (1000 coins)
+Alolan Diglett                 Swarms Diglett's Cave on its radio rumor day (Prof. Oak's Pokémon Talk tells which one swarms today)
+Alolan Meowth                  Goldenrod Dept. Store 6F: trade a Meowth
+Alolan Geodude                 Swarms Route 46 on its radio rumor day (Prof. Oak's Pokémon Talk tells which one swarms today)
+Alolan Grimer                  An Egg sometimes found after a nap in Kanto
+Alolan Raichu                  Vermilion City beach: a swimmer gives it after you beat Lt. Surge
+Alolan Exeggutor               Cianwood City: an old man gives it (the house of the LUGIA story)
+Alolan Marowak                 Lavender Town: a gift in the house next to the Name Rater
+Galarian Meowth                Vermilion Port: a sailor trades it for a Meowth
+Galarian Ponyta                Swarms Route 38 on its radio rumor day (Prof. Oak's Pokémon Talk tells which one swarms today)
+Galarian Slowpoke              An Egg sometimes found after a nap in Johto
+Galarian Farfetch'd            Azalea Town: trade a Farfetch'd
+Galarian Weezing               Celadon Mansion 1F: a scientist gives it after the Elite Four
+Galarian Mr. Mime              Saffron City, Mr. Psychic's house: trade a Mr. Mime
+Galarian Corsola               Swarms Route 34 (surfing) on its radio rumor day (Prof. Oak's Pokémon Talk tells which one swarms today)
+Galarian Zigzagoon             Swarms Route 30 on its radio rumor day (Prof. Oak's Pokémon Talk tells which one swarms today)
+Galarian Articuno              After the Elite Four: Ice Path B3F (once; back after each Elite Four win until caught)
+Galarian Zapdos                After the Elite Four: Route 10 North (once; back after each Elite Four win until caught)
+Galarian Moltres               After the Elite Four: outside Mt. Silver (once; back after each Elite Four win until caught)
+Hisuian Growlithe              Celadon Game Corner prize (3333 coins)
+Hisuian Voltorb                Swarms Route 10 North on its radio rumor day (Prof. Oak's Pokémon Talk tells which one swarms today)
+Hisuian Typhlosion             Burned Tower 1F (Ecruteak): a sage gives it after the Elite Four
+Hisuian Qwilfish               Fishing on Route 32 on its radio rumor day (Prof. Oak's Pokémon Talk tells which one swarms today)
+Hisuian Sneasel                An Egg sometimes found after a nap in Kanto
+Paldean Tauros (Combat Breed)  Swarms Route 39 on its radio rumor day (Prof. Oak's Pokémon Talk tells which one swarms today)
+Paldean Tauros (Blaze Breed)   Moomoo Farm (Route 39): a gift after Miltank gets well
+Paldean Tauros (Aqua Breed)    Route 39: trade a Tauros
+Paldean Wooper                 Swarms Union Cave 1F on its radio rumor day (Prof. Oak's Pokémon Talk tells which one swarms today)
 
 ONLY BY EVOLVING
 ----------------
 
-Pokémon     Evolves from  How
-----------  ------------  ---------------------------------------------------
-Grovyle     Treecko       level 16
-Sceptile    Grovyle       level 36
-Combusken   Torchic       level 16
-Blaziken    Combusken     level 36
-Marshtomp   Mudkip        level 16
-Swampert    Marshtomp     level 36
-Ludicolo    Lombre        use a Water Stone
-Shiftry     Nuzleaf       use a Leaf Stone
-Kirlia      Ralts         level 20
-Gardevoir   Kirlia        level 30
-Masquerain  Surskit       level 22
-Vigoroth    Slakoth       level 18
-Slaking     Vigoroth      level 36
-Ninjask     Nincada       level 20
-Exploud     Loudred       level 40
-Delcatty    Skitty        use a Moon Stone
-Medicham    Meditite      level 37
-Wailord     Wailmer       level 40
-Grumpig     Spoink        level 32
-Vibrava     Trapinch      level 35
-Flygon      Vibrava       level 45
-Cacturne    Cacnea        level 32
-Claydol     Baltoy        level 36
-Cradily     Lileep        level 40
-Armaldo     Anorith       level 40
-Milotic     Feebas        level 40 or trade (holding Prism Scale, used up)
-Glalie      Snorunt       level 42
-Sealeo      Spheal        level 32
-Walrein     Sealeo        level 44
-Huntail     Clamperl      level 40 or trade (holding Deep Sea Tooth, used up)
-Gorebyss    Clamperl      level 40 or trade (holding Deep Sea Scale, used up)
-Salamence   Shelgon       level 50
-Metang      Beldum        level 20
-Metagross   Metang        level 45
+Pokémon          Evolves from     How
+---------------  ---------------  ---------------------------------------------------
+Grovyle          Treecko          level 16
+Sceptile         Grovyle          level 36
+Combusken        Torchic          level 16
+Blaziken         Combusken        level 36
+Marshtomp        Mudkip           level 16
+Swampert         Marshtomp        level 36
+Ludicolo         Lombre           use a Water Stone
+Shiftry          Nuzleaf          use a Leaf Stone
+Kirlia           Ralts            level 20
+Gardevoir        Kirlia           level 30
+Masquerain       Surskit          level 22
+Vigoroth         Slakoth          level 18
+Slaking          Vigoroth         level 36
+Ninjask          Nincada          level 20
+Exploud          Loudred          level 40
+Delcatty         Skitty           use a Moon Stone
+Medicham         Meditite         level 37
+Wailord          Wailmer          level 40
+Grumpig          Spoink           level 32
+Vibrava          Trapinch         level 35
+Flygon           Vibrava          level 45
+Cacturne         Cacnea           level 32
+Claydol          Baltoy           level 36
+Cradily          Lileep           level 40
+Armaldo          Anorith          level 40
+Milotic          Feebas           level 40 or trade (holding Prism Scale, used up)
+Glalie           Snorunt          level 42
+Sealeo           Spheal           level 32
+Walrein          Sealeo           level 44
+Huntail          Clamperl         level 40 or trade (holding Deep Sea Tooth, used up)
+Gorebyss         Clamperl         level 40 or trade (holding Deep Sea Scale, used up)
+Salamence        Shelgon          level 50
+Metang           Beldum           level 20
+Metagross        Metang           level 45
+Sylveon          Eevee            high friendship, knowing a Fairy-type move
+Roserade         Roselia          use a Shiny Stone
+Ambipom          Aipom            level up knowing Double Hit
+Mismagius        Misdreavus       use a Dusk Stone
+Honchkrow        Murkrow          use a Dusk Stone
+Weavile          Sneasel          level up holding a Razor Claw at night
+Magnezone        Magneton         use a Thunderstone
+Lickilicky       Lickitung        level up knowing Rollout
+Rhyperior        Rhydon           level 40 or trade (holding Protector, used up)
+Tangrowth        Tangela          level up knowing Ancientpower
+Electivire       Electabuzz       level 40 or trade (holding Electirizer, used up)
+Magmortar        Magmar           level 40 or trade (holding Magmarizer, used up)
+Togekiss         Togetic          use a Shiny Stone
+Yanmega          Yanma            level up knowing Ancientpower
+Leafeon          Eevee            use a Leaf Stone
+Glaceon          Eevee            use a Ice Stone
+Gliscor          Gligar           level up holding a Razor Fang at night
+Mamoswine        Piloswine        level up knowing Ancientpower
+Porygon Z        Porygon2         level 40 or trade (holding Dubious Disc, used up)
+Gallade          Kirlia           use a Dawn Stone (male only)
+Probopass        Nosepass         use a Thunderstone
+Dusknoir         Dusclops         level 40 or trade (holding Reaper Cloth, used up)
+Froslass         Snorunt          use a Dawn Stone (female only)
+Obstagoon        Linoone Galar    level 35 at night
+Perrserker       Meowth Galar     level 28
+Cursola          Corsola Galar    level 38
+Sirfetchd        Farfetchd Galar  3 critical hits in one battle
+Mr Rime          Mr Mime Galar    level 42
+Wyrdeer          Stantler         level up after using Psyshield Bash 20 times
+Kleavor          Scyther          use a Black Augurite
+Ursaluna         Ursaring         use a Peat Block
+Sneasler         Sneasel Hisui    level up holding a Razor Claw by day
+Overqwil         Qwilfish Hisui   level up after using Barb Barrage 20 times
+Annihilape       Primeape         level up after using Rage Fist 20 times
+Clodsire         Wooper Paldea    level 20
+Farigiraf        Girafarig        level up knowing Twin Beam
+Dudunsparce      Dunsparce        level up knowing Hyper Drill
+Raticate Alola   Rattata Alola    level 20 at night
+Sandslash Alola  Sandshrew Alola  use a Ice Stone
+Ninetales Alola  Vulpix Alola     use a Ice Stone
+Dugtrio Alola    Diglett Alola    level 26
+Persian Alola    Meowth Alola     high friendship
+Graveler Alola   Geodude Alola    level 25
+Golem Alola      Graveler Alola   level 40 or trade
+Muk Alola        Grimer Alola     level 38
+Rapidash Galar   Ponyta Galar     level 40
+Slowbro Galar    Slowpoke Galar   use a Galarica Cuff
+Slowking Galar   Slowpoke Galar   use a Galarica Wreath
+Linoone Galar    Zigzagoon Galar  level 20
+Arcanine Hisui   Growlithe Hisui  use a Fire Stone
+Electrode Hisui  Voltorb Hisui    use a Leaf Stone
 
 Shedinja: when Nincada evolves into Ninjask (level 20), a Shedinja also appears if you
 have a free party slot and a Poké Ball.
@@ -1074,6 +1183,70 @@ Wooden Sword
     Where: From Mom in New Bark Town, once she starts saving your money
     Use: Key item: cuts the tall grass in front of you (no badge or Pokémon needed).
         Register it to SELECT.
+
+Dusk Stone (¥3000)
+    Where: MartGoldenrod4F; MartCeladon4F
+    Use:
+
+Dawn Stone (¥3000)
+    Where: MartGoldenrod4F; MartCeladon4F
+    Use:
+
+Shiny Stone (¥3000)
+    Where: MartGoldenrod4F; MartCeladon4F
+    Use:
+
+Ice Stone (¥3000)
+    Where: MartGoldenrod4F; MartCeladon4F
+    Use:
+
+Black Augurite (¥3000)
+    Where: MartCeladon4F
+    Use:
+
+Peat Block (¥3000)
+    Where: MartCeladon4F
+    Use:
+
+Galarica Cuff (¥3000)
+    Where: MartCeladon4F
+    Use:
+
+Galarica Wreath (¥3000)
+    Where: MartCeladon4F
+    Use:
+
+Razor Claw (¥2100)
+    Where: Mahogany Poké Mart (after Team Rocket is driven out); MartCeladon2F1
+    Use:
+
+Razor Fang (¥2100)
+    Where: Mahogany Poké Mart (after Team Rocket is driven out); MartCeladon2F1
+    Use:
+
+Protector (¥2000)
+    Where: MartCeladon2F2
+    Use:
+
+Electirizer (¥2000)
+    Where: MartCeladon2F2
+    Use:
+
+Magmarizer (¥2000)
+    Where: MartCeladon2F2
+    Use:
+
+Dubious Disc (¥2000)
+    Where: MartCeladon2F2
+    Use:
+
+Reaper Cloth (¥2000)
+    Where: MartCeladon2F1
+    Use:
+
+Oval Stone (¥2000)
+    Where: Goldenrod Dept. Store 2F (right-hand clerk)
+    Use:
 
 
 

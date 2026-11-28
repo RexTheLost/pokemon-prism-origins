@@ -1,0 +1,2246 @@
+        /\               /\
+       /  \             /  \
+      /    \___________/    \
+     |   .-'           '-.   |
+      \ /   .-.     .-.   \ /
+       |   ( o )   ( o )   |
+       |    '-'  _  '-'    |
+        \       (_)       /
+     ~~~~'.     \_/     .'~~~~
+    ~~~~~~~'-._______.-'~~~~~~~
+          (___/     \___)
+
+POKEMON PRISM ORIGINS: TRAINER TEAMS
+Generation 3 swaps, and the bosses' hand-picked moves and items
+===============================================================
+
+Made by tools/hack/trainer_teams.py. "(was X)" = a Generation 3 Pokemon swapped in for X;
+"@" = held item. Bosses list their moves (and the old moves when the Pokemon stayed).
+
+BOSSES
+------
+
+Falkner (Falkner 1, 0 badges)
+  L7   Swablu (was Pidgey) @Berry
+       Peck, Disarming Voice
+  L9   Pidgeotto @Berry
+       Tackle, Gust, Mud Slap
+       (was Tackle, Mud Slap, Gust, Sand Attack)
+
+Bugsy (Bugsy 1, 1 badge)
+  L14  Metapod @Berry
+       Bug Bite, Tackle
+       (was Tackle, String Shot, Harden, Bug Bite)
+  L14  Dustox (was Kakuna) @Berry
+       Bug Bite, Poison Sting, Tackle, Confusion
+  L16  Scyther @Sharp Beak
+       Fury Cutter, Wing Attack, False Swipe, Quick Attack
+       (was Quick Attack, Leer, Fury Cutter, Wing Attack)
+
+Whitney (Whitney 1, 2 badges)
+  L18  Azurill (was Clefairy) @Berry
+       Slam, Bounce, Bubblebeam, Water Gun
+  L20  Miltank @Pink Bow
+       Stomp, Rollout, Attract, Tackle
+       (was Rollout, Attract, Stomp, Heal Bell)
+
+Morty (Morty 1, 3 badges)
+  L21  Gastly @Berry
+       Lick, Acid Spray, Payback, Hypnosis
+       (was Lick, Spite, Mean Look, Curse)
+  L21  Sableye (was Haunter) @Berry
+       Snarl, Shadow Sneak, Low Kick, Confuse Ray
+  L25  Gengar @Spell Tag
+       Shadow Ball, Acid Spray, Payback, Hypnosis
+       (was Hypnosis, Shadow Ball, Mean Look, Hex)
+  L23  Haunter @Berry
+       Night Shade, Acid Spray, Payback, Hypnosis
+       (was Spite, Mean Look, Curse, Night Shade)
+
+Chuck (Chuck 1, 4 badges)
+  L27  Breloom (was Primeape) @Leftovers
+       Giga Drain, Low Kick, Headbutt, Toxic
+  L30  Poliwrath @Mystic Water
+       Surf, Low Kick, Body Slam, Hypnosis
+       (was Hypnosis, Rain Dance, Surf, Dynamicpunch)
+
+Jasmine (Jasmine 1, 5 badges)
+  L30  Aron (was Magnemite) @Gold Berry
+       Iron Head, Rock Slide, Headbutt, Rock Tomb
+  L30  Magnemite @Leftovers
+       Thunderbolt, Gyro Ball, Tackle, Thunder Wave
+       (was Thunderbolt, Supersonic, Spark, Thunder Wave)
+  L35  Steelix @Metal Coat
+       Iron Tail, Bulldoze, Crunch, Stealth Rock
+       (was Screech, Sunny Day, Rock Throw, Iron Tail)
+
+Pryce (Pryce 1, 6 badges)
+  L27  Spheal (was Seel) @Gold Berry
+       Icy Wind, Brine, Hidden Power, Toxic
+  L29  Dewgong @Leftovers
+       Flip Turn, Avalanche, Facade, Toxic
+       (was Headbutt, Icy Wind, Aurora Beam, Rest)
+  L31  Piloswine @Nevermeltice
+       Ice Fang, Bulldoze, Facade, Toxic
+       (was Icy Wind, Ice Fang, Mist, Blizzard)
+
+Clair (Clair 1, 7 badges)
+  L37  Vibrava (was Dragonair) @Gold Berry
+       Bulldoze, Dragon Tail, Crunch, Toxic
+  L37  Dragonair @Gold Berry
+       Dragon Rush, Aqua Tail, Facade, Toxic
+       (was Thunder Wave, Thunderbolt, Slam, Dragonbreath)
+  L37  Dragonair @Leftovers
+       Dragon Rush, Aqua Tail, Facade, Toxic
+       (was Thunder Wave, Ice Beam, Slam, Dragonbreath)
+  L40  Kingdra @Mystic Water
+       Flip Turn, Breaking Swipe, Facade, Toxic
+       (was Smokescreen, Surf, Hyper Beam, Dragonbreath)
+
+Will (Will 1, 8 badges)
+  L40  Grumpig (was Xatu) @Gold Berry
+       Psychic, Belch, Power Gem, Toxic
+  L41  Medicham (was Jynx) @Gold Berry
+       Hi Jump Kick, Zen Headbutt, Take Down, Recover
+  L41  Exeggutor @Gold Berry
+       Leaf Storm, Psychic, Sludge Bomb, Synthesis
+       (was Reflect, Leech Seed, Leaf Storm, Psychic)
+  L41  Slowbro @Leftovers
+       Surf, Psychic, Fire Blast, Slack Off
+       (was Curse, Amnesia, Body Slam, Psychic)
+  L42  Xatu @Twistedspoon
+       Psychic, Air Slash, Shadow Ball, Wish
+       (was Quick Attack, Future Sight, Confuse Ray, Psychic)
+
+Koga (Koga 1, 8 badges)
+  L40  Dustox (was Ariados) @Gold Berry
+       U-turn, Sludge Bomb, Facade, Moonlight
+  L41  Swalot (was Venomoth) @Gold Berry
+       Gunk Shot, Earthquake, Body Slam, Swallow
+  L43  Forretress @Leftovers
+       Bug Bite, Smart Strike, Earthquake, Toxic
+       (was Protect, Swift, Explosion, Spikes)
+  L42  Muk @Gold Berry
+       Gunk Shot, Take Down, Brick Break, Toxic
+       (was Minimize, Screech, Sludge Bomb, Toxic)
+  L44  Crobat @Poison Barb
+       Cross Poison, Wing Attack, Zen Headbutt, Toxic
+       (was Haze, Quick Attack, Wing Attack, Toxic)
+
+Bruno (Bruno 1, 8 badges)
+  L42  Hitmontop @Gold Berry
+       Close Combat, Earthquake, Take Down, Toxic
+       (was Close Combat, Quick Attack, Dig, Detect)
+  L42  Medicham (was Hitmonlee) @Gold Berry
+       Hi Jump Kick, Zen Headbutt, Take Down, Recover
+  L42  Breloom (was Hitmonchan) @Gold Berry
+       Seed Bomb, Brick Break, Take Down, Toxic
+  L43  Onix @Leftovers
+       Rock Slide, Earthquake, Iron Tail, Toxic
+       (was Bind, Earthquake, Sandstorm, Rock Slide)
+  L46  Machamp @Blackbelt I
+       Brick Break, Earthquake, Strength, Bulk Up
+       (was Rock Slide, Bulk Up, Vital Throw, Dynamicpunch)
+
+Karen (Karen 1, 8 badges)
+  L42  Sharpedo (was Umbreon) @Gold Berry
+       Liquidation, Crunch, Earthquake, Toxic
+  L42  Shiftry (was Vileplume) @Gold Berry
+       Leaf Blade, Lash Out, Take Down, Synthesis
+  L45  Gengar @Leftovers
+       Shadow Ball, Sludge Bomb, Psychic, Toxic
+       (was Lick, Spite, Curse, Destiny Bond)
+  L44  Murkrow @Gold Berry
+       Foul Play, Aerial Ace, Take Down, Toxic
+       (was Foul Play, Whirlwind, Assurance, Night Shade)
+  L47  Houndoom @Charcoal
+       Foul Play, Fire Blast, Sludge Bomb, Nasty Plot
+       (was Roar, Foul Play, Flamethrower, Crunch)
+
+Lance (Champion 1, 8 badges)
+  L44  Altaria (was Gyarados) @Gold Berry
+       Breaking Swipe, Aerial Ace, Earthquake, Toxic
+  L47  Dragonite @Gold Berry
+       Dragon Rush, Aerial Ace, Earthquake, Roost
+       (was Thunder Wave, Twister, Thunder, Hyper Beam)
+  L47  Dragonite @Leftovers
+       Dragon Rush, Aerial Ace, Earthquake, Roost
+       (was Thunder Wave, Twister, Blizzard, Hyper Beam)
+  L46  Flygon (was Aerodactyl) @Gold Berry
+       Earthquake, Dragon Claw, Superpower, Toxic
+  L46  Charizard @Gold Berry
+       Fire Blast, Hurricane, Solarbeam, Toxic
+       (was Flamethrower, Flare Blitz, Slash, Hyper Beam)
+  L50  Dragonite @Dragon Scale
+       Dragon Rush, Aerial Ace, Earthquake, Dragon Dance
+       (was Fire Blast, Safeguard, Outrage, Hyper Beam)
+
+Brock (Brock 1, 12 badges)
+  L41  Cradily (was Graveler) @Gold Berry
+       Stone Edge, Seed Bomb, Earthquake, Swords Dance
+  L41  Anorith (was Rhyhorn) @Gold Berry
+       Rock Slide, X Scissor, Body Slam, Swords Dance
+  L42  Omastar @Gold Berry
+       Ancientpower, Surf, Blizzard, Toxic
+       (was Bite, Surf, Protect, Crunch)
+  L44  Onix @Hard Stone
+       Stone Edge, Earthquake, Body Slam, Dragon Dance
+       (was Bind, Rock Slide, Slam, Sandstorm)
+  L42  Kabutops @Leftovers
+       Stone Edge, Liquidation, Body Slam, Swords Dance
+       (was Slash, Surf, Endure, Giga Drain)
+
+Misty (Misty 1, 9 badges)
+  L42  Sharpedo (was Golduck) @Gold Berry
+       Liquidation, Crunch, Earthquake, Toxic
+  L42  Quagsire @Gold Berry
+       Aqua Tail, Earthquake, Body Press, Toxic
+       (was Surf, Amnesia, Earthquake, Rain Dance)
+  L44  Lapras @Leftovers
+       Surf, Icicle Spear, Earthquake, Life Dew
+       (was Surf, Confuse Ray, Blizzard, Rain Dance)
+  L47  Starmie @Mystic Water
+       Hydro Pump, Psychic, Ice Beam, Recover
+       (was Surf, Confuse Ray, Recover, Ice Beam)
+
+Lt.Surge (Lt Surge 1, 8 badges)
+  L44  Raichu @Leftovers
+       Thunderpunch, Take Down, Brick Break, Toxic
+       (was Thunder Wave, Quick Attack, Thunderbolt, Thunder)
+  L40  Electrode @Gold Berry
+       Thunder, Swift, Gyro Ball, Toxic
+       (was Screech, Light Screen, Swift, Selfdestruct)
+  L40  Manectric (was Magneton) @Gold Berry
+       Thunder, Swift, Snarl, Toxic
+  L40  Plusle (was Electrode) @Gold Berry
+       Thunder, Last Resort, Grass Knot, Toxic
+  L46  Electabuzz @Magnet
+       Thunderbolt, Psychic, Swift, Toxic
+       (was Quick Attack, Thunderpunch, Light Screen, Thunder)
+
+Erika (Erika 1, 10 badges)
+  L42  Tangela @Gold Berry
+       Solarbeam, Sludge Bomb, Ancientpower, Toxic
+       (was Vine Whip, Bind, Giga Drain, Sleep Powder)
+  L41  Tropius (was Jumpluff) @Gold Berry
+       Leaf Storm, Hurricane, Earthquake, Toxic
+  L46  Victreebel @Leftovers
+       Leaf Blade, Poison Jab, Lunge, Synthesis
+       (was Sunny Day, Synthesis, Acid, Razor Leaf)
+  L46  Bellossom @Miracle Seed
+       Solarbeam, Moonblast, Sludge Bomb, Quiver Dance
+       (was Sunny Day, Synthesis, Petal Dance, Solarbeam)
+
+Janine (Janine 1, 11 badges)
+  L36  Crobat @Gold Berry
+       Cross Poison, Wing Attack, Crunch, Toxic
+       (was Screech, Supersonic, Tailwind, Wing Attack)
+  L36  Weezing @Gold Berry
+       Sludge Bomb, Body Slam, Gyro Ball, Toxic
+       (was Smog, Sludge Bomb, Toxic, Selfdestruct)
+  L36  Swalot (was Weezing) @Leftovers
+       Gunk Shot, Earthquake, Body Slam, Swords Dance
+  L33  Dustox (was Ariados) @Gold Berry
+       U-turn, Sludge Bomb, Facade, Moonlight
+  L39  Venomoth @Silverpowder
+       Bug Buzz, Sludge Bomb, Psychic, Quiver Dance
+       (was Sleep Powder, Stun Spore, Bug Buzz, Psychic)
+
+Sabrina (Sabrina 1, 9 badges)
+  L46  Espeon @Gold Berry
+       Psychic, Dazzling Gleam, Power Gem, Morning Sun
+       (was Sand Attack, Quick Attack, Swift, Psychic)
+  L46  Gardevoir (was Mr. Mime) @Leftovers
+       Psychic, Dazzling Gleam, Shadow Ball, Calm Mind
+  L48  Alakazam @Twistedspoon
+       Psychic, Dazzling Gleam, Shadow Ball, Recover
+       (was Recover, Future Sight, Psychic, Reflect)
+
+Blaine (Blaine 1, 13 badges)
+  L45  Magcargo @Gold Berry
+       Fire Blast, Power Gem, Earth Power, Recover
+       (was Curse, Smog, Flamethrower, Rock Slide)
+  L45  Camerupt (was Magmar) @Leftovers
+       Eruption, Earth Power, Flash Cannon, Toxic
+  L50  Rapidash @Charcoal
+       Fire Blast, Megahorn, Body Slam, Swords Dance
+       (was Quick Attack, Fire Spin, Megahorn, Fire Blast)
+
+Blue (Blue 1, 15 badges)
+  L56  Salamence (was Pidgeot) @Gold Berry
+       Dragon Claw, Aerial Ace, Double Edge, Dragon Dance
+  L54  Chimecho (was Alakazam) @Gold Berry
+       Psychic, Energy Ball, Hyper Voice, Calm Mind
+  L56  Rhydon @Gold Berry
+       Earthquake, Stone Edge, Megahorn, Swords Dance
+       (was Megahorn, Sandstorm, Rock Slide, Earthquake)
+  L58  Gyarados @Gold Berry
+       Aqua Tail, Hurricane, Earthquake, Dragon Dance
+       (was Twister, Hydro Pump, Rain Dance, Hyper Beam)
+  L58  Exeggutor @Leftovers
+       Leaf Storm, Psychic, Sludge Bomb, Calm Mind
+       (was Sunny Day, Leech Seed, Leaf Storm, Solarbeam)
+  L58  Arcanine @Charcoal
+       Flare Blitz, Wild Charge, Body Slam, Toxic
+       (was Roar, Swift, Flamethrower, Extremespeed)
+
+Red (Red 1, 16 badges)
+  L81  Pikachu @Magnet
+       Wild Charge, Focus Punch, Body Slam, Toxic
+       (was Charm, Quick Attack, Thunderbolt, Thunder)
+  L73  Espeon @Gold Berry
+       Psychic, Hyper Voice, Alluring Voice, Calm Mind
+       (was Mud Slap, Reflect, Swift, Psychic)
+  L75  Snorlax @Gold Berry
+       Last Resort, Focus Punch, Earthquake, Swallow
+       (was Amnesia, Snore, Rest, Body Slam)
+  L77  Venusaur @Gold Berry
+       Leaf Storm, Sludge Bomb, Earth Power, Synthesis
+       (was Sunny Day, Giga Drain, Synthesis, Solarbeam)
+  L77  Charizard @Gold Berry
+       Overheat, Hurricane, Focus Punch, Toxic
+       (was Flamethrower, Flare Blitz, Slash, Fire Spin)
+  L77  Blastoise @Leftovers
+       Hydro Pump, Ice Beam, Focus Punch, Toxic
+       (was Rain Dance, Surf, Blizzard, Whirlpool)
+
+Rival (Rival1 1, 0 badges)
+  L5   Chikorita @Berry
+       Tackle
+
+Rival (Rival1 2, 0 badges)
+  L5   Cyndaquil @Berry
+       Tackle
+
+Rival (Rival1 3, 0 badges)
+  L5   Totodile @Berry
+       Scratch
+
+Rival (Rival1 4, 1 badge)
+  L12  Gulpin (was Gastly) @Berry
+       Sludge, Pound, Yawn, Acid Spray
+  L14  Zubat @Berry
+       Astonish, Leech Life, Absorb, Supersonic
+  L16  Bayleef @Miracle Seed
+       Razor Leaf, Tackle, Synthesis
+
+Rival (Rival1 5, 1 badge)
+  L12  Gulpin (was Gastly) @Berry
+       Sludge, Pound, Yawn, Acid Spray
+  L14  Zubat @Berry
+       Astonish, Leech Life, Absorb, Supersonic
+  L16  Quilava @Charcoal
+       Ember, Quick Attack, Tackle, Fire Spin
+
+Rival (Rival1 6, 1 badge)
+  L12  Gulpin (was Gastly) @Berry
+       Sludge, Pound, Yawn, Acid Spray
+  L14  Zubat @Berry
+       Astonish, Leech Life, Absorb, Supersonic
+  L16  Croconaw @Mystic Water
+       Water Gun, Bite, Scratch
+
+Rival (Rival1 7, 3 badges)
+  L20  Haunter @Berry
+       Shadow Punch, Acid Spray, Payback, Hypnosis
+       (was Lick, Spite, Mean Look, Curse)
+  L18  Gulpin (was Magnemite) @Berry
+       Sludge, Pound, Mud Shot, Yawn
+  L20  Zubat @Berry
+       Poison Fang, Astonish, Leech Life, Supersonic
+       (was Leech Life, Supersonic, Poison Fang, Mean Look)
+  L22  Bayleef @Miracle Seed
+       Magical Leaf, Tackle, Synthesis, Razor Leaf
+       (was Growl, Reflect, Razor Leaf, Poisonpowder)
+
+Rival (Rival1 8, 3 badges)
+  L20  Haunter @Berry
+       Shadow Punch, Acid Spray, Payback, Hypnosis
+       (was Lick, Spite, Mean Look, Curse)
+  L18  Seviper (was Magnemite) @Berry
+       Poison Tail, Bite, Pounce, Trailblaze
+  L20  Zubat @Berry
+       Poison Fang, Astonish, Leech Life, Supersonic
+       (was Leech Life, Supersonic, Poison Fang, Mean Look)
+  L22  Quilava @Charcoal
+       Ember, Quick Attack, Flame Wheel, Flame Charge
+       (was Leer, Smokescreen, Ember, Quick Attack)
+
+Rival (Rival1 9, 3 badges)
+  L20  Haunter @Berry
+       Shadow Punch, Acid Spray, Payback, Hypnosis
+       (was Lick, Spite, Mean Look, Curse)
+  L18  Roselia (was Magnemite) @Berry
+       Magical Leaf, Poison Sting, Weather Ball, Stun Spore
+  L20  Zubat @Berry
+       Poison Fang, Astonish, Leech Life, Supersonic
+       (was Leech Life, Supersonic, Poison Fang, Mean Look)
+  L22  Croconaw @Mystic Water
+       Chilling Water, Flail, Low Kick, Ice Fang
+       (was Leer, Ice Fang, Water Gun, Bite)
+
+Rival (Rival1 10, 5 badges)
+  L30  Golbat @Gold Berry
+       Poison Fang, Wing Attack, Bite, Supersonic
+       (was Leech Life, Bite, Mean Look, Wing Attack)
+  L28  Seviper (was Magnemite) @Gold Berry
+       Poison Fang, Knock Off, Skitter Smack, Glare
+  L30  Swalot (was Haunter) @Gold Berry
+       Gunk Shot, Body Slam, Knock Off, Swallow
+  L32  Sneasel @Leftovers
+       Knock Off, Avalanche, Low Kick, Low Sweep
+       (was Leer, Quick Attack, Taunt, Icy Wind)
+  L32  Meganium @Miracle Seed
+       Magical Leaf, Body Slam, Knock Off, Synthesis
+       (was Reflect, Razor Leaf, Poisonpowder, Body Slam)
+
+Rival (Rival1 11, 5 badges)
+  L30  Swalot (was Golbat) @Gold Berry
+       Gunk Shot, Body Slam, Knock Off, Swallow
+  L28  Seviper (was Magnemite) @Gold Berry
+       Poison Fang, Knock Off, Skitter Smack, Glare
+  L30  Haunter @Gold Berry
+       Shadow Ball, Venoshock, Skitter Smack, Hypnosis
+       (was Lick, Mean Look, Curse, Shadow Ball)
+  L32  Sneasel @Leftovers
+       Knock Off, Avalanche, Low Kick, Low Sweep
+       (was Leer, Quick Attack, Taunt, Icy Wind)
+  L32  Quilava @Charcoal
+       Ember, Swift, Aerial Ace, Fire Fang
+       (was Smokescreen, Ember, Quick Attack, Flame Wheel)
+
+Rival (Rival1 12, 5 badges)
+  L30  Golbat @Gold Berry
+       Poison Fang, Wing Attack, Bite, Supersonic
+       (was Leech Life, Bite, Mean Look, Wing Attack)
+  L28  Seviper (was Magnemite) @Gold Berry
+       Poison Fang, Knock Off, Skitter Smack, Glare
+  L30  Swalot (was Haunter) @Gold Berry
+       Gunk Shot, Body Slam, Knock Off, Swallow
+  L32  Sneasel @Leftovers
+       Knock Off, Avalanche, Low Kick, Low Sweep
+       (was Leer, Quick Attack, Taunt, Icy Wind)
+  L32  Feraligatr @Mystic Water
+       Flip Turn, Crunch, Slash, Flail
+       (was Crunch, Water Gun, Bite, Scary Face)
+
+Rival (Rival1 13, 7 badges)
+  L34  Roselia (was Sneasel) @Gold Berry
+       Grass Knot, Venoshock, Shadow Ball, Toxic
+  L36  Golbat @Leftovers
+       Poison Fang, Wing Attack, Zen Headbutt, Toxic
+       (was Leech Life, Bite, Mean Look, Wing Attack)
+  L35  Swalot (was Magneton) @Gold Berry
+       Gunk Shot, Body Slam, Fire Punch, Swallow
+  L35  Haunter @Gold Berry
+       Shadow Ball, Venoshock, Giga Drain, Toxic
+       (was Mean Look, Curse, Shadow Ball, Confuse Ray)
+  L35  Kadabra @Gold Berry
+       Psychic, Shadow Ball, Grass Knot, Recover
+       (was Disable, Psybeam, Recover, Future Sight)
+  L38  Meganium @Miracle Seed
+       Grass Knot, Body Slam, Zen Headbutt, Synthesis
+       (was Reflect, Razor Leaf, Poisonpowder, Body Slam)
+
+Rival (Rival1 14, 7 badges)
+  L34  Roselia (was Sneasel) @Gold Berry
+       Grass Knot, Venoshock, Shadow Ball, Toxic
+  L36  Golbat @Leftovers
+       Poison Fang, Wing Attack, Zen Headbutt, Toxic
+       (was Leech Life, Bite, Mean Look, Wing Attack)
+  L35  Magneton @Gold Berry
+       Volt Switch, Flash Cannon, Tri Attack, Toxic
+       (was Thundershock, Tri Attack, Thunder Wave, Swift)
+  L35  Haunter @Gold Berry
+       Shadow Ball, Venoshock, Giga Drain, Toxic
+       (was Mean Look, Curse, Shadow Ball, Confuse Ray)
+  L35  Dustox (was Kadabra) @Gold Berry
+       U-turn, Venoshock, Facade, Moonlight
+  L38  Typhlosion @Charcoal
+       Eruption, Shadow Ball, Double Edge, Toxic
+       (was Smokescreen, Ember, Quick Attack, Flame Wheel)
+
+Rival (Rival1 15, 7 badges)
+  L34  Dustox (was Sneasel) @Gold Berry
+       U-turn, Venoshock, Facade, Moonlight
+  L36  Golbat @Leftovers
+       Poison Fang, Wing Attack, Zen Headbutt, Toxic
+       (was Leech Life, Bite, Mean Look, Wing Attack)
+  L34  Roselia (was Magneton) @Gold Berry
+       Grass Knot, Venoshock, Shadow Ball, Toxic
+  L35  Haunter @Gold Berry
+       Shadow Ball, Venoshock, Giga Drain, Toxic
+       (was Mean Look, Curse, Shadow Ball, Confuse Ray)
+  L35  Kadabra @Gold Berry
+       Psychic, Shadow Ball, Grass Knot, Recover
+       (was Disable, Psybeam, Recover, Future Sight)
+  L38  Feraligatr @Mystic Water
+       Flip Turn, Crunch, Ice Punch, Toxic
+       (was Thrash, Water Gun, Scary Face, Slash)
+
+Rival (Rival2 1, 8 badges)
+  L41  Roselia (was Sneasel) @Gold Berry
+       Solarbeam, Sludge Bomb, Shadow Ball, Synthesis
+  L42  Golbat @Gold Berry
+       Sludge Bomb, Wing Attack, Zen Headbutt, Toxic
+       (was Leech Life, Bite, Haze, Wing Attack)
+  L41  Swalot (was Magneton) @Gold Berry
+       Gunk Shot, Earthquake, Body Slam, Swallow
+  L43  Gengar @Gold Berry
+       Shadow Ball, Sludge Bomb, Psychic, Toxic
+       (was Mean Look, Curse, Shadow Ball, Confuse Ray)
+  L43  Alakazam @Leftovers
+       Psychic, Shadow Ball, Grass Knot, Recover
+       (was Disable, Recover, Future Sight, Psychic)
+  L45  Meganium @Miracle Seed
+       Solarbeam, Earthquake, Hyper Beam, Synthesis
+       (was Razor Leaf, Poisonpowder, Body Slam, Light Screen)
+
+Rival (Rival2 2, 8 badges)
+  L41  Seviper (was Sneasel) @Gold Berry
+       Poison Jab, Earthquake, Crunch, Toxic
+  L42  Golbat @Gold Berry
+       Sludge Bomb, Wing Attack, Zen Headbutt, Toxic
+       (was Leech Life, Bite, Haze, Wing Attack)
+  L41  Swalot (was Magneton) @Gold Berry
+       Gunk Shot, Earthquake, Body Slam, Swallow
+  L43  Gengar @Gold Berry
+       Shadow Ball, Sludge Bomb, Psychic, Toxic
+       (was Mean Look, Curse, Shadow Ball, Confuse Ray)
+  L43  Alakazam @Leftovers
+       Psychic, Shadow Ball, Grass Knot, Recover
+       (was Disable, Recover, Future Sight, Psychic)
+  L45  Typhlosion @Charcoal
+       Eruption, Shadow Ball, Double Edge, Toxic
+       (was Smokescreen, Quick Attack, Flame Wheel, Swift)
+
+Rival (Rival2 3, 8 badges)
+  L41  Seviper (was Sneasel) @Gold Berry
+       Poison Jab, Earthquake, Crunch, Toxic
+  L42  Golbat @Gold Berry
+       Sludge Bomb, Wing Attack, Zen Headbutt, Toxic
+       (was Leech Life, Bite, Haze, Wing Attack)
+  L41  Swalot (was Magneton) @Gold Berry
+       Gunk Shot, Earthquake, Body Slam, Swallow
+  L43  Gengar @Gold Berry
+       Shadow Ball, Sludge Bomb, Psychic, Toxic
+       (was Mean Look, Curse, Shadow Ball, Confuse Ray)
+  L43  Alakazam @Leftovers
+       Psychic, Shadow Ball, Grass Knot, Recover
+       (was Disable, Recover, Future Sight, Psychic)
+  L45  Feraligatr @Mystic Water
+       Aqua Tail, Superpower, Earthquake, Toxic
+       (was Superpower, Water Gun, Scary Face, Slash)
+
+Rival (Rival2 4, 10 badges)
+  L45  Roselia (was Sneasel) @Gold Berry
+       Solarbeam, Sludge Bomb, Dazzling Gleam, Synthesis
+  L48  Crobat @Leftovers
+       Cross Poison, Wing Attack, Crunch, Toxic
+       (was Toxic, Bite, Confuse Ray, Wing Attack)
+  L45  Swalot (was Magneton) @Gold Berry
+       Gunk Shot, Earthquake, Body Slam, Swallow
+  L46  Gengar @Gold Berry
+       Shadow Ball, Sludge Bomb, Psychic, Toxic
+       (was Mean Look, Curse, Shadow Ball, Confuse Ray)
+  L46  Alakazam @Gold Berry
+       Psychic, Focus Blast, Dazzling Gleam, Recover
+       (was Recover, Future Sight, Psychic, Reflect)
+  L50  Meganium @Miracle Seed
+       Solarbeam, Earthquake, Hyper Beam, Synthesis
+       (was Giga Drain, Body Slam, Light Screen, Safeguard)
+
+Rival (Rival2 5, 10 badges)
+  L45  Roselia (was Sneasel) @Gold Berry
+       Solarbeam, Sludge Bomb, Dazzling Gleam, Synthesis
+  L48  Crobat @Leftovers
+       Cross Poison, Wing Attack, Crunch, Toxic
+       (was Toxic, Bite, Confuse Ray, Wing Attack)
+  L45  Swalot (was Magneton) @Gold Berry
+       Gunk Shot, Earthquake, Body Slam, Swallow
+  L46  Gengar @Gold Berry
+       Shadow Ball, Sludge Bomb, Psychic, Toxic
+       (was Mean Look, Curse, Shadow Ball, Confuse Ray)
+  L46  Alakazam @Gold Berry
+       Psychic, Focus Blast, Dazzling Gleam, Recover
+       (was Recover, Future Sight, Psychic, Reflect)
+  L50  Typhlosion @Charcoal
+       Eruption, Focus Blast, Shadow Ball, Toxic
+       (was Smokescreen, Quick Attack, Fire Blast, Swift)
+
+Rival (Rival2 6, 10 badges)
+  L45  Roselia (was Sneasel) @Gold Berry
+       Solarbeam, Sludge Bomb, Dazzling Gleam, Synthesis
+  L48  Crobat @Leftovers
+       Cross Poison, Wing Attack, Crunch, Toxic
+       (was Toxic, Bite, Confuse Ray, Wing Attack)
+  L45  Swalot (was Magneton) @Gold Berry
+       Gunk Shot, Earthquake, Body Slam, Swallow
+  L46  Gengar @Gold Berry
+       Shadow Ball, Sludge Bomb, Psychic, Toxic
+       (was Mean Look, Curse, Shadow Ball, Confuse Ray)
+  L46  Alakazam @Gold Berry
+       Psychic, Focus Blast, Dazzling Gleam, Recover
+       (was Recover, Future Sight, Psychic, Reflect)
+  L50  Feraligatr @Mystic Water
+       Aqua Tail, Superpower, Earthquake, Toxic
+       (was Surf, Rain Dance, Slash, Screech)
+
+Executive (Executivem 1, 6 badges)
+  L33  Seviper (was Houndour) @Gold Berry
+       Poison Jab, Facade, Knock Off, Toxic
+  L33  Koffing @Leftovers
+       Sludge Bomb, Facade, Assurance, Toxic
+       (was Tackle, Sludge, Smokescreen, Haze)
+  L35  Houndoom @Charcoal
+       Snarl, Incinerate, Shadow Ball, Nasty Plot
+       (was Ember, Smog, Bite, Fire Fang)
+
+Executive (Executivem 2, 7 badges)
+  L36  Golbat @Sharp Beak
+       Poison Fang, Wing Attack, Zen Headbutt, Toxic
+       (was Leech Life, Bite, Mean Look, Wing Attack)
+
+Executive (Executivem 3, 5 badges)
+  L30  Roselia (was Koffing) @Gold Berry
+       Giga Drain, Venoshock, Weather Ball, Stun Spore
+  L30  Koffing @Gold Berry
+       Sludge, Assurance, Selfdestruct, Venoshock
+       (was Tackle, Selfdestruct, Sludge, Smokescreen)
+  L30  Seviper (was Koffing) @Gold Berry
+       Poison Fang, Knock Off, Skitter Smack, Glare
+  L32  Weezing @Poison Barb
+       Sludge Bomb, Assurance, Selfdestruct, Sludge
+       (was Tackle, Selfdestruct, Sludge, Smokescreen)
+  L30  Koffing @Gold Berry
+       Sludge, Assurance, Selfdestruct, Venoshock
+       (was Tackle, Selfdestruct, Sludge, Smokescreen)
+  L30  Koffing @Leftovers
+       Sludge, Assurance, Selfdestruct, Venoshock
+       (was Tackle, Smog, Sludge, Smokescreen)
+
+Executive (Executivem 4, 3 badges)
+  L22  Roselia (was Zubat) @Berry
+       Magical Leaf, Poison Sting, Weather Ball, Stun Spore
+  L24  Raticate @Pink Bow
+       Take Down, Crunch, Charge Beam, Swords Dance
+  L22  Koffing @Berry
+       Sludge, Assurance, Tackle, Clear Smog
+
+Executive (Executivef 1, 5 badges)
+  L32  Roselia (was Arbok) @Gold Berry
+       Giga Drain, Venoshock, Weather Ball, Stun Spore
+  L32  Vileplume @Leftovers
+       Giga Drain, Venoshock, Moonblast, Moonlight
+       (was Absorb, Sweet Scent, Sleep Powder, Acid)
+  L32  Murkrow @Blackglasses
+       Assurance, Aerial Ace, Hex, Confuse Ray
+       (was Peck, Assurance, Haze, Night Shade)
+
+Executive (Executivef 2, 3 badges)
+  L23  Roselia (was Arbok) @Berry
+       Magical Leaf, Poison Sting, Weather Ball, Stun Spore
+  L23  Gloom @Berry
+       Giga Drain, Acid, Stun Spore, Acid Spray
+       (was Absorb, Sweet Scent, Sleep Powder, Acid)
+  L25  Murkrow @Blackglasses
+       Assurance, Wing Attack, Astonish, Confuse Ray
+       (was Peck, Assurance, Haze, Night Shade)
+
+OTHER TRAINERS WITH A SWAP
+--------------------------
+
+Ross (Scientist 1, 3 badges)
+  L22  Aron (was Koffing)
+  L22  Koffing
+
+Jed (Scientist 3, 2 badges)
+  L20  Magnemite
+  L20  Magnemite
+  L20  Beldum (was Magnemite)
+
+Marc (Scientist 4, 4 badges)
+  L27  Aron (was Magnemite)
+  L27  Magnemite
+  L27  Magnemite
+
+Joey (Youngster 1, 0 badges)
+  L4   Taillow (was Rattata)
+
+Mikey (Youngster 2, 0 badges)
+  L2   Taillow (was Pidgey)
+  L4   Rattata
+
+Albert (Youngster 3, 0 badges)
+  L6   Taillow (was Rattata)
+  L8   Zubat
+
+Samuel (Youngster 5, 0 badges)
+  L7   Swablu (was Rattata)
+  L10  Sandshrew
+  L8   Spearow
+  L8   Spearow
+
+Ian (Youngster 6, 1 badge)
+  L10  Swablu (was Mankey)
+  L12  Diglett
+
+Jimmy (Youngster 10, 6 badges)
+  L33  Swellow (was Raticate)
+  L33  Arbok
+
+Jason (Youngster 12, 6 badges)
+  L33  Swellow (was Sandslash)
+  L33  Crobat
+
+Jack (Schoolboy 1, 1 badge)
+  L12  Lotad (was Oddish)
+  L15  Voltorb
+
+Kipp (Schoolboy 2, 5 badges)
+  L27  Voltorb
+  L27  Cacnea (was Magnemite)
+  L31  Voltorb
+  L31  Magneton
+
+Johnny (Schoolboy 4, 6 badges)
+  L29  Lileep (was Bellsprout)
+  L31  Weepinbell
+  L33  Victreebel
+
+Danny (Schoolboy 5, 5 badges)
+  L31  Jynx
+  L31  Breloom (was Electabuzz)
+  L31  Magmar
+
+Tommy (Schoolboy 6, 6 badges)
+  L32  Tropius (was Xatu)
+  L34  Alakazam
+
+Joe (Schoolboy 8, 6 badges)
+  L33  Tropius (was Tangela)
+  L33  Vaporeon
+
+Billy (Schoolboy 9, 6 badges)
+  L27  Paras
+  L27  Lileep (was Paras)
+  L27  Poliwhirl
+  L35  Ditto
+
+Chad (Schoolboy 10, 2 badges)
+  L19  Tropius (was Mr. Mime)
+
+Nate (Schoolboy 11, 5 badges)
+  L32  Ledian
+  L32  Cacturne (was Exeggutor)
+
+Ricky (Schoolboy 12, 5 badges)
+  L32  Lileep (was Aipom)
+  L32  Ditto
+
+Jack (Schoolboy 13, 1 badge)
+  L14  Seedot (was Oddish)
+  L17  Voltorb
+
+Jack (Schoolboy 14, 5 badges)
+  L28  Grovyle (was Gloom)
+  L31  Electrode
+
+Alan (Schoolboy 15, 1 badge)
+  L17  Lileep (was Tangela)
+  L17  Yanma
+
+Alan (Schoolboy 16, 3 badges)
+  L20  Natu
+  L22  Tangela
+  L20  Lombre (was Quagsire)
+  L25  Yanma
+
+Chad (Schoolboy 17, 2 badges)
+  L19  Mr. Mime
+  L19  Shroomish (was Magnemite)
+
+Chad (Schoolboy 18, 5 badges)
+  L27  Cacnea (was Mr. Mime)
+  L31  Magneton
+
+Jack (Schoolboy 19, 6 badges)
+  L30  Grovyle (was Gloom)
+  L33  Growlithe
+  L33  Electrode
+
+Jack (Schoolboy 20, 7 badges)
+  L35  Electrode
+  L35  Grovyle (was Growlithe)
+  L37  Vileplume
+
+Alan (Schoolboy 21, 4 badges)
+  L27  Natu
+  L27  Breloom (was Tangela)
+  L30  Quagsire
+  L30  Yanma
+
+Alan (Schoolboy 22, 6 badges)
+  L35  Xatu
+  L32  Tangela
+  L32  Tropius (was Yanma)
+  L35  Quagsire
+
+Chad (Schoolboy 23, 6 badges)
+  L30  Cacnea (was Mr. Mime)
+  L34  Magneton
+
+Chad (Schoolboy 24, 7 badges)
+  L34  Cacturne (was Mr. Mime)
+  L38  Magneton
+
+Rod (Bird Keeper 1, 0 badges)
+  L7   Taillow (was Pidgey)
+  L7   Pidgey
+
+Abe (Bird Keeper 2, 0 badges)
+  L9   Swablu (was Spearow)
+
+Bryan (Bird Keeper 3, 1 badge)
+  L12  Swablu (was Pidgey)
+  L14  Pidgeotto
+
+Theo (Bird Keeper 4, 2 badges)
+  L17  Pidgey
+  L15  Taillow (was Pidgey)
+  L19  Pidgey
+  L15  Swablu (was Pidgey)
+  L15  Pidgey
+
+Toby (Bird Keeper 5, 1 badge)
+  L15  Taillow (was Doduo)
+  L16  Doduo
+  L17  Doduo
+
+Denis (Bird Keeper 6, 2 badges)
+  L18  Swablu (was Spearow)
+  L20  Fearow
+  L18  Spearow
+
+Vance (Bird Keeper 7, 3 badges)
+  L25  Swellow (was Pidgeotto)
+  L25  Pidgeotto
+
+Hank (Bird Keeper 8, 6 badges)
+  L12  Taillow (was Pidgey)
+  L34  Pidgeot
+
+Roy (Bird Keeper 9, 6 badges)
+  L29  Swellow (was Fearow)
+  L35  Fearow
+
+Boris (Bird Keeper 10, 5 badges)
+  L30  Doduo
+  L28  Swablu (was Doduo)
+  L32  Dodrio
+
+Bob (Bird Keeper 11, 6 badges)
+  L34  Swellow (was Noctowl)
+
+Peter (Bird Keeper 13, 0 badges)
+  L6   Taillow (was Pidgey)
+  L6   Pidgey
+  L8   Spearow
+
+Bret (Bird Keeper 16, 5 badges)
+  L32  Swellow (was Pidgeotto)
+  L32  Fearow
+
+Vance (Bird Keeper 18, 5 badges)
+  L32  Pidgeotto
+  L32  Swellow (was Pidgeotto)
+
+Vance (Bird Keeper 19, 7 badges)
+  L38  Pidgeot
+  L38  Swellow (was Pidgeot)
+
+Carrie (Lass 1, 2 badges)
+  L18  Treecko (was Snubbull)
+
+Bridget (Lass 2, 1 badge)
+  L15  Nuzleaf (was Jigglypuff)
+  L15  Jigglypuff
+  L15  Jigglypuff
+
+Alice (Lass 3, 6 badges)
+  L30  Gloom
+  L34  Arbok
+  L30  Grovyle (was Gloom)
+
+Krise (Lass 4, 1 badge)
+  L12  Shroomish (was Oddish)
+  L15  Cubone
+
+Connie (Lass 5, 3 badges)
+  L21  Lombre (was Marill)
+
+Linda (Lass 6, 6 badges)
+  L30  Cacnea (was Bulbasaur)
+  L32  Ivysaur
+  L34  Venusaur
+
+Laura (Lass 7, 5 badges)
+  L28  Shiftry (was Gloom)
+  L31  Pidgeotto
+  L31  Bellossom
+
+Shannon (Lass 8, 5 badges)
+  L29  Paras
+  L29  Shiftry (was Paras)
+  L32  Parasect
+
+Michelle (Lass 9, 6 badges)
+  L32  Cacturne (was Skiploom)
+  L33  Hoppip
+  L34  Jumpluff
+
+Dana (Lass 10, 2 badges)
+  L18  Lombre (was Flaaffy)
+  L18  Psyduck
+
+Ellen (Lass 11, 6 badges)
+  L30  Shiftry (was Wigglytuff)
+  L34  Granbull
+
+Connie (Lass 12, 3 badges)
+  L21  Lombre (was Marill)
+
+Dana (Lass 14, 3 badges)
+  L21  Nuzleaf (was Flaaffy)
+  L21  Psyduck
+
+Dana (Lass 15, 4 badges)
+  L29  Ludicolo (was Psyduck)
+  L29  Ampharos
+
+Dana (Lass 16, 5 badges)
+  L32  Ludicolo (was Psyduck)
+  L32  Ampharos
+
+Dana (Lass 17, 7 badges)
+  L36  Ampharos
+  L36  Ludicolo (was Golduck)
+
+Nick (Cooltrainerm 1, 4 badges)
+  L26  Carvanha (was Charmander)
+  L26  Squirtle
+  L26  Bulbasaur
+
+Aaron (Cooltrainerm 2, 3 badges)
+  L24  Ivysaur
+  L24  Marshtomp (was Charmeleon)
+  L24  Wartortle
+
+Paul (Cooltrainerm 3, 6 badges)
+  L34  Dratini
+  L34  Feebas (was Dratini)
+  L34  Dratini
+
+Cody (Cooltrainerm 4, 7 badges)
+  L34  Wailmer (was Horsea)
+  L36  Seadra
+
+Gaven (Cooltrainerm 6, 6 badges)
+  L35  Victreebel
+  L35  Kingler
+  L35  Whiscash (was Flareon)
+
+Gaven (Cooltrainerm 7, 7 badges)
+  L39  Victreebel
+  L39  Kingler @Kings Rock
+  L39  Whiscash (was Flareon)
+
+Ryan (Cooltrainerm 8, 4 badges)
+  L25  Pelipper (was Pidgeot)
+  L27  Electabuzz
+
+Jake (Cooltrainerm 9, 6 badges)
+  L33  Ludicolo (was Parasect)
+  L35  Golduck
+
+Gaven (Cooltrainerm 10, 5 badges)
+  L32  Victreebel
+  L32  Sharpedo (was Kingler)
+  L32  Flareon
+
+Blake (Cooltrainerm 11, 6 badges)
+  L33  Magneton
+  L31  Quagsire
+  L31  Ludicolo (was Exeggcute)
+
+Brian (Cooltrainerm 12, 6 badges)
+  L35  Whiscash (was Sandslash)
+
+Erick (Cooltrainerm 13, 0 badges)
+  L10  Bulbasaur
+  L10  Charmander
+  L10  Mudkip (was Squirtle)
+
+Andy (Cooltrainerm 14, 0 badges)
+  L10  Bulbasaur
+  L10  Charmander
+  L10  Wailmer (was Squirtle)
+
+Tyler (Cooltrainerm 15, 0 badges)
+  L10  Lotad (was Bulbasaur)
+  L10  Charmander
+  L10  Squirtle
+
+Sean (Cooltrainerm 16, 6 badges)
+  L35  Flareon
+  L35  Ludicolo (was Tangela)
+  L35  Tauros
+
+Kevin (Cooltrainerm 17, 7 badges)
+  L38  Rhyhorn
+  L35  Marshtomp (was Charmeleon)
+  L35  Wartortle
+
+Steve (Cooltrainerm 18, 1 badge)
+  L14  Bulbasaur
+  L14  Wailmer (was Charmander)
+  L14  Squirtle
+
+Darin (Cooltrainerm 20, 7 badges)
+  L37  Marshtomp (was Dragonair)
+
+Gwen (Cooltrainerf 1, 4 badges)
+  L26  Eevee
+  L22  Flareon
+  L22  Marshtomp (was Vaporeon)
+  L22  Jolteon
+
+Lois (Cooltrainerf 2, 3 badges)
+  L25  Pelipper (was Skiploom)
+  L25  Ninetales
+
+Lola (Cooltrainerf 4, 7 badges)
+  L34  Feebas (was Dratini)
+  L36  Dragonair
+
+Kate (Cooltrainerf 5, 4 badges)
+  L26  Corphish (was Shellder)
+  L28  Cloyster
+
+Irene (Cooltrainerf 6, 3 badges)
+  L22  Wingull (was Goldeen)
+  L24  Seaking
+
+Kelly (Cooltrainerf 7, 4 badges)
+  L27  Marill
+  L24  Barboach (was Wartortle)
+  L24  Wartortle
+
+Joyce (Cooltrainerf 8, 7 badges)
+  L36  Pikachu
+  L32  Pelipper (was Blastoise)
+
+Reena (Cooltrainerf 10, 6 badges)
+  L31  Pelipper (was Starmie)
+  L33  Nidoqueen
+  L31  Starmie
+
+Megan (Cooltrainerf 11, 5 badges)
+  L32  Ludicolo (was Bulbasaur)
+  L32  Ivysaur
+  L32  Venusaur
+
+Carol (Cooltrainerf 13, 6 badges)
+  L35  Electrode
+  L35  Starmie
+  L35  Crawdaunt (was Ninetales)
+
+Quinn (Cooltrainerf 14, 7 badges)
+  L38  Ivysaur
+  L38  Whiscash (was Starmie)
+
+Emma (Cooltrainerf 15, 4 badges)
+  L28  Carvanha (was Poliwhirl)
+
+Cybil (Cooltrainerf 16, 3 badges)
+  L25  Butterfree
+  L25  Ludicolo (was Bellossom)
+
+Jenn (Cooltrainerf 17, 4 badges)
+  L24  Carvanha (was Staryu)
+  L26  Starmie
+
+Beth (Cooltrainerf 18, 8 badges)
+  L43  Wailord (was Rapidash) @Focus Band
+
+Reena (Cooltrainerf 19, 7 badges)
+  L34  Starmie
+  L36  Nidoqueen
+  L34  Crawdaunt (was Starmie)
+
+Reena (Cooltrainerf 20, 8 badges)
+  L38  Starmie
+  L40  Nidoqueen @Pink Bow
+  L38  Crawdaunt (was Starmie)
+
+Cara (Cooltrainerf 21, 6 badges)
+  L33  Feebas (was Horsea)
+  L33  Horsea
+  L35  Seadra
+
+Victoria (Beauty 1, 1 badge)
+  L9   Azurill (was Sentret)
+  L13  Sentret
+  L17  Sentret
+
+Samantha (Beauty 2, 1 badge)
+  L16  Skitty (was Meowth)
+  L16  Meowth
+
+Julie (Beauty 3, 1 badge)
+  L15  Azurill (was Sentret)
+
+Cassie (Beauty 6, 6 badges)
+  L28  Linoone (was Vileplume)
+  L34  Butterfree
+
+Caroline (Beauty 7, 5 badges)
+  L30  Marill
+  L32  Seel
+  L30  Loudred (was Marill)
+
+Carlene (Beauty 8, 1 badge)
+  L15  Zigzagoon (was Sentret)
+
+Veronica (Beauty 13, 1 badge)
+  L15  Skitty (was Sentret)
+
+Julia (Beauty 14, 6 badges)
+  L32  Kecleon (was Paras)
+  L32  Exeggcute
+  L35  Parasect
+
+Theresa (Beauty 15, 1 badge)
+  L15  Azurill (was Sentret)
+
+Valerie (Beauty 16, 1 badge)
+  L17  Hoppip
+  L17  Swablu (was Skiploom)
+
+Olivia (Beauty 17, 2 badges)
+  L19  Castform (was Corsola)
+
+Andrew (Pokemaniac 2, 3 badges)
+  L24  Marowak
+  L24  Trapinch (was Marowak)
+
+Calvin (Pokemaniac 3, 4 badges)
+  L26  Kecleon (was Kangaskhan)
+
+Shane (Pokemaniac 4, 1 badge)
+  L16  Nidorina
+  L16  Barboach (was Nidorino)
+
+Ron (Pokemaniac 7, 2 badges)
+  L19  Trapinch (was Nidoking)
+
+Ethan (Pokemaniac 8, 5 badges)
+  L31  Trapinch (was Rhyhorn)
+  L31  Rhydon
+
+Brent (Pokemaniac 10, 7 badges)
+  L36  Vigoroth (was Porygon)
+
+Issac (Pokemaniac 11, 1 badge)
+  L12  Spinda (was Lickitung)
+
+Donald (Pokemaniac 12, 0 badges)
+  L10  Slowpoke
+  L10  Baltoy (was Slowpoke)
+
+Zach (Pokemaniac 13, 4 badges)
+  L27  Trapinch (was Rhyhorn)
+
+Miller (Pokemaniac 15, 1 badge)
+  L17  Numel (was Nidoking)
+  L17  Nidoqueen
+
+Grunt (Gruntm 1, 1 badge)
+  L14  Gulpin (was Koffing)
+
+Grunt (Gruntm 2, 0 badges)
+  L7   Whismur (was Rattata)
+  L9   Zubat
+  L9   Zubat
+
+Grunt (Gruntm 3, 3 badges)
+  L24  Raticate
+  L24  Linoone (was Raticate)
+
+Grunt (Gruntm 4, 3 badges)
+  L23  Grimer
+  L23  Gulpin (was Grimer)
+  L25  Muk
+
+Grunt (Gruntm 5, 3 badges)
+  L21  Whismur (was Rattata)
+  L21  Zigzagoon (was Rattata)
+  L23  Rattata
+  L23  Rattata
+  L23  Rattata
+
+Grunt (Gruntm 6, 4 badges)
+  L26  Zubat
+  L26  Gulpin (was Zubat)
+
+Grunt (Gruntm 7, 3 badges)
+  L23  Koffing
+  L23  Grimer
+  L23  Zubat
+  L23  Skitty (was Rattata)
+
+Grunt (Gruntm 9, 4 badges)
+  L24  Linoone (was Raticate)
+  L26  Koffing
+
+Grunt (Gruntm 10, 3 badges)
+  L22  Gulpin (was Zubat)
+  L24  Golbat
+  L22  Grimer
+
+Grunt (Gruntm 11, 3 badges)
+  L23  Roselia (was Muk)
+  L23  Koffing
+  L25  Rattata
+
+Grunt (Gruntm 14, 3 badges)
+  L24  Raticate
+  L24  Seviper (was Golbat)
+
+Grunt (Gruntm 15, 4 badges)
+  L26  Grimer
+  L23  Dustox (was Weezing)
+
+Grunt (Gruntm 16, 1 badge)
+  L16  Whismur (was Rattata)
+  L16  Rattata
+  L16  Rattata
+  L16  Rattata
+
+Grunt (Gruntm 17, 2 badges)
+  L18  Dustox (was Golbat)
+
+Grunt (Gruntm 18, 1 badge)
+  L17  Zigzagoon (was Rattata)
+  L17  Zubat
+  L17  Rattata
+
+Grunt (Gruntm 19, 2 badges)
+  L18  Dustox (was Venonat)
+  L18  Venonat
+
+Grunt (Gruntm 20, 2 badges)
+  L17  Skitty (was Drowzee)
+  L19  Zubat
+
+Grunt (Gruntm 21, 2 badges)
+  L16  Roselia (was Zubat)
+  L17  Grimer
+  L18  Rattata
+
+Grunt (Gruntm 24, 3 badges)
+  L25  Roselia (was Koffing)
+  L25  Koffing
+
+Grunt (Gruntm 25, 3 badges)
+  L24  Koffing
+  L24  Seviper (was Muk)
+
+Grunt (Gruntm 26, 1 badge)
+  L15  Rattata
+  L15  Whismur (was Rattata)
+
+Grunt (Gruntm 28, 2 badges)
+  L19  Zangoose (was Raticate)
+
+Grunt (Gruntm 29, 0 badges)
+  L9   Zigzagoon (was Rattata)
+  L9   Rattata
+
+Grunt (Gruntm 30, 4 badges)
+  L25  Seviper (was Golbat)
+  L25  Golbat
+  L30  Arbok
+
+Preston (Gentleman 1, 2 badges)
+  L18  Numel (was Growlithe)
+  L18  Growlithe
+
+Edward (Gentleman 2, 6 badges)
+  L33  Delcatty (was Persian)
+
+Gregory (Gentleman 3, 7 badges)
+  L37  Pikachu
+  L33  Manectric (was Flaaffy)
+
+Alfred (Gentleman 5, 2 badges)
+  L20  Linoone (was Noctowl)
+
+Colette (Teacher 1, 7 badges)
+  L36  Mawile (was Clefairy)
+
+Hillary (Teacher 2, 7 badges)
+  L32  Zangoose (was Aipom)
+  L36  Cubone
+
+Don (Bug Catcher 1, 0 badges)
+  L3   Caterpie
+  L3   Surskit (was Caterpie)
+
+Rob (Bug Catcher 2, 5 badges)
+  L32  Dustox (was Beedrill)
+  L32  Butterfree
+
+Ed (Bug Catcher 3, 4 badges)
+  L30  Dustox (was Beedrill)
+  L30  Beedrill
+  L30  Beedrill
+
+Wade (Bug Catcher 4, 0 badges)
+  L2   Caterpie
+  L2   Caterpie
+  L3   Weedle
+  L2   Anorith (was Caterpie)
+
+Benny (Bug Catcher 5, 1 badge)
+  L7   Wurmple (was Weedle)
+  L9   Kakuna
+  L12  Beedrill
+
+Al (Bug Catcher 6, 1 badge)
+  L12  Dustox (was Caterpie)
+  L12  Weedle
+
+Arnie (Bug Catcher 8, 1 badge)
+  L15  Dustox (was Venonat)
+
+Ken (Bug Catcher 9, 5 badges)
+  L30  Dustox (was Ariados)
+  L32  Pinsir
+
+Wade (Bug Catcher 10, 0 badges)
+  L9   Cascoon (was Metapod)
+  L9   Metapod
+  L10  Kakuna
+  L9   Metapod
+
+Wade (Bug Catcher 11, 1 badge)
+  L14  Butterfree
+  L14  Dustox (was Butterfree)
+  L15  Beedrill
+  L14  Butterfree
+
+Doug (Bug Catcher 12, 6 badges)
+  L34  Dustox (was Ariados)
+
+Arnie (Bug Catcher 14, 4 badges)
+  L28  Dustox (was Venomoth)
+
+Wade (Bug Catcher 15, 3 badges)
+  L24  Butterfree
+  L24  Butterfree
+  L25  Beedrill
+  L24  Dustox (was Butterfree)
+
+Wade (Bug Catcher 16, 6 badges)
+  L30  Butterfree
+  L30  Dustox (was Butterfree)
+  L32  Beedrill
+  L34  Butterfree
+
+Arnie (Bug Catcher 18, 8 badges)
+  L40  Dustox (was Venomoth)
+
+Wayne (Bug Catcher 19, 0 badges)
+  L8   Anorith (was Ledyba)
+  L10  Paras
+
+Justin (Fisher 1, 1 badge)
+  L5   Magikarp
+  L5   Mudkip (was Magikarp)
+  L15  Magikarp
+  L5   Magikarp
+
+Arnold (Fisher 3, 6 badges)
+  L34  Crawdaunt (was Tentacruel)
+
+Kyle (Fisher 4, 5 badges)
+  L28  Relicanth (was Seaking)
+  L31  Poliwhirl
+  L31  Seaking
+
+Henry (Fisher 5, 0 badges)
+  L8   Poliwag
+  L8   Carvanha (was Poliwag)
+
+Marvin (Fisher 6, 1 badge)
+  L10  Magikarp
+  L10  Wingull (was Gyarados)
+  L15  Magikarp
+  L15  Gyarados
+
+Raymond (Fisher 9, 3 badges)
+  L22  Magikarp
+  L22  Magikarp
+  L22  Spheal (was Magikarp)
+  L22  Magikarp
+
+Wilton (Fisher 10, 3 badges)
+  L23  Spheal (was Goldeen)
+  L23  Goldeen
+  L25  Seaking
+
+Edgar (Fisher 11, 3 badges)
+  L25  Wailmer (was Remoraid)
+  L25  Remoraid
+
+Jonah (Fisher 12, 4 badges)
+  L25  Wingull (was Shellder)
+  L29  Octillery
+  L25  Remoraid
+  L29  Cloyster
+
+Martin (Fisher 13, 5 badges)
+  L32  Barboach (was Remoraid)
+  L32  Remoraid
+
+Stephen (Fisher 14, 5 badges)
+  L25  Barboach (was Magikarp)
+  L25  Magikarp
+  L31  Qwilfish
+  L31  Tentacruel
+
+Barney (Fisher 15, 4 badges)
+  L30  Sharpedo (was Gyarados)
+  L30  Gyarados
+  L30  Gyarados
+
+Ralph (Fisher 17, 2 badges)
+  L17  Relicanth (was Qwilfish)
+  L19  Goldeen
+
+Tully (Fisher 19, 5 badges)
+  L32  Clamperl (was Goldeen)
+  L32  Goldeen
+  L32  Qwilfish
+
+Wilton (Fisher 20, 5 badges)
+  L29  Feebas (was Goldeen)
+  L29  Goldeen
+  L32  Seaking
+
+Scott (Fisher 21, 6 badges)
+  L30  Relicanth (was Qwilfish)
+  L30  Qwilfish
+  L34  Seaking
+
+Wilton (Fisher 22, 7 badges)
+  L34  Sealeo (was Seaking)
+  L34  Seaking
+  L38  Remoraid
+
+Ralph (Fisher 23, 5 badges)
+  L30  Relicanth (was Qwilfish)
+  L32  Goldeen
+
+Ralph (Fisher 24, 7 badges)
+  L35  Luvdisc (was Qwilfish)
+  L39  Seaking
+
+Tully (Fisher 25, 7 badges)
+  L34  Luvdisc (was Seaking)
+  L34  Seaking
+  L37  Qwilfish
+
+Harold (Swimmerm 1, 5 badges)
+  L32  Remoraid
+  L30  Spheal (was Seadra)
+
+Simon (Swimmerm 2, 2 badges)
+  L20  Surskit (was Tentacool)
+  L20  Tentacool
+
+Randall (Swimmerm 3, 2 badges)
+  L18  Surskit (was Shellder)
+  L20  Wartortle
+  L18  Shellder
+
+Charlie (Swimmerm 4, 3 badges)
+  L21  Shellder
+  L19  Corphish (was Tentacool)
+  L19  Tentacruel
+
+George (Swimmerm 5, 2 badges)
+  L16  Corphish (was Tentacool)
+  L17  Tentacool
+  L16  Clamperl (was Tentacool)
+  L19  Staryu
+  L17  Tentacool
+  L19  Remoraid
+
+Kirk (Swimmerm 7, 2 badges)
+  L20  Wingull (was Gyarados)
+  L20  Gyarados
+
+Hal (Swimmerm 9, 3 badges)
+  L24  Surskit (was Seel)
+  L25  Dewgong
+  L24  Seel
+
+Paton (Swimmerm 10, 4 badges)
+  L26  Marshtomp (was Piloswine)
+  L26  Piloswine
+
+Daryl (Swimmerm 11, 3 badges)
+  L24  Shellder
+  L25  Cloyster
+  L24  Corphish (was Shellder)
+
+Walter (Swimmerm 12, 2 badges)
+  L15  Horsea
+  L15  Lotad (was Horsea)
+  L20  Seadra
+
+Tony (Swimmerm 13, 2 badges)
+  L13  Lotad (was Staryu)
+  L18  Starmie
+  L16  Horsea
+
+Jerome (Swimmerm 14, 4 badges)
+  L26  Clamperl (was Seadra)
+  L28  Tentacool
+  L30  Tentacruel
+  L28  Goldeen
+
+Tucker (Swimmerm 15, 6 badges)
+  L30  Clamperl (was Shellder)
+  L34  Cloyster
+
+Rick (Swimmerm 16, 2 badges)
+  L13  Mudkip (was Staryu)
+  L18  Starmie
+  L16  Horsea
+
+Seth (Swimmerm 18, 5 badges)
+  L29  Quagsire
+  L29  Luvdisc (was Octillery)
+  L32  Quagsire
+
+James (Swimmerm 19, 2 badges)
+  L13  Mudkip (was Staryu)
+  L18  Starmie
+  L16  Horsea
+
+Lewis (Swimmerm 20, 2 badges)
+  L13  Luvdisc (was Staryu)
+  L18  Starmie
+  L16  Horsea
+
+Parker (Swimmerm 21, 6 badges)
+  L32  Sealeo (was Horsea)
+  L32  Horsea
+  L35  Seadra
+
+Paula (Swimmerf 2, 2 badges)
+  L19  Staryu
+  L19  Clamperl (was Shellder)
+
+Kaylee (Swimmerf 3, 2 badges)
+  L18  Clamperl (was Goldeen)
+  L20  Goldeen
+  L20  Seaking
+
+Susie (Swimmerf 4, 3 badges)
+  L20  Surskit (was Psyduck)
+  L22  Goldeen
+
+Kara (Swimmerf 6, 2 badges)
+  L20  Staryu
+  L20  Relicanth (was Starmie)
+
+Wendy (Swimmerf 7, 3 badges)
+  L21  Wingull (was Horsea)
+  L21  Horsea
+
+Jill (Swimmerf 9, 4 badges)
+  L28  Spheal (was Dewgong)
+
+Dawn (Swimmerf 12, 6 badges)
+  L34  Sealeo (was Seaking)
+
+Nicole (Swimmerf 14, 5 badges)
+  L29  Marshtomp (was Marill)
+  L29  Marill
+  L32  Lapras
+
+Lori (Swimmerf 15, 5 badges)
+  L32  Sealeo (was Starmie)
+  L32  Starmie
+
+Jody (Swimmerf 16, 2 badges)
+  L20  Relicanth (was Seaking)
+
+Nikki (Swimmerf 17, 4 badges)
+  L28  Corphish (was Seel)
+  L28  Seel
+  L28  Seel
+  L28  Dewgong
+
+Briana (Swimmerf 19, 6 badges)
+  L35  Pelipper (was Seaking)
+  L35  Seaking
+
+Eugene (Sailor 1, 2 badges)
+  L17  Poliwhirl
+  L17  Combusken (was Raticate)
+  L19  Krabby
+
+Huey (Sailor 2, 2 badges)
+  L18  Poliwag
+  L18  Lombre (was Poliwhirl)
+
+Kent (Sailor 4, 2 badges)
+  L18  Carvanha (was Krabby)
+  L20  Krabby
+
+Ernest (Sailor 5, 2 badges)
+  L18  Makuhita (was Machop)
+  L18  Machop
+  L18  Poliwhirl
+
+Jeff (Sailor 6, 5 badges)
+  L32  Raticate
+  L32  Hariyama (was Raticate)
+
+Kenneth (Sailor 8, 4 badges)
+  L28  Machop
+  L28  Meditite (was Machop)
+  L28  Poliwrath
+  L28  Machop
+
+Stanly (Sailor 9, 6 badges)
+  L31  Machop
+  L33  Machoke
+  L26  Wailmer (was Psyduck)
+
+Huey (Sailor 11, 4 badges)
+  L28  Poliwhirl
+  L28  Marshtomp (was Poliwhirl)
+
+Huey (Sailor 12, 6 badges)
+  L34  Poliwhirl
+  L34  Hariyama (was Poliwrath)
+
+Huey (Sailor 13, 7 badges)
+  L38  Politoed
+  L38  Blaziken (was Poliwrath)
+
+Stan (Super Nerd 1, 2 badges)
+  L20  Beldum (was Grimer)
+
+Eric (Super Nerd 2, 0 badges)
+  L11  Aron (was Grimer)
+  L11  Grimer
+
+Gregg (Super Nerd 3, 2 badges)
+  L20  Beldum (was Magnemite)
+  L20  Magnemite
+  L20  Magnemite
+
+Jay (Super Nerd 4, 3 badges)
+  L22  Electrike (was Koffing)
+  L22  Koffing
+
+Sam (Super Nerd 6, 6 badges)
+  L34  Grimer
+  L34  Manectric (was Muk)
+
+Tom (Super Nerd 7, 5 badges)
+  L32  Magnemite
+  L32  Mawile (was Magnemite)
+  L32  Magnemite
+
+Shawn (Super Nerd 9, 6 badges)
+  L31  Magnemite
+  L33  Muk
+  L31  Metang (was Magnemite)
+
+Teru (Super Nerd 10, 0 badges)
+  L7   Electrike (was Magnemite)
+  L11  Voltorb
+  L7   Magnemite
+  L9   Magnemite
+
+Russ (Super Nerd 11, 4 badges)
+  L27  Electrike (was Magnemite)
+  L27  Magnemite
+  L27  Magnemite
+
+Hugh (Super Nerd 13, 7 badges)
+  L39  Metang (was Seadra)
+
+Markus (Super Nerd 14, 2 badges)
+  L19  Beldum (was Slowpoke)
+
+Vincent (Guitarist 2, 6 badges)
+  L27  Electrike (was Magnemite)
+  L33  Voltorb
+  L32  Magnemite
+  L32  Magnemite
+
+Anthony (Hiker 1, 2 badges)
+  L16  Numel (was Geodude)
+  L18  Machamp
+
+Russell (Hiker 2, 0 badges)
+  L4   Nincada (was Geodude)
+  L6   Geodude
+  L8   Geodude
+
+Phillip (Hiker 3, 3 badges)
+  L23  Baltoy (was Geodude)
+  L23  Geodude
+  L23  Graveler
+
+Leonard (Hiker 4, 3 badges)
+  L23  Baltoy (was Geodude)
+  L25  Machop
+
+Anthony (Hiker 5, 0 badges)
+  L11  Geodude
+  L11  Baltoy (was Machop)
+
+Benjamin (Hiker 6, 1 badge)
+  L14  Diglett
+  L14  Nincada (was Geodude)
+  L16  Dugtrio
+
+Erik (Hiker 7, 4 badges)
+  L24  Numel (was Machop)
+  L27  Graveler
+  L27  Machop
+
+Michael (Hiker 8, 3 badges)
+  L25  Geodude
+  L25  Nosepass (was Graveler)
+  L25  Golem
+
+Parry (Hiker 9, 6 badges)
+  L35  Onix
+  L33  Camerupt (was Swinub)
+
+Timothy (Hiker 10, 4 badges)
+  L27  Baltoy (was Diglett)
+  L27  Dugtrio
+
+Bailey (Hiker 11, 1 badge)
+  L13  Anorith (was Geodude)
+  L13  Geodude
+  L13  Geodude
+  L13  Geodude
+  L13  Nincada (was Geodude)
+
+Anthony (Hiker 12, 4 badges)
+  L25  Nosepass (was Graveler)
+  L27  Graveler
+  L29  Machoke
+
+Tim (Hiker 13, 5 badges)
+  L31  Graveler
+  L31  Nosepass (was Graveler)
+  L31  Graveler
+
+Noland (Hiker 14, 6 badges)
+  L31  Whiscash (was Sandslash)
+  L33  Golem
+
+Sidney (Hiker 15, 6 badges)
+  L34  Dugtrio
+  L32  Nosepass (was Onix)
+
+Kenny (Hiker 16, 5 badges)
+  L27  Marshtomp (was Sandslash)
+  L29  Graveler
+  L31  Golem
+  L29  Graveler
+
+Parry (Hiker 19, 7 badges)
+  L35  Piloswine
+  L35  Camerupt (was Dugtrio)
+  L38  Steelix
+
+Anthony (Hiker 21, 5 badges)
+  L30  Graveler
+  L30  Solrock (was Graveler)
+  L32  Machoke
+
+Anthony (Hiker 22, 7 badges)
+  L34  Graveler
+  L36  Golem
+  L34  Camerupt (was Machoke)
+
+Benny (Biker 1, 2 badges)
+  L20  Gulpin (was Koffing)
+  L20  Koffing
+  L20  Koffing
+
+Kazu (Biker 2, 2 badges)
+  L20  Gulpin (was Koffing)
+  L20  Koffing
+  L20  Koffing
+
+Dwayne (Biker 3, 4 badges)
+  L27  Gulpin (was Koffing)
+  L28  Koffing
+  L29  Koffing
+  L30  Koffing
+
+Zeke (Biker 5, 5 badges)
+  L32  Roselia (was Koffing)
+  L32  Koffing
+
+Charles (Biker 6, 4 badges)
+  L30  Koffing
+  L30  Charmeleon
+  L30  Seviper (was Weezing)
+
+Riley (Biker 7, 6 badges)
+  L34  Seviper (was Weezing)
+
+Joel (Biker 8, 5 badges)
+  L32  Magmar
+  L32  Torkoal (was Magmar)
+
+Glenn (Biker 9, 5 badges)
+  L28  Gulpin (was Koffing)
+  L30  Magmar
+  L32  Weezing
+
+Duncan (Burglar 1, 3 badges)
+  L23  Koffing
+  L25  Magmar
+  L23  Seviper (was Koffing)
+
+Eddie (Burglar 2, 4 badges)
+  L26  Growlithe
+  L24  Gulpin (was Koffing)
+
+Corey (Burglar 3, 4 badges)
+  L25  Koffing
+  L28  Magmar
+  L25  Gulpin (was Koffing)
+  L30  Koffing
+
+Otis (Firebreather 1, 5 badges)
+  L29  Torkoal (was Magmar)
+  L32  Weezing
+  L29  Magmar
+
+Ned (Firebreather 3, 1 badge)
+  L15  Koffing
+  L16  Growlithe
+  L15  Gulpin (was Koffing)
+
+Burt (Firebreather 4, 5 badges)
+  L32  Koffing
+  L32  Combusken (was Slugma)
+
+Bill (Firebreather 5, 0 badges)
+  L6   Koffing
+  L6   Gulpin (was Koffing)
+
+Walt (Firebreather 6, 1 badge)
+  L11  Torkoal (was Magmar)
+  L13  Magmar
+
+Ray (Firebreather 7, 0 badges)
+  L9   Torchic (was Vulpix)
+
+Lyle (Firebreather 8, 5 badges)
+  L28  Koffing
+  L31  Flareon
+  L28  Roselia (was Koffing)
+
+Irwin (Juggler 1, 1 badge)
+  L2   Minun (was Voltorb)
+  L6   Voltorb
+  L10  Voltorb
+  L14  Voltorb
+
+Fritz (Juggler 2, 4 badges)
+  L29  Mr. Mime
+  L29  Magmar
+  L29  Manectric (was Machoke)
+
+Horton (Juggler 3, 6 badges)
+  L33  Plusle (was Electrode)
+  L33  Electrode
+  L33  Electrode
+  L33  Electrode
+
+Irwin (Juggler 4, 2 badges)
+  L6   Plusle (was Voltorb)
+  L10  Voltorb
+  L14  Voltorb
+  L18  Voltorb
+
+Irwin (Juggler 5, 4 badges)
+  L18  Plusle (was Voltorb)
+  L22  Voltorb
+  L26  Voltorb
+  L30  Electrode
+
+Irwin (Juggler 6, 4 badges)
+  L18  Minun (was Voltorb)
+  L22  Voltorb
+  L26  Voltorb
+  L30  Electrode
+
+Kenji (Blackbelt T 1, 5 badges)
+  L27  Onix
+  L30  Hitmonlee
+  L27  Meditite (was Onix)
+  L32  Machoke
+
+Yoshi (Blackbelt T 2, 4 badges)
+  L27  Hariyama (was Hitmonlee)
+
+Kenji (Blackbelt T 3, 7 badges)
+  L33  Meditite (was Onix)
+  L38  Machamp
+  L33  Steelix
+  L36  Hitmonlee
+
+Nob (Blackbelt T 5, 3 badges)
+  L25  Machop
+  L25  Hariyama (was Machoke)
+
+Kiyo (Blackbelt T 6, 6 badges)
+  L34  Hitmonlee
+  L34  Combusken (was Hitmonchan)
+
+Lung (Blackbelt T 7, 3 badges)
+  L23  Makuhita (was Mankey)
+  L23  Mankey
+  L25  Primeape
+
+Kenji (Blackbelt T 8, 4 badges)
+  L28  Combusken (was Machoke)
+
+Wai (Blackbelt T 9, 6 badges)
+  L30  Meditite (was Machoke)
+  L32  Machoke
+  L34  Machoke
+
+Nathan (Psychic T 1, 4 badges)
+  L26  Solrock (was Girafarig)
+
+Herman (Psychic T 3, 4 badges)
+  L30  Spoink (was Exeggcute)
+  L30  Exeggcute
+  L30  Exeggutor
+
+Fidel (Psychic T 4, 6 badges)
+  L34  Grumpig (was Xatu)
+
+Norman (Psychic T 6, 2 badges)
+  L17  Wynaut (was Slowpoke)
+  L20  Slowpoke
+
+Mark (Psychic T 7, 1 badge)
+  L13  Spoink (was Abra)
+  L13  Abra
+  L15  Kadabra
+
+Phil (Psychic T 8, 4 badges)
+  L24  Spoink (was Natu)
+  L26  Kadabra
+
+Gilbert (Psychic T 10, 6 badges)
+  L30  Metang (was Starmie)
+  L30  Exeggcute
+  L34  Girafarig
+
+Jared (Psychic T 11, 6 badges)
+  L32  Mr. Mime
+  L32  Spoink (was Exeggcute)
+  L35  Exeggcute
+
+Rodney (Psychic T 12, 6 badges)
+  L29  Lunatone (was Drowzee)
+  L33  Hypno
+
+Liz (Picnicker 1, 0 badges)
+  L9   Roselia (was Nidoran F)
+
+Gina (Picnicker 2, 1 badge)
+  L9   Hoppip
+  L9   Roselia (was Hoppip)
+  L12  Bulbasaur
+
+Cindy (Picnicker 5, 7 badges)
+  L36  Roselia (was Nidoqueen)
+
+Sharon (Picnicker 7, 6 badges)
+  L31  Roselia (was Furret)
+  L33  Rapidash
+
+Gina (Picnicker 9, 1 badge)
+  L14  Hoppip
+  L14  Roselia (was Hoppip)
+  L17  Ivysaur
+
+Erin (Picnicker 10, 1 badge)
+  L16  Roselia (was Ponyta)
+  L16  Ponyta
+
+Liz (Picnicker 11, 1 badge)
+  L15  Roselia (was Weepinbell)
+  L15  Nidorina
+
+Liz (Picnicker 12, 3 badges)
+  L19  Weepinbell
+  L19  Roselia (was Nidorino)
+  L21  Nidoqueen
+
+Heidi (Picnicker 13, 5 badges)
+  L32  Skiploom
+  L32  Roselia (was Skiploom)
+
+Edna (Picnicker 14, 6 badges)
+  L30  Roselia (was Nidorina)
+  L34  Raichu
+
+Gina (Picnicker 15, 4 badges)
+  L26  Roselia (was Skiploom)
+  L26  Skiploom
+  L29  Ivysaur
+
+Tiffany (Picnicker 16, 5 badges)
+  L31  Roselia (was Clefairy)
+
+Erin (Picnicker 18, 5 badges)
+  L32  Roselia (was Ponyta)
+  L32  Ponyta
+
+Erin (Picnicker 21, 7 badges)
+  L36  Ponyta
+  L34  Roselia (was Raichu)
+  L36  Ponyta
+
+Liz (Picnicker 22, 4 badges)
+  L24  Roselia (was Weepinbell)
+  L26  Nidorino
+  L26  Nidoqueen
+
+Liz (Picnicker 23, 5 badges)
+  L30  Roselia (was Weepinbell)
+  L32  Nidoking
+  L32  Nidoqueen
+
+Gina (Picnicker 24, 5 badges)
+  L30  Roselia (was Skiploom)
+  L30  Skiploom
+  L32  Ivysaur
+
+Gina (Picnicker 25, 7 badges)
+  L33  Jumpluff
+  L33  Roselia (was Jumpluff)
+  L38  Venusaur
+
+Tiffany (Picnicker 26, 8 badges)
+  L43  Roselia (was Clefairy)
+
+Ivan (Camper 3, 1 badge)
+  L10  Diglett
+  L10  Nincada (was Zubat)
+  L14  Diglett
+
+Elliot (Camper 4, 1 badge)
+  L13  Baltoy (was Sandshrew)
+  L15  Marill
+
+Barry (Camper 5, 7 badges)
+  L36  Swampert (was Nidoking)
+
+Lloyd (Camper 6, 6 badges)
+  L34  Camerupt (was Nidoking)
+
+Dean (Camper 7, 6 badges)
+  L33  Golduck
+  L31  Whiscash (was Sandslash)
+
+Sid (Camper 8, 5 badges)
+  L32  Dugtrio
+  L29  Primeape
+  L29  Relicanth (was Poliwrath)
+
+Dale (Camper 10, 1 badge)
+  L15  Lunatone (was Nidorino)
+
+Todd (Camper 12, 3 badges)
+  L17  Geodude
+  L17  Solrock (was Geodude)
+  L23  Psyduck
+
+Todd (Camper 13, 4 badges)
+  L23  Solrock (was Geodude)
+  L23  Geodude
+  L26  Psyduck
+
+Thomas (Camper 14, 8 badges)
+  L33  Lairon (was Graveler)
+  L36  Graveler
+  L40  Golbat
+  L42  Golduck
+
+Leroy (Camper 15, 8 badges)
+  L33  Lunatone (was Graveler)
+  L36  Graveler
+  L40  Golbat
+  L42  Golduck
+
+David (Camper 16, 8 badges)
+  L33  Lairon (was Graveler)
+  L36  Graveler
+  L40  Golbat
+  L42  Golduck
+
+John (Camper 17, 8 badges)
+  L33  Lairon (was Graveler)
+  L36  Graveler
+  L40  Golbat
+  L42  Golduck
+
+Spencer (Camper 19, 2 badges)
+  L17  Barboach (was Sandshrew)
+  L17  Sandslash
+  L19  Zubat
+
+Todd (Camper 20, 5 badges)
+  L30  Lunatone (was Graveler)
+  L30  Graveler
+  L30  Slugma
+  L32  Psyduck
+
+Todd (Camper 21, 7 badges)
+  L33  Graveler
+  L33  Lairon (was Graveler)
+  L36  Magcargo
+  L34  Golduck
+
+Quentin (Camper 22, 4 badges)
+  L30  Fearow
+  L30  Primeape
+  L30  Nosepass (was Tauros)
+
+Martha (Medium 1, 2 badges)
+  L18  Duskull (was Gastly)
+  L20  Haunter
+  L20  Gastly
+
+Grace (Medium 2, 2 badges)
+  L20  Sableye (was Haunter)
+  L20  Haunter
+
+Bethany (Medium 3, 3 badges)
+  L25  Sableye (was Haunter)
+
+Ethel (Medium 5, 3 badges)
+  L25  Sableye (was Haunter)
+
+Rebecca (Medium 6, 6 badges)
+  L35  Duskull (was Drowzee)
+  L35  Hypno
+
+Doris (Medium 7, 7 badges)
+  L34  Shuppet (was Slowpoke)
+  L36  Slowbro
+
+Ronald (Boarder 1, 3 badges)
+  L24  Seel
+  L25  Dewgong
+  L24  Spheal (was Seel)
+
+Brad (Boarder 2, 4 badges)
+  L26  Swinub
+  L26  Spheal (was Swinub)
+
+Douglas (Boarder 3, 3 badges)
+  L24  Spheal (was Shellder)
+  L25  Cloyster
+  L24  Shellder
+
+William (Pokefanm 1, 1 badge)
+  L14  Minun (was Raichu) @Berry
+
+Derek (Pokefanm 2, 1 badge)
+  L17  Minun (was Pikachu) @Berry
+
+Joshua (Pokefanm 4, 3 badges)
+  L23  Minun (was Pikachu) @Berry
+  L23  Electrike (was Pikachu) @Berry
+  L23  Pikachu @Berry
+  L23  Pikachu @Berry
+  L23  Pikachu @Berry
+  L23  Pikachu @Berry
+
+Carter (Pokefanm 5, 4 badges)
+  L29  Plusle (was Bulbasaur) @Berry
+  L29  Charmander @Berry
+  L29  Squirtle @Berry
+
+Brandon (Pokefanm 7, 1 badge)
+  L13  Electrike (was Snubbull) @Berry
+
+Jeremy (Pokefanm 8, 4 badges)
+  L28  Meowth @Berry
+  L28  Meowth @Berry
+  L28  Electrike (was Meowth) @Berry
+
+Derek (Pokefanm 10, 2 badges)
+  L19  Electrike (was Pikachu) @Berry
+
+Alex (Pokefanm 12, 4 badges)
+  L29  Manectric (was Nidoking) @Berry
+  L29  Slowking @Berry
+  L29  Seaking @Berry
+
+Georgia (Pokefanf 5, 4 badges)
+  L23  Sentret @Berry
+  L23  Kecleon (was Sentret) @Berry
+  L23  Castform (was Sentret) @Berry
+  L28  Furret @Berry
+  L23  Sentret @Berry
+
+Dirk (Officer 2, 1 badge)
+  L14  Torchic (was Growlithe)
+  L14  Growlithe
+
+Grunt (Gruntf 1, 0 badges)
+  L9   Roselia (was Zubat)
+  L11  Ekans
+
+Grunt (Gruntf 3, 3 badges)
+  L25  Roselia (was Gloom)
+  L25  Gloom
+
+Grunt (Gruntf 4, 3 badges)
+  L21  Ekans
+  L23  Oddish
+  L21  Roselia (was Ekans)
+  L24  Gloom
+
+Grunt (Gruntf 5, 2 badges)
+  L18  Roselia (was Ekans)
+  L18  Gloom

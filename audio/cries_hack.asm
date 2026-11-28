@@ -9962,3 +9962,3511 @@ Cry_Deoxys_Ch8:
 	noise_note 6, 1, -7, 64
 	noise_note 0, 2, 0, 48
 	sound_ret
+
+Cry_Sylveon:
+	channel_count 3
+	channel 5, Cry_Sylveon_Ch5
+	channel 6, Cry_Sylveon_Ch6
+	channel 8, Cry_Sylveon_Ch8
+
+Cry_Sylveon_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 6, 0, 1969
+	square_note 0, 7, 0, 1975
+	square_note 0, 12, 0, 1975
+	square_note 2, 12, -1, 1975
+	square_note 0, 12, 0, 1955
+	square_note 4, 9, 3, 1954
+	square_note 1, 7, 0, 1975
+	square_note 2, 7, -3, 1975
+	square_note 0, 7, 0, 1975
+	square_note 2, 6, -3, 1905
+	square_note 3, 6, 0, 1968
+	square_note 2, 7, 0, 1963
+	square_note 0, 5, 0, 1959
+	square_note 7, 6, -4, 1949
+	square_note 2, 9, 0, 1959
+	square_note 4, 7, 5, 1965
+	square_note 3, 7, -4, 1970
+	square_note 1, 7, 0, 1973
+	square_note 4, 6, 0, 1903
+	square_note 3, 6, 0, 1920
+	square_note 4, 5, 5, 1930
+	square_note 2, 2, 0, 1975
+	square_note 3, 2, 0, 1975
+	square_note 4, 2, 5, 1975
+	sound_ret
+
+Cry_Sylveon_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 3, 3, 4, 1975
+	square_note 1, 2, 0, 1944
+	square_note 0, 7, 0, 1950
+	square_note 1, 12, 0, 1975
+	square_note 3, 4, -1, 1975
+	square_note 1, 2, 0, 1941
+	square_note 3, 2, -4, 1920
+	square_note 2, 6, -3, 1975
+	square_note 0, 1, 0, 1974
+	square_note 2, 1, 0, 1975
+	square_note 3, 1, 0, 1975
+	square_note 7, 2, 0, 1975
+	square_note 1, 2, 0, 1975
+	square_note 9, 1, 0, 1975
+	square_note 1, 1, 0, 1900
+	square_note 4, 6, 0, 1975
+	square_note 0, 1, 0, 1975
+	square_note 2, 6, 0, 1975
+	square_note 0, 1, 0, 1975
+	square_note 3, 6, 2, 1975
+	square_note 4, 1, 0, 1944
+	square_note 1, 1, 0, 1852
+	square_note 1, 1, 0, 1960
+	square_note 2, 1, 0, 1503
+	sound_ret
+
+Cry_Sylveon_Ch8:
+	noise_note 2, 2, 0, 16
+	noise_note 1, 1, 0, 16
+	noise_note 2, 0, 0, 0
+	noise_note 0, 1, 0, 16
+	noise_note 4, 1, 0, 16
+	noise_note 3, 1, -4, 16
+	noise_note 0, 2, 0, 16
+	noise_note 0, 3, 0, 16
+	noise_note 2, 3, 0, 16
+	noise_note 1, 3, 0, 16
+	noise_note 2, 3, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 1, 4, 0, 16
+	noise_note 1, 3, 0, 16
+	noise_note 3, 4, 4, 16
+	noise_note 3, 3, -4, 16
+	noise_note 1, 4, 0, 16
+	noise_note 0, 5, 0, 16
+	noise_note 0, 5, 0, 16
+	noise_note 4, 4, -5, 16
+	noise_note 15, 5, 7, 16
+	noise_note 0, 2, 0, 16
+	noise_note 6, 2, 7, 16
+	noise_note 3, 1, 0, 16
+	sound_ret
+
+Cry_Budew:
+	channel_count 3
+	channel 5, Cry_Budew_Ch5
+	channel 6, Cry_Budew_Ch6
+	channel 8, Cry_Budew_Ch8
+
+Cry_Budew_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 10, 0, 1975
+	square_note 3, 13, -2, 1975
+	square_note 0, 13, 0, 1975
+	square_note 3, 12, 1, 1925
+	square_note 6, 7, -4, 1954
+	square_note 0, 10, 0, 1975
+	square_note 2, 14, 2, 1975
+	square_note 0, 6, 0, 1926
+	square_note 2, 3, -2, 1966
+	square_note 0, 12, 0, 1966
+	square_note 2, 15, 2, 1960
+	square_note 0, 14, 0, 1948
+	square_note 0, 12, 0, 1938
+	square_note 0, 4, 0, 1938
+	square_note 1, 1, 0, 1972
+	square_note 3, 1, 0, 1961
+	square_note 1, 1, 0, 1943
+	square_note 6, 0, 0, 0
+	square_note 0, 1, 0, 1975
+	square_note 0, 6, 0, 1975
+	square_note 2, 7, -2, 1975
+	square_note 0, 10, 0, 1975
+	square_note 0, 14, 0, 1967
+	square_note 0, 9, 0, 1967
+	sound_ret
+
+Cry_Budew_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 8, 0, 1915
+	square_note 1, 11, 0, 1915
+	square_note 4, 11, 0, 1928
+	square_note 2, 8, 2, 1964
+	square_note 4, 4, 5, 1309
+	square_note 0, 4, 0, 1363
+	square_note 0, 7, 0, 1920
+	square_note 0, 9, 0, 1924
+	square_note 2, 12, 0, 1926
+	square_note 0, 5, 0, 1925
+	square_note 1, 3, 0, 1664
+	square_note 1, 1, 0, 1690
+	square_note 1, 2, 0, 1975
+	square_note 2, 8, 1, 1966
+	square_note 0, 2, 0, 1975
+	square_note 4, 0, 0, 0
+	square_note 0, 1, 0, 1972
+	square_note 8, 0, 0, 0
+	square_note 0, 1, 0, 1967
+	square_note 0, 2, 0, 1960
+	square_note 1, 2, 0, 1910
+	square_note 0, 4, 0, 1965
+	square_note 1, 2, 0, 1975
+	square_note 0, 1, 0, 1941
+	sound_ret
+
+Cry_Budew_Ch8:
+	noise_note 1, 3, 0, 32
+	noise_note 1, 8, 0, 16
+	noise_note 0, 6, 0, 16
+	noise_note 0, 2, 0, 32
+	noise_note 0, 7, 0, 16
+	noise_note 0, 10, 0, 16
+	noise_note 0, 7, 0, 16
+	noise_note 0, 5, 0, 16
+	noise_note 0, 1, 0, 32
+	noise_note 0, 1, 0, 48
+	noise_note 5, 0, 0, 0
+	noise_note 1, 1, 0, 32
+	noise_note 2, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	noise_note 0, 2, 0, 32
+	noise_note 3, 4, -4, 16
+	noise_note 3, 4, 2, 16
+	noise_note 2, 0, 0, 0
+	noise_note 0, 1, 0, 16
+	noise_note 10, 0, 0, 0
+	noise_note 0, 1, 0, 16
+	noise_note 4, 5, 0, 16
+	noise_note 0, 6, 0, 16
+	noise_note 0, 4, 0, 16
+	sound_ret
+
+Cry_Roserade:
+	channel_count 3
+	channel 5, Cry_Roserade_Ch5
+	channel 6, Cry_Roserade_Ch6
+	channel 8, Cry_Roserade_Ch8
+
+Cry_Roserade_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 5, 0, 1975
+	square_note 0, 8, 0, 1975
+	square_note 1, 13, 0, 1975
+	square_note 1, 11, 0, 1975
+	square_note 2, 10, 3, 1975
+	square_note 0, 7, 0, 1975
+	square_note 4, 6, 0, 1872
+	square_note 0, 5, 0, 1973
+	square_note 1, 7, 0, 1968
+	square_note 0, 14, 0, 1907
+	square_note 0, 8, 0, 1907
+	square_note 0, 12, 0, 1907
+	square_note 0, 15, 0, 1937
+	square_note 0, 10, 0, 1937
+	square_note 1, 14, 0, 1975
+	square_note 1, 9, 0, 1936
+	square_note 0, 15, 0, 1975
+	square_note 0, 12, 0, 1975
+	square_note 0, 15, 0, 1975
+	square_note 0, 12, 0, 1975
+	square_note 1, 9, 0, 1975
+	square_note 0, 4, 0, 1927
+	square_note 6, 4, 7, 1908
+	square_note 14, 3, 7, 1923
+	sound_ret
+
+Cry_Roserade_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 3, 0, 1797
+	square_note 1, 5, 0, 1790
+	square_note 0, 6, 0, 1788
+	square_note 0, 4, 0, 1937
+	square_note 1, 6, 0, 1937
+	square_note 4, 5, 0, 1937
+	square_note 2, 8, 1, 1972
+	square_note 1, 4, 0, 1907
+	square_note 0, 8, 0, 1907
+	square_note 0, 12, 0, 1959
+	square_note 0, 5, 0, 1961
+	square_note 0, 8, 0, 1965
+	square_note 0, 12, 0, 1965
+	square_note 0, 7, 0, 1965
+	square_note 1, 12, 0, 1937
+	square_note 0, 5, 0, 1937
+	square_note 0, 12, 0, 1937
+	square_note 0, 11, 0, 1959
+	square_note 0, 12, 0, 1937
+	square_note 2, 8, 3, 1936
+	square_note 0, 5, 0, 1936
+	square_note 7, 3, 0, 1936
+	square_note 5, 2, 6, 1948
+	square_note 8, 1, 0, 1890
+	sound_ret
+
+Cry_Roserade_Ch8:
+	noise_note 0, 4, 0, 16
+	noise_note 0, 5, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 0, 3, 0, 16
+	noise_note 1, 6, 0, 16
+	noise_note 2, 4, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 4, 3, 0, 16
+	noise_note 0, 3, 0, 16
+	noise_note 0, 2, 0, 32
+	noise_note 0, 0, 0, 0
+	noise_note 1, 2, 0, 32
+	noise_note 0, 0, 0, 0
+	noise_note 0, 2, 0, 32
+	noise_note 1, 1, 0, 32
+	noise_note 0, 5, 0, 16
+	noise_note 1, 3, 0, 32
+	noise_note 0, 5, 0, 16
+	noise_note 0, 4, 0, 32
+	noise_note 1, 2, 0, 16
+	noise_note 0, 1, 0, 32
+	noise_note 21, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	sound_ret
+
+Cry_Ambipom:
+	channel_count 3
+	channel 5, Cry_Ambipom_Ch5
+	channel 6, Cry_Ambipom_Ch6
+	channel 8, Cry_Ambipom_Ch8
+
+Cry_Ambipom_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 14, 0, 1895
+	square_note 3, 13, -4, 1921
+	square_note 0, 9, 0, 1918
+	square_note 0, 10, 0, 1969
+	square_note 0, 13, 0, 1974
+	square_note 0, 12, 0, 1975
+	square_note 2, 14, 3, 1975
+	square_note 0, 11, 0, 1975
+	square_note 3, 3, 4, 1973
+	square_note 1, 1, 0, 1975
+	square_note 0, 1, 0, 1943
+	square_note 0, 1, 0, 1846
+	square_note 0, 10, 0, 1844
+	square_note 1, 15, 0, 1847
+	square_note 3, 12, 1, 1867
+	square_note 2, 12, -3, 1975
+	square_note 2, 14, 1, 1959
+	square_note 0, 2, 0, 1957
+	square_note 1, 1, 0, 1867
+	square_note 0, 9, 0, 1972
+	square_note 0, 13, 0, 1975
+	square_note 5, 13, 6, 1975
+	square_note 1, 12, 0, 1975
+	square_note 1, 3, 0, 1975
+	sound_ret
+
+Cry_Ambipom_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 2, 10, 0, 1975
+	square_note 2, 9, 3, 1975
+	square_note 1, 4, 0, 1975
+	square_note 0, 4, 0, 1975
+	square_note 0, 7, 0, 1975
+	square_note 2, 2, 0, 1975
+	square_note 0, 2, 0, 1925
+	square_note 4, 1, 0, 1975
+	square_note 0, 0, 0, 0
+	square_note 1, 1, 0, 1975
+	square_note 2, 4, -3, 1975
+	square_note 3, 5, 4, 1975
+	square_note 1, 10, 0, 1948
+	square_note 1, 9, 0, 1951
+	square_note 1, 4, 0, 1866
+	square_note 0, 1, 0, 1880
+	square_note 1, 0, 0, 0
+	square_note 0, 6, 0, 1975
+	square_note 1, 3, 0, 1975
+	square_note 1, 3, 0, 1975
+	square_note 2, 3, 0, 1975
+	square_note 0, 5, 0, 1975
+	square_note 1, 1, 0, 1975
+	square_note 0, 1, 0, 1958
+	sound_ret
+
+Cry_Ambipom_Ch8:
+	noise_note 2, 5, 0, 32
+	noise_note 1, 4, 0, 16
+	noise_note 0, 3, 0, 32
+	noise_note 0, 1, 0, 32
+	noise_note 2, 6, -2, 16
+	noise_note 0, 6, 0, 16
+	noise_note 1, 4, 0, 16
+	noise_note 0, 5, 0, 16
+	noise_note 0, 1, 0, 32
+	noise_note 9, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	noise_note 1, 1, 0, 32
+	noise_note 0, 1, 0, 32
+	noise_note 3, 2, 4, 16
+	noise_note 4, 0, 0, 0
+	noise_note 0, 6, 0, 16
+	noise_note 1, 8, 0, 16
+	noise_note 0, 6, 0, 16
+	noise_note 1, 4, 0, 16
+	noise_note 1, 4, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 0, 3, 0, 16
+	noise_note 0, 1, 0, 48
+	noise_note 0, 2, 0, 32
+	sound_ret
+
+Cry_Mismagius:
+	channel_count 3
+	channel 5, Cry_Mismagius_Ch5
+	channel 6, Cry_Mismagius_Ch6
+	channel 8, Cry_Mismagius_Ch8
+
+Cry_Mismagius_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 7, 0, 1735
+	square_note 0, 13, 0, 1736
+	square_note 1, 13, 0, 1804
+	square_note 7, 13, 7, 1764
+	square_note 3, 12, 0, 1795
+	square_note 1, 14, 0, 1282
+	square_note 1, 12, 0, 1776
+	square_note 1, 13, 0, 1370
+	square_note 2, 12, -3, 1908
+	square_note 2, 13, -3, 1792
+	square_note 2, 13, 0, 1719
+	square_note 1, 13, 0, 1770
+	square_note 7, 15, 2, 1346
+	square_note 2, 11, 0, 1725
+	square_note 1, 13, 0, 1269
+	square_note 2, 12, 3, 1721
+	square_note 3, 10, 0, 1496
+	square_note 3, 9, -4, 1449
+	square_note 3, 9, 0, 1767
+	square_note 1, 8, 0, 1436
+	square_note 6, 9, 2, 1385
+	square_note 0, 5, 0, 1459
+	square_note 3, 4, 4, 1768
+	square_note 8, 3, 7, 1407
+	sound_ret
+
+Cry_Mismagius_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 6, 5, -2, 1776
+	square_note 8, 8, -3, 1255
+	square_note 1, 12, 0, 1787
+	square_note 1, 12, 0, 1205
+	square_note 2, 13, 3, 1787
+	square_note 2, 12, 1, 1975
+	square_note 4, 10, 0, 1808
+	square_note 0, 10, 0, 1357
+	square_note 3, 13, 1, 1739
+	square_note 2, 7, -1, 1963
+	square_note 6, 8, -2, 1813
+	square_note 1, 10, 0, 1975
+	square_note 1, 9, 0, 1822
+	square_note 1, 10, 0, 1515
+	square_note 1, 7, 0, 1769
+	square_note 3, 4, -2, 1901
+	square_note 2, 5, -3, 1374
+	square_note 10, 8, 3, 1757
+	square_note 1, 3, 0, 1907
+	square_note 2, 2, 0, 1776
+	square_note 1, 2, 0, 1914
+	square_note 0, 1, 0, 1975
+	square_note 0, 1, 0, 1918
+	square_note 2, 2, 3, 1748
+	sound_ret
+
+Cry_Mismagius_Ch8:
+	noise_note 5, 2, 6, 32
+	noise_note 19, 1, -7, 32
+	noise_note 6, 1, -7, 32
+	noise_note 2, 1, -3, 48
+	noise_note 2, 2, -2, 32
+	noise_note 3, 3, 0, 32
+	noise_note 0, 4, 0, 32
+	noise_note 2, 4, 3, 32
+	noise_note 3, 3, 4, 32
+	noise_note 3, 3, 0, 32
+	noise_note 0, 3, 0, 32
+	noise_note 0, 2, 0, 32
+	noise_note 1, 3, 0, 32
+	noise_note 2, 3, 0, 32
+	noise_note 0, 3, 0, 16
+	noise_note 0, 3, 0, 32
+	noise_note 1, 2, 0, 32
+	noise_note 2, 2, 0, 32
+	noise_note 0, 3, 0, 32
+	noise_note 6, 3, 4, 16
+	noise_note 3, 1, 0, 16
+	noise_note 0, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	noise_note 0, 2, 0, 16
+	sound_ret
+
+Cry_Honchkrow:
+	channel_count 3
+	channel 5, Cry_Honchkrow_Ch5
+	channel 6, Cry_Honchkrow_Ch6
+	channel 8, Cry_Honchkrow_Ch8
+
+Cry_Honchkrow_Ch5:
+	duty_cycle_pattern 2, 1, 2, 1
+	square_note 0, 11, 0, 1082
+	square_note 0, 15, 0, 1125
+	square_note 2, 14, 3, 1369
+	square_note 0, 13, 0, 1496
+	square_note 2, 13, -3, 1948
+	square_note 0, 12, 0, 1594
+	square_note 2, 13, 2, 1248
+	square_note 1, 12, 0, 1344
+	square_note 4, 11, -5, 1358
+	square_note 2, 12, -3, 1285
+	square_note 1, 12, 0, 1577
+	square_note 1, 12, 0, 1552
+	square_note 4, 11, -5, 1500
+	square_note 8, 12, 0, 1926
+	square_note 4, 12, 3, 1380
+	square_note 0, 11, 0, 812
+	square_note 0, 11, 0, 1919
+	square_note 0, 11, 0, 844
+	square_note 4, 11, 5, 1921
+	square_note 4, 10, 5, 1907
+	square_note 2, 7, 3, 1910
+	square_note 1, 5, 0, 1504
+	square_note 4, 4, 3, 1289
+	square_note 3, 2, 4, 1417
+	sound_ret
+
+Cry_Honchkrow_Ch6:
+	duty_cycle_pattern 1, 2, 1, 2
+	square_note 4, 6, -1, 1935
+	square_note 1, 12, 0, 1446
+	square_note 0, 12, 0, 1018
+	square_note 4, 10, 0, 1621
+	square_note 1, 10, 0, 1923
+	square_note 1, 10, 0, 1727
+	square_note 2, 11, 0, 1925
+	square_note 2, 11, -2, 1633
+	square_note 1, 11, 0, 1187
+	square_note 2, 11, 3, 1558
+	square_note 2, 10, -3, 1067
+	square_note 10, 10, 0, 1444
+	square_note 2, 11, 0, 1917
+	square_note 2, 9, 0, 1386
+	square_note 0, 9, 0, 1912
+	square_note 0, 11, 0, 1375
+	square_note 0, 10, 0, 1912
+	square_note 0, 9, 0, 883
+	square_note 0, 9, 0, 1918
+	square_note 3, 9, 4, 1050
+	square_note 0, 5, 0, 832
+	square_note 3, 6, 1, 1512
+	square_note 9, 5, 3, 1904
+	square_note 0, 1, 0, 872
+	sound_ret
+
+Cry_Honchkrow_Ch8:
+	noise_note 1, 0, 0, 0
+	noise_note 0, 1, 0, 64
+	noise_note 0, 2, 0, 48
+	noise_note 0, 4, 0, 48
+	noise_note 1, 3, 0, 48
+	noise_note 0, 3, 0, 48
+	noise_note 3, 2, 0, 48
+	noise_note 8, 3, 0, 48
+	noise_note 7, 3, 7, 48
+	noise_note 0, 1, 0, 48
+	noise_note 2, 2, 0, 48
+	noise_note 0, 2, 0, 48
+	noise_note 1, 2, 0, 48
+	noise_note 2, 3, 0, 48
+	noise_note 15, 3, 7, 48
+	noise_note 1, 1, 0, 48
+	noise_note 14, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	sound_ret
+
+Cry_Chingling:
+	channel_count 3
+	channel 5, Cry_Chingling_Ch5
+	channel 6, Cry_Chingling_Ch6
+	channel 8, Cry_Chingling_Ch8
+
+Cry_Chingling_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 10, 0, 1960
+	square_note 2, 12, 0, 1923
+	square_note 4, 12, 3, 1946
+	square_note 3, 12, -1, 1938
+	square_note 1, 10, 0, 1933
+	square_note 2, 13, 1, 1930
+	square_note 2, 10, 0, 1923
+	square_note 3, 7, -4, 1890
+	square_note 2, 13, 3, 1890
+	square_note 1, 8, 0, 1930
+	square_note 1, 10, 0, 1899
+	square_note 1, 9, 0, 1936
+	square_note 1, 10, 0, 1899
+	square_note 1, 9, 0, 1936
+	square_note 1, 13, 0, 1908
+	square_note 1, 10, 0, 1943
+	square_note 0, 12, 0, 1915
+	square_note 0, 7, 0, 1915
+	square_note 0, 12, 0, 1937
+	square_note 0, 14, 0, 1949
+	square_note 2, 11, -3, 1937
+	square_note 0, 6, 0, 1937
+	square_note 19, 5, 7, 1975
+	square_note 7, 2, 0, 1975
+	sound_ret
+
+Cry_Chingling_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 2, 4, -1, 1975
+	square_note 1, 8, 0, 1954
+	square_note 0, 10, 0, 1915
+	square_note 7, 7, -2, 1975
+	square_note 2, 9, 0, 1934
+	square_note 1, 11, 0, 1881
+	square_note 2, 8, 0, 1975
+	square_note 3, 6, -2, 1969
+	square_note 0, 9, 0, 1930
+	square_note 0, 8, 0, 1975
+	square_note 0, 9, 0, 1930
+	square_note 0, 8, 0, 1975
+	square_note 0, 9, 0, 1930
+	square_note 0, 9, 0, 1974
+	square_note 0, 9, 0, 1930
+	square_note 0, 7, 0, 1974
+	square_note 0, 9, 0, 1936
+	square_note 1, 9, 0, 1974
+	square_note 7, 7, 0, 1975
+	square_note 5, 4, -6, 1962
+	square_note 10, 4, 4, 1951
+	square_note 0, 1, 0, 1975
+	square_note 14, 1, 0, 1954
+	square_note 0, 1, 0, 1975
+	sound_ret
+
+Cry_Chingling_Ch8:
+	noise_note 1, 6, 0, 16
+	noise_note 1, 6, 0, 16
+	noise_note 3, 7, 2, 16
+	noise_note 6, 7, 7, 16
+	noise_note 3, 7, 4, 16
+	noise_note 1, 6, 0, 16
+	noise_note 1, 6, 0, 16
+	noise_note 0, 5, 0, 16
+	noise_note 0, 6, 0, 16
+	noise_note 1, 5, 0, 16
+	noise_note 1, 4, 0, 16
+	noise_note 3, 4, -2, 16
+	noise_note 1, 4, 0, 16
+	noise_note 1, 5, 0, 16
+	noise_note 1, 4, 0, 16
+	noise_note 1, 5, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 0, 5, 0, 16
+	noise_note 1, 7, 0, 16
+	noise_note 4, 5, 5, 16
+	noise_note 0, 3, 0, 16
+	noise_note 6, 3, 0, 16
+	noise_note 6, 3, 7, 16
+	noise_note 13, 2, 0, 16
+	sound_ret
+
+Cry_Bonsly:
+	channel_count 3
+	channel 5, Cry_Bonsly_Ch5
+	channel 6, Cry_Bonsly_Ch6
+	channel 8, Cry_Bonsly_Ch8
+
+Cry_Bonsly_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 10, 0, 1768
+	square_note 3, 13, 0, 1820
+	square_note 0, 15, 0, 1824
+	square_note 1, 11, 0, 1824
+	square_note 0, 8, 0, 1817
+	square_note 0, 6, 0, 1817
+	square_note 1, 4, 0, 1819
+	square_note 0, 5, 0, 1830
+	square_note 1, 11, 0, 1845
+	square_note 2, 11, 0, 1893
+	square_note 0, 9, 0, 1887
+	square_note 4, 11, -5, 1890
+	square_note 1, 10, 0, 1891
+	square_note 13, 8, 2, 1890
+	square_note 0, 2, 0, 1884
+	sound_ret
+
+Cry_Bonsly_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 10, 0, 1822
+	square_note 0, 7, 0, 1933
+	square_note 4, 5, 5, 1934
+	square_note 0, 4, 0, 1939
+	square_note 0, 2, 0, 1942
+	square_note 0, 2, 0, 1975
+	square_note 0, 2, 0, 1942
+	square_note 0, 1, 0, 1975
+	square_note 0, 5, 0, 1929
+	square_note 0, 10, 0, 1900
+	square_note 0, 8, 0, 1888
+	square_note 0, 10, 0, 1888
+	square_note 0, 8, 0, 1888
+	square_note 0, 8, 0, 1971
+	square_note 0, 6, 0, 1842
+	square_note 2, 5, 0, 1968
+	square_note 0, 6, 0, 1972
+	square_note 0, 7, 0, 1967
+	square_note 2, 5, 3, 1967
+	square_note 0, 4, 0, 1970
+	square_note 1, 6, 0, 1971
+	square_note 0, 4, 0, 1968
+	square_note 0, 3, 0, 1971
+	square_note 8, 2, 7, 1966
+	sound_ret
+
+Cry_Bonsly_Ch8:
+	noise_note 4, 5, 0, 16
+	noise_note 1, 4, 0, 32
+	noise_note 0, 3, 0, 32
+	noise_note 0, 3, 0, 16
+	noise_note 2, 2, 0, 16
+	noise_note 0, 5, 0, 16
+	noise_note 0, 9, 0, 16
+	noise_note 2, 7, 0, 16
+	noise_note 0, 6, 0, 16
+	noise_note 0, 6, 0, 16
+	noise_note 4, 6, 3, 16
+	noise_note 6, 4, 4, 16
+	noise_note 3, 2, 0, 16
+	noise_note 0, 1, 0, 32
+	noise_note 1, 1, 0, 32
+	noise_note 0, 1, 0, 32
+	noise_note 0, 1, 0, 32
+	noise_note 0, 2, 0, 16
+	sound_ret
+
+Cry_MimeJr:
+	channel_count 3
+	channel 5, Cry_MimeJr_Ch5
+	channel 6, Cry_MimeJr_Ch6
+	channel 8, Cry_MimeJr_Ch8
+
+Cry_MimeJr_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 13, 0, 1817
+	square_note 0, 15, 0, 1820
+	square_note 0, 13, 0, 1829
+	square_note 0, 15, 0, 1829
+	square_note 1, 9, 0, 1825
+	square_note 2, 15, 3, 1877
+	square_note 2, 14, -3, 1969
+	square_note 0, 12, 0, 1969
+	square_note 3, 12, 0, 1957
+	square_note 1, 11, 0, 1941
+	square_note 0, 12, 0, 1945
+	square_note 1, 12, 0, 1965
+	square_note 0, 12, 0, 1951
+	square_note 1, 12, 0, 1944
+	square_note 0, 12, 0, 1960
+	square_note 2, 13, -3, 1967
+	square_note 1, 14, 0, 1945
+	square_note 0, 14, 0, 1962
+	square_note 1, 13, 0, 1965
+	square_note 0, 10, 0, 1944
+	square_note 2, 10, 2, 1938
+	square_note 0, 6, 0, 1946
+	square_note 0, 3, 0, 1955
+	square_note 0, 2, 0, 1960
+	sound_ret
+
+Cry_MimeJr_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 2, 10, 0, 1927
+	square_note 2, 10, 2, 1934
+	square_note 1, 6, 0, 1975
+	square_note 0, 14, 0, 1969
+	square_note 1, 12, 0, 1894
+	square_note 0, 15, 0, 1895
+	square_note 0, 12, 0, 1899
+	square_note 0, 11, 0, 1952
+	square_note 0, 12, 0, 1974
+	square_note 0, 8, 0, 1975
+	square_note 0, 5, 0, 1974
+	square_note 2, 7, 3, 1975
+	square_note 1, 3, 0, 1947
+	square_note 0, 3, 0, 1975
+	square_note 2, 6, 1, 1975
+	square_note 1, 2, 0, 1941
+	square_note 1, 1, 0, 1975
+	square_note 0, 3, 0, 1975
+	square_note 0, 1, 0, 1966
+	square_note 0, 3, 0, 1975
+	square_note 0, 1, 0, 1968
+	square_note 3, 2, 0, 1971
+	square_note 0, 1, 0, 1975
+	sound_ret
+
+Cry_MimeJr_Ch8:
+	noise_note 2, 7, 3, 16
+	noise_note 0, 3, 0, 16
+	noise_note 0, 1, 0, 32
+	noise_note 0, 4, 0, 16
+	noise_note 0, 7, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 2, 6, 2, 16
+	noise_note 0, 7, 0, 16
+	noise_note 0, 10, 0, 16
+	noise_note 2, 8, 3, 16
+	noise_note 0, 5, 0, 16
+	noise_note 0, 5, 0, 16
+	noise_note 1, 3, 0, 16
+	noise_note 1, 3, 0, 16
+	noise_note 17, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	sound_ret
+
+Cry_Happiny:
+	channel_count 3
+	channel 5, Cry_Happiny_Ch5
+	channel 6, Cry_Happiny_Ch6
+	channel 8, Cry_Happiny_Ch8
+
+Cry_Happiny_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 2, 13, 0, 1925
+	square_note 0, 8, 0, 1918
+	square_note 0, 5, 0, 1899
+	square_note 2, 12, -3, 1900
+	square_note 0, 11, 0, 1901
+	square_note 2, 14, 2, 1952
+	square_note 0, 6, 0, 1904
+	square_note 2, 1, 0, 1901
+	square_note 0, 4, 0, 1901
+	square_note 1, 14, 0, 1919
+	square_note 0, 14, 0, 1951
+	square_note 1, 8, 0, 1975
+	square_note 1, 14, 0, 1975
+	square_note 1, 12, 0, 1975
+	square_note 1, 15, 0, 1966
+	square_note 0, 12, 0, 1975
+	square_note 1, 12, 0, 1975
+	square_note 0, 4, 0, 1943
+	sound_ret
+
+Cry_Happiny_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 11, 0, 1975
+	square_note 0, 11, 0, 1975
+	square_note 0, 7, 0, 1895
+	square_note 0, 4, 0, 1895
+	square_note 2, 10, -3, 1974
+	square_note 0, 9, 0, 1973
+	square_note 0, 13, 0, 1973
+	square_note 0, 11, 0, 1776
+	square_note 0, 3, 0, 1974
+	square_note 0, 6, 0, 1974
+	square_note 2, 1, 0, 1974
+	square_note 0, 4, 0, 1975
+	square_note 1, 12, 0, 1975
+	square_note 0, 9, 0, 1975
+	square_note 0, 7, 0, 1943
+	square_note 0, 5, 0, 1891
+	square_note 1, 11, 0, 1891
+	square_note 1, 11, 0, 1880
+	square_note 0, 12, 0, 1882
+	square_note 0, 10, 0, 1968
+	square_note 0, 5, 0, 1968
+	square_note 1, 3, 0, 1453
+	square_note 0, 4, 0, 1975
+	sound_ret
+
+Cry_Happiny_Ch8:
+	noise_note 0, 1, 0, 32
+	noise_note 2, 0, 0, 0
+	noise_note 0, 3, 0, 16
+	noise_note 0, 4, 0, 32
+	noise_note 1, 0, 0, 0
+	noise_note 1, 3, 0, 32
+	noise_note 0, 3, 0, 16
+	noise_note 0, 3, 0, 16
+	noise_note 0, 1, 0, 16
+	noise_note 2, 0, 0, 0
+	noise_note 0, 2, 0, 32
+	noise_note 0, 3, 0, 32
+	noise_note 2, 0, 0, 0
+	noise_note 0, 4, 0, 16
+	noise_note 0, 3, 0, 32
+	noise_note 0, 4, 0, 16
+	noise_note 1, 3, 0, 32
+	noise_note 0, 4, 0, 16
+	noise_note 0, 2, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 1, 3, 0, 16
+	noise_note 0, 2, 0, 16
+	sound_ret
+
+Cry_Munchlax:
+	channel_count 3
+	channel 5, Cry_Munchlax_Ch5
+	channel 6, Cry_Munchlax_Ch6
+	channel 8, Cry_Munchlax_Ch8
+
+Cry_Munchlax_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 12, 0, 1668
+	square_note 0, 15, 0, 1873
+	square_note 0, 12, 0, 1873
+	square_note 0, 14, 0, 1846
+	square_note 0, 13, 0, 1662
+	square_note 2, 12, -2, 1816
+	square_note 0, 12, 0, 1799
+	square_note 0, 12, 0, 1753
+	square_note 0, 9, 0, 1799
+	square_note 0, 13, 0, 1753
+	square_note 1, 12, 0, 1598
+	square_note 1, 13, 0, 1895
+	square_note 1, 13, 0, 1758
+	square_note 2, 13, 3, 1872
+	square_note 0, 13, 0, 1864
+	square_note 0, 13, 0, 1850
+	square_note 0, 11, 0, 1850
+	square_note 1, 12, 0, 1867
+	square_note 0, 10, 0, 1859
+	square_note 0, 7, 0, 1859
+	square_note 0, 9, 0, 1859
+	square_note 0, 6, 0, 1867
+	square_note 0, 4, 0, 1702
+	square_note 0, 3, 0, 1676
+	sound_ret
+
+Cry_Munchlax_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 9, 0, 1836
+	square_note 0, 12, 0, 1836
+	square_note 0, 14, 0, 1833
+	square_note 0, 10, 0, 1833
+	square_note 1, 12, 0, 1858
+	square_note 0, 10, 0, 1844
+	square_note 3, 12, 0, 1565
+	square_note 0, 8, 0, 1529
+	square_note 0, 10, 0, 1529
+	square_note 0, 11, 0, 1767
+	square_note 0, 9, 0, 1767
+	square_note 1, 12, 0, 1671
+	square_note 0, 12, 0, 1621
+	square_note 4, 12, 0, 1711
+	square_note 0, 11, 0, 1744
+	square_note 1, 10, 0, 1760
+	square_note 0, 11, 0, 1760
+	square_note 0, 9, 0, 1731
+	square_note 2, 7, 3, 1785
+	square_note 0, 3, 0, 1866
+	square_note 0, 3, 0, 1885
+	sound_ret
+
+Cry_Munchlax_Ch8:
+	noise_note 2, 7, 3, 32
+	noise_note 1, 7, 0, 32
+	noise_note 1, 6, 0, 32
+	noise_note 7, 5, -7, 48
+	noise_note 0, 7, 0, 32
+	noise_note 0, 8, 0, 32
+	noise_note 4, 9, 3, 32
+	noise_note 1, 9, 0, 32
+	noise_note 0, 6, 0, 32
+	noise_note 1, 8, 0, 32
+	noise_note 2, 6, 3, 32
+	noise_note 0, 4, 0, 32
+	noise_note 0, 2, 0, 32
+	noise_note 0, 2, 0, 32
+	sound_ret
+
+Cry_Mantyke:
+	channel_count 3
+	channel 5, Cry_Mantyke_Ch5
+	channel 6, Cry_Mantyke_Ch6
+	channel 8, Cry_Mantyke_Ch8
+
+Cry_Mantyke_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 9, 0, 1392
+	square_note 0, 11, 0, 1502
+	square_note 0, 15, 0, 1560
+	square_note 0, 13, 0, 1560
+	square_note 0, 11, 0, 1560
+	square_note 2, 14, 0, 1649
+	square_note 0, 14, 0, 1617
+	square_note 0, 11, 0, 1590
+	square_note 1, 13, 0, 1577
+	square_note 0, 12, 0, 1571
+	square_note 0, 10, 0, 1583
+	square_note 0, 10, 0, 1632
+	square_note 1, 11, 0, 1659
+	square_note 0, 12, 0, 1626
+	square_note 0, 10, 0, 1626
+	square_note 1, 8, 0, 1950
+	square_note 2, 8, 3, 1559
+	square_note 0, 5, 0, 1574
+	square_note 0, 5, 0, 1656
+	square_note 1, 4, 0, 1674
+	square_note 3, 3, 4, 1937
+	sound_ret
+
+Cry_Mantyke_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 8, 0, 1596
+	square_note 0, 8, 0, 1643
+	square_note 0, 8, 0, 1809
+	square_note 0, 7, 0, 1975
+	square_note 2, 10, -2, 1975
+	square_note 0, 10, 0, 1907
+	square_note 1, 8, 0, 1907
+	square_note 0, 12, 0, 1812
+	square_note 0, 8, 0, 1812
+	square_note 1, 7, 0, 1967
+	square_note 1, 7, 0, 1910
+	square_note 1, 7, 0, 1860
+	square_note 0, 9, 0, 1933
+	square_note 1, 5, 0, 1933
+	square_note 0, 7, 0, 1942
+	square_note 0, 5, 0, 1942
+	square_note 4, 4, 0, 1931
+	square_note 1, 3, 0, 1623
+	square_note 1, 1, 0, 1975
+	sound_ret
+
+Cry_Mantyke_Ch8:
+	noise_note 1, 2, 0, 48
+	noise_note 0, 1, 0, 48
+	noise_note 0, 1, 0, 48
+	noise_note 0, 3, 0, 32
+	noise_note 1, 4, 0, 32
+	noise_note 0, 4, 0, 32
+	noise_note 0, 5, 0, 32
+	noise_note 2, 5, -3, 16
+	noise_note 0, 6, 0, 16
+	noise_note 0, 7, 0, 16
+	noise_note 0, 7, 0, 16
+	noise_note 2, 6, 2, 16
+	noise_note 0, 4, 0, 16
+	noise_note 1, 4, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 1, 4, 0, 16
+	noise_note 1, 2, 0, 16
+	noise_note 0, 1, 0, 16
+	noise_note 0, 1, 0, 16
+	noise_note 0, 1, 0, 16
+	noise_note 2, 1, 0, 16
+	sound_ret
+
+Cry_Weavile:
+	channel_count 3
+	channel 5, Cry_Weavile_Ch5
+	channel 6, Cry_Weavile_Ch6
+	channel 8, Cry_Weavile_Ch8
+
+Cry_Weavile_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 8, 0, 1959
+	square_note 0, 11, 0, 1959
+	square_note 1, 8, 0, 1902
+	square_note 0, 13, 0, 1907
+	square_note 0, 13, 0, 1921
+	square_note 0, 10, 0, 1936
+	square_note 1, 11, 0, 1959
+	square_note 0, 11, 0, 1969
+	square_note 0, 15, 0, 1975
+	square_note 0, 12, 0, 1975
+	square_note 1, 9, 0, 1975
+	square_note 1, 10, 0, 1975
+	square_note 1, 8, 0, 1975
+	square_note 1, 9, 0, 1975
+	square_note 0, 10, 0, 1975
+	square_note 2, 11, 0, 1975
+	square_note 0, 10, 0, 1724
+	square_note 0, 10, 0, 1689
+	square_note 0, 9, 0, 1724
+	square_note 3, 11, -4, 1670
+	square_note 1, 11, 0, 1687
+	square_note 8, 10, 5, 1716
+	square_note 0, 5, 0, 1720
+	square_note 0, 3, 0, 1115
+	sound_ret
+
+Cry_Weavile_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 8, 0, 1975
+	square_note 0, 11, 0, 1975
+	square_note 0, 7, 0, 1975
+	square_note 2, 9, 3, 1975
+	square_note 2, 9, 1, 1975
+	square_note 0, 9, 0, 1975
+	square_note 4, 9, 1, 1969
+	square_note 1, 4, 0, 1932
+	square_note 0, 5, 0, 1715
+	square_note 0, 6, 0, 1843
+	square_note 0, 6, 0, 1813
+	square_note 0, 8, 0, 1843
+	square_note 0, 11, 0, 1813
+	square_note 0, 7, 0, 1789
+	square_note 0, 10, 0, 1789
+	square_note 1, 9, 0, 1975
+	square_note 2, 8, 0, 1304
+	square_note 0, 9, 0, 1539
+	square_note 1, 11, 0, 1711
+	square_note 0, 8, 0, 1857
+	square_note 0, 8, 0, 1310
+	square_note 7, 7, 0, 1975
+	square_note 0, 5, 0, 1727
+	square_note 0, 1, 0, 1603
+	sound_ret
+
+Cry_Weavile_Ch8:
+	noise_note 1, 2, 0, 32
+	noise_note 0, 2, 0, 32
+	noise_note 0, 4, 0, 32
+	noise_note 0, 4, 0, 32
+	noise_note 0, 5, 0, 32
+	noise_note 0, 4, 0, 16
+	noise_note 1, 7, 0, 16
+	noise_note 2, 8, 2, 16
+	noise_note 5, 6, 6, 16
+	noise_note 0, 4, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 3, 3, 4, 32
+	noise_note 0, 1, 0, 32
+	noise_note 1, 0, 0, 0
+	noise_note 0, 1, 0, 48
+	noise_note 13, 0, 0, 0
+	noise_note 0, 1, 0, 48
+	sound_ret
+
+Cry_Magnezone:
+	channel_count 3
+	channel 5, Cry_Magnezone_Ch5
+	channel 6, Cry_Magnezone_Ch6
+	channel 8, Cry_Magnezone_Ch8
+
+Cry_Magnezone_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 3, 9, -4, 1945
+	square_note 2, 8, -3, 1967
+	square_note 2, 8, -1, 1907
+	square_note 4, 10, 5, 1961
+	square_note 3, 10, 4, 1918
+	square_note 2, 8, -3, 1965
+	square_note 1, 10, 0, 1892
+	square_note 4, 11, 3, 1948
+	square_note 3, 11, 4, 1896
+	square_note 2, 11, 2, 1944
+	square_note 3, 11, 0, 1883
+	square_note 2, 10, -3, 1933
+	square_note 2, 10, -2, 1870
+	square_note 4, 12, 5, 1916
+	square_note 2, 14, 3, 1860
+	square_note 3, 11, -4, 1908
+	square_note 3, 15, 1, 1821
+	square_note 5, 15, 2, 1867
+	square_note 2, 12, 3, 1914
+	square_note 2, 9, -3, 1962
+	square_note 14, 8, 7, 1975
+	square_note 2, 4, 3, 1966
+	square_note 1, 3, 0, 1631
+	square_note 1, 2, 0, 1965
+	sound_ret
+
+Cry_Magnezone_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 8, 0, 1898
+	square_note 2, 8, 2, 1975
+	square_note 2, 4, -3, 1941
+	square_note 4, 7, 5, 1975
+	square_note 2, 4, -1, 1936
+	square_note 2, 7, 0, 1975
+	square_note 0, 5, 0, 1860
+	square_note 1, 5, 0, 1469
+	square_note 4, 8, 0, 1969
+	square_note 5, 5, -2, 1906
+	square_note 2, 7, 0, 1463
+	square_note 0, 8, 0, 1728
+	square_note 13, 11, 4, 1962
+	square_note 1, 11, 0, 1906
+	square_note 1, 7, 0, 1343
+	square_note 2, 7, -3, 1966
+	square_note 4, 11, 3, 1926
+	square_note 7, 7, 0, 1955
+	square_note 0, 6, 0, 1727
+	square_note 3, 8, 4, 1205
+	square_note 6, 6, 4, 1967
+	square_note 1, 4, 0, 1482
+	square_note 9, 4, 5, 1973
+	square_note 1, 2, 0, 1557
+	sound_ret
+
+Cry_Magnezone_Ch8:
+	noise_note 3, 8, 0, 16
+	noise_note 2, 7, 0, 16
+	noise_note 3, 7, -2, 16
+	noise_note 2, 7, -3, 16
+	noise_note 4, 8, 0, 16
+	noise_note 1, 7, 0, 16
+	noise_note 5, 8, 0, 16
+	noise_note 1, 7, 0, 16
+	noise_note 1, 8, 0, 32
+	noise_note 5, 7, -3, 16
+	noise_note 1, 7, 0, 32
+	noise_note 0, 7, 0, 32
+	noise_note 2, 9, 0, 16
+	noise_note 4, 8, 0, 32
+	noise_note 2, 8, 0, 16
+	noise_note 2, 7, 0, 32
+	noise_note 2, 8, -3, 16
+	noise_note 9, 7, 0, 32
+	noise_note 3, 8, -4, 16
+	noise_note 2, 8, 0, 16
+	noise_note 3, 7, 2, 16
+	noise_note 10, 4, 7, 16
+	noise_note 0, 2, 0, 16
+	noise_note 5, 1, 0, 32
+	sound_ret
+
+Cry_Lickilicky:
+	channel_count 3
+	channel 5, Cry_Lickilicky_Ch5
+	channel 6, Cry_Lickilicky_Ch6
+	channel 8, Cry_Lickilicky_Ch8
+
+Cry_Lickilicky_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 3, 0, 1702
+	square_note 4, 3, 5, 1820
+	square_note 1, 7, 0, 1975
+	square_note 1, 12, 0, 1540
+	square_note 0, 10, 0, 1806
+	square_note 0, 5, 0, 1899
+	square_note 0, 4, 0, 1806
+	square_note 0, 4, 0, 1718
+	square_note 1, 6, 0, 1614
+	square_note 4, 12, 2, 1756
+	square_note 7, 8, -1, 1821
+	square_note 2, 12, 2, 1836
+	square_note 7, 9, 0, 1866
+	square_note 7, 14, 2, 1869
+	square_note 3, 8, -1, 1830
+	square_note 3, 14, 1, 1643
+	square_note 0, 13, 0, 1825
+	square_note 3, 11, -4, 1614
+	square_note 3, 12, -4, 1793
+	square_note 2, 13, 1, 1708
+	square_note 3, 8, 4, 1318
+	square_note 3, 3, -2, 1755
+	square_note 3, 4, 0, 1788
+	square_note 0, 2, 0, 1561
+	sound_ret
+
+Cry_Lickilicky_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 2, 0, 1861
+	square_note 0, 3, 0, 1701
+	square_note 2, 3, -3, 1438
+	square_note 2, 1, -1, 1842
+	square_note 3, 10, 1, 1794
+	square_note 3, 3, -1, 1720
+	square_note 2, 11, 2, 1516
+	square_note 4, 8, 5, 1696
+	square_note 0, 8, 0, 1874
+	square_note 1, 9, 0, 1923
+	square_note 1, 7, 0, 1888
+	square_note 9, 6, 7, 1948
+	square_note 4, 6, 0, 1850
+	square_note 0, 7, 0, 1707
+	square_note 0, 6, 0, 1823
+	square_note 2, 5, 0, 1967
+	square_note 2, 9, -3, 1610
+	square_note 3, 11, 4, 1829
+	square_note 0, 9, 0, 1643
+	square_note 2, 11, 1, 1817
+	square_note 4, 10, -2, 1706
+	square_note 8, 13, 1, 1756
+	square_note 5, 4, 6, 1561
+	square_note 0, 2, 0, 1809
+	sound_ret
+
+Cry_Lickilicky_Ch8:
+	noise_note 2, 0, 0, 0
+	noise_note 1, 1, 0, 48
+	noise_note 0, 0, 0, 0
+	noise_note 1, 2, 0, 32
+	noise_note 1, 5, 0, 32
+	noise_note 2, 0, 0, 0
+	noise_note 7, 1, -4, 32
+	noise_note 3, 4, -4, 32
+	noise_note 3, 6, 4, 32
+	noise_note 3, 5, 0, 32
+	noise_note 3, 6, 2, 16
+	noise_note 1, 4, 0, 32
+	noise_note 6, 3, -7, 32
+	noise_note 2, 4, 0, 32
+	noise_note 6, 4, 7, 48
+	noise_note 4, 1, -2, 48
+	noise_note 1, 1, 0, 64
+	noise_note 1, 2, 0, 48
+	noise_note 2, 0, 0, 0
+	noise_note 2, 1, 0, 80
+	noise_note 0, 0, 0, 0
+	noise_note 1, 1, 0, 64
+	noise_note 5, 0, 0, 0
+	noise_note 0, 1, 0, 48
+	sound_ret
+
+Cry_Rhyperior:
+	channel_count 3
+	channel 5, Cry_Rhyperior_Ch5
+	channel 6, Cry_Rhyperior_Ch6
+	channel 8, Cry_Rhyperior_Ch8
+
+Cry_Rhyperior_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 12, 0, 1234
+	square_note 2, 14, 0, 1841
+	square_note 5, 14, -6, 1776
+	square_note 1, 14, 0, 1161
+	square_note 6, 15, 4, 1783
+	square_note 2, 14, 2, 1391
+	square_note 0, 15, 0, 1627
+	square_note 4, 13, 0, 1774
+	square_note 2, 14, 0, 1509
+	square_note 1, 14, 0, 1764
+	square_note 17, 14, -7, 1585
+	square_note 3, 14, 0, 1907
+	square_note 0, 13, 0, 1837
+	square_note 2, 14, 0, 1497
+	square_note 1, 13, 0, 1701
+	square_note 2, 12, 0, 1332
+	square_note 0, 11, 0, 1176
+	square_note 0, 11, 0, 1616
+	square_note 0, 12, 0, 1158
+	square_note 1, 12, 0, 1293
+	square_note 1, 7, 0, 1332
+	square_note 2, 4, 3, 1975
+	square_note 2, 2, 0, 1607
+	square_note 0, 2, 0, 1212
+	sound_ret
+
+Cry_Rhyperior_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 10, 0, 1836
+	square_note 1, 13, 0, 1226
+	square_note 1, 12, 0, 1879
+	square_note 1, 13, 0, 1975
+	square_note 2, 14, 0, 1296
+	square_note 3, 13, 2, 1568
+	square_note 3, 12, 4, 1937
+	square_note 3, 13, 4, 1790
+	square_note 3, 11, -1, 1564
+	square_note 3, 11, -2, 1920
+	square_note 0, 10, 0, 1770
+	square_note 1, 13, 0, 1558
+	square_note 13, 12, -7, 1752
+	square_note 3, 12, -2, 1862
+	square_note 4, 14, 5, 1481
+	square_note 2, 11, -1, 1739
+	square_note 1, 12, 0, 1533
+	square_note 0, 8, 0, 942
+	square_note 3, 11, 1, 1813
+	square_note 2, 11, 1, 1601
+	square_note 1, 3, 0, 1975
+	square_note 1, 4, 0, 1343
+	square_note 1, 3, 0, 1840
+	square_note 2, 2, 3, 1467
+	sound_ret
+
+Cry_Rhyperior_Ch8:
+	noise_note 2, 8, -3, 16
+	noise_note 5, 9, 6, 32
+	noise_note 1, 7, 0, 32
+	noise_note 1, 8, 0, 32
+	noise_note 7, 8, -4, 16
+	noise_note 0, 10, 0, 16
+	noise_note 8, 10, 0, 16
+	noise_note 2, 9, -2, 32
+	noise_note 0, 10, 0, 16
+	noise_note 8, 10, 5, 32
+	noise_note 2, 8, -3, 32
+	noise_note 9, 8, 0, 32
+	noise_note 3, 7, -4, 32
+	noise_note 1, 8, 0, 32
+	noise_note 2, 8, 0, 16
+	noise_note 0, 8, 0, 32
+	noise_note 1, 6, 0, 32
+	noise_note 0, 4, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 2, 3, 3, 16
+	noise_note 0, 1, 0, 16
+	noise_note 0, 1, 0, 32
+	noise_note 0, 1, 0, 32
+	noise_note 0, 2, 0, 16
+	sound_ret
+
+Cry_Tangrowth:
+	channel_count 3
+	channel 5, Cry_Tangrowth_Ch5
+	channel 6, Cry_Tangrowth_Ch6
+	channel 8, Cry_Tangrowth_Ch8
+
+Cry_Tangrowth_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 12, 0, 1107
+	square_note 0, 15, 0, 1344
+	square_note 2, 14, 3, 1570
+	square_note 4, 13, 0, 1133
+	square_note 1, 13, 0, 1718
+	square_note 1, 13, 0, 1058
+	square_note 1, 13, 0, 1782
+	square_note 9, 12, 7, 1306
+	square_note 3, 13, 2, 1389
+	square_note 2, 8, 3, 1447
+	square_note 5, 10, 6, 1154
+	square_note 1, 12, 0, 1413
+	square_note 7, 6, -2, 1838
+	square_note 7, 13, 0, 1846
+	square_note 3, 11, -4, 1824
+	square_note 0, 15, 0, 871
+	square_note 3, 13, 0, 1837
+	square_note 0, 13, 0, 1650
+	square_note 0, 12, 0, 1821
+	square_note 2, 10, 0, 1645
+	square_note 1, 10, 0, 1833
+	square_note 1, 6, 0, 1748
+	square_note 5, 2, 6, 1635
+	square_note 0, 2, 0, 1841
+	sound_ret
+
+Cry_Tangrowth_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 4, 7, -1, 1840
+	square_note 5, 11, 6, 1885
+	square_note 1, 12, 0, 1722
+	square_note 1, 12, 0, 1852
+	square_note 1, 12, 0, 1775
+	square_note 5, 9, -3, 1820
+	square_note 2, 9, -3, 1555
+	square_note 6, 10, 2, 1814
+	square_note 2, 6, -3, 1454
+	square_note 2, 8, 2, 1702
+	square_note 2, 6, -3, 1794
+	square_note 3, 6, -4, 1508
+	square_note 4, 7, -1, 1803
+	square_note 6, 12, 2, 1724
+	square_note 2, 9, -3, 1269
+	square_note 2, 10, 0, 1757
+	square_note 4, 6, -1, 1636
+	square_note 0, 9, 0, 1856
+	square_note 3, 10, -2, 1606
+	square_note 1, 6, 0, 1514
+	square_note 2, 2, 3, 1857
+	square_note 0, 1, 0, 1643
+	square_note 0, 1, 0, 1832
+	square_note 1, 1, 0, 1624
+	sound_ret
+
+Cry_Tangrowth_Ch8:
+	noise_note 5, 8, 6, 32
+	noise_note 5, 9, 2, 32
+	noise_note 2, 5, -3, 32
+	noise_note 3, 8, 4, 32
+	noise_note 6, 5, 0, 48
+	noise_note 2, 6, 2, 32
+	noise_note 2, 2, 0, 48
+	noise_note 3, 3, 0, 32
+	noise_note 1, 3, 0, 48
+	noise_note 2, 3, 0, 48
+	noise_note 1, 2, 0, 32
+	noise_note 0, 2, 0, 48
+	noise_note 0, 1, 0, 64
+	noise_note 0, 2, 0, 48
+	noise_note 0, 2, 0, 32
+	noise_note 1, 1, 0, 48
+	noise_note 0, 4, 0, 32
+	noise_note 2, 1, -3, 64
+	noise_note 3, 2, -4, 48
+	noise_note 12, 2, 7, 64
+	noise_note 2, 2, 0, 48
+	noise_note 1, 1, 0, 64
+	noise_note 6, 0, 0, 0
+	noise_note 0, 1, 0, 48
+	sound_ret
+
+Cry_Electivire:
+	channel_count 3
+	channel 5, Cry_Electivire_Ch5
+	channel 6, Cry_Electivire_Ch6
+	channel 8, Cry_Electivire_Ch8
+
+Cry_Electivire_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 13, 0, 915
+	square_note 0, 14, 0, 1160
+	square_note 2, 14, 0, 1409
+	square_note 1, 15, 0, 1105
+	square_note 0, 15, 0, 1724
+	square_note 4, 15, 5, 1781
+	square_note 2, 14, 0, 1825
+	square_note 1, 13, 0, 1881
+	square_note 6, 12, -7, 1831
+	square_note 1, 12, 0, 1861
+	square_note 3, 12, -2, 1828
+	square_note 2, 14, 3, 1856
+	square_note 1, 11, 0, 1853
+	square_note 2, 13, 0, 1849
+	square_note 3, 11, 0, 1845
+	square_note 2, 13, -3, 1840
+	square_note 3, 12, 4, 1835
+	square_note 3, 13, 0, 1827
+	square_note 4, 11, 0, 1822
+	square_note 1, 8, 0, 1817
+	square_note 3, 12, -4, 1811
+	square_note 3, 10, -1, 1809
+	square_note 16, 11, 6, 1799
+	square_note 9, 7, 7, 1782
+	sound_ret
+
+Cry_Electivire_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 11, 0, 1636
+	square_note 0, 13, 0, 1312
+	square_note 1, 11, 0, 912
+	square_note 0, 8, 0, 1690
+	square_note 0, 11, 0, 1899
+	square_note 0, 11, 0, 1690
+	square_note 3, 14, 4, 926
+	square_note 17, 11, -7, 1873
+	square_note 4, 6, 0, 1771
+	square_note 4, 6, -3, 1104
+	square_note 1, 4, 0, 1725
+	square_note 1, 5, 0, 905
+	square_note 2, 9, 3, 1166
+	square_note 2, 4, 0, 1747
+	square_note 1, 8, 0, 1139
+	square_note 2, 7, 3, 1351
+	square_note 7, 9, 0, 1191
+	square_note 1, 7, 0, 1387
+	square_note 1, 7, 0, 860
+	square_note 1, 10, 0, 1197
+	square_note 1, 8, 0, 935
+	square_note 15, 2, -7, 1966
+	square_note 3, 2, -4, 1975
+	square_note 4, 3, 5, 1964
+	sound_ret
+
+Cry_Electivire_Ch8:
+	noise_note 2, 9, 0, 32
+	noise_note 3, 7, -2, 32
+	noise_note 2, 9, 2, 32
+	noise_note 6, 8, 4, 32
+	noise_note 2, 7, 0, 32
+	noise_note 14, 5, -7, 32
+	noise_note 3, 6, -2, 16
+	noise_note 0, 6, 0, 16
+	noise_note 0, 3, 0, 32
+	noise_note 0, 4, 0, 32
+	noise_note 3, 7, -4, 16
+	noise_note 0, 6, 0, 16
+	noise_note 0, 2, 0, 32
+	noise_note 0, 3, 0, 32
+	noise_note 0, 4, 0, 32
+	noise_note 0, 8, 0, 16
+	noise_note 7, 6, 0, 16
+	noise_note 0, 2, 0, 32
+	noise_note 0, 5, 0, 16
+	noise_note 8, 8, 5, 16
+	noise_note 0, 3, 0, 32
+	noise_note 1, 2, 0, 32
+	noise_note 8, 2, 7, 16
+	noise_note 13, 1, 0, 16
+	sound_ret
+
+Cry_Magmortar:
+	channel_count 3
+	channel 5, Cry_Magmortar_Ch5
+	channel 6, Cry_Magmortar_Ch6
+	channel 8, Cry_Magmortar_Ch8
+
+Cry_Magmortar_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 5, 11, -2, 1718
+	square_note 10, 12, 0, 1643
+	square_note 0, 12, 0, 1847
+	square_note 0, 13, 0, 1447
+	square_note 0, 13, 0, 1790
+	square_note 0, 12, 0, 1613
+	square_note 5, 12, -6, 1818
+	square_note 2, 12, -3, 1868
+	square_note 0, 12, 0, 1762
+	square_note 0, 13, 0, 1851
+	square_note 1, 12, 0, 1763
+	square_note 3, 12, -2, 1648
+	square_note 2, 13, -3, 1135
+	square_note 1, 14, 0, 1378
+	square_note 2, 14, 0, 1706
+	square_note 6, 13, 7, 1091
+	square_note 8, 12, 5, 1380
+	square_note 1, 9, 0, 1170
+	square_note 2, 9, -1, 1363
+	square_note 2, 13, 0, 1179
+	square_note 1, 14, 0, 1694
+	square_note 2, 15, 1, 1055
+	square_note 1, 6, 0, 1284
+	square_note 6, 2, 0, 1006
+	sound_ret
+
+Cry_Magmortar_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 9, 0, 1849
+	square_note 3, 11, -4, 1682
+	square_note 2, 11, -2, 1752
+	square_note 2, 8, 0, 1198
+	square_note 1, 7, 0, 1740
+	square_note 2, 10, 0, 1860
+	square_note 0, 12, 0, 1915
+	square_note 3, 12, 2, 1849
+	square_note 2, 12, 2, 1619
+	square_note 2, 8, -1, 1879
+	square_note 5, 8, -6, 1829
+	square_note 2, 7, -2, 1769
+	square_note 0, 12, 0, 1632
+	square_note 0, 12, 0, 1251
+	square_note 0, 12, 0, 1632
+	square_note 3, 9, -1, 1738
+	square_note 2, 12, 3, 1373
+	square_note 4, 9, -5, 1685
+	square_note 3, 9, 2, 1512
+	square_note 13, 7, -5, 1683
+	square_note 2, 9, -1, 1500
+	square_note 0, 8, 0, 1267
+	square_note 4, 8, 1, 1623
+	square_note 5, 1, 0, 1702
+	sound_ret
+
+Cry_Magmortar_Ch8:
+	noise_note 1, 9, 0, 16
+	noise_note 1, 10, 0, 16
+	noise_note 13, 10, 0, 32
+	noise_note 1, 9, 0, 32
+	noise_note 3, 10, 4, 16
+	noise_note 3, 11, 4, 16
+	noise_note 1, 10, 0, 32
+	noise_note 0, 10, 0, 16
+	noise_note 0, 9, 0, 32
+	noise_note 3, 10, 4, 16
+	noise_note 0, 10, 0, 16
+	noise_note 2, 12, 3, 16
+	noise_note 10, 12, 6, 32
+	noise_note 2, 9, 3, 16
+	noise_note 11, 7, 0, 16
+	noise_note 1, 9, 0, 16
+	noise_note 1, 9, 0, 16
+	noise_note 0, 10, 0, 32
+	noise_note 1, 11, 0, 16
+	noise_note 1, 8, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 1, 2, 0, 16
+	noise_note 2, 1, -3, 32
+	noise_note 2, 2, 3, 16
+	sound_ret
+
+Cry_Togekiss:
+	channel_count 3
+	channel 5, Cry_Togekiss_Ch5
+	channel 6, Cry_Togekiss_Ch6
+	channel 8, Cry_Togekiss_Ch8
+
+Cry_Togekiss_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 5, 0, 1623
+	square_note 0, 9, 0, 1623
+	square_note 1, 12, 0, 1604
+	square_note 0, 11, 0, 1595
+	square_note 0, 15, 0, 1583
+	square_note 2, 12, -1, 1592
+	square_note 9, 13, -5, 1588
+	square_note 2, 12, -3, 1595
+	square_note 4, 10, -2, 1603
+	square_note 1, 12, 0, 1829
+	square_note 4, 13, 5, 1889
+	square_note 2, 12, 0, 1951
+	square_note 1, 12, 0, 1959
+	square_note 2, 10, -2, 1974
+	square_note 6, 12, 2, 1975
+	square_note 2, 8, 3, 1953
+	square_note 1, 8, 0, 1958
+	square_note 2, 7, 0, 1963
+	square_note 1, 8, 0, 1877
+	square_note 2, 10, 0, 1945
+	square_note 10, 10, 6, 1974
+	square_note 1, 8, 0, 1901
+	square_note 1, 8, 0, 1974
+	square_note 18, 8, 7, 1970
+	sound_ret
+
+Cry_Togekiss_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 2, 3, -3, 1941
+	square_note 1, 4, 0, 1911
+	square_note 4, 4, -5, 1834
+	square_note 0, 4, 0, 1895
+	square_note 1, 5, 0, 1948
+	square_note 7, 5, -7, 1975
+	square_note 8, 7, -3, 1838
+	square_note 3, 7, -1, 1952
+	square_note 3, 10, 2, 1894
+	square_note 3, 7, -4, 1975
+	square_note 6, 7, 0, 1942
+	square_note 1, 6, 0, 1975
+	square_note 5, 5, 0, 1884
+	square_note 2, 7, -3, 1945
+	square_note 1, 8, 0, 1973
+	square_note 5, 10, 1, 1944
+	square_note 0, 4, 0, 1805
+	square_note 2, 3, 0, 1532
+	square_note 0, 3, 0, 1875
+	square_note 1, 8, 0, 1974
+	square_note 2, 2, -3, 1873
+	square_note 6, 2, 7, 1550
+	square_note 4, 1, 0, 993
+	sound_ret
+
+Cry_Togekiss_Ch8:
+	noise_note 1, 3, 0, 32
+	noise_note 7, 3, 0, 32
+	noise_note 5, 2, 0, 32
+	noise_note 2, 3, 3, 32
+	noise_note 1, 3, 0, 32
+	noise_note 1, 2, 0, 32
+	noise_note 2, 1, 0, 32
+	noise_note 0, 0, 0, 0
+	noise_note 1, 1, 0, 32
+	noise_note 1, 0, 0, 0
+	noise_note 0, 1, 0, 48
+	noise_note 12, 2, 0, 32
+	noise_note 1, 2, 0, 32
+	noise_note 10, 2, -7, 16
+	noise_note 2, 3, 3, 32
+	noise_note 2, 2, 0, 32
+	noise_note 1, 2, 0, 16
+	noise_note 8, 4, 5, 16
+	noise_note 1, 3, 0, 16
+	noise_note 2, 4, 0, 16
+	noise_note 0, 5, 0, 16
+	noise_note 1, 3, 0, 16
+	noise_note 7, 2, 7, 16
+	sound_ret
+
+Cry_Yanmega:
+	channel_count 3
+	channel 5, Cry_Yanmega_Ch5
+	channel 6, Cry_Yanmega_Ch6
+	channel 8, Cry_Yanmega_Ch8
+
+Cry_Yanmega_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 9, 0, 1078
+	square_note 2, 14, 1, 981
+	square_note 1, 2, 0, 1546
+	square_note 2, 14, -3, 1147
+	square_note 2, 11, -2, 1043
+	square_note 0, 6, 0, 975
+	square_note 0, 2, 0, 1347
+	square_note 0, 10, 0, 1347
+	square_note 0, 14, 0, 1240
+	square_note 4, 13, 5, 1050
+	square_note 1, 15, 0, 955
+	square_note 1, 3, 0, 1306
+	square_note 2, 13, -3, 1213
+	square_note 1, 13, 0, 1445
+	square_note 2, 9, -1, 1171
+	square_note 1, 14, 0, 1975
+	square_note 1, 15, 0, 1264
+	square_note 2, 12, 3, 1842
+	square_note 12, 13, 7, 1231
+	square_note 3, 13, 0, 1975
+	square_note 2, 12, 0, 1872
+	square_note 1, 13, 0, 1975
+	square_note 16, 13, -7, 1891
+	square_note 15, 14, 3, 1907
+	sound_ret
+
+Cry_Yanmega_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 2, 6, -1, 1725
+	square_note 1, 4, 0, 1677
+	square_note 1, 1, 0, 1065
+	square_note 2, 8, 0, 1890
+	square_note 3, 6, 1, 1919
+	square_note 0, 2, 0, 1471
+	square_note 0, 9, 0, 1960
+	square_note 0, 8, 0, 1263
+	square_note 4, 12, 5, 1898
+	square_note 0, 5, 0, 1449
+	square_note 0, 4, 0, 1919
+	square_note 7, 2, -1, 1957
+	square_note 1, 11, 0, 1936
+	square_note 2, 13, 1, 1873
+	square_note 1, 9, 0, 1946
+	square_note 9, 11, 4, 1975
+	square_note 8, 9, -3, 1855
+	square_note 2, 11, 3, 1975
+	square_note 1, 11, 0, 1876
+	square_note 17, 12, 7, 1975
+	square_note 4, 9, 0, 1118
+	square_note 2, 7, 0, 1975
+	square_note 4, 7, 2, 1078
+	square_note 1, 4, 0, 1975
+	sound_ret
+
+Cry_Yanmega_Ch8:
+	noise_note 1, 2, 0, 48
+	noise_note 0, 1, 0, 64
+	noise_note 2, 0, 0, 0
+	noise_note 0, 5, 0, 32
+	noise_note 3, 4, 4, 32
+	noise_note 0, 1, 0, 64
+	noise_note 1, 0, 0, 0
+	noise_note 0, 1, 0, 48
+	noise_note 0, 5, 0, 32
+	noise_note 0, 4, 0, 32
+	noise_note 0, 2, 0, 48
+	noise_note 0, 3, 0, 48
+	noise_note 0, 5, 0, 32
+	noise_note 0, 3, 0, 32
+	noise_note 0, 2, 0, 48
+	noise_note 0, 1, 0, 64
+	noise_note 0, 0, 0, 0
+	noise_note 0, 1, 0, 48
+	noise_note 2, 2, -3, 32
+	noise_note 7, 5, 7, 32
+	noise_note 0, 7, 0, 32
+	noise_note 3, 6, 4, 32
+	noise_note 49, 5, 7, 32
+	sound_ret
+
+Cry_Leafeon:
+	channel_count 3
+	channel 5, Cry_Leafeon_Ch5
+	channel 6, Cry_Leafeon_Ch6
+	channel 8, Cry_Leafeon_Ch8
+
+Cry_Leafeon_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 2, 5, -1, 1685
+	square_note 0, 11, 0, 1687
+	square_note 1, 12, 0, 1768
+	square_note 1, 15, 0, 1770
+	square_note 0, 14, 0, 1791
+	square_note 0, 14, 0, 1833
+	square_note 0, 13, 0, 1880
+	square_note 0, 9, 0, 1901
+	square_note 0, 11, 0, 1921
+	square_note 0, 12, 0, 1935
+	square_note 0, 14, 0, 1941
+	square_note 5, 13, 3, 1948
+	square_note 2, 13, 2, 1948
+	square_note 2, 13, -3, 1946
+	square_note 2, 14, 3, 1938
+	square_note 1, 10, 0, 1938
+	square_note 1, 14, 0, 1940
+	square_note 3, 11, -4, 1938
+	square_note 2, 14, 0, 1930
+	square_note 3, 12, -4, 1928
+	square_note 1, 11, 0, 1926
+	square_note 1, 8, 0, 1924
+	square_note 6, 9, 0, 1922
+	square_note 10, 7, 2, 1917
+	sound_ret
+
+Cry_Leafeon_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 0, 0, 0
+	square_note 1, 1, 0, 1907
+	square_note 0, 8, 0, 1907
+	square_note 3, 9, 4, 1668
+	square_note 0, 7, 0, 1702
+	square_note 0, 10, 0, 1753
+	square_note 0, 9, 0, 1853
+	square_note 2, 9, 3, 1890
+	square_note 3, 6, -2, 1912
+	square_note 2, 10, 3, 1919
+	square_note 2, 6, -1, 1910
+	square_note 2, 7, -1, 1910
+	square_note 0, 7, 0, 1920
+	square_note 4, 6, -3, 1904
+	square_note 0, 7, 0, 1917
+	square_note 0, 10, 0, 1901
+	square_note 0, 7, 0, 1939
+	square_note 0, 7, 0, 1905
+	square_note 0, 11, 0, 1975
+	square_note 3, 6, 0, 1975
+	square_note 3, 6, -2, 1896
+	square_note 4, 7, 3, 1975
+	square_note 8, 4, 7, 1975
+	square_note 6, 3, 4, 1975
+	sound_ret
+
+Cry_Leafeon_Ch8:
+	noise_note 1, 0, 0, 0
+	noise_note 3, 5, -4, 16
+	noise_note 0, 6, 0, 16
+	noise_note 1, 4, 0, 16
+	noise_note 0, 5, 0, 16
+	noise_note 0, 6, 0, 16
+	noise_note 1, 5, 0, 16
+	noise_note 1, 5, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 2, 3, 0, 16
+	noise_note 4, 3, 0, 16
+	noise_note 2, 3, 0, 16
+	noise_note 6, 4, 7, 16
+	noise_note 2, 4, 0, 16
+	noise_note 1, 3, 0, 16
+	noise_note 1, 2, 0, 16
+	noise_note 6, 2, -7, 16
+	noise_note 1, 3, 0, 16
+	noise_note 0, 2, 0, 16
+	noise_note 2, 1, 0, 32
+	noise_note 3, 0, 0, 0
+	noise_note 1, 1, 0, 32
+	noise_note 5, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	sound_ret
+
+Cry_Glaceon:
+	channel_count 3
+	channel 5, Cry_Glaceon_Ch5
+	channel 6, Cry_Glaceon_Ch6
+	channel 8, Cry_Glaceon_Ch8
+
+Cry_Glaceon_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 3, 6, -1, 1915
+	square_note 1, 10, 0, 1911
+	square_note 0, 11, 0, 1910
+	square_note 9, 15, 7, 1917
+	square_note 1, 9, 0, 1914
+	square_note 5, 9, -2, 1896
+	square_note 5, 14, 0, 1898
+	square_note 3, 13, 4, 1910
+	square_note 8, 10, 7, 1920
+	square_note 3, 9, -4, 1966
+	square_note 0, 9, 0, 1901
+	square_note 2, 14, -3, 1905
+	square_note 3, 14, 2, 1914
+	square_note 1, 10, 0, 1921
+	square_note 1, 14, 0, 1927
+	square_note 8, 10, -7, 1933
+	square_note 1, 9, 0, 1975
+	square_note 2, 14, 1, 1969
+	square_note 1, 9, 0, 1961
+	square_note 2, 9, 3, 1951
+	square_note 4, 11, -2, 1930
+	square_note 3, 12, 2, 1912
+	square_note 3, 6, 4, 1923
+	square_note 3, 6, 1, 1911
+	sound_ret
+
+Cry_Glaceon_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 3, 2, -4, 1974
+	square_note 13, 3, 0, 1975
+	square_note 13, 5, 7, 1972
+	square_note 5, 3, -1, 1975
+	square_note 5, 6, 6, 1975
+	square_note 3, 7, -1, 1921
+	square_note 0, 5, 0, 1969
+	square_note 2, 14, -3, 1975
+	square_note 3, 14, 2, 1975
+	square_note 1, 10, 0, 1975
+	square_note 1, 14, 0, 1975
+	square_note 8, 10, -7, 1975
+	square_note 1, 4, 0, 1898
+	square_note 0, 14, 0, 1921
+	square_note 0, 4, 0, 1975
+	square_note 3, 4, -2, 1975
+	square_note 1, 6, 0, 1940
+	square_note 4, 5, 0, 1975
+	square_note 1, 3, 0, 1975
+	square_note 1, 4, 0, 1974
+	square_note 1, 2, 0, 1975
+	square_note 1, 4, 0, 1975
+	square_note 1, 2, 0, 1975
+	square_note 1, 1, 0, 1975
+	sound_ret
+
+Cry_Glaceon_Ch8:
+	noise_note 0, 3, 0, 32
+	noise_note 3, 0, 0, 0
+	noise_note 0, 2, 0, 16
+	noise_note 0, 1, 0, 16
+	noise_note 2, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	noise_note 5, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	noise_note 17, 0, 0, 0
+	noise_note 0, 1, 0, 16
+	noise_note 6, 0, 0, 0
+	noise_note 1, 2, 0, 32
+	noise_note 1, 0, 0, 0
+	noise_note 0, 1, 0, 16
+	noise_note 8, 0, 0, 0
+	noise_note 0, 1, 0, 16
+	noise_note 9, 0, 0, 0
+	noise_note 0, 2, 0, 16
+	noise_note 5, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	noise_note 0, 2, 0, 16
+	noise_note 1, 3, 0, 16
+	noise_note 0, 1, 0, 32
+	sound_ret
+
+Cry_Gliscor:
+	channel_count 3
+	channel 5, Cry_Gliscor_Ch5
+	channel 6, Cry_Gliscor_Ch6
+	channel 8, Cry_Gliscor_Ch8
+
+Cry_Gliscor_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 2, 6, -1, 1931
+	square_note 1, 13, 0, 1966
+	square_note 3, 13, -4, 1925
+	square_note 4, 15, 3, 1840
+	square_note 3, 14, 4, 972
+	square_note 6, 13, -4, 1390
+	square_note 3, 14, 4, 946
+	square_note 1, 12, 0, 1545
+	square_note 2, 14, 3, 1311
+	square_note 6, 13, -7, 1914
+	square_note 7, 14, 7, 1851
+	square_note 5, 13, 3, 1914
+	square_note 5, 11, 2, 1775
+	square_note 0, 6, 0, 1356
+	square_note 0, 8, 0, 1657
+	square_note 0, 8, 0, 1356
+	square_note 0, 10, 0, 1686
+	square_note 1, 9, 0, 1974
+	square_note 2, 7, -3, 1496
+	square_note 0, 10, 0, 1941
+	square_note 3, 8, 1, 1975
+	square_note 2, 2, 3, 1448
+	square_note 1, 2, 0, 1029
+	square_note 0, 2, 0, 1703
+	sound_ret
+
+Cry_Gliscor_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 6, 5, -1, 1951
+	square_note 2, 10, 2, 1975
+	square_note 0, 12, 0, 1927
+	square_note 4, 10, -3, 1853
+	square_note 1, 10, 0, 1479
+	square_note 1, 11, 0, 1873
+	square_note 5, 13, 2, 1768
+	square_note 2, 8, -1, 1498
+	square_note 1, 9, 0, 1836
+	square_note 1, 13, 0, 1680
+	square_note 2, 12, 2, 1858
+	square_note 0, 10, 0, 1975
+	square_note 17, 12, 6, 1885
+	square_note 0, 10, 0, 1659
+	square_note 1, 12, 0, 1305
+	square_note 6, 12, 4, 1561
+	square_note 1, 8, 0, 1062
+	square_note 1, 6, 0, 1703
+	square_note 4, 5, 3, 1973
+	square_note 0, 2, 0, 1901
+	square_note 0, 1, 0, 1688
+	square_note 2, 2, 0, 1324
+	square_note 0, 2, 0, 1708
+	square_note 0, 2, 0, 1975
+	sound_ret
+
+Cry_Gliscor_Ch8:
+	noise_note 0, 5, 0, 16
+	noise_note 3, 9, -2, 16
+	noise_note 1, 12, 0, 16
+	noise_note 5, 12, 0, 16
+	noise_note 1, 11, 0, 16
+	noise_note 5, 11, -6, 16
+	noise_note 7, 11, -7, 16
+	noise_note 2, 11, -3, 16
+	noise_note 2, 11, 0, 16
+	noise_note 11, 12, -7, 16
+	noise_note 2, 12, 3, 16
+	noise_note 4, 11, 3, 16
+	noise_note 0, 10, 0, 16
+	noise_note 1, 11, 0, 16
+	noise_note 0, 10, 0, 16
+	noise_note 0, 9, 0, 16
+	noise_note 2, 7, 0, 16
+	noise_note 1, 7, 0, 16
+	noise_note 0, 7, 0, 16
+	noise_note 2, 7, 3, 16
+	noise_note 2, 6, -3, 16
+	noise_note 2, 3, 3, 16
+	noise_note 2, 1, 0, 16
+	noise_note 2, 1, -3, 16
+	sound_ret
+
+Cry_Mamoswine:
+	channel_count 3
+	channel 5, Cry_Mamoswine_Ch5
+	channel 6, Cry_Mamoswine_Ch6
+	channel 8, Cry_Mamoswine_Ch8
+
+Cry_Mamoswine_Ch5:
+	duty_cycle_pattern 2, 1, 2, 1
+	square_note 2, 13, 0, 1466
+	square_note 0, 14, 0, 1848
+	square_note 7, 15, 0, 1911
+	square_note 9, 14, 5, 1831
+	square_note 2, 12, 0, 1569
+	square_note 1, 13, 0, 1854
+	square_note 2, 13, -3, 1904
+	square_note 2, 13, -3, 1598
+	square_note 4, 12, -5, 1735
+	square_note 1, 12, 0, 1587
+	square_note 2, 13, 0, 1726
+	square_note 3, 13, 0, 1556
+	square_note 0, 14, 0, 1715
+	square_note 0, 14, 0, 1524
+	square_note 0, 13, 0, 1670
+	square_note 0, 14, 0, 1517
+	square_note 9, 14, 7, 1641
+	square_note 0, 13, 0, 1433
+	square_note 8, 14, 0, 1566
+	square_note 1, 14, 0, 1854
+	square_note 2, 14, 0, 1518
+	square_note 0, 14, 0, 1845
+	square_note 8, 14, 3, 1471
+	square_note 9, 9, 2, 1399
+	sound_ret
+
+Cry_Mamoswine_Ch6:
+	duty_cycle_pattern 1, 2, 1, 2
+	square_note 1, 11, 0, 1797
+	square_note 5, 12, 6, 1708
+	square_note 1, 11, 0, 1492
+	square_note 1, 12, 0, 1807
+	square_note 1, 10, 0, 1971
+	square_note 3, 10, -2, 1936
+	square_note 0, 9, 0, 1874
+	square_note 1, 11, 0, 1562
+	square_note 3, 12, 4, 1844
+	square_note 2, 13, 3, 1605
+	square_note 2, 14, 2, 1906
+	square_note 0, 10, 0, 1735
+	square_note 0, 12, 0, 1899
+	square_note 6, 11, -2, 1664
+	square_note 3, 12, 0, 1585
+	square_note 2, 12, -3, 1705
+	square_note 4, 14, 2, 1870
+	square_note 0, 12, 0, 1654
+	square_note 12, 13, 5, 1449
+	square_note 8, 11, 5, 1524
+	square_note 0, 14, 0, 1840
+	square_note 0, 13, 0, 1489
+	square_note 5, 11, -6, 1835
+	square_note 12, 12, 1, 1701
+	sound_ret
+
+Cry_Mamoswine_Ch8:
+	noise_note 0, 5, 0, 48
+	noise_note 4, 4, 0, 48
+	noise_note 0, 2, 0, 48
+	noise_note 8, 3, 7, 48
+	noise_note 6, 3, -7, 32
+	noise_note 1, 4, 0, 32
+	noise_note 8, 4, 7, 32
+	noise_note 6, 3, 0, 48
+	noise_note 15, 2, 7, 48
+	noise_note 0, 1, 0, 48
+	noise_note 0, 1, 0, 48
+	noise_note 4, 1, 0, 48
+	noise_note 6, 1, 0, 48
+	sound_ret
+
+Cry_PorygonZ:
+	channel_count 3
+	channel 5, Cry_PorygonZ_Ch5
+	channel 6, Cry_PorygonZ_Ch6
+	channel 8, Cry_PorygonZ_Ch8
+
+Cry_PorygonZ_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 2, 12, 0, 1733
+	square_note 7, 12, 7, 1975
+	square_note 2, 14, 0, 1575
+	square_note 2, 12, -3, 1121
+	square_note 4, 12, -5, 1970
+	square_note 1, 14, 0, 1306
+	square_note 1, 13, 0, 1975
+	square_note 4, 15, 1, 1943
+	square_note 4, 9, -3, 1673
+	square_note 4, 9, -2, 1871
+	square_note 4, 10, 5, 1631
+	square_note 5, 8, -6, 1883
+	square_note 3, 8, 1, 1485
+	square_note 2, 4, -2, 1935
+	square_note 4, 8, 1, 1876
+	square_note 1, 4, 0, 1935
+	square_note 0, 9, 0, 1859
+	square_note 2, 8, 1, 1484
+	square_note 5, 3, -6, 1936
+	square_note 5, 9, 6, 1916
+	square_note 1, 9, 0, 1857
+	square_note 2, 5, 1, 1904
+	square_note 2, 2, 2, 1936
+	square_note 2, 1, -3, 1877
+	sound_ret
+
+Cry_PorygonZ_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 5, 10, 3, 1975
+	square_note 2, 12, 0, 1282
+	square_note 8, 9, 0, 1975
+	square_note 3, 7, -4, 1936
+	square_note 6, 13, 1, 1975
+	square_note 2, 6, -3, 1889
+	square_note 0, 4, 0, 1819
+	square_note 2, 5, 3, 1293
+	square_note 9, 5, -3, 1560
+	square_note 0, 6, 0, 1769
+	square_note 2, 4, -1, 1526
+	square_note 5, 7, 2, 1858
+	square_note 2, 3, -2, 1917
+	square_note 9, 8, 2, 1869
+	square_note 1, 3, 0, 1769
+	square_note 3, 1, -1, 1901
+	square_note 3, 3, -4, 1859
+	square_note 1, 2, 0, 1955
+	square_note 1, 7, 0, 1858
+	square_note 0, 9, 0, 1425
+	square_note 0, 4, 0, 1858
+	square_note 0, 2, 0, 1425
+	square_note 5, 1, 0, 1859
+	square_note 0, 1, 0, 1975
+	sound_ret
+
+Cry_PorygonZ_Ch8:
+	noise_note 5, 8, 3, 16
+	noise_note 4, 5, 0, 16
+	noise_note 1, 6, 0, 16
+	noise_note 4, 8, 2, 16
+	noise_note 2, 4, 3, 16
+	noise_note 6, 6, 7, 32
+	noise_note 1, 12, 0, 16
+	noise_note 1, 5, 0, 16
+	noise_note 1, 5, 0, 16
+	noise_note 1, 11, 0, 16
+	noise_note 1, 8, 0, 16
+	noise_note 2, 12, 2, 16
+	noise_note 7, 9, 7, 16
+	noise_note 4, 7, 3, 16
+	noise_note 3, 4, 0, 16
+	noise_note 3, 6, 0, 16
+	noise_note 1, 3, 0, 16
+	noise_note 3, 4, -1, 16
+	noise_note 3, 3, 0, 16
+	noise_note 3, 7, 1, 16
+	noise_note 4, 8, 1, 16
+	noise_note 3, 7, 1, 16
+	noise_note 4, 1, 5, 16
+	noise_note 2, 1, 0, 16
+	sound_ret
+
+Cry_Gallade:
+	channel_count 3
+	channel 5, Cry_Gallade_Ch5
+	channel 6, Cry_Gallade_Ch6
+	channel 8, Cry_Gallade_Ch8
+
+Cry_Gallade_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 6, 10, -2, 1776
+	square_note 1, 12, 0, 1523
+	square_note 7, 12, 0, 1801
+	square_note 3, 13, 0, 1454
+	square_note 2, 14, 1, 1799
+	square_note 1, 12, 0, 1509
+	square_note 1, 14, 0, 1834
+	square_note 1, 15, 0, 1797
+	square_note 1, 12, 0, 1649
+	square_note 2, 7, 1, 1521
+	square_note 3, 2, -4, 1819
+	square_note 1, 2, 0, 1652
+	square_note 2, 2, 2, 1577
+	square_note 4, 10, -1, 1820
+	square_note 2, 14, 2, 1017
+	square_note 0, 11, 0, 1332
+	square_note 3, 13, 1, 1975
+	square_note 1, 6, 0, 1975
+	square_note 2, 10, 2, 1362
+	square_note 5, 8, 6, 1975
+	square_note 7, 7, 3, 1469
+	square_note 0, 4, 0, 1172
+	square_note 17, 5, 7, 1497
+	square_note 0, 2, 0, 977
+	sound_ret
+
+Cry_Gallade_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 9, 0, 939
+	square_note 2, 12, -3, 1891
+	square_note 2, 9, -3, 1469
+	square_note 12, 11, -7, 1782
+	square_note 7, 8, -2, 1845
+	square_note 2, 13, 1, 1919
+	square_note 1, 7, 0, 1975
+	square_note 7, 1, -7, 1789
+	square_note 2, 1, 3, 1572
+	square_note 0, 7, 0, 1938
+	square_note 1, 11, 0, 1781
+	square_note 2, 14, 0, 1126
+	square_note 4, 12, 1, 1535
+	square_note 4, 4, -1, 1817
+	square_note 9, 9, 4, 1630
+	square_note 1, 5, 0, 1940
+	square_note 3, 4, 4, 1975
+	square_note 0, 3, 0, 1656
+	square_note 2, 4, 3, 1928
+	square_note 1, 2, 0, 1819
+	square_note 2, 2, -2, 1974
+	square_note 3, 3, 4, 1816
+	square_note 4, 3, 0, 1958
+	square_note 1, 1, 0, 1499
+	sound_ret
+
+Cry_Gallade_Ch8:
+	noise_note 1, 8, 0, 16
+	noise_note 2, 11, 0, 16
+	noise_note 1, 10, 0, 16
+	noise_note 2, 11, 3, 16
+	noise_note 2, 11, 0, 16
+	noise_note 11, 10, 0, 16
+	noise_note 2, 12, 1, 16
+	noise_note 2, 7, 3, 32
+	noise_note 1, 5, 0, 48
+	noise_note 0, 2, 0, 32
+	noise_note 2, 2, 0, 16
+	noise_note 2, 1, 0, 32
+	noise_note 0, 1, 0, 48
+	noise_note 2, 0, 0, 0
+	noise_note 7, 1, -4, 48
+	noise_note 1, 8, 0, 16
+	noise_note 0, 8, 0, 16
+	noise_note 0, 5, 0, 16
+	noise_note 0, 2, 0, 16
+	noise_note 0, 1, 0, 32
+	noise_note 4, 4, 3, 16
+	noise_note 14, 2, 7, 16
+	noise_note 16, 0, 0, 0
+	noise_note 0, 1, 0, 16
+	sound_ret
+
+Cry_Probopass:
+	channel_count 3
+	channel 5, Cry_Probopass_Ch5
+	channel 6, Cry_Probopass_Ch6
+	channel 8, Cry_Probopass_Ch8
+
+Cry_Probopass_Ch5:
+	duty_cycle_pattern 2, 1, 2, 1
+	square_note 1, 6, 0, 994
+	square_note 1, 12, 0, 1899
+	square_note 2, 9, 1, 1911
+	square_note 3, 7, -2, 1845
+	square_note 0, 9, 0, 1792
+	square_note 2, 12, -3, 1835
+	square_note 7, 10, 7, 1850
+	square_note 5, 9, 6, 1832
+	square_note 3, 8, -1, 1693
+	square_note 5, 11, 0, 1744
+	square_note 3, 9, -2, 1666
+	square_note 11, 11, 0, 1595
+	square_note 3, 13, 2, 1623
+	square_note 1, 11, 0, 1304
+	square_note 1, 12, 0, 1741
+	square_note 4, 12, -5, 1065
+	square_note 1, 11, 0, 896
+	square_note 5, 12, 0, 1599
+	square_note 7, 14, 3, 1589
+	square_note 5, 12, 3, 1647
+	square_note 1, 11, 0, 1772
+	square_note 0, 9, 0, 1672
+	square_note 0, 8, 0, 1196
+	square_note 1, 8, 0, 1660
+	sound_ret
+
+Cry_Probopass_Ch6:
+	duty_cycle_pattern 1, 2, 1, 2
+	square_note 1, 5, 0, 1877
+	square_note 2, 11, 1, 1679
+	square_note 2, 6, 0, 1883
+	square_note 2, 6, -1, 1975
+	square_note 3, 9, -4, 1817
+	square_note 7, 5, -3, 1975
+	square_note 3, 8, 2, 1835
+	square_note 1, 8, 0, 1975
+	square_note 7, 7, -7, 1021
+	square_note 6, 6, 7, 1499
+	square_note 0, 10, 0, 1898
+	square_note 2, 4, -1, 1018
+	square_note 1, 7, 0, 1893
+	square_note 5, 7, 0, 1368
+	square_note 4, 10, -5, 1244
+	square_note 6, 11, 0, 1748
+	square_note 2, 7, -3, 1620
+	square_note 2, 14, 1, 811
+	square_note 0, 14, 0, 1837
+	square_note 6, 8, -7, 1369
+	square_note 1, 11, 0, 1581
+	square_note 2, 9, -3, 1300
+	square_note 7, 10, 3, 1751
+	square_note 0, 3, 0, 1874
+	sound_ret
+
+Cry_Probopass_Ch8:
+	noise_note 0, 2, 0, 48
+	noise_note 3, 0, 0, 0
+	noise_note 1, 1, 0, 32
+	noise_note 4, 1, 0, 32
+	noise_note 5, 2, 6, 32
+	noise_note 0, 0, 0, 0
+	noise_note 1, 1, 0, 48
+	noise_note 0, 0, 0, 0
+	noise_note 3, 1, 0, 48
+	sound_ret
+
+Cry_Dusknoir:
+	channel_count 3
+	channel 5, Cry_Dusknoir_Ch5
+	channel 6, Cry_Dusknoir_Ch6
+	channel 8, Cry_Dusknoir_Ch8
+
+Cry_Dusknoir_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 8, 15, 0, 1883
+	square_note 1, 14, 0, 1827
+	square_note 3, 14, 4, 1864
+	square_note 5, 13, 0, 1897
+	square_note 2, 13, 0, 1870
+	square_note 3, 13, 4, 1913
+	square_note 2, 13, -3, 1799
+	square_note 4, 14, 0, 1768
+	square_note 3, 15, 2, 1822
+	square_note 4, 15, 5, 1828
+	square_note 3, 13, -4, 1750
+	square_note 0, 14, 0, 1835
+	square_note 2, 13, -3, 1783
+	square_note 3, 13, -4, 1736
+	square_note 2, 14, 3, 1872
+	square_note 1, 13, 0, 1849
+	square_note 1, 13, 0, 1805
+	square_note 1, 13, 0, 1878
+	square_note 1, 12, 0, 1868
+	square_note 5, 12, -6, 1878
+	square_note 10, 11, -7, 1878
+	square_note 2, 13, -3, 1865
+	square_note 2, 14, 3, 1975
+	square_note 4, 12, 0, 1975
+	sound_ret
+
+Cry_Dusknoir_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 2, 15, 2, 1776
+	square_note 2, 14, 2, 1351
+	square_note 1, 14, 0, 1837
+	square_note 3, 14, 4, 1975
+	square_note 0, 13, 0, 1888
+	square_note 0, 13, 0, 1531
+	square_note 5, 13, 3, 1857
+	square_note 4, 12, 5, 1975
+	square_note 2, 9, 0, 1744
+	square_note 3, 11, 0, 1889
+	square_note 1, 13, 0, 850
+	square_note 6, 13, 1, 1881
+	square_note 7, 10, -4, 1680
+	square_note 2, 14, 1, 1906
+	square_note 1, 14, 0, 859
+	square_note 3, 12, -4, 1797
+	square_note 1, 11, 0, 1161
+	square_note 7, 12, 4, 1847
+	square_note 4, 9, 3, 1741
+	square_note 2, 11, 2, 1620
+	square_note 8, 8, -3, 1819
+	square_note 2, 8, -1, 1975
+	square_note 5, 14, 2, 1844
+	square_note 1, 12, 0, 1939
+	sound_ret
+
+Cry_Dusknoir_Ch8:
+	noise_note 1, 7, 0, 32
+	noise_note 7, 8, -7, 32
+	noise_note 4, 10, 0, 32
+	noise_note 6, 9, -2, 16
+	noise_note 4, 11, -5, 16
+	noise_note 1, 10, 0, 16
+	noise_note 0, 12, 0, 16
+	noise_note 7, 10, -7, 32
+	noise_note 2, 11, 0, 16
+	noise_note 2, 10, -3, 32
+	noise_note 0, 9, 0, 32
+	noise_note 0, 10, 0, 32
+	noise_note 8, 8, 0, 32
+	noise_note 5, 10, 6, 32
+	noise_note 3, 9, -2, 16
+	noise_note 0, 12, 0, 16
+	noise_note 5, 10, -6, 16
+	noise_note 0, 10, 0, 16
+	noise_note 0, 11, 0, 16
+	noise_note 5, 10, 0, 16
+	noise_note 0, 9, 0, 16
+	noise_note 3, 10, -4, 16
+	noise_note 0, 11, 0, 16
+	noise_note 9, 12, 7, 16
+	sound_ret
+
+Cry_Froslass:
+	channel_count 3
+	channel 5, Cry_Froslass_Ch5
+	channel 6, Cry_Froslass_Ch6
+	channel 8, Cry_Froslass_Ch8
+
+Cry_Froslass_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 6, 0, 1965
+	square_note 4, 8, -2, 1937
+	square_note 6, 14, 4, 1937
+	square_note 5, 14, 3, 1937
+	square_note 1, 12, 0, 1975
+	square_note 4, 11, -1, 1937
+	square_note 9, 13, 0, 1938
+	square_note 0, 13, 0, 1975
+	square_note 3, 11, -2, 1940
+	square_note 2, 12, -3, 1975
+	square_note 2, 13, 0, 1947
+	square_note 0, 13, 0, 1975
+	square_note 3, 13, 0, 1940
+	square_note 5, 12, -6, 1953
+	square_note 2, 12, 0, 1938
+	square_note 5, 11, -6, 1956
+	square_note 2, 12, -3, 1937
+	square_note 1, 13, 0, 1919
+	square_note 4, 12, 0, 1956
+	square_note 0, 13, 0, 1904
+	square_note 3, 12, 2, 1956
+	square_note 2, 12, 0, 1911
+	square_note 6, 13, -7, 1899
+	square_note 2, 10, -2, 1898
+	sound_ret
+
+Cry_Froslass_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 5, 0, 1826
+	square_note 2, 6, 0, 1607
+	square_note 0, 6, 0, 1706
+	square_note 7, 6, 0, 1827
+	square_note 5, 6, -2, 1975
+	square_note 1, 8, 0, 1939
+	square_note 3, 9, -1, 1975
+	square_note 10, 8, -4, 1975
+	square_note 0, 9, 0, 1940
+	square_note 3, 11, 0, 1975
+	square_note 2, 12, 3, 1942
+	square_note 2, 10, -3, 1975
+	square_note 0, 12, 0, 1948
+	square_note 10, 9, 0, 1975
+	square_note 1, 13, 0, 1956
+	square_note 5, 11, 0, 1928
+	square_note 2, 9, -2, 1975
+	square_note 1, 12, 0, 1958
+	square_note 4, 10, -3, 1924
+	square_note 0, 13, 0, 1956
+	square_note 0, 10, 0, 1912
+	square_note 3, 12, 4, 1933
+	square_note 9, 9, 5, 1939
+	square_note 1, 9, 0, 1924
+	sound_ret
+
+Cry_Froslass_Ch8:
+	noise_note 3, 4, -2, 16
+	noise_note 4, 7, -5, 16
+	noise_note 1, 6, 0, 16
+	noise_note 2, 6, 0, 16
+	noise_note 13, 6, 7, 16
+	noise_note 5, 5, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 0, 4, 0, 16
+	noise_note 14, 3, 0, 16
+	noise_note 0, 3, 0, 16
+	noise_note 12, 4, 0, 16
+	noise_note 6, 4, -7, 32
+	noise_note 0, 3, 0, 32
+	noise_note 0, 4, 0, 32
+	noise_note 3, 4, 0, 32
+	noise_note 2, 4, 3, 32
+	noise_note 0, 3, 0, 32
+	noise_note 0, 3, 0, 32
+	noise_note 2, 3, 3, 48
+	noise_note 1, 2, 0, 48
+	sound_ret
+
+Cry_Obstagoon:
+	channel_count 3
+	channel 5, Cry_Obstagoon_Ch5
+	channel 6, Cry_Obstagoon_Ch6
+	channel 8, Cry_Obstagoon_Ch8
+
+Cry_Obstagoon_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 9, 0, 1975
+	square_note 1, 10, 0, 1731
+	square_note 4, 9, -2, 1859
+	square_note 2, 12, 0, 1924
+	square_note 1, 12, 0, 1671
+	square_note 2, 11, 0, 1918
+	square_note 2, 13, 0, 1933
+	square_note 0, 12, 0, 1830
+	square_note 2, 13, 0, 1755
+	square_note 0, 13, 0, 1861
+	square_note 2, 15, 3, 1763
+	square_note 1, 14, 0, 1919
+	square_note 1, 13, 0, 1873
+	square_note 1, 13, 0, 1912
+	square_note 2, 14, 0, 1876
+	square_note 4, 12, -2, 1773
+	square_note 5, 12, 0, 1763
+	square_note 2, 12, 0, 1860
+	square_note 6, 12, 7, 1758
+	square_note 8, 11, 0, 1805
+	square_note 1, 10, 0, 1898
+	square_note 5, 9, 6, 1821
+	square_note 9, 8, 2, 1792
+	square_note 2, 3, 0, 1557
+	sound_ret
+
+Cry_Obstagoon_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 8, 0, 1726
+	square_note 1, 10, 0, 1877
+	square_note 2, 7, -2, 1802
+	square_note 2, 8, -1, 1674
+	square_note 4, 9, 0, 1859
+	square_note 1, 12, 0, 1664
+	square_note 5, 12, -6, 1893
+	square_note 7, 10, 0, 1868
+	square_note 4, 12, 0, 1771
+	square_note 5, 11, -6, 1884
+	square_note 2, 10, -3, 1126
+	square_note 2, 12, 0, 1843
+	square_note 2, 10, -2, 1758
+	square_note 1, 12, 0, 1865
+	square_note 1, 11, 0, 1794
+	square_note 2, 10, 0, 1876
+	square_note 2, 10, -2, 1782
+	square_note 1, 9, 0, 1832
+	square_note 6, 9, 7, 1755
+	square_note 2, 8, 0, 1949
+	square_note 4, 7, 3, 1780
+	square_note 2, 4, -3, 1574
+	square_note 3, 4, 2, 1840
+	square_note 2, 3, 0, 1910
+	sound_ret
+
+Cry_Obstagoon_Ch8:
+	noise_note 0, 4, 0, 32
+	noise_note 83, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	noise_note 0, 3, 0, 16
+	sound_ret
+
+Cry_Perrserker:
+	channel_count 3
+	channel 5, Cry_Perrserker_Ch5
+	channel 6, Cry_Perrserker_Ch6
+	channel 8, Cry_Perrserker_Ch8
+
+Cry_Perrserker_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 8, 0, 1677
+	square_note 0, 11, 0, 1811
+	square_note 1, 11, 0, 1975
+	square_note 0, 9, 0, 1975
+	square_note 0, 11, 0, 1975
+	square_note 2, 9, -2, 1975
+	square_note 3, 10, -4, 1975
+	square_note 0, 11, 0, 1975
+	square_note 2, 13, -2, 1975
+	square_note 5, 13, 6, 1975
+	square_note 1, 11, 0, 1944
+	square_note 1, 11, 0, 1975
+	square_note 1, 12, 0, 1966
+	square_note 0, 10, 0, 1945
+	square_note 0, 9, 0, 1975
+	square_note 0, 6, 0, 1966
+	square_note 0, 6, 0, 1975
+	square_note 0, 6, 0, 1966
+	square_note 0, 6, 0, 1975
+	square_note 0, 6, 0, 1945
+	square_note 0, 6, 0, 1975
+	square_note 2, 3, 0, 1975
+	square_note 1, 2, 0, 1966
+	square_note 0, 3, 0, 1938
+	sound_ret
+
+Cry_Perrserker_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 7, 0, 1895
+	square_note 1, 11, 0, 1895
+	square_note 1, 6, 0, 1965
+	square_note 2, 7, -3, 1896
+	square_note 0, 6, 0, 1932
+	square_note 0, 9, 0, 1933
+	square_note 1, 4, 0, 1936
+	square_note 0, 8, 0, 1974
+	square_note 0, 10, 0, 1975
+	square_note 0, 12, 0, 1975
+	square_note 1, 8, 0, 1967
+	square_note 1, 7, 0, 1975
+	square_note 0, 11, 0, 1975
+	square_note 0, 7, 0, 1966
+	square_note 2, 10, -3, 1966
+	square_note 0, 10, 0, 1975
+	square_note 0, 11, 0, 1966
+	square_note 0, 11, 0, 1975
+	square_note 3, 10, 2, 1966
+	square_note 1, 6, 0, 1975
+	square_note 3, 6, 4, 1966
+	square_note 1, 3, 0, 1966
+	square_note 2, 2, 0, 1945
+	square_note 0, 2, 0, 1966
+	sound_ret
+
+Cry_Perrserker_Ch8:
+	noise_note 0, 3, 0, 16
+	noise_note 41, 0, 0, 0
+	noise_note 0, 1, 0, 16
+	sound_ret
+
+Cry_Cursola:
+	channel_count 3
+	channel 5, Cry_Cursola_Ch5
+	channel 6, Cry_Cursola_Ch6
+	channel 8, Cry_Cursola_Ch8
+
+Cry_Cursola_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 3, 0, 1972
+	square_note 0, 8, 0, 1972
+	square_note 0, 12, 0, 1972
+	square_note 0, 13, 0, 1975
+	square_note 1, 15, 0, 1975
+	square_note 2, 13, 3, 1968
+	square_note 2, 12, 0, 1963
+	square_note 1, 13, 0, 1944
+	square_note 2, 13, 2, 1951
+	square_note 0, 13, 0, 1951
+	square_note 0, 11, 0, 1952
+	square_note 0, 13, 0, 1929
+	square_note 3, 12, 4, 1957
+	square_note 1, 10, 0, 1928
+	square_note 5, 11, 6, 1957
+	square_note 1, 10, 0, 1930
+	square_note 2, 9, 3, 1952
+	square_note 1, 6, 0, 1920
+	square_note 0, 6, 0, 1931
+	square_note 3, 5, 2, 1951
+	square_note 1, 3, 0, 1931
+	square_note 1, 2, 0, 1951
+	sound_ret
+
+Cry_Cursola_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 2, 0, 1922
+	square_note 1, 7, 0, 1975
+	square_note 2, 10, -1, 1974
+	square_note 1, 10, 0, 1975
+	square_note 1, 9, 0, 1929
+	square_note 0, 8, 0, 1943
+	square_note 4, 12, 1, 1968
+	square_note 0, 9, 0, 1924
+	square_note 0, 8, 0, 1955
+	square_note 0, 10, 0, 1931
+	square_note 0, 8, 0, 1955
+	square_note 0, 12, 0, 1931
+	square_note 2, 8, -3, 1918
+	square_note 1, 8, 0, 1956
+	square_note 0, 10, 0, 1930
+	square_note 1, 7, 0, 1920
+	square_note 2, 9, -3, 1931
+	square_note 1, 8, 0, 1954
+	square_note 3, 7, 4, 1934
+	square_note 0, 5, 0, 1954
+	square_note 2, 4, 3, 1935
+	square_note 2, 3, 0, 1921
+	square_note 1, 2, 0, 1931
+	square_note 0, 1, 0, 1975
+	sound_ret
+
+Cry_Cursola_Ch8:
+	noise_note 46, 0, 0, 0
+	noise_note 0, 2, 0, 16
+	sound_ret
+
+Cry_Sirfetchd:
+	channel_count 3
+	channel 5, Cry_Sirfetchd_Ch5
+	channel 6, Cry_Sirfetchd_Ch6
+	channel 8, Cry_Sirfetchd_Ch8
+
+Cry_Sirfetchd_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 8, 0, 1491
+	square_note 0, 11, 0, 1654
+	square_note 0, 11, 0, 1701
+	square_note 2, 10, -3, 1913
+	square_note 0, 12, 0, 1905
+	square_note 0, 13, 0, 1913
+	square_note 1, 12, 0, 1925
+	square_note 0, 15, 0, 1925
+	square_note 1, 14, 0, 1956
+	square_note 1, 12, 0, 1957
+	square_note 0, 11, 0, 1925
+	square_note 0, 9, 0, 1881
+	square_note 2, 8, 0, 1872
+	square_note 1, 8, 0, 1884
+	square_note 1, 8, 0, 1872
+	square_note 0, 8, 0, 1879
+	square_note 1, 11, 0, 1945
+	square_note 1, 7, 0, 1935
+	square_note 0, 5, 0, 1948
+	square_note 2, 4, 0, 1958
+	square_note 0, 4, 0, 1975
+	square_note 0, 2, 0, 1936
+	square_note 0, 2, 0, 1975
+	square_note 1, 2, 0, 1933
+	sound_ret
+
+Cry_Sirfetchd_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 2, 8, -1, 1850
+	square_note 0, 10, 0, 1917
+	square_note 2, 11, 0, 1867
+	square_note 0, 12, 0, 1851
+	square_note 1, 12, 0, 1884
+	square_note 1, 13, 0, 1890
+	square_note 0, 13, 0, 1880
+	square_note 1, 11, 0, 1868
+	square_note 0, 11, 0, 1851
+	square_note 0, 9, 0, 1865
+	square_note 1, 7, 0, 1956
+	square_note 0, 7, 0, 1851
+	square_note 0, 8, 0, 1677
+	square_note 0, 8, 0, 1851
+	square_note 0, 7, 0, 1913
+	square_note 1, 9, 0, 1946
+	square_note 0, 9, 0, 1955
+	square_note 0, 9, 0, 1934
+	square_note 0, 7, 0, 1975
+	square_note 2, 5, 3, 1877
+	square_note 0, 5, 0, 1933
+	square_note 0, 4, 0, 1945
+	square_note 1, 4, 0, 1969
+	square_note 2, 2, 0, 1958
+	sound_ret
+
+Cry_Sirfetchd_Ch8:
+	noise_note 0, 3, 0, 32
+	noise_note 35, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	sound_ret
+
+Cry_MrRime:
+	channel_count 3
+	channel 5, Cry_MrRime_Ch5
+	channel 6, Cry_MrRime_Ch6
+	channel 8, Cry_MrRime_Ch8
+
+Cry_MrRime_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 2, 10, -1, 1513
+	square_note 1, 15, 0, 1293
+	square_note 2, 12, -3, 1560
+	square_note 0, 13, 0, 1782
+	square_note 1, 13, 0, 1678
+	square_note 1, 14, 0, 1235
+	square_note 3, 11, 0, 1609
+	square_note 0, 15, 0, 1663
+	square_note 6, 13, -7, 1784
+	square_note 3, 12, -2, 1581
+	square_note 3, 12, 0, 1283
+	square_note 0, 12, 0, 1583
+	square_note 0, 13, 0, 1190
+	square_note 7, 14, 7, 1752
+	square_note 2, 12, 3, 1805
+	square_note 2, 12, 2, 1782
+	square_note 1, 8, 0, 1801
+	square_note 2, 9, 1, 1772
+	square_note 2, 7, 3, 1510
+	square_note 0, 7, 0, 1215
+	square_note 0, 5, 0, 1643
+	square_note 3, 4, 4, 1527
+	square_note 1, 4, 0, 1206
+	square_note 0, 2, 0, 1408
+	sound_ret
+
+Cry_MrRime_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 4, 8, -2, 1726
+	square_note 1, 12, 0, 1050
+	square_note 0, 12, 0, 1620
+	square_note 1, 12, 0, 1975
+	square_note 2, 12, 3, 1723
+	square_note 2, 11, 2, 1161
+	square_note 2, 11, -3, 1758
+	square_note 2, 12, 2, 1616
+	square_note 5, 12, -6, 1814
+	square_note 1, 13, 0, 1518
+	square_note 1, 9, 0, 1974
+	square_note 5, 11, 3, 1615
+	square_note 1, 12, 0, 1820
+	square_note 3, 13, 1, 1975
+	square_note 0, 9, 0, 1753
+	square_note 0, 9, 0, 1919
+	square_note 0, 11, 0, 1729
+	square_note 1, 10, 0, 1395
+	square_note 1, 8, 0, 1681
+	square_note 2, 8, 2, 1345
+	square_note 1, 7, 0, 1787
+	square_note 1, 5, 0, 1919
+	square_note 6, 4, 7, 1772
+	square_note 0, 2, 0, 903
+	sound_ret
+
+Cry_MrRime_Ch8:
+	noise_note 64, 0, 0, 0
+	noise_note 0, 2, 0, 16
+	sound_ret
+
+Cry_Wyrdeer:
+	channel_count 3
+	channel 5, Cry_Wyrdeer_Ch5
+	channel 6, Cry_Wyrdeer_Ch6
+	channel 8, Cry_Wyrdeer_Ch8
+
+Cry_Wyrdeer_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 5, 0, 1291
+	square_note 0, 8, 0, 1757
+	square_note 1, 11, 0, 1826
+	square_note 3, 14, -4, 1872
+	square_note 1, 14, 0, 1887
+	square_note 4, 14, 0, 1898
+	square_note 5, 14, -6, 1904
+	square_note 3, 13, -2, 1632
+	square_note 2, 14, 3, 1903
+	square_note 2, 13, 0, 1922
+	square_note 0, 14, 0, 1617
+	square_note 0, 14, 0, 1922
+	square_note 2, 14, 3, 1904
+	square_note 2, 12, 3, 1630
+	square_note 0, 10, 0, 1900
+	square_note 1, 9, 0, 1923
+	square_note 1, 8, 0, 1906
+	square_note 0, 8, 0, 1839
+	square_note 1, 8, 0, 1642
+	square_note 1, 7, 0, 1624
+	square_note 2, 5, 0, 1904
+	square_note 3, 5, 2, 1640
+	square_note 0, 2, 0, 1722
+	square_note 4, 3, 5, 1908
+	sound_ret
+
+Cry_Wyrdeer_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 5, 0, 1820
+	square_note 1, 8, 0, 1867
+	square_note 3, 13, 1, 1742
+	square_note 3, 15, 2, 1355
+	square_note 1, 13, 0, 1815
+	square_note 2, 12, -3, 1549
+	square_note 1, 12, 0, 1827
+	square_note 2, 14, 0, 1620
+	square_note 3, 12, -2, 1908
+	square_note 2, 13, 3, 1602
+	square_note 0, 13, 0, 1725
+	square_note 1, 13, 0, 1866
+	square_note 0, 13, 0, 1908
+	square_note 1, 10, 0, 1865
+	square_note 1, 10, 0, 1619
+	square_note 1, 11, 0, 1908
+	square_note 1, 9, 0, 1874
+	square_note 1, 9, 0, 1811
+	square_note 0, 6, 0, 1729
+	square_note 0, 7, 0, 1823
+	square_note 4, 8, 3, 1907
+	square_note 2, 4, -3, 1674
+	square_note 5, 4, 6, 1905
+	square_note 3, 2, 0, 1626
+	sound_ret
+
+Cry_Wyrdeer_Ch8:
+	noise_note 0, 1, 0, 48
+	noise_note 59, 0, 0, 0
+	noise_note 0, 2, 0, 16
+	sound_ret
+
+Cry_Kleavor:
+	channel_count 3
+	channel 5, Cry_Kleavor_Ch5
+	channel 6, Cry_Kleavor_Ch6
+	channel 8, Cry_Kleavor_Ch8
+
+Cry_Kleavor_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 12, 0, 1808
+	square_note 2, 13, 0, 1832
+	square_note 1, 14, 0, 1394
+	square_note 2, 14, 0, 1845
+	square_note 0, 13, 0, 1951
+	square_note 0, 13, 0, 1964
+	square_note 1, 14, 0, 1971
+	square_note 0, 13, 0, 1971
+	square_note 2, 15, 0, 1843
+	square_note 2, 13, -3, 1877
+	square_note 0, 14, 0, 1884
+	square_note 0, 15, 0, 1926
+	square_note 3, 14, 4, 1933
+	square_note 2, 13, -3, 1948
+	square_note 1, 12, 0, 1938
+	square_note 1, 13, 0, 1974
+	square_note 0, 13, 0, 1958
+	square_note 1, 14, 0, 1949
+	square_note 0, 11, 0, 1953
+	square_note 1, 9, 0, 1954
+	square_note 2, 7, 3, 1935
+	square_note 2, 5, 3, 1953
+	square_note 3, 3, 4, 1959
+	sound_ret
+
+Cry_Kleavor_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 11, 0, 1852
+	square_note 0, 12, 0, 1744
+	square_note 1, 13, 0, 1447
+	square_note 0, 10, 0, 1563
+	square_note 2, 13, 2, 1574
+	square_note 2, 13, 3, 1757
+	square_note 1, 12, 0, 1845
+	square_note 0, 11, 0, 1845
+	square_note 0, 14, 0, 1971
+	square_note 0, 8, 0, 1975
+	square_note 0, 11, 0, 1975
+	square_note 1, 10, 0, 1935
+	square_note 1, 13, 0, 1929
+	square_note 5, 13, 6, 1956
+	square_note 2, 13, 2, 1960
+	square_note 1, 11, 0, 1975
+	square_note 3, 13, 2, 1959
+	square_note 0, 10, 0, 1972
+	square_note 0, 8, 0, 1952
+	square_note 2, 5, -3, 1959
+	square_note 0, 6, 0, 1973
+	square_note 1, 4, 0, 1975
+	square_note 1, 3, 0, 1771
+	square_note 2, 2, 0, 1975
+	sound_ret
+
+Cry_Kleavor_Ch8:
+	noise_note 0, 1, 0, 32
+	noise_note 46, 0, 0, 0
+	noise_note 0, 1, 0, 16
+	sound_ret
+
+Cry_Ursaluna:
+	channel_count 3
+	channel 5, Cry_Ursaluna_Ch5
+	channel 6, Cry_Ursaluna_Ch6
+	channel 8, Cry_Ursaluna_Ch8
+
+Cry_Ursaluna_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 7, 0, 1529
+	square_note 1, 11, 0, 1521
+	square_note 0, 13, 0, 1695
+	square_note 0, 11, 0, 1623
+	square_note 1, 13, 0, 1623
+	square_note 1, 14, 0, 1644
+	square_note 0, 13, 0, 1744
+	square_note 0, 11, 0, 1744
+	square_note 0, 13, 0, 1744
+	square_note 1, 14, 0, 1706
+	square_note 0, 15, 0, 1827
+	square_note 1, 12, 0, 1827
+	square_note 0, 13, 0, 1716
+	square_note 1, 13, 0, 1836
+	square_note 2, 12, -3, 1846
+	square_note 1, 12, 0, 1525
+	square_note 6, 11, 0, 1726
+	square_note 0, 9, 0, 1724
+	square_note 0, 5, 0, 1717
+	square_note 1, 4, 0, 1525
+	square_note 0, 4, 0, 1736
+	square_note 1, 4, 0, 1823
+	square_note 0, 3, 0, 1721
+	square_note 2, 2, 0, 1520
+	sound_ret
+
+Cry_Ursaluna_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 5, 0, 1930
+	square_note 0, 9, 0, 1862
+	square_note 0, 11, 0, 1850
+	square_note 0, 13, 0, 1833
+	square_note 1, 11, 0, 1784
+	square_note 1, 13, 0, 1844
+	square_note 1, 13, 0, 1720
+	square_note 0, 9, 0, 1720
+	square_note 0, 11, 0, 1779
+	square_note 0, 12, 0, 1657
+	square_note 2, 13, 1, 1694
+	square_note 1, 10, 0, 1745
+	square_note 1, 12, 0, 1825
+	square_note 0, 10, 0, 1825
+	square_note 0, 11, 0, 1768
+	square_note 2, 12, 3, 1737
+	square_note 3, 10, 0, 1534
+	square_note 3, 8, 0, 1820
+	square_note 0, 5, 0, 1731
+	square_note 0, 3, 0, 1824
+	square_note 0, 3, 0, 1731
+	square_note 2, 4, 3, 1520
+	square_note 0, 3, 0, 1719
+	square_note 2, 2, 0, 1737
+	sound_ret
+
+Cry_Ursaluna_Ch8:
+	noise_note 0, 1, 0, 48
+	noise_note 40, 0, 0, 0
+	noise_note 0, 1, 0, 32
+	sound_ret
+
+Cry_Sneasler:
+	channel_count 3
+	channel 5, Cry_Sneasler_Ch5
+	channel 6, Cry_Sneasler_Ch6
+	channel 8, Cry_Sneasler_Ch8
+
+Cry_Sneasler_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 7, 0, 1869
+	square_note 0, 11, 0, 1868
+	square_note 0, 14, 0, 1812
+	square_note 0, 14, 0, 1419
+	square_note 1, 15, 0, 1144
+	square_note 0, 13, 0, 1185
+	square_note 0, 10, 0, 1416
+	square_note 0, 9, 0, 1508
+	square_note 1, 9, 0, 1622
+	square_note 0, 9, 0, 1529
+	square_note 0, 12, 0, 1461
+	square_note 0, 12, 0, 1529
+	square_note 1, 13, 0, 1906
+	square_note 1, 15, 0, 1862
+	square_note 0, 14, 0, 1537
+	square_note 1, 14, 0, 1878
+	square_note 1, 13, 0, 1968
+	square_note 1, 11, 0, 1884
+	square_note 0, 8, 0, 1879
+	square_note 1, 6, 0, 1881
+	square_note 2, 4, 0, 1935
+	square_note 0, 4, 0, 1792
+	square_note 0, 3, 0, 1382
+	square_note 1, 3, 0, 1790
+	sound_ret
+
+Cry_Sneasler_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 6, 0, 1499
+	square_note 1, 10, 0, 1894
+	square_note 2, 12, 0, 1868
+	square_note 0, 8, 0, 1868
+	square_note 0, 7, 0, 1848
+	square_note 1, 9, 0, 1751
+	square_note 0, 6, 0, 1825
+	square_note 1, 8, 0, 1846
+	square_note 0, 11, 0, 1804
+	square_note 1, 13, 0, 1804
+	square_note 0, 15, 0, 1847
+	square_note 0, 14, 0, 1510
+	square_note 0, 12, 0, 1870
+	square_note 0, 14, 0, 1879
+	square_note 0, 12, 0, 1879
+	square_note 1, 10, 0, 1485
+	square_note 0, 11, 0, 1557
+	square_note 0, 9, 0, 1582
+	square_note 0, 7, 0, 1764
+	square_note 1, 4, 0, 1946
+	square_note 1, 4, 0, 1900
+	square_note 1, 4, 0, 1960
+	square_note 1, 3, 0, 1793
+	square_note 0, 2, 0, 1975
+	sound_ret
+
+Cry_Sneasler_Ch8:
+	noise_note 0, 5, 0, 16
+	noise_note 32, 0, 0, 0
+	noise_note 0, 2, 0, 16
+	sound_ret
+
+Cry_Overqwil:
+	channel_count 3
+	channel 5, Cry_Overqwil_Ch5
+	channel 6, Cry_Overqwil_Ch6
+	channel 8, Cry_Overqwil_Ch8
+
+Cry_Overqwil_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 11, 0, 1773
+	square_note 1, 14, 0, 1772
+	square_note 0, 14, 0, 1903
+	square_note 1, 12, 0, 1907
+	square_note 1, 14, 0, 1668
+	square_note 0, 11, 0, 1668
+	square_note 1, 10, 0, 1616
+	square_note 0, 7, 0, 1363
+	square_note 2, 7, -3, 1416
+	square_note 0, 6, 0, 1452
+	square_note 0, 12, 0, 1335
+	square_note 0, 15, 0, 1737
+	square_note 0, 15, 0, 1584
+	square_note 0, 10, 0, 1737
+	square_note 2, 8, 2, 1679
+	square_note 1, 6, 0, 1843
+	square_note 1, 6, 0, 1882
+	square_note 2, 5, 0, 1908
+	square_note 1, 3, 0, 1910
+	square_note 0, 2, 0, 1975
+	square_note 0, 2, 0, 1975
+	sound_ret
+
+Cry_Overqwil_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 10, 0, 1975
+	square_note 0, 12, 0, 1975
+	square_note 1, 14, 0, 1744
+	square_note 0, 10, 0, 1800
+	square_note 0, 12, 0, 1800
+	square_note 1, 12, 0, 1591
+	square_note 0, 10, 0, 1753
+	square_note 0, 10, 0, 1895
+	square_note 3, 7, 4, 1893
+	square_note 0, 6, 0, 1423
+	square_note 0, 4, 0, 1233
+	square_note 0, 12, 0, 1423
+	square_note 0, 15, 0, 1355
+	square_note 0, 12, 0, 1517
+	square_note 0, 9, 0, 1355
+	square_note 0, 8, 0, 1768
+	square_note 0, 5, 0, 1768
+	square_note 4, 6, 5, 1883
+	square_note 0, 5, 0, 1939
+	square_note 1, 4, 0, 1950
+	square_note 0, 2, 0, 1951
+	square_note 0, 2, 0, 1974
+	square_note 1, 2, 0, 1967
+	sound_ret
+
+Cry_Overqwil_Ch8:
+	noise_note 0, 5, 0, 16
+	noise_note 30, 0, 0, 0
+	noise_note 0, 1, 0, 16
+	noise_note 0, 2, 0, 16
+	sound_ret
+
+Cry_Annihilape:
+	channel_count 3
+	channel 5, Cry_Annihilape_Ch5
+	channel 6, Cry_Annihilape_Ch6
+	channel 8, Cry_Annihilape_Ch8
+
+Cry_Annihilape_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 9, 0, 1720
+	square_note 13, 11, -5, 1057
+	square_note 7, 12, -7, 1022
+	square_note 6, 12, 7, 1092
+	square_note 3, 10, 4, 1572
+	square_note 0, 9, 0, 1794
+	square_note 0, 9, 0, 1563
+	square_note 6, 9, 0, 1012
+	square_note 4, 9, -3, 1780
+	square_note 6, 10, -7, 1021
+	square_note 2, 13, 1, 1778
+	square_note 1, 9, 0, 1029
+	square_note 3, 11, 1, 1816
+	square_note 1, 13, 0, 1975
+	square_note 2, 15, 1, 1975
+	square_note 1, 8, 0, 1809
+	square_note 0, 14, 0, 1821
+	square_note 2, 7, 0, 1820
+	square_note 1, 7, 0, 1937
+	square_note 2, 8, -3, 1957
+	square_note 1, 8, 0, 1941
+	square_note 3, 15, 1, 1819
+	square_note 6, 9, 4, 1772
+	square_note 2, 7, 0, 1678
+	sound_ret
+
+Cry_Annihilape_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 9, 0, 1085
+	square_note 8, 11, 7, 1611
+	square_note 18, 9, 0, 1804
+	square_note 0, 10, 0, 1573
+	square_note 4, 10, 5, 1075
+	square_note 3, 7, 0, 1723
+	square_note 3, 8, 4, 1559
+	square_note 4, 9, -5, 991
+	square_note 4, 9, 2, 1930
+	square_note 1, 9, 0, 1798
+	square_note 2, 12, 2, 1547
+	square_note 2, 8, -1, 1780
+	square_note 0, 14, 0, 1052
+	square_note 0, 10, 0, 1975
+	square_note 0, 6, 0, 1058
+	square_note 2, 12, 1, 1706
+	square_note 1, 9, 0, 1815
+	square_note 11, 8, 4, 1936
+	square_note 0, 6, 0, 1813
+	square_note 0, 14, 0, 1935
+	square_note 4, 12, 1, 1732
+	square_note 1, 5, 0, 1014
+	square_note 3, 5, -2, 1484
+	square_note 1, 7, 0, 1776
+	sound_ret
+
+Cry_Annihilape_Ch8:
+	noise_note 0, 1, 0, 48
+	sound_ret
+
+Cry_Clodsire:
+	channel_count 3
+	channel 5, Cry_Clodsire_Ch5
+	channel 6, Cry_Clodsire_Ch6
+	channel 8, Cry_Clodsire_Ch8
+
+Cry_Clodsire_Ch5:
+	duty_cycle_pattern 2, 1, 2, 1
+	square_note 1, 3, 0, 1656
+	square_note 1, 6, 0, 1594
+	square_note 1, 8, 0, 1513
+	square_note 0, 9, 0, 1469
+	square_note 0, 11, 0, 1423
+	square_note 1, 11, 0, 830
+	square_note 0, 11, 0, 1362
+	square_note 0, 13, 0, 1375
+	square_note 0, 15, 0, 1395
+	square_note 0, 11, 0, 1395
+	square_note 0, 14, 0, 1395
+	square_note 2, 11, -3, 1387
+	square_note 2, 14, -3, 1415
+	square_note 1, 13, 0, 1422
+	square_note 2, 10, -2, 1439
+	square_note 4, 15, 2, 1438
+	square_note 3, 10, 0, 1449
+	square_note 5, 12, 6, 1439
+	square_note 7, 8, 4, 1435
+	square_note 1, 7, 0, 929
+	square_note 4, 7, 2, 1434
+	square_note 3, 3, -4, 1447
+	square_note 0, 2, 0, 1437
+	square_note 0, 2, 0, 1718
+	sound_ret
+
+Cry_Clodsire_Ch6:
+	duty_cycle_pattern 1, 2, 1, 2
+	square_note 1, 2, 0, 1867
+	square_note 2, 4, 3, 1814
+	square_note 0, 6, 0, 1713
+	square_note 0, 9, 0, 1105
+	square_note 2, 10, 3, 1420
+	square_note 2, 9, 0, 912
+	square_note 2, 8, 2, 1732
+	square_note 2, 9, -1, 895
+	square_note 6, 7, 0, 1681
+	square_note 2, 13, 1, 1693
+	square_note 2, 7, -3, 1368
+	square_note 0, 8, 0, 1635
+	square_note 0, 9, 0, 985
+	square_note 3, 8, 2, 1752
+	square_note 0, 8, 0, 1602
+	square_note 0, 7, 0, 963
+	square_note 0, 7, 0, 1602
+	square_note 5, 5, 6, 1749
+	square_note 0, 4, 0, 1007
+	square_note 3, 6, 4, 1471
+	square_note 2, 5, 3, 1025
+	square_note 2, 3, 2, 1679
+	square_note 2, 2, 0, 1760
+	square_note 0, 2, 0, 1158
+	sound_ret
+
+Cry_Clodsire_Ch8:
+	noise_note 0, 2, 0, 32
+	noise_note 59, 0, 0, 0
+	noise_note 0, 2, 0, 16
+	sound_ret
+
+Cry_Farigiraf:
+	channel_count 3
+	channel 5, Cry_Farigiraf_Ch5
+	channel 6, Cry_Farigiraf_Ch6
+	channel 8, Cry_Farigiraf_Ch8
+
+Cry_Farigiraf_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 14, 0, 1711
+	square_note 1, 10, 0, 1712
+	square_note 0, 9, 0, 1839
+	square_note 0, 6, 0, 1891
+	square_note 0, 15, 0, 1892
+	square_note 3, 6, -4, 1884
+	square_note 0, 6, 0, 1926
+	square_note 2, 6, -3, 1955
+	square_note 0, 9, 0, 1965
+	square_note 2, 11, 1, 1955
+	square_note 1, 6, 0, 1975
+	square_note 1, 8, 0, 1975
+	square_note 0, 5, 0, 1965
+	square_note 0, 5, 0, 1942
+	square_note 2, 5, 0, 1874
+	square_note 3, 6, -4, 1968
+	square_note 5, 10, 6, 1967
+	square_note 3, 6, -2, 1969
+	square_note 3, 6, 0, 1975
+	square_note 3, 5, 0, 1969
+	square_note 5, 5, 6, 1912
+	square_note 2, 5, -3, 1963
+	square_note 3, 2, 0, 1965
+	square_note 2, 2, -2, 1975
+	sound_ret
+
+Cry_Farigiraf_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 0, 4, 0, 1909
+	square_note 4, 4, -3, 1950
+	square_note 0, 15, 0, 1950
+	square_note 5, 5, 6, 1950
+	square_note 2, 4, -1, 1935
+	square_note 0, 7, 0, 1971
+	square_note 0, 7, 0, 1975
+	square_note 0, 6, 0, 1971
+	square_note 1, 5, 0, 1942
+	square_note 1, 7, 0, 1967
+	square_note 0, 5, 0, 1944
+	square_note 2, 4, 0, 1871
+	square_note 1, 4, 0, 1949
+	square_note 5, 5, 6, 1875
+	square_note 1, 5, 0, 1808
+	square_note 0, 5, 0, 1870
+	square_note 0, 4, 0, 1961
+	square_note 0, 5, 0, 1975
+	square_note 1, 4, 0, 1975
+	square_note 4, 4, 0, 1966
+	square_note 3, 5, 4, 1915
+	square_note 4, 4, 5, 1968
+	square_note 6, 3, 4, 1903
+	square_note 2, 1, 0, 1956
+	sound_ret
+
+Cry_Farigiraf_Ch8:
+	noise_note 0, 5, 0, 32
+	noise_note 63, 0, 0, 0
+	noise_note 0, 2, 0, 16
+	sound_ret
+
+Cry_Dudunsparce:
+	channel_count 3
+	channel 5, Cry_Dudunsparce_Ch5
+	channel 6, Cry_Dudunsparce_Ch6
+	channel 8, Cry_Dudunsparce_Ch8
+
+Cry_Dudunsparce_Ch5:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 12, 0, 1892
+	square_note 2, 14, -3, 1602
+	square_note 4, 13, 3, 1630
+	square_note 2, 13, -3, 1410
+	square_note 3, 14, 2, 1485
+	square_note 0, 13, 0, 1405
+	square_note 0, 12, 0, 1559
+	square_note 0, 13, 0, 1440
+	square_note 0, 13, 0, 1566
+	square_note 1, 11, 0, 1501
+	square_note 1, 10, 0, 1500
+	square_note 6, 11, -4, 1527
+	square_note 0, 10, 0, 1512
+	square_note 5, 13, 0, 1538
+	square_note 2, 10, -3, 1493
+	square_note 5, 12, -6, 1530
+	square_note 6, 10, -2, 1524
+	square_note 4, 10, 0, 1532
+	square_note 3, 9, -2, 1513
+	square_note 15, 8, -7, 1520
+	square_note 2, 7, -3, 1551
+	square_note 3, 7, -2, 1514
+	square_note 4, 7, -5, 1482
+	square_note 3, 6, 4, 1466
+	sound_ret
+
+Cry_Dudunsparce_Ch6:
+	duty_cycle_pattern 2, 2, 1, 1
+	square_note 1, 10, 0, 1638
+	square_note 7, 11, 0, 1905
+	square_note 3, 8, 2, 1767
+	square_note 0, 7, 0, 920
+	square_note 2, 8, 1, 1574
+	square_note 2, 10, 1, 1802
+	square_note 2, 6, -1, 942
+	square_note 0, 6, 0, 1544
+	square_note 8, 7, -2, 1782
+	square_note 0, 6, 0, 1604
+	square_note 5, 5, -1, 1794
+	square_note 0, 7, 0, 1586
+	square_note 0, 5, 0, 1790
+	square_note 0, 7, 0, 1133
+	square_note 10, 7, -3, 1767
+	square_note 0, 6, 0, 1601
+	square_note 3, 5, 4, 1795
+	square_note 1, 7, 0, 1593
+	square_note 4, 5, 5, 1787
+	square_note 1, 8, 0, 1594
+	square_note 4, 5, 5, 1787
+	square_note 1, 7, 0, 1583
+	square_note 18, 4, 0, 1777
+	square_note 0, 3, 0, 1086
+	sound_ret
+
+Cry_Dudunsparce_Ch8:
+	noise_note 0, 2, 0, 32
+	sound_ret

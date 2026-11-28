@@ -278,6 +278,12 @@ CeladonGameCornerSodaCanText:
 	para "Huh? It's empty!"
 	done
 
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+CeladonGameCornerDubiousDiscBall:
+	itemball DUBIOUS_DISC
+
 CeladonGameCorner_MapEvents:
 	db 0, 0 ; filler
 
@@ -337,3 +343,4 @@ CeladonGameCorner_MapEvents:
 	object_event  8, 10, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, NITE, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CeladonGameCornerFisherScript, -1
 	object_event 11,  3, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CeladonGymGuideScript, -1
 	object_event  2,  8, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeladonGameCornerGrampsScript, -1
+	object_event 18,  1, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, CeladonGameCornerDubiousDiscBall, EVENT_CELADON_GAME_CORNER_DUBIOUS_DISC ; evo_item_balls

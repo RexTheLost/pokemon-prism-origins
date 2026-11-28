@@ -256,4 +256,6 @@ MoveEffectsPointers:
 	dw BugBite
 	dw UproarEffect
 	dw ThroatChop
+	dw HackHit
+	dw HackStatus
 	assert_table_length NUM_MOVE_EFFECTS

@@ -642,6 +642,7 @@ wEnemyItemsUsedUp:: db
 wPlayerLastMoveFlags:: db ; LASTMOVE_*
 wEnemyLastMoveFlags:: db
 wHackSwitchMode:: db ; SWITCHMODE_*: how BattleCommand_BatonPass switches
+wCritCounts:: ds PARTY_LENGTH ; hack: critical hits each party Pokémon landed this battle (EVOLVE_CRITS)
 wBattleEnd::
 
 
@@ -2371,6 +2372,7 @@ ENDU
 SECTION "More WRAM 1", WRAMX
 
 wTMHMMoveNameBackup:: ds MOVE_NAME_LENGTH
+wRumorTemp:: db ; hack: radio rumor on the air / a rumor fish (engine/events/rumors.asm)
 
 wStringBuffer1:: ds STRING_BUFFER_LENGTH
 wStringBuffer2:: ds STRING_BUFFER_LENGTH
@@ -2827,7 +2829,7 @@ wCurBaseDataEnd::
 	assert wCurBaseDataEnd - wCurBaseData == BASE_TMHM
 wCurTMNum:: db ; hack: TM number (TM51 on) of the item TM_EXT
 wNapHoursLeft:: db ; hack: hours of the nap still to look for TMs in (NapFindTM)
-	ds 6 ; hack: free (was wBaseTMHM)
+wMoveUseCounts:: ds PARTY_LENGTH ; hack: uses of an EVOLVE_MOVE_USES move per party slot (was wBaseTMHM; saved)
 
 wCurDamage:: dw
 
@@ -3369,7 +3371,7 @@ wDailyResetTimer:: dw
 wDailyFlags1:: db
 wDailyFlags2:: db
 wSwarmFlags:: db
-wUnusedDailyFlag:: db
+wRumor:: db ; hack: today's radio rumor (1-NUM_RUMORS, 0 = not picked yet; was wUnusedDailyFlag)
 ; hack: the unused byte here went to the traits of the box structs
 wTimerEventStartDay:: db
 ; hack: 3 unused bytes here went to wRoamMon4
@@ -3493,7 +3495,8 @@ wEndPokedexCaught::
 wPokedexSeen:: flag_array NUM_POKEMON
 wEndPokedexSeen::
 
-wUnownDex:: ds NUM_UNOWN
+; hack: wUnownDex moved to WRAM bank 2 ("SV TM Counts", saved with the TM counts) to make room
+; for the Pokédex flags of the Pokémon after Sylveon
 wUnlockedUnowns:: db
 wFirstUnownSeen:: db
 
@@ -3603,6 +3606,7 @@ SECTION "SV TM Counts", WRAMX
 ; hack: how many of each TM from TM51 on the player has (GetTMCount/SetTMCount);
 ; saved to sSVTMCounts
 wSVTMCounts:: ds NUM_TMS - NUM_TM_ITEMS
+wUnownDex:: ds NUM_UNOWN ; hack: moved here from the party data (UnownDexByte reads it)
 wSVTMCountsEnd::
 
 

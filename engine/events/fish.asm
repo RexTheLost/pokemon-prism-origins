@@ -15,6 +15,18 @@ rept FISHGROUP_DATA_LENGTH
 	add hl, de
 endr
 	call .Fish
+	; hack: a radio rumor fish (engine/events/rumors.asm)
+	ld a, d
+	and a
+	jr z, .no_bite
+	push de
+	farcall HackRumorFish
+	pop de
+	ld a, [wRumorTemp]
+	and a
+	jr z, .no_bite
+	ld d, a
+.no_bite
 
 	pop hl
 	pop bc

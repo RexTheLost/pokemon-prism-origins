@@ -1,0 +1,578 @@
+               __    ___
+         .-~~-/  \.-' _ '-.
+        (  ___\__/  ( o ) )>
+         '-'  \     '-.-'   \
+     ~~~~~\____\    /\  ____/~~~~
+   ~~~~~~~~~~~~~\  /  \/~~~~~~~~~~~
+      ~~~~~~~~~~~\/   /~~~~~~~
+            ~~~~~~\  /~~~~
+                   \/
+
+POKEMON PRISM ORIGINS: TECHNICAL NOTES
+How the hack works, for whoever changes it next.
+================================================
+
+Crystal hack (private, on branch hack)
+======================================
+
+Based on pret/pokecrystal (commit 3bc8daa). The original ROM is Pokémon Crystal (UE) v1.1,
+SHA-1 f2f52230b536214ef7c9924f483392993e226cfb (D:\AI\PC.gbc, never modified).
+
+BUILDING (WINDOWS, GIT BASH)
+----------------------------
+
+`
+. /d/AI/tools/env_crystal.sh      # RGBDS 1.0.4, WinLibs GCC, make
+make -C tools CC=gcc              # once: helper tools
+make crystal CC=gcc               # -> pokecrystal.gbc
+`
+
+Before the first change, make crystal11 was verified to reproduce the original ROM exactly.
+Since the 16-bit port the build no longer matches the original (expected).
+
+16-BIT POKÉMON NUMBERS
+----------------------
+
+Ported from pokecrystal16 (AX6 / vulcandth, https://github.com/vulcandth/pokecrystal16),
+branch expand-mon-ID (51 commits replayed onto pret/pokecrystal 3bc8daa; reference copy
+in D:\AI\ref\pokecrystal16, git remote pc16). Species stay 8-bit inside the game; an
+index table (wPokemonIndexTable, saved to SRAM) maps them to 16-bit species numbers, so
+the game can have up to 65535 species. Note: pokecrystal16 drops the version differences
+and builds a single pokecrystal.gbc.
+
+CARTRIDGE
+---------
+
+4 MB MBC30 (MBC3 with the real-time clock, 256 ROM banks): same header type as the original
+(MBC3+TIMER+RAM+BATTERY); emulators treat an MBC3 ROM over 2 MB as MBC30. Banks $80-$ff are
+new space (layout.link). Works in SameBoy and mGBA (also BGB/Emulicious); not in emulators
+or flash carts without MBC30 support. The Stadium 2 checksums still cover only the first 2 MB.
+
+TESTING
+-------
+
+tools/hacktest/run.py ROM FRAMES OUT_DIR [--inputs FILE] [--shots ..] [--every N] [--core mgba]
+runs the ROM on a libretro core (D:\AI\tools\libretro) and saves screenshots.
+
+PLANS
+-----
+
+- All current Pokémon (Generation 3 done; Generation 4 onwards to come), with their types
+- Various other features, to be decided
+
+tools/hacktest/route_starter.py ROM SYM OUT_DIR plays from power-on with an autopilot
+(autopilot.py: walks to map coordinates read from RAM, presses through dialogue): new game,
+Elm's lab, Cyndaquil, Route 29, first wild battle; checks the 16-bit species indexes.
+
+TYPES
+-----
+
+Modern (Generation 6+) type chart: the Fairy type (FAIRY, after DARK, so it's a special
+type like the other non-physical ones), and Steel no longer resists Ghost and Dark.
+Retyped like the modern games: Clefairy, Clefable, Cleffa, Togepi, Snubbull, Granbull (Fairy),
+Jigglypuff, Wigglytuff, Igglybuff (Normal/Fairy), Mr. Mime (Psychic/Fairy), Togetic
+(Fairy/Flying), Marill, Azumarill (Water/Fairy); moves Sweet Kiss, Charm and Moonlight are
+Fairy. Hidden Power can't be Fairy (as in the modern games); Conversion 2 can pick it.
+
+tools/hacktest/type_chart_test.py ROM SYM runs the battle engine's lookup on the ROM's table
+for every attacking type against all 171 single/dual defending types (with and without
+Foresight) and compares with an independently typed modern chart.
+
+16-BIT MOVE NUMBERS
+-------------------
+
+Also from pokecrystal16 (branch expand-move-ID, 14 commits): moves stay 8-bit inside the
+game, mapped to 16-bit move numbers by wMoveIndexTable (saved to SRAM), so moves past the
+original 251 can be added. The move table format changed (data/moves/moves.asm: no
+animation column, the move name is a comment).
+
+New moves (after BEAT_UP, Generation 6+ stats; animations borrowed from existing moves for
+now): Fairy Wind, Disarming Voice, Draining Kiss (drains half, as Crystal's draining moves
+do), Dazzling Gleam, Play Rough, Moonblast. Nothing learns them yet (modern learnsets come
+with the new Pokémon). Fairy is a "special" type in this engine (physical/special by type),
+so Play Rough is special here.
+
+PHYSICAL/SPECIAL SPLIT
+----------------------
+
+Every move has a category (MOVE_CATEGORY, the last column in data/moves/moves.asm):
+PHYSICAL, SPECIAL or STATUS, as in the modern games. Damage uses Attack/Defense for
+physical moves and Special Attack/Special Defense for special ones, whatever the type.
+Counter answers physical moves and Mirror Coat special ones. The AI's Counter/Mirror Coat
+logic uses categories; its Amnesia/Curse logic compares the player's Attack and Special
+Attack (it used to guess from the player's types). The battle move box shows the category
+above the type ("PHYSICAL" / "/FIRE").
+
+The categories of the original moves were filled in by tools/hack/move_categories.py
+(modern categories, checked against PokéAPI's data); moves.asm is now the source.
+route_starter.py checks the split in battle: with the foe's Defense at 999 and Special
+Defense at 1, Play Rough (Fairy, physical) does 1 damage and Moonblast (Fairy, special) 78.
+
+MOVE EXPANSION
+--------------
+
+225 more moves (#258-482, the later-generation moves that the Generation 3 Pokémon's
+modern learnsets need), generated by tools/hack/new_moves.py
+with modern power/accuracy/PP/category. Effects are the closest sensible ones in this engine
+(a curated table in new_moves.py); moves that need abilities, contests or double battles
+get the nearest working effect. New battle commands ($b0 onwards) run from their own bank
+(engine/battle/hack_commands*.asm, section "Hack Battle Commands"): multi-stat changes,
+variable power, Knock Off, Brick Break, Hail (a new weather), Yawn, Aqua Ring, stat swaps,
+recoil variants and others. Priorities follow the modern scale (HackMovePriorities).
+tools/hacktest/battle_lab.py ROM SYM OUT_DIR [TEST ...] checks 67 moves in real battles.
+
+GENERATION 3 POKÉMON (#252-386)
+-------------------------------
+
+All 135, generated by tools/hack/new_pokemon.py PokeAPI_DIR 252 386 from PokéAPI's data
+and sprites (D:\AI\ref\pokeapi): base stats, types, Scarlet/Violet level-up, TM/HM and egg
+moves, Pokédex text, front/back/shiny sprites, menu icons, cries (variations of existing
+ones), evolutions, wild held items (Emerald's, mapped to Crystal items). Footprints are blank.
+Their data sits in new sections (*_hoenn.asm) because the original banks are full.
+
+Special evolutions:
+- Wurmple: Silcoon or Cascoon by its Attack DV (even/odd), EVOLVE_PERSONALITY
+- Nincada: Ninjask, and Shedinja joins the party if there's room and a Poké Ball (used up)
+- Clamperl: trade holding Deep Sea Tooth (Huntail) or Deep Sea Scale (Gorebyss);
+  Feebas: trade holding Prism Scale (new items)
+- Breeding: Marill/Azumarill holding Sea Incense → Azurill; Wobbuffet holding Lax Incense
+  → Wynaut; Volbeat and Illumise share eggs
+
+Where they live (tools/hack/gen3_wild.py, run once): 89 species replace one slot each in
+Johto and Kanto grass, caves, surfing and fishing tables, so the original Pokémon stay.
+Starters are rare finds (Treecko in Ilex Forest, Torchic on Route 36, Mudkip on Route 32 at
+night). Legendaries aren't in the wild yet. New items for sale: Olivine Mart (Deep Sea
+Tooth/Scale), Goldenrod Dept. Store 2F (Sea/Lax Incense), Mahogany Mart (Prism Scale);
+Carvanha/Sharpedo may hold a Deep Sea Tooth and Relicanth a Deep Sea Scale.
+
+Tests: species_viewer.py (meet given species in battle), evolution_test.py (Wurmple,
+Nincada/Shedinja), wild_check.py (meets Route 29's wild Pokémon).
+
+FAMILY MEMBERS FROM LATER GENERATIONS AND REGIONAL VARIANTS (#388-474)
+----------------------------------------------------------------------
+
+new_pokemon.py PokeAPI_DIR add ID... added 43 later-generation members of Gen 1-3 families
+(PokéAPI's evolution chains) and 44 regional variants (PokéAPI form ids above 10000, e.g.
+10103 Alolan Vulpix = VULPIX_ALOLA: Data.add_form makes the form a species with the
+original's name, egg groups and cry, its own stats, types, learnset and sprites; FORM_PRE
+links variant lines, and Perrserker, Sirfetch'd... evolve from their variant). The game
+number -> PokéAPI id table is tools/hack/data/added_species.txt (new_cries.py reads it;
+new_cries.py 252 430 made the new species' cries). Sprites/cries were downloaded (user's
+OK) like Sylveon's. Pics: sections "Pics Later 1-4"; dex text: "Pokedex Entries Later".
+SPECIAL_EVOS in new_pokemon.py writes the variants' and babies' evolutions; evolutions from
+older species into new ones were added by hand to evos_attacks_{kanto,johto,hoenn}.asm
+(marked "later generation"), and first_stages.asm makes eggs of Roselia, Chimecho,
+Sudowoodo, Mr. Mime, Chansey/Blissey, Snorlax and Mantine hatch into the baby (no incense).
+relearn_added.py PokeAPI_DIR rewrites the added species' learnsets after moves are added.
+
+Evolution types (constants/pokemon_data_constants.asm, engine/pokemon/evolve.asm
+.later_methods; all two-parameter, 5 bytes): EVOLVE_ITEM_GENDER (stone + gender: Gallade,
+Froslass; the party menu's ABLE ignores the gender), EVOLVE_MOVE (knows a move, 16-bit),
+EVOLVE_HOLD (level up holding an item at a time of day, item used up), EVOLVE_PARTY
+(species in the party), EVOLVE_LEVEL_TIME (Raticate-A, Obstagoon), EVOLVE_CRITS
+(wCritCounts in battle RAM, counted by HackCountCrit from BattleCommand_CriticalText;
+sets the evolvable flag at 3) and EVOLVE_MOVE_USES (wMoveUseCounts, one byte per party
+slot, counted by HackCountMoveUse from DisplayUsedMoveText for Psyshield Bash, Rage Fist,
+Barb Barrage; swapped by _SwitchPartyMons, shifted by RemoveMonFromPartyOrBox, saved in
+sMoveUseCounts with MOVE_USE_COUNTS_MAGIC; engine/pokemon/evolution_counters.asm).
+
+Items (tools/hack/add_items.py): 16 new items in Crystal's unused slots; the items used like
+stones got the slots up to $b3 (only those have effect entries).
+
+Moves (new_moves.py MOVES_4, 23): existing effects where they fit; EFFECT_HACK_HIT
+(Dire Claw: poison/paralysis/sleep 50%; Eerie Spell: Spite after the hit; Stone Axe: Stealth
+Rock after the hit; Infernal Parade: burn 30%, x2 power vs. status) and EFFECT_HACK_STATUS
+(Parting Shot: -1 Attack/Sp. Atk, then switch; Venom Drench) are the last two of the 256
+effect numbers. Approximations: Obstruct = Protect, Me First = Mirror Move, Sacred Sword is a
+plain hit, Aromatic Mist and Snatch fail (singles), Eerie Spell cuts 2-5 PP like Spite.
+
+Save: the Pokédex flags grew 22 bytes, so saves from before don't load (the user chose a new
+game over a compatibility layer). To fit WRAM bank 1, wUnownDex moved to the saved "SV TM
+Counts" block in bank 2 (UnownDexByte). Tests: evolution_test.py (Ambipom, Mantine,
+Weavile/Sneasel by time, Wyrdeer after 20/19 uses); Sirfetch'd's crit count isn't tested.
+
+Where the variants come from (the user's approved plan; list in tools/hack/guide.py
+VARIANT_SOURCES):
+- Radio rumors (engine/events/rumors.asm, section "Rumors"): wRumor (was
+  wUnusedDailyFlag, cleared by the daily reset) holds today's rumor, picked the first time
+  it's needed. 11 swarms: HackRumorMapCheck from _SwarmWildmonCheck uses the rumor's
+  entry in swarm_grass.asm/swarm_water.asm (copies of the map's table with the variant in
+  slots 2, 4, 6; Alolan Rattata only at night); the Hisuian Qwilfish rumor is fishing on Route
+  32 (HackRumorFish from Fish: half the bites). Prof. Oak's Pokemon Talk (OaksPKMNTalk4-6)
+  tells today's rumor half the time ("<MON> / from afar swarms / <PLACE> today!"); the 3
+  Galarian birds are legend rumors there, only after the Elite Four while not caught.
+- Galarian birds: static encounters (level 60, SPRITE_MOLTRES in three palettes) hidden until
+  the Elite Four like the Gen 3 legendaries (Gen3StaticLegendaries).
+- Gifts: one NPC script per map with a EVENT_GOT_* flag (some need an event first);
+  trades: NPC_TRADE_AKIRA..ROSA in data/events/npc_trades.asm (12 trades now);
+  Game Corner: a fifth row in each Pokémon prize menu (the menus start one row higher).
+- Nap eggs: NapFindEgg (engine/events/nap.asm) after the nap, about 1 in 10 (26/256) if the
+  party has room: Galarian Slowpoke in Johto, Alolan Grimer or Hisuian Sneasel in Kanto.
+- Items: marts (data/items/marts.asm, at most 14 per list) and one ball each,
+  tools/hack/evo_item_balls.py (placed like the TM balls, the TM balls count as obstacles;
+  report tools/hack/data/evo_item_balls.txt).
+Test: variants_test.py (the Cianwood gift: an Alolan Exeggutor at level 30, once).
+
+SYLVEON (#387) AND MOMO, THE SIXTH KIMONO GIRL
+----------------------------------------------
+
+tools/hack/new_pokemon.py PokeAPI_DIR add 700 adds single later Pokémon after the ones there
+(game #387; its Pokédex number shows as 387): it appends to the generated blocks and the
+*_hoenn.asm sections ("Pics Later 700" for its pics) instead of rewriting them. Sylveon's
+sprites and cry were downloaded (with the user's OK) from PokéAPI's sprites and cries
+repositories into D:\AI\ref\pokeapi\sprites\{front,back,shiny}\700.png and
+D:\AI\ref\cries\legacy\700.ogg (the "latest" cry). Its sprite keeps pink and blue on a white
+body: SPRITE_COLOURS in new_pokemon.py maps source colours to shades
+(convert_sprite.py's mapping) instead of shading by brightness. new_cries.py 252 387
+made its cry (DEX maps game #387 to recording 700).
+
+Evolution: EVOLVE_HAPPINESS, TR_FAIRY_MOVE, SYLVEON (engine/pokemon/evolve.asm
+.happiness_fairy_move: friendship ≥ 220 and a move whose type is FAIRY), listed in Eevee's
+entry before Espeon/Umbreon as in the modern games. Evolutions into an added species from an
+older one are written by hand.
+
+Momo (KIMONO_GIRL, MOMO, EVENT_BEAT_KIMONO_GIRL_MOMO) stands on the Dance Theater stage at
+(4, 1) with PAL_NPC_PINK, which LoadMapPals (engine/gfx/color.asm) turns into
+Sylveon's pale pink and blue (MomoSylveonColors) on that map only. Her battle picture is the
+Kimono Girl's in pale pink and blue: GetFrontpicPalettePointer returns MomoTrainerPalette
+for KIMONO_GIRL with wOtherTrainerID = MOMO. Her team: Sylveon L17 (Disarming Voice, Quick Attack, Bite, Charm). Her party is in
+tools/hack/data/parties_original.asm too, so trainer_teams.py keeps it. The Surf gift still
+checks only the five sisters. Tests: evolution_test.py (Eevee → Sylveon with Disarming Voice
+and friendship 255; Espeon/Umbreon without one; no evolution at friendship 70),
+trainer_test.py (Momo's Sylveon and moves).
+
+SCARLET/VIOLET TMS
+------------------
+
+The user's choices (2026-11-27; asked move by move, see the session notes): Crystal's TM01-TM50 and
+HM01-HM07 stay; every Scarlet/Violet TM whose move wasn't a TM/HM became TM51-TM242, in SV's order
+(tools/hack/data/sv_tms.txt); Tera Blast and the three Pledges left out. Used up when taught,
+stacking to 99. tools/hack/sv_tms.py POKEAPI_DIR writes the add_svtm lines
+(constants/item_constants.asm), data/items/sv_tms.asm (prices by power, the shops' lists) and
+every species' tmhm line (new_pokemon.tmhm_for: SV TMs from the newest of SV/SwSh/USUM TM
+lists; Crystal's TMs keep the "learnable in Gen 3+" rule; modern_learnsets.py uses it too).
+
+- TM numbers: 1-50 TM01-TM50 (item ids $c2-$f3), 51-242 the new TMs, 243-249 HM01-HM07
+  (FIRST_SV_TM, FIRST_HM_TMNUM). The new TMs have no item id of their own: in the Pack, shops
+  and scripts they are the item TM_EXT ($fb) with the number in wCurTMNum
+  (GetTMHMNumber/GetNumberedTMHM). Scripts: verbosegivetm MOVE, tmball MOVE (item ball).
+- Counts: GetTMCount/SetTMCount (home/tm_counts.asm). TM01-50 and HMs stay in wTMsHMs
+  (save layout unchanged); TM51 on are wSVTMCounts (WRAM bank 2), saved to sSVTMCounts (and a
+  backup) in SRAM bank 0 with SV_TM_COUNTS_MAGIC: older saves load with none.
+- The TM/HM flags (32 bytes) stay in the ROM base data but aren't copied to WRAM any more
+  (GetBaseTMHMFlag, engine/items/tmhm2.asm); tutor moves use their TM's flag. Base data and the
+  move effect scripts got their own sections; engine/battle/ai/switch.asm left the full
+  "Effect Commands" bank.
+- The pocket shows three-digit numbers (from column 4). Names: GetTMHMName ("TM100").
+- Getting them: MARTTYPE_TM (engine/items/mart.asm, TMShop: the menu data per badge count
+  points at SVTMShopListN; the clerks at Goldenrod 5F / Celadon 3F ask "USUAL TMs / NEWEST TMs");
+  Game Corner pages "NEW TMs 1/2" (6 each); tools/hack/sv_tm_balls.py placed 88 TM balls (two per
+  route, where blocking the square cuts nothing off; on land reached by surfing when a route has no
+  room on foot (Route 21's islands; Route 23 has one; reruns don't move them); TMs the route's Pokémon learn, set <= badges
+  + 3; list in tools/hack/data/sv_tm_balls.txt; Olivine/Azalea/Cianwood sprite groups got
+  SPRITE_POKE_BALL in an unused slot); WildTMDrop (1 in 20, a TM the species learns);
+  NapFindTM (1 in 50 per hour slept, NapHoursSlept).
+
+Moves (new_moves.py, MOVES_3, #532-573; effects in engine/battle/hack_commands_3.asm, new
+battle commands after auroraveil). Move effects are one byte: at most 256 (an assert checks);
+Grass Knot, Low Kick, Lash Out, Temper Flare, Stomping Tantrum and Hard Press share
+EFFECT_HACK_POWER (power by move), Expanding Force/Focus Punch use NORMAL_HIT and Misty Explosion
+SELFDESTRUCT (checked by move number). Battle state: wTerrain ... wHackSwitchMode at the end of
+the battle RAM (player/enemy pairs). Engine hooks: HackBeforeMove (DoTurn: Taunt, Throat Chop,
+Heal Block, Gravity, Imprison, Focus Punch, Psychic Terrain), HackTurnStart, HackSpeedOrder
+(Tailwind, Trick Room), HackDamageModifiers/HackGroundedFoeTypes (Stab), HackSureHit/
+HackGravityAccuracy (CheckHit), HackSwitchIn (SpikesDamage: hazards, clears volatile state),
+HackSwitchPrep/HackSwitchDone (Baton Pass's switch reused by U-turn, Coaching, Helping Hand),
+HackItemUsedUp (GetUserItem/GetOpponentItem: Fling, Bug Bite), HackHealBlocked (RestoreHP),
+HackMistyTerrainProtects/HackMistyTerrainText (Safeguard checks), HackSleepBlocked,
+HackFieldResidual, HackAIRedundant (the enemy AI skips terrains, Trick Room, Gravity, Tailwind,
+hazards, Taunt, Imprison, Poltergeist, Fling, Helping Hand and Upper Hand when they'd do nothing).
+Uproar counts 3, 2, 1: sleep is blocked for all three turns, and it ends between turns. Snow
+replaced hail (no damage; Ice x1.5 Defense against physical moves; Blizzard can't miss).
+
+Tests: tools/hacktest/svtm_test.py ROM SYM OUT_DIR [rom shop pocket teach drop nap corner save]
+and svmove_test.py ROM SYM OUT_DIR [stats power field block items hits switch] (70 checks of the
+new and changed moves in real battles; switching tests give the player a second Pokémon).
+
+FAIRY FEATHER; TRADE EVOLUTIONS BY LEVEL
+----------------------------------------
+
+FAIRY_FEATHER (item $78, HELD_FAIRY_BOOST): +10% to Fairy moves, like Crystal's other
+type items (Pink Bow, Charcoal...). Sold at Goldenrod Dept. Store 2F. battle_lab.py
+checks Moonblast's damage with and without it against Crystal's formula.
+
+Every trade evolution (EVOLVE_TRADE) also happens on level-up from level 40
+(TRADE_EVOLVE_LEVEL): Kadabra, Machoke, Graveler, Haunter; holding the trade's item, which
+is used up: Onix/Scyther (Metal Coat), Poliwhirl/Slowpoke (King's Rock), Seadra (Dragon
+Scale), Porygon (Up-Grade), Clamperl (Deep Sea Tooth/Scale), Feebas (Prism Scale). Trading
+still works too. A plain level evolution is skipped while the Pokémon holds the item of a
+later trade evolution in its list (Slowpoke holding a King's Rock waits for Slowking at 40
+instead of becoming Slowbro at 37). New generations get this automatically:
+new_pokemon.py writes their trades (including Karrablast/Shelmet's) as EVOLVE_TRADE.
+evolution_test.py checks Kadabra, Onix, Clamperl and Slowpoke.
+
+MODERN LEARNSETS FOR THE ORIGINAL 251
+-------------------------------------
+
+tools/hack/modern_learnsets.py PokeAPI_DIR gives Pokémon #1-251 the learnsets of the newest
+games that have them (Scarlet/Violet for 181 of them, else Sword/Shield or Brilliant
+Diamond/Shining Pearl), with the same rules new_pokemon.py uses for the newer species
+(shared functions there): level-up moves; moves learned on evolution; egg moves for the
+species eggs hatch into (also Marill/Wobbuffet, which hatch without an incense); TM/HM/tutor
+compatibility = what the Pokémon can learn in Generation 3 or later. Evolutions are kept.
+Running it again changes nothing unless the data changed.
+
+Moves learned on evolution are stored as dbw EVOLUTION_MOVE, move (level $ff, after the
+other level-up moves): engine/pokemon/evolve.asm teaches them right after evolving, then the
+moves of the current level. Silcoon -> Beautifly learns Gust (evolution_test.py).
+
+49 more moves (#483-531, a second batch in new_moves.py, MOVES_2, so earlier move
+numbers don't change), among them Overheat, Dark Pulse, Drain Punch, Giga Impact, Stealth
+Rock (works like Spikes), U-turn (no switch), Aura Sphere, Wood Hammer, Psystrike. New effects:
+Gyro Ball (25 x foe's Speed / user's Speed + 1, at most 150), Acrobatics (x2 without a held
+item), Strength Sap (heals by the foe's Attack, then lowers it), Aurora Veil (Reflect and Light
+Screen at once, only in hail); Grassy Terrain heals like Aqua Ring; Follow Me and Rage Powder
+fail in single battles. Their descriptions are in their own section (descriptions_2.asm).
+The egg move and learnset sections now float (layout.link) because they grew.
+
+TRAINERS' HAND-PICKED MOVESETS
+------------------------------
+
+tools/hack/modern_trainer_moves.py PokeAPI_DIR updates the 350 Pokémon with hand-picked moves
+(TRAINERTYPE_MOVES/TRAINERTYPE_ITEM_MOVES: gym leaders, Elite Four, rival, rematches...;
+176 changed). A move stays in its slot if the Pokémon or what it evolved from can learn it in
+its modern games (level-up at or below its level, TM, tutor, egg move). Other moves (removed
+ones like Return, Pursuit, Faint Attack; no longer learnable ones) and empty slots get a
+level-up move of its line at its level: the strongest attack for an attack, the newest status
+move for a status move; moves useless in single battles aren't picked. Smeargle and Ditto
+keep theirs. The other trainers' Pokémon get their moves from the (modern) learnsets.
+
+TRAINER TEAM UPDATE (GEN 3 SWAPS, BOSS SETS AND ITEMS)
+------------------------------------------------------
+
+tools/hack/trainer_teams.py rewrites data/trainers/parties.asm from
+tools/hack/data/parties_original.asm (the teams before it, kept on its first run), so it can
+be rerun after changing it; --dry only writes the report tools/hack/data/trainer_teams.txt.
+If you run modern_trainer_moves.py again, copy its result to parties_original.asm first.
+
+- Gen 3 swaps: a team of 5-6 gets 2, others 1 (a lone Pokémon 1 in 3 times), lowest levels
+  first. Never Red, Kimono Girls, Sages, Twins, and other fixed teams; bosses keep their ace,
+  the rival his starter. The pick shares a type with the one it replaces, fits the class's
+  type theme (the class's common types; leaders' own types), isn't used much already, and is
+  the form a trainer would have at that level (evolution level + 3).
+- Bosses (BOSSES) become TRAINERTYPE_ITEM_MOVES. Moves (pick_moves): the line's level-up
+  moves at its level, the moves the old set had, SV TMs from shops open at that badge count, and
+  Crystal TMs (power ≤ 80 from 6 badges, all from 8); a STAB attack per type, coverage, a setup
+  move for its better attacking stat or a status move (Recover-style, Toxic, Thunder Wave...;
+  not Rest), then the strongest attacks. Items: ace = booster of its strongest STAB move's
+  type (Berry at 0 badges), second = Leftovers from 4 badges, others Gold Berry from 5 badges,
+  else Berry.
+- trainer_teams.py check checks parties.asm: real Pokémon, items and moves, and every move one
+  that Pokémon could know (its line's level-up moves at its level, its TMs/HMs, or the old set's
+  move for the same Pokémon).
+
+GENERATION 3 LEGENDARIES
+------------------------
+
+All appear once the Elite Four is beaten: special Gen3Legendaries runs each time the player
+enters the Hall of Fame (engine/events/gen3_legendaries.asm). Any not caught yet (Pokédex)
+appear again then, as in the modern games: the static ones get their object event flag
+cleared, Latias/Latios restart roaming. New games hide them (special HideGen3Legendaries).
+To add another static legendary: an object with its own event flag, the usual encounter
+script (as in Lugia's chamber), and a line in Gen3StaticLegendaries.
+
+- Latias and Latios (level 40) roam Johto and Kanto: roaming slots 3 and 4 (wRoamMon4 is
+  new; 7 bytes of unused WRAM padding went to it), RoamMapsLati (Route 27 links the
+  regions). Raikou and Entei keep their Johto table. None of the roaming Pokémon learn Roar
+  (NEVER_LEARNS in new_pokemon.py).
+- Deoxys (30): Mt. Moon Square. Rayquaza (70): by the Dragon Shrine, Dragon's Den.
+- Regirock, Registeel, Regice (40): three chambers in a new southern part of the Ruins of
+  Alph (the outside map grew from 18 to 25 block rows).
+- Kyogre (70): Whirl Islands, a cave mouth next to Lugia's; its chamber is a copy of Lugia's
+  (surf to it). Groudon (70): a cave in Cinnabar Island's rock plateau.
+- Jirachi (30): Lake of Rage, south shore, only at night.
+
+The new areas' doors are blocked by a trainer until the Elite Four is beaten (object event
+flag EVENT_BEAT_ELITE_FOUR, like Cerulean Cave's guard). On the map the legendaries are
+shown by their party icons, like Lugia and Ho-Oh in the original game (SPRITE_REGIROCK ...
+SPRITE_DEOXYS, $a3-$aa, in data/sprites/sprite_mons.asm; no new graphics).
+Outdoor maps (TOWN/ROUTE) load only their map group's list in data/maps/outdoor_sprites.asm,
+not their objects' sprites: Jirachi (Lake of Rage group), Deoxys (Fast Ship group: Mt. Moon
+Square) and the Ruins of Alph guards (Dungeons group: Cooltrainer M) took the slot of
+SPRITE_KAREN, which is never outdoors. tools/hack/outdoor_sprite_check.py lists outdoor
+maps whose object sprites are missing from their group list (none now); with group names as
+arguments it also lists the entries no outdoor map of the group uses.
+New maps sit at the end of the DUNGEONS group; their attributes, blocks and scripts are in
+the "Map Attributes/Blocks/Scripts Hack" sections (the original banks are full).
+
+Tools: tools/hack/map_ascii.py MapLabel prints a map's collision and events as text;
+tools/hacktest/teleport.py puts the player on any map (entered as after a warp; HRAM and the
+clock are changed through emulator save states); tools/hacktest/legendary_test.py and
+roamer_test.py check all of the above in the game.
+
+NAPS
+----
+
+Pressing A on a bed, sofa, armchair, waiting seat or bench offers a nap
+(engine/events/nap.asm, collision COLL_NAP = $99, a wall-type collision run through
+TileCollisionStdScripts like bookshelves and PCs): the party's HP goes up to 75% of max HP
+(max HP - max HP / 4; never lowered), status problems, PP and fainted Pokémon stay; then the
+day of the week and the time are set with the clock screen of RestartClock (B keeps the
+time), and the map is reloaded with the colors of the new time of day.
+
+Nap furniture (only cells that were already walls, so nothing changes about walking):
+beds (the player's room, players_house and mansion tilesets: home, Red's, Elm's and
+Copycat's houses, Celadon Mansion), house armchairs, Pokémon Center and Pokécom Center
+seats and sofas, facility sofas (Mr. Pokémon's house, Silph Co., the Ruins research center...),
+the National Park bench. The Fast Ship beds keep their own script (full heal, arrival).
+tools/hack/tileset_blocks.py NAME OUT.png draws a tileset's blocks, numbered, to find
+furniture; map_ascii.py shows nap tiles as Z. Test: tools/hacktest/nap_test.py.
+
+ROUTE BENCHES
+-------------
+
+tools/hack/route_benches.py gfx added the National Park bench to the Johto and Kanto
+tilesets (8 seat tiles, and legs + a block for each kind of ground: Johto blocks $80-$82 on
+ground $01/$02/$71, Kanto $80-$84 on $31/$01/$0a/$2c/$55; Kanto got its second VRAM bank of
+tiles for them). route_benches.py place put one bench on 43 of the 45 routes: next to a cave entrance
+when there is one, else near the middle; only on plain ground, away from events and objects,
+and only where every place that could be reached still can. The seat is nap furniture
+(COLL_NAP). The last two were placed by hand (route_benches.py at MAP X Y): Route 37 in
+the fruit-tree grove (14, 4), Route 21 on the wooden dock in the sea (4, 14) - for that, Kanto
+got a bench on dock planks (ground $05: tiles $9c-$9f, block $85; gfx kanto run again adds
+only grounds new to TILESETS). Every route now has a bench.
+Route 32's bench was moved into Union Cave 1F, by the Route 32 entrance (the cave tileset
+got the bench too: blocks $40-$41; route_benches.py put UnionCave1F ROUTE_32, remove Route32).
+Fixed Crystal's bug "LoadMetatiles wraps around past 128 blocks" (home/map.asm).
+Side-view bench (the user's design, tools/hack/data/side_bench.png: one square wide, two
+tall, backrest on the left): route_benches.py sidegfx added 8 tiles (GRAY) and, per ground, a
+block with the bench in the left column and one with it in the right (bench squares COLL_NAP,
+napped on from the side): Johto tiles $d4-$db, blocks $83-$88; Kanto tiles $a4-$ab, blocks
+$88-$95 (after the Power Plant sign block $87); cave tiles $90-$97, blocks $42-$45.
+Both backrest sides: 12 tiles (the middle tile rows repeat), 4 blocks per ground (bench column
+left/right x backrest left/right; Johto $83-$8e, Kanto $88-$a3, cave $42-$49).
+route_benches.py side MAP BX BY [COLUMN [BACK]] turns a bench block into one of those;
+sideat MAP X Y BACK puts a side bench on any two squares (the blocks it covers are copied with
+the bench tiles; listed in tools/hack/data/side_benches.txt). "Extra Songs 1" floats now (bank
+7 ran out with the bigger Tileset Data 2). The user's picks: turned in place on Routes 14, 17,
+24, 26, 3, 35, 39, 43, 45, 46, 36 (back to the trees) and 8 (back to the barrier); moved with
+sideat: Route 38 (23, 13) back to the trees, Route 5 (15, 10) back to the bollards, Route 23
+(8, 6) by the doors, Route 13 (14, 14) back to the barriers.
+
+TRAITS: SHININESS, GENDER AND SPECIAL DEFENSE APART FROM THE DVS
+----------------------------------------------------------------
+
+Every Pokémon has a traits byte (MON_TRAITS, after the level in the box struct; the party
+struct's unused byte after the status made room, so party structs keep their size; in battle
+structs it is the former second status byte): bit 7 shiny, bit 6 female, bits 0-3 the Special
+Defense DV (Special Attack keeps the Special DV). engine/pokemon/traits.asm:
+- wild Pokémon and gifts roll them: shiny 1 in 8192, gender by the species' ratio, Special
+  Defense DV 0-15; eggs: shiny 1 in 64 if a parent is shiny, gender rolled, Special Defense DV
+  inherited like Special (3 bits)
+- trainers, in-game trades, roamers, the forced shiny Gyarados, the Odd Egg and Battle Tower
+  data (tools/hack/traits_data.py), Time Capsule Pokémon: from their DVs as the original game
+  did (TraitsFromDVs), so they are unchanged
+- CheckShininess takes the traits byte; GetGender reads the female bit (all-male,
+  all-female and genderless species by their ratio); the Hall of Fame keeps only DVs, so its
+  display derives them from the DVs
+Transform doesn't copy traits. Test: tools/hacktest/traits_test.py.
+
+DVS (HOW THEY WORK, FOR REFERENCE)
+----------------------------------
+
+Each Pokémon has four DVs (0-15) in two bytes: Attack/Defense, Speed/Special; the HP DV is
+made from their lowest bits (Atk, Def, Spd, Spc). From them come:
+- stats (with stat experience)
+- shininess: Defense, Speed and Special 10, Attack 2/3/6/7/10/11/14/15 (1 in 8192 for wild
+  Pokémon) - CheckShininess, engine/gfx/color.asm
+- gender: Attack DV (high nibble) and Speed DV against the species' gender ratio; a low Attack
+  DV is female, so a female of a 1-in-8-female species can't be shiny - GetGender
+- Hidden Power: type from the low 2 bits of Attack and Defense (16 types, Fighting to Dark;
+  never Normal or Fairy), power 31-70 from the top bits and Special - engine/battle/hidden_power.asm
+- Unown's letter (middle 2 bits of each DV); Magikarp's length (with the trainer ID)
+- (hack) Wurmple's evolution: the parity of the Attack DV
+Wild DVs are random; trainers' are fixed per trainer class (data/trainers/dvs.asm); Red
+Gyarados is forced shiny ($EA, $AA); roamers keep theirs. Eggs: Attack and Speed random,
+Defense copied and Special copied (top bit random) from a parent: Ditto if there is one, else
+the parent of the other gender (a female egg copies the father, a male egg the mother);
+genderless eggs copy nothing - so a shiny parent gave 1 in 64. There are no abilities in
+this game (they came with Generation 3's personality values).
+
+WHOLE-GAME CHECKS (POLISH PASS)
+-------------------------------
+
+More tests in tools/hacktest, each test.py ROM SYM OUT_DIR: pc_test.py (a Pokémon with
+traits through Bill's PC and a save/continue, its box struct unchanged), trainer_test.py
+(Pryce: trainer traits from class DVs; each Pokémon's species, held item and moves match
+parties.asm, Piloswine's Ice Fang = move #385), egg_test.py
+(Day-Care: Ditto + Marill eggs inherit Defense/Special DV bits and 3 Special Defense DV bits
+from Ditto, both genders, Azurill with Sea Incense, the egg received unchanged), mart_test.py
+(buying a Fairy Feather in the Goldenrod Dept. Store 2F).
+
+CRIES FOR THE NEW POKÉMON
+-------------------------
+
+tools/hack/new_cries.py 252 386 made one new cry per Gen 3 Pokémon (CRY_TREECKO ...,
+audio/cries_hack.asm, sections "Cries Hack 1-3", ~31 KB) from recordings of the real cries
+(PokéAPI's cries collection, legacy folder, downloaded with the user's OK to
+D:\AI\ref\cries\legacy; not in the ROM). Per 1/60 s frame it measures loudness, pitch (YIN),
+the two strongest spectral peaks and noisiness: square channel 1 plays the pitch (or the
+strongest peak), square channel 2 the second peak, the noise channel the noisy part; alike
+frames are joined into notes (at most 24 per channel; fades for falling/rising volume). They
+play at pitch 0, length 256 (one step = one frame). --preview DIR writes the original and a
+rough Game Boy rendition as WAVs. For later generations: download their cries the same way
+and run it with their numbers (it rewrites only its own marked blocks).
+The cry pointer table lives in the sound engine's bank, so "Songs 1" no longer shares it (it
+floats). Test: tools/hacktest/cry_test.py (the stats screen plays the right cry, it ends).
+
+WOODEN SWORD
+------------
+
+Key item WOODEN_SWORD (item $87, was the unused ITEM_87; engine/events/wooden_sword.asm).
+Mom gives it the first time she is saving money (ENGINE_MOM_SAVING_MONEY) after a talk about
+her bank (maps/PlayersHouse1F.asm, EVENT_GOT_WOODEN_SWORD) - so also later if the player
+first said no. Used from the Pack or registered to SELECT, it cuts the tall grass block in
+front of the player like Cut (CheckMapForSomethingToCut, only entries with the grass
+animation), but not trees, with no badge or Pokémon needed. The Time Capsule still turns a
+Gen 1 held item $87 into a Berry. Test: tools/hacktest/sword_test.py.
+
+NAME AND TITLE SCREEN: POKÉMON PRISM
+------------------------------------
+
+The hack is called Pokémon Prism. make crystal builds pokemon_prism.gbc (+ .sym/.map);
+its header title is POKEMON_PRISM (no maker code, so 15 characters fit), so emulators keep
+its saves apart from Crystal's. Tests take the ROM and .sym paths as arguments.
+Title screen (user's choice from mockups): the label under the logo reads PRISM ORIGINS
+(tools/hack/title_label.py "PRISM ORIGINS" redraws it in gfx/title/logo.png, letters in
+the original label's style; violet outline: BG palette 1 colour 3); Suicune is lavender (BG
+palette 0); the crystal behind the logo shimmers in six opal pastels, 20% translucent (OBJ
+palettes 0-5 in gfx/title/title.pal): its 30 sprites get palette (column + row + phase)
+mod 6, and TitleCrystalShimmer (called from SuicuneFrameIterator) moves the phase on
+every 16 frames (wTitleShimmerTimer/Phase, in a Miscellaneous WRAM 1 union).
+
+POKÉMON CENTER POSTER
+---------------------
+
+A poster on the wall left of the PC in every Pokémon Center (block $08, only used there:
+tools/hack/nurse_poster.py tiles draws it as Pokémon Center tiles $80-$83, RED palette;
+nurse_poster.py maps adds a bg_event facing up to the 22 maps with that block, running std
+script NursePosterScript). Reading it shows a full-screen picture until A/B
+(engine/events/nurse_poster.asm, special NursePoster, like the Diploma: FadeToMenu ...
+ExitAllMenus, which reloads the tileset, fonts and sprites).
+tools/hack/fullscreen_pic.py IMAGE joy_poster --crop 0,0,480,432 made the picture from the
+user's image: 160x144, tiles in both VRAM banks (0-255 bank 0, the rest bank 1), 8 BG palettes
+fitted to the picture (k-means, weighted to small vivid details), and up to 40 8x8 sprites with
+their own 8 palettes over the tiles the background fits worst (eyes, the cap's cross).
+Test: tools/hacktest/poster_test.py.
+
+WORLD MAP EXPORT
+----------------
+
+tools/hack/export_maps.py OUT_DIR exports every map (393) for rebuilding the world in another
+engine (pokeemerald / pokefirered): world.json (all maps: header, blocks, per-step collision,
+warps, signs, triggers, objects, connections, wild Pokémon; all tilesets' blocks and collision;
+stitched world positions), one JSON + rendered PNG per map, stitched world_johto.png /
+world_kanto.png, tileset sheets, each map's scripts and game-wide reference data, and a
+README.txt explaining the format and how it maps onto the GBA games (1 Crystal block = 2x2
+GBA metatiles; event coordinates are already in steps). Made to D:\AI\prism_map_export
+(+ .zip), outside the repository.

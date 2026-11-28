@@ -457,7 +457,7 @@ def ai_turns(lab, enemy, setup=None, turns=6):
     p = tp.teleport(lab.rom, lab.sym, lab.out, 'MAHOGANY_GYM', 5, 4)
     used = []
     try:
-        p.step(('up',), 2)
+        p.step(('up',), 8)   # (face Pryce: 2 frames sometimes didn't turn)
         p.step((), 10)
         for _ in range(200):
             p.step(('a',), 4)
@@ -485,7 +485,10 @@ def t_ai():
     check('AI terrain no use', 'PSYCHIC_TERRAIN' not in used, 'no Psychic moves: used %s' % used)
     used = ai_turns(lab_, ['PSYCHIC_TERRAIN', 'CONFUSION'])
     check('AI terrain helps', 'PSYCHIC_TERRAIN' in used, 'knows Confusion: used %s' % used)
-    used = ai_turns(lab_, ['SNOWSCAPE', 'TACKLE'])
+    def not_ice(lab, p):
+        put8(p, 'wEnemyMonType1', 0)    # NORMAL (Pryce's lead is an Ice type, Spheal; snow helps those)
+        put8(p, 'wEnemyMonType2', 0)
+    used = ai_turns(lab_, ['SNOWSCAPE', 'TACKLE'], not_ice)
     check('AI no snow', 'SNOWSCAPE' not in used, 'no Ice: used %s' % used)
 
     def psychic(lab, p):

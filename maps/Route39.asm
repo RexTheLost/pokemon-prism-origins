@@ -348,6 +348,25 @@ Route39TMZenHeadbutt:
 Route39TMHeavySlam:
 	tmball HEAVY_SLAM
 
+
+Route39RosaScript: ; hack
+	faceplayer
+	opentext
+	trade NPC_TRADE_ROSA
+	waitbutton
+	closetext
+	end
+
+
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route39PeatBlockBall:
+	itemball PEAT_BLOCK
+
 Route39_MapEvents:
 	db 0, 0 ; filler
 
@@ -376,3 +395,5 @@ Route39_MapEvents:
 	object_event  4, 22, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TrainerPokefanfJaime, -1
 	object_event  7, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route39TMZenHeadbutt, EVENT_ROUTE_39_TM_ZEN_HEADBUTT ; sv_tm_balls
 	object_event  2, 31, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route39TMHeavySlam, EVENT_ROUTE_39_TM_HEAVY_SLAM ; sv_tm_balls
+	object_event 14,  9, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route39RosaScript, -1 ; hack
+	object_event 13, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route39PeatBlockBall, EVENT_ROUTE_39_PEAT_BLOCK ; evo_item_balls

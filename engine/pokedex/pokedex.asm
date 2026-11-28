@@ -1458,9 +1458,7 @@ Pokedex_DrawUnownModeBG:
 	ld b, 0
 	ld c, NUM_UNOWN
 .loop
-	ld hl, wUnownDex
-	add hl, de
-	ld a, [hl]
+	call UnownDexByte ; hack
 	and a
 	jr z, .done
 	push af
@@ -2817,10 +2815,7 @@ Pokedex_LoadUnownFrontpicTiles:
 	push af
 	ld a, [wDexCurUnownIndex]
 	ld e, a
-	ld d, 0
-	ld hl, wUnownDex
-	add hl, de
-	ld a, [hl]
+	call UnownDexByte ; hack
 	ld [wUnownLetter], a
 	ld hl, UNOWN
 	call GetPokemonIDFromIndex

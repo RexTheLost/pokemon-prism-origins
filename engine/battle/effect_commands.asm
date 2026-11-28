@@ -2346,6 +2346,7 @@ BattleCommand_BideFailText:
 
 BattleCommand_CriticalText:
 ; Prints the message for critical hits or one-hit KOs.
+	farcall HackCountCrit ; hack: Sirfetch'd's evolution
 
 ; If there is no message to be printed, wait 20 frames.
 	ld a, [wCriticalHit]

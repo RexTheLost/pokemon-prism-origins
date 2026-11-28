@@ -5,6 +5,7 @@ DEF GOLDENRODDEPTSTORE6F_LEMONADE_PRICE    EQU 350
 	object_const_def
 	const GOLDENRODDEPTSTORE6F_LASS
 	const GOLDENRODDEPTSTORE6F_SUPER_NERD
+	const GOLDENRODDEPTSTORE6F_AKIRA ; hack: regional variant trade
 
 GoldenrodDeptStore6F_MapScripts:
 	def_scene_scripts
@@ -149,6 +150,15 @@ GoldenrodDeptStore6FDirectoryText:
 	para "6F TRANQUIL SQUARE"
 	done
 
+
+GoldenrodDeptStore6FAkiraScript: ; hack
+	faceplayer
+	opentext
+	trade NPC_TRADE_AKIRA
+	waitbutton
+	closetext
+	end
+
 GoldenrodDeptStore6F_MapEvents:
 	db 0, 0 ; filler
 
@@ -170,3 +180,4 @@ GoldenrodDeptStore6F_MapEvents:
 	def_object_events
 	object_event 10,  2, SPRITE_LASS, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GoldenrodDeptStore6FLassScript, -1
 	object_event  8,  2, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GoldenrodDeptStore6FSuperNerdScript, -1
+	object_event 13,  4, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, GoldenrodDeptStore6FAkiraScript, -1 ; hack

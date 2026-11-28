@@ -1,0 +1,107 @@
+        /\      .-~~-.      /\
+       /  \    (  ()  )    /  \
+      / /\ \___ '-..-' ___/ /\ \
+      \ \/  /   \    /   \  \/ /
+       \   |  .-.\  /.-.  |   /
+        |  | (o  )  (  o) |  |       ~~~~o
+        |   \ '-'    '-' /   |   ~~~~
+         \   \    \/    /   /~~~~
+       ~~~\   '-.____.-'   /
+     o~~~~ \_______________/
+              /  /  \  \
+             (__/    \__)
+
+POKEMON PRISM ORIGINS: THE NEW POKEMON (#387-474)
+Later family members of Gen 1-3 Pokemon, and the regional variants
+==================================================================
+
+Regional variants keep the original's name in the game (their own types, moves and looks).
+
+#387  Sylveon                        Eevee: high friendship, knowing a Fairy-type move
+#388  Budew                          Eggs of Roselia/Roserade hatch into it
+#389  Roserade                       Roselia: use a Shiny Stone
+#390  Ambipom                        Aipom: level up knowing Double Hit
+#391  Mismagius                      Misdreavus: use a Dusk Stone
+#392  Honchkrow                      Murkrow: use a Dusk Stone
+#393  Chingling                      Eggs of Chimecho hatch into it
+#394  Bonsly                         Eggs of Sudowoodo hatch into it
+#395  Mime Jr.                       Eggs of Mr. Mime hatch into it
+#396  Happiny                        Eggs of Chansey/Blissey hatch into it
+#397  Munchlax                       Eggs of Snorlax hatch into it
+#398  Mantyke                        Eggs of Mantine hatch into it
+#399  Weavile                        Sneasel: level up holding a Razor Claw at night
+#400  Magnezone                      Magneton: use a Thunderstone
+#401  Lickilicky                     Lickitung: level up knowing Rollout
+#402  Rhyperior                      Rhydon: level 40 or trade (holding Protector, used up)
+#403  Tangrowth                      Tangela: level up knowing Ancientpower
+#404  Electivire                     Electabuzz: level 40 or trade (holding Electirizer, used up)
+#405  Magmortar                      Magmar: level 40 or trade (holding Magmarizer, used up)
+#406  Togekiss                       Togetic: use a Shiny Stone
+#407  Yanmega                        Yanma: level up knowing Ancientpower
+#408  Leafeon                        Eevee: use a Leaf Stone
+#409  Glaceon                        Eevee: use a Ice Stone
+#410  Gliscor                        Gligar: level up holding a Razor Fang at night
+#411  Mamoswine                      Piloswine: level up knowing Ancientpower
+#412  Porygon Z                      Porygon2: level 40 or trade (holding Dubious Disc, used up)
+#413  Gallade                        Kirlia: use a Dawn Stone (male only)
+#414  Probopass                      Nosepass: use a Thunderstone
+#415  Dusknoir                       Dusclops: level 40 or trade (holding Reaper Cloth, used up)
+#416  Froslass                       Snorunt: use a Dawn Stone (female only)
+#417  Obstagoon                      Linoone Galar: level 35 at night
+#418  Perrserker                     Meowth Galar: level 28
+#419  Cursola                        Corsola Galar: level 38
+#420  Sirfetchd                      Farfetchd Galar: 3 critical hits in one battle
+#421  Mr Rime                        Mr Mime Galar: level 42
+#422  Wyrdeer                        Stantler: level up after using Psyshield Bash 20 times
+#423  Kleavor                        Scyther: use a Black Augurite
+#424  Ursaluna                       Ursaring: use a Peat Block
+#425  Sneasler                       Sneasel Hisui: level up holding a Razor Claw by day
+#426  Overqwil                       Qwilfish Hisui: level up after using Barb Barrage 20 times
+#427  Annihilape                     Primeape: level up after using Rage Fist 20 times
+#428  Clodsire                       Wooper Paldea: level 20
+#429  Farigiraf                      Girafarig: level up knowing Twin Beam
+#430  Dudunsparce                    Dunsparce: level up knowing Hyper Drill
+#431  Alolan Rattata                 Swarms Route 32 at night on its radio rumor day
+#432  Raticate Alola                 Rattata Alola: level 20 at night
+#433  Alolan Raichu                  Vermilion City beach: a swimmer gives it after you beat Lt. Surge
+#434  Alolan Sandshrew               Swarms Ice Path B1F on its radio rumor day
+#435  Sandslash Alola                Sandshrew Alola: use a Ice Stone
+#436  Alolan Vulpix                  Goldenrod Game Corner prize (1000 coins)
+#437  Ninetales Alola                Vulpix Alola: use a Ice Stone
+#438  Alolan Diglett                 Swarms Diglett's Cave on its radio rumor day
+#439  Dugtrio Alola                  Diglett Alola: level 26
+#440  Alolan Meowth                  Goldenrod Dept. Store 6F: trade a Meowth
+#441  Persian Alola                  Meowth Alola: high friendship
+#442  Alolan Geodude                 Swarms Route 46 on its radio rumor day
+#443  Graveler Alola                 Geodude Alola: level 25
+#444  Golem Alola                    Graveler Alola: level 40 or trade
+#445  Alolan Grimer                  An Egg sometimes found after a nap in Kanto
+#446  Muk Alola                      Grimer Alola: level 38
+#447  Alolan Exeggutor               Cianwood City: an old man gives it (the house of the LUGIA story)
+#448  Alolan Marowak                 Lavender Town: a gift in the house next to the Name Rater
+#449  Galarian Meowth                Vermilion Port: a sailor trades it for a Meowth
+#450  Galarian Ponyta                Swarms Route 38 on its radio rumor day
+#451  Rapidash Galar                 Ponyta Galar: level 40
+#452  Galarian Slowpoke              An Egg sometimes found after a nap in Johto
+#453  Slowbro Galar                  Slowpoke Galar: use a Galarica Cuff
+#454  Galarian Farfetch'd            Azalea Town: trade a Farfetch'd
+#455  Galarian Weezing               Celadon Mansion 1F: a scientist gives it after the Elite Four
+#456  Galarian Mr. Mime              Saffron City, Mr. Psychic's house: trade a Mr. Mime
+#457  Galarian Articuno              After the Elite Four: Ice Path B3F (once; back after each Elite Four win until caught)
+#458  Galarian Zapdos                After the Elite Four: Route 10 North (once; back after each Elite Four win until caught)
+#459  Galarian Moltres               After the Elite Four: outside Mt. Silver (once; back after each Elite Four win until caught)
+#460  Slowking Galar                 Slowpoke Galar: use a Galarica Wreath
+#461  Galarian Corsola               Swarms Route 34 (surfing) on its radio rumor day
+#462  Galarian Zigzagoon             Swarms Route 30 on its radio rumor day
+#463  Linoone Galar                  Zigzagoon Galar: level 20
+#464  Hisuian Growlithe              Celadon Game Corner prize (3333 coins)
+#465  Arcanine Hisui                 Growlithe Hisui: use a Fire Stone
+#466  Hisuian Voltorb                Swarms Route 10 North on its radio rumor day
+#467  Electrode Hisui                Voltorb Hisui: use a Leaf Stone
+#468  Hisuian Typhlosion             Burned Tower 1F (Ecruteak): a sage gives it after the Elite Four
+#469  Hisuian Qwilfish               Fishing on Route 32 on its radio rumor day
+#470  Hisuian Sneasel                An Egg sometimes found after a nap in Kanto
+#471  Paldean Tauros (Combat Breed)  Swarms Route 39 on its radio rumor day
+#472  Paldean Tauros (Blaze Breed)   Moomoo Farm (Route 39): a gift after Miltank gets well
+#473  Paldean Tauros (Aqua Breed)    Route 39: trade a Tauros
+#474  Paldean Wooper                 Swarms Union Cave 1F on its radio rumor day

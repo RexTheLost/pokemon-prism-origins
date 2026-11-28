@@ -467,6 +467,18 @@ Route35TMFacade:
 Route35TMPsybeam:
 	tmball PSYBEAM
 
+
+
+
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route35ShinyStoneBall:
+	itemball SHINY_STONE
+
 Route35_MapEvents:
 	db 0, 0 ; filler
 
@@ -495,3 +507,4 @@ Route35_MapEvents:
 	object_event 13, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route35TMRollout, EVENT_ROUTE_35_TM_ROLLOUT
 	object_event  7, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route35TMFacade, EVENT_ROUTE_35_TM_FACADE ; sv_tm_balls
 	object_event 13, 31, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route35TMPsybeam, EVENT_ROUTE_35_TM_PSYBEAM ; sv_tm_balls
+	object_event  5, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route35ShinyStoneBall, EVENT_ROUTE_35_SHINY_STONE ; evo_item_balls

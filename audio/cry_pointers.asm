@@ -205,5 +205,49 @@ Cries:
 	dba Cry_Rayquaza
 	dba Cry_Jirachi
 	dba Cry_Deoxys
+	dba Cry_Sylveon
+	dba Cry_Budew
+	dba Cry_Roserade
+	dba Cry_Ambipom
+	dba Cry_Mismagius
+	dba Cry_Honchkrow
+	dba Cry_Chingling
+	dba Cry_Bonsly
+	dba Cry_MimeJr
+	dba Cry_Happiny
+	dba Cry_Munchlax
+	dba Cry_Mantyke
+	dba Cry_Weavile
+	dba Cry_Magnezone
+	dba Cry_Lickilicky
+	dba Cry_Rhyperior
+	dba Cry_Tangrowth
+	dba Cry_Electivire
+	dba Cry_Magmortar
+	dba Cry_Togekiss
+	dba Cry_Yanmega
+	dba Cry_Leafeon
+	dba Cry_Glaceon
+	dba Cry_Gliscor
+	dba Cry_Mamoswine
+	dba Cry_PorygonZ
+	dba Cry_Gallade
+	dba Cry_Probopass
+	dba Cry_Dusknoir
+	dba Cry_Froslass
+	dba Cry_Obstagoon
+	dba Cry_Perrserker
+	dba Cry_Cursola
+	dba Cry_Sirfetchd
+	dba Cry_MrRime
+	dba Cry_Wyrdeer
+	dba Cry_Kleavor
+	dba Cry_Ursaluna
+	dba Cry_Sneasler
+	dba Cry_Overqwil
+	dba Cry_Annihilape
+	dba Cry_Clodsire
+	dba Cry_Farigiraf
+	dba Cry_Dudunsparce
 ; hack: new_cries.py end
 	assert_table_length NUM_CRIES

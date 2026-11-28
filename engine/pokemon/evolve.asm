@@ -73,6 +73,8 @@ EvolveAfterBattle_MasterLoop:
 	ld a, b
 	cp EVOLVE_ITEM
 	jp z, .item
+	cp EVOLVE_ITEM_GENDER ; hack
+	jp z, .item_gender
 
 	ld a, [wForceEvolution]
 	and a
@@ -87,6 +89,9 @@ EvolveAfterBattle_MasterLoop:
 
 	cp EVOLVE_PERSONALITY ; hack
 	jr z, .personality
+
+	cp EVOLVE_ITEM_GENDER ; hack: later generations' methods
+	jp nc, .later_methods
 
 ; EVOLVE_STAT
 	call GetNextEvoAttackByte
@@ -146,6 +151,8 @@ EvolveAfterBattle_MasterLoop:
 	call GetNextEvoAttackByte
 	cp TR_ANYTIME
 	jp z, .proceed
+	cp TR_FAIRY_MOVE ; hack
+	jr z, .happiness_fairy_move
 	cp TR_MORNDAY
 	jr z, .happiness_daylight
 
@@ -160,6 +167,240 @@ EvolveAfterBattle_MasterLoop:
 	cp NITE_F
 	jp z, .skip_evolution_species
 	jp .proceed
+
+.happiness_fairy_move
+; hack: high friendship and knows a Fairy-type move (Eevee -> Sylveon)
+	push hl
+	push bc
+	ld de, wTempMonMoves
+	ld b, NUM_MOVES
+.fairy_move_loop
+	ld a, [de]
+	and a
+	jr z, .fairy_move_next
+	push de
+	push bc
+	ld l, a
+	ld a, MOVE_TYPE
+	call GetMoveAttribute
+	pop bc
+	pop de
+	cp FAIRY
+	jr z, .fairy_move_found
+.fairy_move_next
+	inc de
+	dec b
+	jr nz, .fairy_move_loop
+	pop bc
+	pop hl
+	jp .skip_evolution_species
+
+.fairy_move_found
+	pop bc
+	pop hl
+	jp .proceed
+
+.item_gender
+; hack: a stone or item used on a Pokémon of the given gender (Kirlia -> Gallade)
+	call GetNextEvoAttackByte
+	ld b, a
+	call GetNextEvoAttackByte
+	ld c, a
+	ld a, [wCurItem]
+	cp b
+	jp nz, .skip_evolution_species
+	ld a, [wForceEvolution]
+	and a
+	jp z, .skip_evolution_species
+	ld a, [wLinkMode]
+	and a
+	jp nz, .skip_evolution_species
+	ld a, [wTempMonTraits]
+	rlca
+	rlca ; TRAIT_FEMALE_F -> bit 0
+	and 1
+	cp c
+	jp nz, .skip_evolution_species
+	jp .proceed
+
+.later_methods
+; hack: EVOLVE_MOVE and the other level-up methods of later generations (two parameters)
+	push af
+	call IsMonHoldingEverstone
+	jr z, .later_everstone
+	pop af
+	cp EVOLVE_MOVE
+	jr z, .knows_move
+	cp EVOLVE_HOLD
+	jr z, .hold
+	cp EVOLVE_PARTY
+	jp z, .party
+	cp EVOLVE_LEVEL_TIME
+	jr z, .level_time
+	cp EVOLVE_CRITS
+	jp z, .crits
+	cp EVOLVE_MOVE_USES
+	jp z, .move_uses
+	jp .skip_evolution_species_two_parameters
+
+.later_everstone
+	pop af
+	jp .skip_evolution_species_two_parameters
+
+.knows_move
+	call GetNextEvoAttackByte
+	ld c, a
+	call GetNextEvoAttackByte
+	ld b, a
+	call .TempMonKnowsMoveBC
+	jp nc, .skip_evolution_species
+	jp .proceed
+
+.hold
+	call GetNextEvoAttackByte
+	ld b, a
+	call GetNextEvoAttackByte
+	ld c, a
+	ld a, [wTempMonItem]
+	cp b
+	jp nz, .skip_evolution_species
+	call .TimeMatchesC
+	jp nz, .skip_evolution_species
+	xor a
+	ld [wTempMonItem], a ; used up
+	jp .proceed
+
+.level_time
+	call GetNextEvoAttackByte
+	ld b, a
+	call GetNextEvoAttackByte
+	ld c, a
+	ld a, [wTempMonLevel]
+	cp b
+	jp c, .skip_evolution_species
+	call .TimeMatchesC
+	jp nz, .skip_evolution_species
+	jp .proceed
+
+.party
+	call GetNextEvoAttackByte
+	ld c, a
+	call GetNextEvoAttackByte
+	ld b, a
+	push hl
+	ld hl, wPartySpecies
+.party_loop
+	ld a, [hli]
+	cp -1
+	jr z, .party_no
+	cp EGG
+	jr z, .party_loop
+	push hl
+	push bc
+	call GetPokemonIndexFromID
+	pop bc
+	ld a, l
+	cp c
+	jr nz, .party_next
+	ld a, h
+	cp b
+	jr z, .party_yes
+.party_next
+	pop hl
+	jr .party_loop
+.party_yes
+	pop hl
+	pop hl
+	jp .proceed
+.party_no
+	pop hl
+	jp .skip_evolution_species
+
+.crits
+; critical hits it landed in the battle that just ended (wCritCounts)
+	call GetNextEvoAttackByte
+	ld b, a
+	call GetNextEvoAttackByte
+	ld a, [wBattleMode]
+	and a
+	jp z, .skip_evolution_species
+	push hl
+	ld a, [wCurPartyMon]
+	ld e, a
+	ld d, 0
+	ld hl, wCritCounts
+	add hl, de
+	ld a, [hl]
+	pop hl
+	cp b
+	jp c, .skip_evolution_species
+	jp .proceed
+
+.move_uses
+; its party slot's count of uses of the evolution's move (wMoveUseCounts; see HackCountMoveUse)
+	call GetNextEvoAttackByte
+	call GetNextEvoAttackByte
+	push hl
+	ld a, [wCurPartyMon]
+	ld e, a
+	ld d, 0
+	ld hl, wMoveUseCounts
+	add hl, de
+	ld a, [hl]
+	pop hl
+	cp MOVE_USES_TO_EVOLVE
+	jp c, .skip_evolution_species
+	jp .proceed
+
+.TimeMatchesC:
+; z if the time of day fits trigger c (TR_ANYTIME, TR_MORNDAY, TR_NITE)
+	ld a, c
+	cp TR_ANYTIME
+	ret z
+	ld a, [wTimeOfDay]
+	cp NITE_F
+	ld a, c
+	jr z, .time_nite
+	cp TR_MORNDAY
+	ret
+.time_nite
+	cp TR_NITE
+	ret
+
+.TempMonKnowsMoveBC:
+; carry if one of wTempMonMoves is move (index) bc; keeps hl
+	push hl
+	ld hl, wTempMonMoves
+	ld e, NUM_MOVES
+.knows_loop
+	ld a, [hli]
+	and a
+	jr z, .knows_next
+	push hl
+	push de
+	push bc
+	call GetMoveIndexFromID
+	pop bc
+	ld a, l
+	cp c
+	jr nz, .knows_no
+	ld a, h
+	cp b
+	jr nz, .knows_no
+	pop de
+	pop hl
+	pop hl
+	scf
+	ret
+.knows_no
+	pop de
+	pop hl
+.knows_next
+	dec e
+	jr nz, .knows_loop
+	pop hl
+	and a
+	ret
 
 .trade
 	ld a, [wLinkMode]
@@ -387,6 +628,7 @@ EvolveAfterBattle_MasterLoop:
 	ld a, b
 	cp EVOLVE_STAT ; hack: EVOLVE_STAT and later types have two parameters
 	jr c, .skip_evolution_species_parameter
+.skip_evolution_species_two_parameters
 	inc hl
 .skip_evolution_species_parameter
 	inc hl
@@ -713,6 +955,8 @@ DetermineEvolutionItemResults::
 	call GetNextEvoAttackByte
 	and a
 	ret z
+	cp EVOLVE_ITEM_GENDER ; hack: an item for one gender (the evolution itself checks the gender)
+	jr z, .item_gender
 	cp EVOLVE_STAT ; hack: EVOLVE_STAT and later types have two parameters
 	jr nc, .skip_species_two_parameters
 	cp EVOLVE_ITEM
@@ -722,11 +966,37 @@ DetermineEvolutionItemResults::
 	ld a, [wCurItem]
 	cp b
 	jr nz, .skip_species
+.got_species
 	ldh a, [hTemp]
 	call GetFarWord
 	ld d, h
 	ld e, l
 	ret
+
+.item_gender
+; (the gender of party Pokémon wCurPartyMon)
+	call GetNextEvoAttackByte
+	ld b, a
+	call GetNextEvoAttackByte
+	ld c, a
+	ld a, [wCurItem]
+	cp b
+	jr nz, .skip_species
+	push hl
+	push bc
+	ld a, [wCurPartyMon]
+	ld hl, wPartyMon1Traits
+	ld bc, PARTYMON_STRUCT_LENGTH
+	call AddNTimes
+	pop bc
+	ld a, [hl]
+	pop hl
+	rlca
+	rlca ; TRAIT_FEMALE_F -> bit 0
+	and 1
+	cp c
+	jr z, .got_species
+	jr .skip_species
 
 .skip_species_two_parameters
 	inc hl

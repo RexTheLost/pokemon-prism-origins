@@ -92,6 +92,29 @@ MoveDescriptions2:
 	dw SupercellSlamDescription
 	dw PsychicNoiseDescription
 	dw UpperHandDescription
+	dw SnatchDescription
+	dw MeFirstDescription
+	dw RockWreckerDescription
+	dw SacredSwordDescription
+	dw PartingShotDescription
+	dw AromaticMistDescription
+	dw VenomDrenchDescription
+	dw DragonHammerDescription
+	dw BrutalSwingDescription
+	dw ShadowBoneDescription
+	dw StrangeSteamDescription
+	dw ObstructDescription
+	dw MeteorAssaultDescription
+	dw ShellSideArmDescription
+	dw FreezingGlareDescription
+	dw FieryWrathDescription
+	dw ThunderousKickDescription
+	dw EerieSpellDescription
+	dw DireClawDescription
+	dw StoneAxeDescription
+	dw ChloroblastDescription
+	dw InfernalParadeDescription
+	dw AquaCutterDescription
 .IndirectEnd::
 
 FollowMeDescription:
@@ -457,4 +480,96 @@ PsychicNoiseDescription:
 UpperHandDescription:
 	db   "Beats a priority"
 	next "move; flinches.@"
+
+SnatchDescription:
+	db   "Steals a move."
+	next "Fails here.@"
+
+MeFirstDescription:
+	db   "Copies the foe's"
+	next "move.@"
+
+RockWreckerDescription:
+	db   "Powerful, but the"
+	next "user must rest.@"
+
+SacredSwordDescription:
+	db   "A sword slash."
+	next "@"
+
+PartingShotDescription:
+	db   "Cuts ATK & SPCL."
+	next "ATK, then switches@"
+
+AromaticMistDescription:
+	db   "Ups an ally's"
+	next "SPCL.DEF. Fails.@"
+
+VenomDrenchDescription:
+	db   "Poisoned foes lose"
+	next "ATK,SP.ATK,SPEED.@"
+
+DragonHammerDescription:
+	db   "Slams its body"
+	next "like a hammer.@"
+
+BrutalSwingDescription:
+	db   "Swings its body"
+	next "around violently.@"
+
+ShadowBoneDescription:
+	db   "A ghostly bone"
+	next "that may cut DEF.@"
+
+StrangeSteamDescription:
+	db   "Steam that may"
+	next "confuse the foe.@"
+
+ObstructDescription:
+	db   "Protects the user"
+	next "from attacks.@"
+
+MeteorAssaultDescription:
+	db   "Powerful, but the"
+	next "user must rest.@"
+
+ShellSideArmDescription:
+	db   "A shell blast that"
+	next "may poison.@"
+
+FreezingGlareDescription:
+	db   "A psychic glare"
+	next "that may freeze.@"
+
+FieryWrathDescription:
+	db   "Dark wrath. May"
+	next "make foes flinch.@"
+
+ThunderousKickDescription:
+	db   "A kick that cuts"
+	next "the foe's DEFENSE.@"
+
+EerieSpellDescription:
+	db   "Psychic power that"
+	next "cuts the foe's PP.@"
+
+DireClawDescription:
+	db   "May poison, para-"
+	next "lyze or put asleep@"
+
+StoneAxeDescription:
+	db   "Hits; pointed"
+	next "stones float.@"
+
+ChloroblastDescription:
+	db   "Strong; costs the"
+	next "user half its HP.@"
+
+InfernalParadeDescription:
+	db   "May burn; double"
+	next "vs. status foes.@"
+
+AquaCutterDescription:
+	db   "Water as sharp as"
+	next "a blade. High crit@"
 

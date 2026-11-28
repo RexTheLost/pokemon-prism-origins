@@ -1,9 +1,22 @@
+        /\      .-~~-.      /\
+       /  \    (  ()  )    /  \
+      / /\ \___ '-..-' ___/ /\ \
+      \ \/  /   \    /   \  \/ /
+       \   |  .-.\  /.-.  |   /
+        |  | (o  )  (  o) |  |       ~~~~o
+        |   \ '-'    '-' /   |   ~~~~
+         \   \    \/    /   /~~~~
+       ~~~\   '-.____.-'   /
+     o~~~~ \_______________/
+              /  /  \  \
+             (__/    \__)
+
 POKÉMON PRISM: CHANGELOG
 ========================
 
 Pokémon Prism is a hack of Pokémon Crystal. This is a plain list of what's different from
 Crystal. Where to find the new Pokémon and items is in NEW_POKEMON_AND_ITEMS.txt; the
-technical notes are in HACK.md.
+technical notes are in HACK.txt.
 
 NAME AND PRESENTATION
 ---------------------
@@ -21,6 +34,49 @@ POKÉMON
   Clamperl, Feebas, and the incense babies Azurill and Wynaut.
 - Trade evolutions also happen at level 40, for every generation. If the trade needs a held
   item, the Pokémon still has to hold it, and it's used up.
+- Sylveon (#387 in this game): Eevee evolves into it on level-up with high friendship while
+  knowing a Fairy-type move (before Espeon/Umbreon are checked). Pink and blue sprite, its own
+  cry made from its real cry, modern learnset.
+- Momo, a sixth Kimono Girl with a Sylveon, dances on the Ecruteak Dance Theater stage in a
+  pink-and-blue kimono, on the map and in battle (optional: the Surf gift still needs only
+  the five sisters).
+- 87 more Pokémon (#388-474): the later-generation members of Gen 1-3 families (Budew,
+  Roserade, Magnezone, Togekiss, Leafeon, Glaceon, Weavile, Gallade, Annihilape, Kleavor,
+  Farigiraf, Dudunsparce and others) and the Alolan, Galarian, Hisuian and Paldean variants
+  as Pokémon of their own (same names as the originals, their own types, stats, moves and
+  sprites; the variants' evolutions too, like Perrserker, Sirfetch'd, Obstagoon, Overqwil).
+  The new species have their own cries made from their real cries; variants use the
+  original's cry.
+- Their evolutions work like the modern games: new stones and items (Dusk, Dawn, Shiny and
+  Ice Stone, Razor Claw and Fang, Protector, Electirizer, Magmarizer, Dubious Disc, Reaper
+  Cloth, Oval Stone, Black Augurite, Peat Block, Galarica Cuff and Wreath), knowing a move,
+  a Pokémon in the party, a held item at a time of day, a stone for one gender, and the
+  faithful counters: Sirfetch'd after 3 critical hits in one battle; Wyrdeer, Annihilape and
+  Overqwil after using Psyshield Bash, Rage Fist or Barb Barrage 20 times (counted per party
+  slot; the count resets if the Pokémon leaves the party).
+- Eggs from Roselia, Chimecho, Sudowoodo, Mr. Mime, Chansey/Blissey, Snorlax and Mantine
+  hatch into their babies.
+- 23 more moves, mostly signature moves (Shadow Bone, Dire Claw, Stone Axe, Freezing Glare,
+  Thunderous Kick, Fiery Wrath, Strange Steam, Eerie Spell, Infernal Parade, Parting Shot...).
+- Where to get the regional variants (full list in NEW_POKEMON_AND_ITEMS.txt):
+  - Radio rumors: each day Prof. Oak's Pokémon Talk may tell of a variant "from afar" that
+    swarms a place that day (11 of them: Alolan Rattata, Sandshrew, Diglett, Geodude,
+    Galarian Ponyta, Corsola, Zigzagoon, Hisuian Voltorb, Qwilfish (fishing), Paldean
+    Tauros (Combat) and Wooper).
+  - Gifts: Alolan Raichu (Vermilion beach, after Lt. Surge), Exeggutor (Cianwood), Marowak
+    (Lavender); Galarian Weezing (Celadon Mansion) and Hisuian Typhlosion (Burned Tower)
+    after the Elite Four; Paldean Tauros (Blaze) at Moomoo Farm after Miltank gets well.
+  - Trades: Alolan Meowth (Goldenrod Dept. Store 6F), Galarian Meowth (Vermilion Port),
+    Farfetch'd (Azalea), Mr. Mime (Saffron), Paldean Tauros (Aqua, Route 39).
+  - Game Corner prizes: Alolan Vulpix (Goldenrod), Hisuian Growlithe (Celadon).
+  - Eggs found after a nap now and then: Galarian Slowpoke (Johto), Alolan Grimer or
+    Hisuian Sneasel (Kanto).
+  - The Galarian birds after the Elite Four: Ice Path B3F, Route 10 North, outside Mt.
+    Silver; the radio also tells of them.
+- The new evolution items are sold (Goldenrod 2F/4F, Mahogany, Celadon 2F/4F) and each is
+  also in an item ball on a route.
+- The Dawn Stone shows ABLE only for a male Kirlia or a female Snorunt.
+- Save files from before the 87 Pokémon don't work: the Pokédex needed more room in the save.
 
 LEGENDARIES (AFTER THE ELITE FOUR)
 ----------------------------------
@@ -40,7 +96,13 @@ TYPES AND BATTLES
 - Physical/special split: each move is physical or special on its own, as in modern games.
 - 280 new moves with their effects, including the Fairy attacks (Moonblast, Play Rough...).
 - Modern learnsets (Scarlet/Violet) for the original 251 Pokémon too, with evolution moves.
-- Modern movesets for trainers; Falkner's Pidgey line keeps Mud-Slap.
+- Modern movesets for trainers; Falkner's Pidgeotto keeps Mud-Slap.
+- Trainer teams updated: Gen 3 Pokémon join teams that fit their types (one or two per team,
+  the lowest levels first; about 430 swaps across Johto and Kanto).
+- Bosses (gym leaders, Elite Four, Lance, the rival, Red, Blue, Rocket executives) have
+  hand-picked movesets: attacks of their own types, coverage, and a setup or status move,
+  using only TMs you could have bought by then. They hold items: the ace a type booster (a
+  Berry at the first gym), the next Leftovers, the rest Berries or Gold Berries.
 - Roaming legendaries don't know Roar.
 
 SHINY, GENDER AND STATS

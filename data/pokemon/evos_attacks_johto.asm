@@ -561,6 +561,7 @@ TogepiEvosAttacks:
 	db 0 ; no more level-up moves
 
 TogeticEvosAttacks:
+	dbbw EVOLVE_ITEM, SHINY_STONE, TOGEKISS ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, POUND
 	dbw 1, GROWL
@@ -844,6 +845,7 @@ JumpluffEvosAttacks:
 	db 0 ; no more level-up moves
 
 AipomEvosAttacks:
+	dbww EVOLVE_MOVE, DOUBLE_HIT, AMBIPOM ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, SCRATCH
 	dbw 1, TAIL_WHIP
@@ -901,6 +903,7 @@ SunfloraEvosAttacks:
 	db 0 ; no more level-up moves
 
 YanmaEvosAttacks:
+	dbww EVOLVE_MOVE, ANCIENTPOWER, YANMEGA ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 6, QUICK_ATTACK
@@ -1010,6 +1013,7 @@ UmbreonEvosAttacks:
 	db 0 ; no more level-up moves
 
 MurkrowEvosAttacks:
+	dbbw EVOLVE_ITEM, DUSK_STONE, HONCHKROW ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, PECK
 	dbw 1, ASTONISH
@@ -1050,6 +1054,7 @@ SlowkingEvosAttacks:
 	db 0 ; no more level-up moves
 
 MisdreavusEvosAttacks:
+	dbbw EVOLVE_ITEM, DUSK_STONE, MISMAGIUS ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, GROWL
 	dbw 1, CONFUSION
@@ -1087,6 +1092,7 @@ WobbuffetEvosAttacks:
 	db 0 ; no more level-up moves
 
 GirafarigEvosAttacks:
+	dbww EVOLVE_MOVE, TWIN_BEAM, FARIGIRAF ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 1, GROWL
@@ -1148,6 +1154,7 @@ ForretressEvosAttacks:
 	db 0 ; no more level-up moves
 
 DunsparceEvosAttacks:
+	dbww EVOLVE_MOVE, HYPER_DRILL, DUDUNSPARCE ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, DEFENSE_CURL
 	dbw 1, FLAIL
@@ -1167,6 +1174,7 @@ DunsparceEvosAttacks:
 	db 0 ; no more level-up moves
 
 GligarEvosAttacks:
+	dbbbw EVOLVE_HOLD, RAZOR_FANG, TR_NITE, GLISCOR ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, POISON_STING
 	dbw 4, SAND_ATTACK
@@ -1336,6 +1344,7 @@ HeracrossEvosAttacks:
 	db 0 ; no more level-up moves
 
 SneaselEvosAttacks:
+	dbbbw EVOLVE_HOLD, RAZOR_CLAW, TR_NITE, WEAVILE ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, SCRATCH
 	dbw 1, LEER
@@ -1372,6 +1381,7 @@ TeddiursaEvosAttacks:
 	db 0 ; no more level-up moves
 
 UrsaringEvosAttacks:
+	dbbw EVOLVE_ITEM, PEAT_BLOCK, URSALUNA ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, SCRATCH
 	dbw 1, LEER
@@ -1450,6 +1460,7 @@ SwinubEvosAttacks:
 	db 0 ; no more level-up moves
 
 PiloswineEvosAttacks:
+	dbww EVOLVE_MOVE, ANCIENTPOWER, MAMOSWINE ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 1, FLAIL
@@ -1671,6 +1682,7 @@ DonphanEvosAttacks:
 	db 0 ; no more level-up moves
 
 Porygon2EvosAttacks:
+	dbbw EVOLVE_TRADE, DUBIOUS_DISC, PORYGON_Z ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 1, DEFENSE_CURL
@@ -1690,6 +1702,7 @@ Porygon2EvosAttacks:
 	db 0 ; no more level-up moves
 
 StantlerEvosAttacks:
+	dbww EVOLVE_MOVE_USES, PSYSHIELD_BASH, WYRDEER ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 3, LEER

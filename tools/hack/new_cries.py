@@ -31,6 +31,11 @@ import soundfile as sf
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SRC = r'D:\AI\ref\cries\legacy'
+# species added out of order (new_pokemon.py add): game number -> national dex number of the
+# recording (PokeAPI's "latest" cries for those, saved in the same folder), from
+# tools/hack/data/added_species.txt; regional forms (ids above 10000) keep the original's cry
+DEX = {int(a): int(b) for a, b, _ in (ln.split() for ln in open(os.path.join(
+    os.path.dirname(__file__), 'data', 'added_species.txt'), encoding='utf-8') if ln[:1].isdigit())}
 FPS = 60                    # one note step
 MAX_FRAMES = 96             # cries are cut at 1.6 s
 MAX_NOTES = 24              # per channel
@@ -64,7 +69,7 @@ def label(name):
 # --- analysis ---------------------------------------------------------------------------
 
 def load(n):
-    x, sr = sf.read(os.path.join(SRC, '%d.ogg' % n), always_2d=True)
+    x, sr = sf.read(os.path.join(SRC, '%d.ogg' % DEX.get(n, n)), always_2d=True)
     x = x.mean(axis=1)
     peak = np.abs(x).max() or 1.0
     x = x / peak

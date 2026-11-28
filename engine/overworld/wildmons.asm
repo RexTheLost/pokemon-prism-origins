@@ -475,6 +475,21 @@ _JohtoWildmonCheck:
 
 _SwarmWildmonCheck:
 	call CopyCurrMapDE
+	; hack: today's radio rumor (engine/events/rumors.asm)
+	push hl
+	farcall HackRumorMapCheck
+	pop hl
+	jr nc, .not_rumor
+	push hl
+	call LookUpWildmonsForMapDE
+	jr nc, .rumor_no_table
+	pop de
+	scf
+	ret
+.rumor_no_table
+	pop hl
+	call CopyCurrMapDE
+.not_rumor
 	push hl
 	ld hl, wSwarmFlags
 	bit SWARMFLAGS_DUNSPARCE_SWARM_F, [hl]

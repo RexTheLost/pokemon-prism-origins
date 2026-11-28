@@ -349,13 +349,41 @@ MOVES_3 = {
     'upper-hand':      ('UPPER_HAND', 'MachPunch', 'Beats a priority', 'move; flinches.', 'UPPER HAND'),
 }
 
-ALL_MOVES = {**MOVES, **MOVES_2, **MOVES_3}
+# Fourth batch: moves of the Pokémon added after Sylveon (tools/hack/new_pokemon.py add), as close
+# to the originals as the engine allows. HACK_HIT / HACK_STATUS: by the move
+# (engine/battle/hack_commands_3.asm, BattleCommand_HackHit / BattleCommand_HackStatus).
+MOVES_4 = {
+    'aqua-cutter':     ('NORMAL_HIT', 'Bubblebeam', 'Water as sharp as', 'a blade. High crit', 'AQUA CUTTER'),
+    'aromatic-mist':   ('FAIL', 'SweetScent', 'Ups an ally\'s', 'SPCL.DEF. Fails.', 'AROMATICMIST'),
+    'brutal-swing':    ('NORMAL_HIT', 'FaintAttack', 'Swings its body', 'around violently.', 'BRUTAL SWING'),
+    'chloroblast':     ('STEEL_BEAM', 'Solarbeam', 'Strong; costs the', 'user half its HP.', 'CHLOROBLAST'),
+    'dire-claw':       ('HACK_HIT', 'Slash', 'May poison, para-', 'lyze or put asleep', 'DIRE CLAW'),
+    'dragon-hammer':   ('NORMAL_HIT', 'Outrage', 'Slams its body', 'like a hammer.', 'DRAGONHAMMER'),
+    'eerie-spell':     ('HACK_HIT', 'PsychicM', 'Psychic power that', 'cuts the foe\'s PP.', 'EERIE SPELL'),
+    'fiery-wrath':     ('FLINCH_HIT', 'NightShade', 'Dark wrath. May', 'make foes flinch.', 'FIERY WRATH'),
+    'freezing-glare':  ('FREEZE_HIT', 'Glare', 'A psychic glare', 'that may freeze.', 'FREEZE GLARE'),
+    'infernal-parade': ('HACK_HIT', 'FireSpin', 'May burn; double', 'vs. status foes.', 'INFRNLPARADE'),
+    'me-first':        ('MIRROR_MOVE', 'MirrorMove', 'Copies the foe\'s', 'move.', 'ME FIRST'),
+    'meteor-assault':  ('HYPER_BEAM', 'Extremespeed', 'Powerful, but the', 'user must rest.', 'METEOR ASSLT'),
+    'obstruct':        ('PROTECT', 'Protect', 'Protects the user', 'from attacks.', 'OBSTRUCT'),
+    'parting-shot':    ('HACK_STATUS', 'Leer', 'Cuts ATK & SPCL.', 'ATK, then switches', 'PARTING SHOT'),
+    'rock-wrecker':    ('HYPER_BEAM', 'RockSlide', 'Powerful, but the', 'user must rest.', 'ROCK WRECKER'),
+    'sacred-sword':    ('NORMAL_HIT', 'Slash', 'A sword slash.', '', 'SACRED SWORD'),
+    'shadow-bone':     ('DEFENSE_DOWN_HIT', 'BoneClub', 'A ghostly bone', 'that may cut DEF.', 'SHADOW BONE'),
+    'shell-side-arm':  ('POISON_HIT', 'SludgeBomb', 'A shell blast that', 'may poison.', 'SHELLSIDEARM'),
+    'snatch':          ('FAIL', 'Mimic', 'Steals a move.', 'Fails here.', 'SNATCH'),
+    'stone-axe':       ('HACK_HIT', 'RockSlide', 'Hits; pointed', 'stones float.', 'STONE AXE'),
+    'strange-steam':   ('CONFUSE_HIT', 'Smog', 'Steam that may', 'confuse the foe.', 'STRANGESTEAM'),
+    'thunderous-kick': ('DEFENSE_DOWN_HIT', 'HiJumpKick', 'A kick that cuts', 'the foe\'s DEFENSE.', 'THUNDRS KICK'),
+    'venom-drench':    ('HACK_STATUS', 'Acid', 'Poisoned foes lose', 'ATK,SP.ATK,SPEED.', 'VENOM DRENCH'),
+}
+ALL_MOVES = {**MOVES, **MOVES_2, **MOVES_3, **MOVES_4}
 
 # The moves added earlier by hand (data/moves: FAIRY_WIND ... MOONBLAST); skipped here.
 EXISTING = {'fairy-wind', 'disarming-voice', 'draining-kiss', 'dazzling-gleam', 'play-rough', 'moonblast'}
 
 HIGH_CRIT = {'cross-poison', 'drill-run', 'storm-throw', 'blaze-kick', 'air-cutter', 'leaf-blade', 'poison-tail', 'night-slash', 'shadow-claw',
-             'psycho-cut', 'stone-edge', 'frost-breath'}
+             'psycho-cut', 'stone-edge', 'frost-breath', 'aqua-cutter', 'dire-claw', 'stone-axe'}
 
 # Effects added by the hack and not implemented yet -> the existing effect used meanwhile.
 FALLBACK = {
@@ -389,7 +417,8 @@ FALLBACK = {
 # Power for moves PokéAPI lists without one, where the hack uses a fixed power
 POWER_OVERRIDES = {'spit-up': 100, 'fling': 1, 'nature-power': 80}
 # Effect chances PokéAPI leaves out (its newest moves) and accuracy it lists as 0
-CHANCE_OVERRIDES = {'pounce': 100, 'trailblaze': 100, 'chilling-water': 100, 'upper-hand': 100,
+CHANCE_OVERRIDES = {'thunderous-kick': 100, 'stone-axe': 100, 'eerie-spell': 100, 'dire-claw': 50,
+                    'infernal-parade': 30, 'pounce': 100, 'trailblaze': 100, 'chilling-water': 100, 'upper-hand': 100,
                     'alluring-voice': 100, 'psychic-noise': 100}
 ACCURACY_OVERRIDES = {'dragon-cheer': 100}
 # Category for moves the hack treats differently from PokéAPI
@@ -455,7 +484,8 @@ def main():
     impl = implemented_effects()
     order = (sorted((m for m in MOVES if m not in EXISTING), key=lambda m: int(moves[m]['id']))
              + sorted(MOVES_2, key=lambda m: int(moves[m]['id']))
-             + sorted(MOVES_3, key=lambda m: int(moves[m]['id'])))
+             + sorted(MOVES_3, key=lambda m: int(moves[m]['id']))
+             + sorted(MOVES_4, key=lambda m: int(moves[m]['id'])))
 
     consts, names, attrs, descptrs, descs, anims = [], [], [], [], [], []
     descptrs2, descs2 = [], []   # second batch: own table and section (data/moves/descriptions_2.asm)

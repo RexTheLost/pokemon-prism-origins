@@ -626,6 +626,10 @@ SECTION "Miscellaneous Text", ROMX
 INCLUDE "data/items/names.asm"
 INCLUDE "engine/items/print_item_description.asm"
 INCLUDE "data/moves/names.asm"
+
+
+SECTION "Landmarks", ROMX ; hack: moved out of "Miscellaneous Text" (more move names)
+
 INCLUDE "engine/overworld/landmarks.asm"
 
 
@@ -699,6 +703,16 @@ INCLUDE "data/moves/descriptions.asm"
 SECTION "Traits", ROMX ; hack
 
 INCLUDE "engine/pokemon/traits.asm"
+
+
+SECTION "Rumors", ROMX ; hack: radio rumors
+
+INCLUDE "engine/events/rumors.asm"
+
+
+SECTION "Evolution Counters", ROMX ; hack
+
+INCLUDE "engine/pokemon/evolution_counters.asm"
 
 
 SECTION "Nap", ROMX ; hack

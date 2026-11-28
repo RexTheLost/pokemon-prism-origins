@@ -505,6 +505,16 @@ Route43TMAgility:
 Route43TMSeedBomb:
 	tmball SEED_BOMB
 
+
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route43GalaricaCuffBall:
+	itemball GALARICA_CUFF
+
 Route43_MapEvents:
 	db 0, 0 ; filler
 
@@ -533,3 +543,4 @@ Route43_MapEvents:
 	object_event 12, 32, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route43MaxEther, EVENT_ROUTE_43_MAX_ETHER
 	object_event  2, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route43TMAgility, EVENT_ROUTE_43_TM_AGILITY ; sv_tm_balls
 	object_event  6, 40, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route43TMSeedBomb, EVENT_ROUTE_43_TM_SEED_BOMB ; sv_tm_balls
+	object_event  6, 45, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route43GalaricaCuffBall, EVENT_ROUTE_43_GALARICA_CUFF ; evo_item_balls

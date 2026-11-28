@@ -136,6 +136,94 @@ EggMovePointers3::
 	dw NoEggMoves3
 	dw NoEggMoves3
 	dw NoEggMoves3
+	dw NoEggMoves3
+	dw BudewEggMoves
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw ChinglingEggMoves
+	dw BonslyEggMoves
+	dw MimeJrEggMoves
+	dw HappinyEggMoves
+	dw MunchlaxEggMoves
+	dw MantykeEggMoves
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw RattataAlolaEggMoves
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw SandshrewAlolaEggMoves
+	dw NoEggMoves3
+	dw VulpixAlolaEggMoves
+	dw NoEggMoves3
+	dw DiglettAlolaEggMoves
+	dw NoEggMoves3
+	dw MeowthAlolaEggMoves
+	dw NoEggMoves3
+	dw GeodudeAlolaEggMoves
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw GrimerAlolaEggMoves
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw MeowthGalarEggMoves
+	dw PonytaGalarEggMoves
+	dw NoEggMoves3
+	dw SlowpokeGalarEggMoves
+	dw NoEggMoves3
+	dw FarfetchdGalarEggMoves
+	dw NoEggMoves3
+	dw MrMimeGalarEggMoves
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw CorsolaGalarEggMoves
+	dw ZigzagoonGalarEggMoves
+	dw NoEggMoves3
+	dw GrowlitheHisuiEggMoves
+	dw NoEggMoves3
+	dw VoltorbHisuiEggMoves
+	dw NoEggMoves3
+	dw NoEggMoves3
+	dw QwilfishHisuiEggMoves
+	dw SneaselHisuiEggMoves
+	dw TaurosPaldeaCombatEggMoves
+	dw TaurosPaldeaBlazeEggMoves
+	dw TaurosPaldeaAquaEggMoves
+	dw WooperPaldeaEggMoves
 .IndirectEnd::
 
 TreeckoEggMoves:
@@ -703,6 +791,274 @@ BagonEggMoves:
 	dw DEFENSE_CURL
 	dw TWISTER
 	dw DRAGON_RUSH
+	dw -1 ; end
+
+BudewEggMoves:
+	dw RAZOR_LEAF
+	dw SLEEP_POWDER
+	dw COTTON_SPORE
+	dw SYNTHESIS
+	dw EXTRASENSORY
+	dw LIFE_DEW
+	dw -1 ; end
+
+ChinglingEggMoves:
+	dw DISABLE
+	dw HYPNOSIS
+	dw RECOVER
+	dw CURSE
+	dw WISH
+	dw RECYCLE
+	dw COSMIC_POWER
+	dw ALLY_SWITCH
+	dw -1 ; end
+
+BonslyEggMoves:
+	dw HEADBUTT
+	dw HARDEN
+	dw DEFENSE_CURL
+	dw CURSE
+	dw ROLLOUT
+	dw ROCK_POLISH
+	dw -1 ; end
+
+MimeJrEggMoves:
+	dw HYPNOSIS
+	dw CONFUSE_RAY
+	dw FAKE_OUT
+	dw TICKLE
+	dw POWER_SPLIT
+	dw -1 ; end
+
+HappinyEggMoves:
+	dw SEISMIC_TOSS
+	dw HEAL_BELL
+	dw PRESENT
+	dw GRAVITY
+	dw -1 ; end
+
+MunchlaxEggMoves:
+	dw DOUBLE_EDGE
+	dw COUNTER
+	dw FISSURE
+	dw CURSE
+	dw BELCH
+	dw -1 ; end
+
+MantykeEggMoves:
+	dw SLAM
+	dw CONFUSE_RAY
+	dw HAZE
+	dw SPLASH
+	dw TWISTER
+	dw MIRROR_COAT
+	dw TAILWIND
+	dw -1 ; end
+
+RattataAlolaEggMoves:
+	dw COUNTER
+	dw FURY_SWIPES
+	dw REVERSAL
+	dw UPROAR
+	dw STOCKPILE
+	dw SWALLOW
+	dw REVENGE
+	dw SNATCH
+	dw ME_FIRST
+	dw SWITCHEROO
+	dw FINAL_GAMBIT
+	dw -1 ; end
+
+SandshrewAlolaEggMoves:
+	dw COUNTER
+	dw CURSE
+	dw FLAIL
+	dw MIRROR_COAT
+	dw CRUSH_CLAW
+	dw NIGHT_SLASH
+	dw ICE_SHARD
+	dw HONE_CLAWS
+	dw -1 ; end
+
+VulpixAlolaEggMoves:
+	dw ROAR
+	dw HYPNOSIS
+	dw FLAIL
+	dw HOWL
+	dw MOONBLAST
+	dw BABY_DOLL_EYES
+	dw -1 ; end
+
+DiglettAlolaEggMoves:
+	dw HEADBUTT
+	dw THRASH
+	dw ANCIENTPOWER
+	dw MEMENTO
+	dw METAL_SOUND
+	dw HONE_CLAWS
+	dw FINAL_GAMBIT
+	dw -1 ; end
+
+MeowthAlolaEggMoves:
+	dw HYPNOSIS
+	dw FLAIL
+	dw SPITE
+	dw FLATTER
+	dw COVET
+	dw PARTING_SHOT
+	dw -1 ; end
+
+GeodudeAlolaEggMoves:
+	dw COUNTER
+	dw SCREECH
+	dw CURSE
+	dw FLAIL
+	dw ZAP_CANNON
+	dw ENDURE
+	dw BLOCK
+	dw WIDE_GUARD
+	dw -1 ; end
+
+GrimerAlolaEggMoves:
+	dw CURSE
+	dw SPITE
+	dw MEAN_LOOK
+	dw STOCKPILE
+	dw SPIT_UP
+	dw SWALLOW
+	dw RECYCLE
+	dw ASSURANCE
+	dw SHADOW_SNEAK
+	dw CLEAR_SMOG
+	dw -1 ; end
+
+MeowthGalarEggMoves:
+	dw DOUBLE_EDGE
+	dw CURSE
+	dw FLAIL
+	dw SPITE
+	dw COVET
+	dw NIGHT_SLASH
+	dw -1 ; end
+
+PonytaGalarEggMoves:
+	dw DOUBLE_KICK
+	dw HORN_DRILL
+	dw THRASH
+	dw DOUBLE_EDGE
+	dw HYPNOSIS
+	dw MORNING_SUN
+	dw -1 ; end
+
+SlowpokeGalarEggMoves:
+	dw STOMP
+	dw BELLY_DRUM
+	dw BLOCK
+	dw BELCH
+	dw -1 ; end
+
+FarfetchdGalarEggMoves:
+	dw DOUBLE_EDGE
+	dw COUNTER
+	dw QUICK_ATTACK
+	dw SKY_ATTACK
+	dw CURSE
+	dw FLAIL
+	dw COVET
+	dw FEINT
+	dw NIGHT_SLASH
+	dw SIMPLE_BEAM
+	dw QUICK_GUARD
+	dw -1 ; end
+
+MrMimeGalarEggMoves:
+	dw CONFUSE_RAY
+	dw FAKE_OUT
+	dw TICKLE
+	dw POWER_SPLIT
+	dw -1 ; end
+
+CorsolaGalarEggMoves:
+	dw CONFUSE_RAY
+	dw HAZE
+	dw DESTINY_BOND
+	dw NATURE_POWER
+	dw WATER_PULSE
+	dw HEAD_SMASH
+	dw -1 ; end
+
+ZigzagoonGalarEggMoves:
+	dw KNOCK_OFF
+	dw QUICK_GUARD
+	dw PARTING_SHOT
+	dw -1 ; end
+
+GrowlitheHisuiEggMoves:
+	dw DOUBLE_KICK
+	dw THRASH
+	dw DOUBLE_EDGE
+	dw MORNING_SUN
+	dw COVET
+	dw HEAD_SMASH
+	dw -1 ; end
+
+VoltorbHisuiEggMoves:
+	dw LEECH_SEED
+	dw RECYCLE
+	dw WORRY_SEED
+	dw -1 ; end
+
+QwilfishHisuiEggMoves:
+	dw SUPERSONIC
+	dw BUBBLEBEAM
+	dw HAZE
+	dw SELFDESTRUCT
+	dw FLAIL
+	dw ASTONISH
+	dw WATER_PULSE
+	dw AQUA_TAIL
+	dw AQUA_JET
+	dw ACID_SPRAY
+	dw -1 ; end
+
+SneaselHisuiEggMoves:
+	dw COUNTER
+	dw FAKE_OUT
+	dw FEINT
+	dw NIGHT_SLASH
+	dw SWITCHEROO
+	dw DOUBLE_HIT
+	dw QUICK_GUARD
+	dw -1 ; end
+
+TaurosPaldeaCombatEggMoves:
+	dw CURSE
+	dw ENDEAVOR
+	dw -1 ; end
+
+TaurosPaldeaBlazeEggMoves:
+	dw CURSE
+	dw ENDEAVOR
+	dw -1 ; end
+
+TaurosPaldeaAquaEggMoves:
+	dw CURSE
+	dw ENDEAVOR
+	dw -1 ; end
+
+WooperPaldeaEggMoves:
+	dw DOUBLE_KICK
+	dw MIST
+	dw COUNTER
+	dw RECOVER
+	dw HAZE
+	dw CURSE
+	dw ANCIENTPOWER
+	dw STOCKPILE
+	dw SPIT_UP
+	dw SWALLOW
+	dw ACID_SPRAY
+	dw AFTER_YOU
 	dw -1 ; end
 
 NoEggMoves3:

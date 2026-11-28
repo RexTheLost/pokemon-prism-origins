@@ -8,6 +8,7 @@
 	const DANCETHEATER_RHYDON
 	const DANCETHEATER_COOLTRAINER_M
 	const DANCETHEATER_GRANNY
+	const DANCETHEATER_KIMONO_GIRL6 ; hack: Momo (Sylveon)
 
 DanceTheater_MapScripts:
 	def_scene_scripts
@@ -65,6 +66,17 @@ TrainerKimonoGirlMiki:
 	endifjustbattled
 	opentext
 	writetext KimonoGirlMikiAfterBattleText
+	waitbutton
+	closetext
+	end
+
+TrainerKimonoGirlMomo: ; hack: the sixth sister, with Sylveon
+	trainer KIMONO_GIRL, MOMO, EVENT_BEAT_KIMONO_GIRL_MOMO, KimonoGirlMomoSeenText, KimonoGirlMomoBeatenText, 0, .Script
+
+.Script:
+	endifjustbattled
+	opentext
+	writetext KimonoGirlMomoAfterBattleText
 	waitbutton
 	closetext
 	end
@@ -233,6 +245,28 @@ KimonoGirlMikiAfterBattleText:
 	line "spirits up too."
 	done
 
+KimonoGirlMomoSeenText: ; hack
+	text "I'm the youngest"
+	line "sister. My ribbons"
+	cont "dance with me!"
+	done
+
+KimonoGirlMomoBeatenText:
+	text "Oh! My ribbons"
+	line "got all tangled."
+	done
+
+KimonoGirlMomoAfterBattleText:
+	text "My EEVEE became"
+	line "SYLVEON when it"
+
+	para "loved me and knew"
+	line "a FAIRY move."
+
+	para "Its ribbons sway"
+	line "like a fan dance."
+	done
+
 SurfGuyNeverLeftAScratchText:
 	text "Not only are the"
 	line "KIMONO GIRLS great"
@@ -358,3 +392,4 @@ DanceTheater_MapEvents:
 	object_event  6,  8, SPRITE_RHYDON, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DanceTheaterRhydon, -1
 	object_event 10, 10, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DanceTheaterCooltrainerMScript, -1
 	object_event  3,  6, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, DanceTheaterGrannyScript, -1
+	object_event  4,  1, SPRITE_KIMONO_GIRL, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 0, TrainerKimonoGirlMomo, -1 ; hack

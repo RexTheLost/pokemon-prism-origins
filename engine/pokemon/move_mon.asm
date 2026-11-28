@@ -1268,6 +1268,11 @@ String_Egg:
 	db "EGG@"
 
 RemoveMonFromPartyOrBox:
+	ld a, [wPokemonWithdrawDepositParameter]
+	and a
+	jr nz, .not_party
+	farcall HackRemoveMoveUseCount ; hack: the later slots' evolution use counts move up
+.not_party
 	ld hl, wPartyCount
 
 	ld a, [wPokemonWithdrawDepositParameter]

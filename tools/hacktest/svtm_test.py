@@ -6,7 +6,7 @@ Scarlet/Violet TM test (hack, tools/hack/sv_tms.py):
            list has 36 TMs; one TM bought: it's counted (wSVTMCounts) and paid for
   pocket   TM51, TM100, TM242 and HM01 in the TM pocket (three-digit numbers)
   teach    TM51 Take Down taught to the party's first Pokémon: learned, the TM used up
-  drop     (a ROM copy where a TM is always dropped) beating a wild Pidgey leaves a TM it can learn
+  drop     (a ROM copy where a TM is always dropped) beating the snapshot's wild Pokémon leaves a TM it can learn
   nap      (a ROM copy where every hour finds one) a 3-hour nap finds TMs
   corner   Goldenrod Game Corner: NEW TMs 1, the first prize (Flamethrower) for 4000 coins
   save     TMs from TM51 on survive saving and continuing; a save without them (an older save)
@@ -266,6 +266,10 @@ def test_drop(rom, sym, out):
     p = lab.start()
     try:
         put = p.emu.memory(2)
+        # (the snapshot's wild Pokémon depends on the time it was made: Pidgey, Sentret...)
+        from species_viewer import species_numbers
+        names = {n: c for c, n in species_numbers().items()}
+        species = names[p.species_index(p.ram('wEnemyMonSpecies'))]
         put[p.L['wEnemyMonHP']], put[p.L['wEnemyMonHP'] + 1] = 0, 1
         before = {t: sv_count(p, t) for t in range(FIRST_SV, FIRST_HM)}
         rs.use_move(p, 0)                       # Tackle
@@ -277,9 +281,8 @@ def test_drop(rom, sym, out):
         p.step((), 200)
         p.shot('drop_after')
         got = [t for t in before if sv_count(p, t) > before[t]]
-        species = 'PIDGEY'
         check(len(got) == 1, 'a TM was left behind: %s' % ['TM%d' % t for t in got])
-        check(bool(got) and got[0] in learnable_by(species), 'Pidgey can learn it')
+        check(bool(got) and got[0] in learnable_by(species), 'the wild %s can learn it' % species)
     finally:
         p.close()
 

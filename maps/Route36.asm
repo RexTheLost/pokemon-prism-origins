@@ -664,6 +664,18 @@ Route36TMNightShade:
 Route36TMVenoshock:
 	tmball VENOSHOCK
 
+
+
+
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route36DawnStoneBall:
+	itemball DAWN_STONE
+
 Route36_MapEvents:
 	db 0, 0 ; filler
 
@@ -695,3 +707,4 @@ Route36_MapEvents:
 	object_event 21,  6, SPRITE_SUICUNE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_SAW_SUICUNE_ON_ROUTE_36
 	object_event 17, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route36TMNightShade, EVENT_ROUTE_36_TM_NIGHT_SHADE ; sv_tm_balls
 	object_event 25,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route36TMVenoshock, EVENT_ROUTE_36_TM_VENOSHOCK ; sv_tm_balls
+	object_event 26,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route36DawnStoneBall, EVENT_ROUTE_36_DAWN_STONE ; evo_item_balls

@@ -581,6 +581,29 @@
 	const SUPERCELL_SLAM   ; 23b
 	const PSYCHIC_NOISE    ; 23c
 	const UPPER_HAND       ; 23d
+	const SNATCH           ; 23e
+	const ME_FIRST         ; 23f
+	const ROCK_WRECKER     ; 240
+	const SACRED_SWORD     ; 241
+	const PARTING_SHOT     ; 242
+	const AROMATIC_MIST    ; 243
+	const VENOM_DRENCH     ; 244
+	const DRAGON_HAMMER    ; 245
+	const BRUTAL_SWING     ; 246
+	const SHADOW_BONE      ; 247
+	const STRANGE_STEAM    ; 248
+	const OBSTRUCT         ; 249
+	const METEOR_ASSAULT   ; 24a
+	const SHELL_SIDE_ARM   ; 24b
+	const FREEZING_GLARE   ; 24c
+	const FIERY_WRATH      ; 24d
+	const THUNDEROUS_KICK  ; 24e
+	const EERIE_SPELL      ; 24f
+	const DIRE_CLAW        ; 250
+	const STONE_AXE        ; 251
+	const CHLOROBLAST      ; 252
+	const INFERNAL_PARADE  ; 253
+	const AQUA_CUTTER      ; 254
 ; hack: end of generated moves
 DEF NUM_ATTACKS EQU const_value - 1
 

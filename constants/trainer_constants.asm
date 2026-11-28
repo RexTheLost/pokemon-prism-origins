@@ -662,6 +662,7 @@ DEF KRIS EQU __trainer_class__
 	const ZUKI
 	const KUNI
 	const MIKI
+	const MOMO ; hack: Sylveon (Dance Theater stage)
 
 	trainerclass TWINS ; 3d
 	const AMYANDMAY1

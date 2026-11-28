@@ -193,8 +193,20 @@ OaksPKMNTalk3:
 	jp NextRadioLine
 
 OaksPKMNTalk4:
+; hack: half the time, today's radio rumor (engine/events/rumors.asm)
+	call Random
+	and 1
+	jr nz, .sample
+	farcall HackRumorRadio
+	ld hl, OPT_OakText1
+	call CopyRadioTextToRAM
+	ld a, OAKS_POKEMON_TALK_5
+	jp PrintRadioLine
+
 ; Choose a random route, and a random Pokemon from that route.
 .sample
+	xor a
+	ld [wRumorTemp], a
 	call Random
 	and %11111
 	cp (OaksPKMNTalkRoutes.End - OaksPKMNTalkRoutes) / 2
@@ -268,13 +280,56 @@ INCLUDE "data/radio/oaks_pkmn_talk_routes.asm"
 
 OaksPKMNTalk5:
 	ld hl, OPT_OakText2
+	ld a, [wRumorTemp] ; hack: a rumor
+	and a
+	jr z, .got_text
+	ld hl, OPT_RumorText2
+	cp 2
+	jr nz, .got_text
+	ld hl, OPT_LegendText2
+.got_text
 	ld a, OAKS_POKEMON_TALK_6
 	jp NextRadioLine
 
 OaksPKMNTalk6:
 	ld hl, OPT_OakText3
+	ld a, [wRumorTemp] ; hack: a rumor
+	and a
+	jr z, .got_text
+	ld hl, OPT_RumorText3
+	cp 2
+	jr nz, .rumor_done
+	ld hl, OPT_LegendText3
+.rumor_done
+	xor a
+	ld [wRumorTemp], a
+.got_text
 	ld a, OAKS_POKEMON_TALK_7
 	jp NextRadioLine
+
+OPT_RumorText2: ; hack
+	text_start
+	line "from afar swarms"
+	done
+
+OPT_LegendText2: ; hack
+	text_start
+	line "of legend is seen"
+	done
+
+OPT_LegendText3: ; hack
+	text_start
+	line "at @"
+	text_ram wStringBuffer1
+	text "!"
+	done
+
+OPT_RumorText3: ; hack
+	text_start
+	line "@"
+	text_ram wStringBuffer1
+	text " today!"
+	done
 
 OPT_IntroText1:
 	text_far _OPT_IntroText1

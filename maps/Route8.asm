@@ -177,6 +177,9 @@ Route8TMNastyPlot:
 Route8TMSpite:
 	tmball SPITE
 
+
+
+
 Route8_MapEvents:
 	db 0, 0 ; filler
 

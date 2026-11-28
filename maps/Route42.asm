@@ -323,6 +323,16 @@ Route42TMTakeDown:
 Route42TMMudShot:
 	tmball MUD_SHOT
 
+
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route42GalaricaWreathBall:
+	itemball GALARICA_WREATH
+
 Route42_MapEvents:
 	db 0, 0 ; filler
 
@@ -355,3 +365,4 @@ Route42_MapEvents:
 	object_event 26, 16, SPRITE_SUICUNE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_SAW_SUICUNE_ON_ROUTE_42
 	object_event  4,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route42TMTakeDown, EVENT_ROUTE_42_TM_TAKE_DOWN ; sv_tm_balls
 	object_event  7, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route42TMMudShot, EVENT_ROUTE_42_TM_MUD_SHOT ; sv_tm_balls
+	object_event  4, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route42GalaricaWreathBall, EVENT_ROUTE_42_GALARICA_WREATH ; evo_item_balls

@@ -1,4 +1,15 @@
 UpdateUnownDex:
+; hack: wUnownDex is in WRAM bank 2
+	ldh a, [rSVBK]
+	push af
+	ld a, BANK(wUnownDex)
+	ldh [rSVBK], a
+	call .update
+	pop af
+	ldh [rSVBK], a
+	ret
+
+.update
 	ld a, [wUnownLetter]
 	ld c, a
 	ld b, NUM_UNOWN
@@ -25,10 +36,7 @@ PrintUnownWord:
 	call ByteFill
 	ld a, [wDexCurUnownIndex]
 	ld e, a
-	ld d, 0
-	ld hl, wUnownDex
-	add hl, de
-	ld a, [hl]
+	call UnownDexByte ; hack
 	ld e, a
 	ld d, 0
 	ld hl, UnownWords

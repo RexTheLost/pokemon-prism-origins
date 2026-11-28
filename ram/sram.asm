@@ -62,8 +62,13 @@ sLuckyIDNumber::  dw
 
 SECTION "Saved SV TM counts", SRAM
 ; hack: wSVTMCounts, and SV_TM_COUNTS_MAGIC once saved (older saves have no TMs past TM50)
-sSVTMCounts:: ds NUM_TMS - NUM_TM_ITEMS
+sSVTMCounts:: ds NUM_TMS - NUM_TM_ITEMS + NUM_UNOWN ; (+ wUnownDex)
 sSVTMCountsMagic:: db
+
+SECTION "Saved move use counts", SRAM
+; hack: wMoveUseCounts (EVOLVE_MOVE_USES), and MOVE_USE_COUNTS_MAGIC once saved
+sMoveUseCounts:: ds PARTY_LENGTH
+sMoveUseCountsMagic:: db
 
 SECTION "Saved 16-bit conversion tables", SRAM
 ; the Pokémon index table isn't stored here to improve save data packing

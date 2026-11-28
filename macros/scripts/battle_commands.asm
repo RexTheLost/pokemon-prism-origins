@@ -243,6 +243,8 @@ DEF FIRST_HACK_COMMAND EQU const_value
 	command flingcheck
 	command fling
 	command bugbite
+	command hackhit
+	command hackstatus
 DEF NUM_HACK_COMMANDS EQU const_value - FIRST_HACK_COMMAND
 
 	const_def -1, -1

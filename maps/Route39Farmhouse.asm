@@ -3,6 +3,7 @@ DEF ROUTE39FARMHOUSE_MILK_PRICE EQU 500
 	object_const_def
 	const ROUTE39FARMHOUSE_POKEFAN_M
 	const ROUTE39FARMHOUSE_POKEFAN_F
+	const ROUTE39FARMHOUSE_TWIN ; hack: regional variant gift
 
 Route39Farmhouse_MapScripts:
 	def_scene_scripts
@@ -192,6 +193,93 @@ FarmerFText_SnoreSpeech:
 	cont "it, hon."
 	done
 
+
+Route39FarmhouseTwinScript: ; hack
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_TAUROS_BLAZE
+	iftrue .Given
+	checkevent EVENT_HEALED_MOOMOO
+	iffalse .NotYet
+	writetext .IntroText
+	yesorno
+	iffalse .Refused
+	readvar VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, .PartyFull
+	writetext .GiveText
+	promptbutton
+	waitsfx
+	getmonname STRING_BUFFER_3, TAUROS_PALDEA_BLAZE
+	writetext .ReceivedText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	givepoke TAUROS_PALDEA_BLAZE, 30
+	setevent EVENT_GOT_TAUROS_BLAZE
+.Given:
+	writetext .AfterText
+	waitbutton
+	closetext
+	end
+
+.Refused:
+	writetext .RefusedText
+	waitbutton
+	closetext
+	end
+
+.PartyFull:
+	writetext .PartyFullText
+	waitbutton
+	closetext
+	end
+
+.NotYet:
+	writetext .NotYetText
+	waitbutton
+	closetext
+	end
+
+.IntroText:
+	text "Thanks for saving"
+	line "MILTANK! Take this"
+	cont "fiery TAUROS from"
+	cont "a faraway land!"
+	done
+
+.GiveText:
+	text "Here you go!"
+	done
+
+.ReceivedText:
+	text "<PLAYER> received"
+	line "@"
+	text_ram wStringBuffer3
+	text "!"
+	done
+
+.AfterText:
+	text "It's as hot as"
+	line "a campfire!"
+	done
+
+.RefusedText:
+	text "Oh… Come back if"
+	line "you change your"
+	cont "mind."
+	done
+
+.PartyFullText:
+	text "You have no room"
+	line "for it in your"
+	cont "party."
+	done
+
+.NotYetText:
+	text "Our MILTANK is"
+	line "sick… Can you"
+	cont "help her?"
+	done
+
 Route39Farmhouse_MapEvents:
 	db 0, 0 ; filler
 
@@ -208,3 +296,4 @@ Route39Farmhouse_MapEvents:
 	def_object_events
 	object_event  3,  2, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, PokefanM_DairyFarmer, -1
 	object_event  5,  4, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PokefanF_SnoreFarmer, -1
+	object_event  6,  2, SPRITE_TWIN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route39FarmhouseTwinScript, -1 ; hack

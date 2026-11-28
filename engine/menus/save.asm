@@ -489,9 +489,54 @@ SaveIndexTables:
 	call CopyBytes
 	ld a, SV_TM_COUNTS_MAGIC
 	ld [sSVTMCountsMagic], a
+	call SaveMoveUseCounts ; hack
 	pop af
 	ldh [rSVBK], a
 	jp CloseSRAM
+
+SaveMoveUseCounts:
+; hack: the evolution use counts of the party slots (wMoveUseCounts, WRAM bank 1)
+	ldh a, [rSVBK]
+	push af
+	ld a, BANK(wMoveUseCounts)
+	ldh [rSVBK], a
+	ld a, BANK(sMoveUseCounts)
+	call OpenSRAM
+	ld hl, wMoveUseCounts
+	ld de, sMoveUseCounts
+	ld bc, PARTY_LENGTH
+	call CopyBytes
+	ld a, MOVE_USE_COUNTS_MAGIC
+	ld [sMoveUseCountsMagic], a
+	pop af
+	ldh [rSVBK], a
+	ret
+
+LoadMoveUseCounts:
+; hack: back from the save (zeros in saves from before they existed)
+	ldh a, [rSVBK]
+	push af
+	ld a, BANK(wMoveUseCounts)
+	ldh [rSVBK], a
+	ld a, BANK(sMoveUseCounts)
+	call OpenSRAM
+	ld hl, wMoveUseCounts
+	ld bc, PARTY_LENGTH
+	ld a, [sMoveUseCountsMagic]
+	cp MOVE_USE_COUNTS_MAGIC
+	jr nz, .none
+	ld d, h
+	ld e, l
+	ld hl, sMoveUseCounts
+	call CopyBytes
+	jr .done
+.none
+	xor a
+	call ByteFill
+.done
+	pop af
+	ldh [rSVBK], a
+	ret
 
 SaveBox:
 	call GetBoxAddress
@@ -841,6 +886,7 @@ LoadIndexTables:
 	xor a
 	call ByteFill
 .sv_tms_done
+	call LoadMoveUseCounts ; hack
 	pop af
 	ldh [rSVBK], a
 	jp CloseSRAM
@@ -956,6 +1002,7 @@ LoadBackupIndexTables:
 	xor a
 	call ByteFill
 .sv_tms_done
+	call LoadMoveUseCounts ; hack
 	pop af
 	ldh [rSVBK], a
 	jp CloseSRAM

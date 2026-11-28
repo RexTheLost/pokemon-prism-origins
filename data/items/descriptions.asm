@@ -136,33 +136,33 @@ ItemDescriptions:
 	dw BasementKeyDesc
 	dw PassDesc
 	dw WoodenSwordDesc ; hack
-	dw QuestionMarkDesc
-	dw QuestionMarkDesc
+	dw DuskStoneDesc ; hack
+	dw DawnStoneDesc ; hack
 	dw CharcoalDesc
 	dw BerryJuiceDesc
 	dw ScopeLensDesc
-	dw QuestionMarkDesc
-	dw QuestionMarkDesc
+	dw ShinyStoneDesc ; hack
+	dw IceStoneDesc ; hack
 	dw MetalCoatDesc
 	dw DragonFangDesc
-	dw QuestionMarkDesc
+	dw BlackAuguriteDesc ; hack
 	dw LeftoversDesc
-	dw QuestionMarkDesc
-	dw QuestionMarkDesc
-	dw QuestionMarkDesc
+	dw PeatBlockDesc ; hack
+	dw GalaricaCuffDesc ; hack
+	dw GalaricaWreathDesc ; hack
 	dw MysteryBerryDesc
 	dw DragonScaleDesc
 	dw BerserkGeneDesc
-	dw QuestionMarkDesc
-	dw QuestionMarkDesc
-	dw QuestionMarkDesc
+	dw RazorClawDesc ; hack
+	dw RazorFangDesc ; hack
+	dw ProtectorDesc ; hack
 	dw SacredAshDesc
 	dw HeavyBallDesc
 	dw FlowerMailDesc
 	dw LevelBallDesc
 	dw LureBallDesc
 	dw FastBallDesc
-	dw QuestionMarkDesc
+	dw ElectirizerDesc ; hack
 	dw LightBallDesc
 	dw FriendBallDesc
 	dw MoonBallDesc
@@ -171,15 +171,15 @@ ItemDescriptions:
 	dw GorgeousBoxDesc
 	dw SunStoneDesc
 	dw PolkadotBowDesc
-	dw QuestionMarkDesc
+	dw MagmarizerDesc ; hack
 	dw UpGradeDesc
 	dw BerryDesc
 	dw GoldBerryDesc
 	dw SquirtBottleDesc
-	dw QuestionMarkDesc
+	dw DubiousDiscDesc ; hack
 	dw ParkBallDesc
 	dw RainbowWingDesc
-	dw QuestionMarkDesc
+	dw ReaperClothDesc ; hack
 	dw BrickPieceDesc
 	dw SurfMailDesc
 	dw LiteBlueMailDesc
@@ -190,7 +190,7 @@ ItemDescriptions:
 	dw BlueSkyMailDesc
 	dw MusicMailDesc
 	dw MirageMailDesc
-	dw QuestionMarkDesc
+	dw OvalStoneDesc ; hack
 	dw QuestionMarkDesc
 	dw QuestionMarkDesc
 	dw QuestionMarkDesc
@@ -944,3 +944,67 @@ WoodenSwordDesc:
 FairyFeatherDesc:
 	db   "Powers up FAIRY-"
 	next "type moves.@"
+
+DuskStoneDesc: ; hack
+	db   "Evolves certain"
+	next "kinds of #MON.@"
+
+DawnStoneDesc: ; hack
+	db   "Evolves certain"
+	next "kinds of #MON.@"
+
+ShinyStoneDesc: ; hack
+	db   "Evolves certain"
+	next "kinds of #MON.@"
+
+IceStoneDesc: ; hack
+	db   "Evolves certain"
+	next "kinds of #MON.@"
+
+BlackAuguriteDesc: ; hack
+	db   "A black glassy"
+	next "stone. SCYTHER.@"
+
+PeatBlockDesc: ; hack
+	db   "Old, firm peat."
+	next "Used: URSARING.@"
+
+GalaricaCuffDesc: ; hack
+	db   "A twig bracelet."
+	next "Used: SLOWPOKE.@"
+
+GalaricaWreathDesc: ; hack
+	db   "A twig crown."
+	next "Used: SLOWPOKE.@"
+
+RazorClawDesc: ; hack
+	db   "Ups critical hits."
+	next "Evolves SNEASEL.@"
+
+RazorFangDesc: ; hack
+	db   "May make foes"
+	next "flinch. GLIGAR.@"
+
+ProtectorDesc: ; hack
+	db   "A heavy armor."
+	next "Used by RHYDON.@"
+
+ElectirizerDesc: ; hack
+	db   "A charged box."
+	next "Used: ELECTABUZZ.@"
+
+MagmarizerDesc: ; hack
+	db   "A hot box."
+	next "Used by MAGMAR.@"
+
+DubiousDiscDesc: ; hack
+	db   "A strange disc."
+	next "Used: PORYGON2.@"
+
+ReaperClothDesc: ; hack
+	db   "A ghostly cloth."
+	next "Used: DUSCLOPS.@"
+
+OvalStoneDesc: ; hack
+	db   "An egg-like rock."
+	next "Used: HAPPINY.@"

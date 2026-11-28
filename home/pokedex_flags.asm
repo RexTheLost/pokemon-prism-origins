@@ -70,6 +70,25 @@ GetWeekday::
 	add 7
 	ret
 
+UnownDexByte::
+; hack: a = wUnownDex[e] (wUnownDex is in WRAM bank 2); keeps bc, de, hl
+	push hl
+	push de
+	ldh a, [rSVBK]
+	push af
+	ld a, BANK(wUnownDex)
+	ldh [rSVBK], a
+	ld d, 0
+	ld hl, wUnownDex
+	add hl, de
+	ld d, [hl]
+	pop af
+	ldh [rSVBK], a
+	ld a, d
+	pop de
+	pop hl
+	ret
+
 SetSeenAndCaughtMon::
 	call GetPokemonFlagIndex
 	push de

@@ -1,0 +1,21 @@
+	db 0 ; species ID placeholder
+
+	db  50,  65,  55,  40,  40,  40
+	;   hp  atk  def  spd  sat  sdf
+
+	db STEEL, STEEL ; type
+	db 255 ; catch rate
+	db 58 ; base exp
+	db NO_ITEM, NO_ITEM ; items
+	db GENDER_F50 ; gender ratio
+	db 100 ; unknown 1
+	db 20 ; step cycles to hatch
+	db 5 ; unknown 2
+	INCBIN "gfx/pokemon/meowth_galar/front.dimensions"
+	dw NULL, NULL ; unused (beta front/back pics)
+	db GROWTH_MEDIUM_FAST ; growth rate
+	dn EGG_GROUND, EGG_GROUND ; egg groups
+
+	; tm/hm learnset
+	tmhm CURSE, SUNNY_DAY, SNORE, PROTECT, RAIN_DANCE, ENDURE, IRON_TAIL, THUNDER, DIG, SHADOW_BALL, SWAGGER, SLEEP_TALK, REST, ATTRACT, THIEF, TAKE_DOWN, CHARM, FAKE_TEARS, TRAILBLAZE, FACADE, AERIAL_ACE, METAL_CLAW, FLING, FALSE_SWIPE, BRICK_BREAK, U_TURN, SHADOW_CLAW, FOUL_PLAY, BODY_SLAM, SEED_BOMB, METRONOME, TAUNT, SWORDS_DANCE, FLASH_CANNON, DARK_PULSE, IRON_HEAD, GUNK_SHOT, SUBSTITUTE, IRON_DEFENSE, X_SCISSOR, CRUNCH, STEALTH_ROCK, HYPER_VOICE, THUNDERBOLT, PLAY_ROUGH, AMNESIA, HELPING_HAND, NASTY_PLOT, STEEL_BEAM, SPITE, GYRO_BALL, KNOCK_OFF, LASH_OUT, DOUBLE_EDGE, ENDEAVOR, THROAT_CHOP, METAL_SOUND
+	; end

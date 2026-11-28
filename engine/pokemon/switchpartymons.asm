@@ -8,6 +8,8 @@ _SwitchPartyMons:
 	ld [wSwitchMonTo], a
 	cp b
 	jr z, .skip
+	ld c, a
+	farcall HackSwapMoveUseCounts ; hack: the evolution use counts follow the Pokémon
 	call .SwapMonAndMail
 	ld a, [wSwitchMonFrom]
 	call .ClearSprite

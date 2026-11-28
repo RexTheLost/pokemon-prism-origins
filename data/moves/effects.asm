@@ -3561,3 +3561,35 @@ ThroatChop:
 	throatchop
 	endmove
 
+HackHit:
+; hack: a hit, then the move's own effect (BattleCommand_HackHit)
+	checkobedience
+	usedmovetext
+	doturn
+	critical
+	variablepower
+	damagestats
+	damagecalc
+	stab
+	damagevariation
+	checkhit
+	effectchance
+	moveanim
+	failuretext
+	applydamage
+	criticaltext
+	supereffectivetext
+	checkfaint
+	buildopponentrage
+	hackhit
+	endmove
+
+HackStatus:
+; hack: a status move with its own effect (BattleCommand_HackStatus)
+	checkobedience
+	usedmovetext
+	doturn
+	checkhit
+	hackstatus
+	endmove
+

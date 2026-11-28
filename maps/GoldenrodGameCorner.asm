@@ -4,6 +4,7 @@ DEF GOLDENRODGAMECORNER_TM38_COINS      EQU 5500
 DEF GOLDENRODGAMECORNER_ABRA_COINS      EQU 100
 DEF GOLDENRODGAMECORNER_CUBONE_COINS    EQU 800
 DEF GOLDENRODGAMECORNER_WOBBUFFET_COINS EQU 1500
+DEF GOLDENRODGAMECORNER_VULPIX_A_COINS  EQU 1000 ; hack: Alolan Vulpix
 
 	object_const_def
 	const GOLDENRODGAMECORNER_CLERK
@@ -322,6 +323,7 @@ GoldenrodGameCornerPrizeMonVendorScript:
 	ifequal 1, .Abra
 	ifequal 2, .Cubone
 	ifequal 3, .Wobbuffet
+	ifequal 4, .VulpixAlola ; hack
 	sjump GoldenrodGameCornerPrizeVendor_CancelPurchaseScript
 
 .Abra:
@@ -378,18 +380,37 @@ GoldenrodGameCornerPrizeMonVendorScript:
 	takecoins GOLDENRODGAMECORNER_WOBBUFFET_COINS
 	sjump .loop
 
+.VulpixAlola: ; hack
+	checkcoins GOLDENRODGAMECORNER_VULPIX_A_COINS
+	ifequal HAVE_LESS, GoldenrodGameCornerPrizeVendor_NotEnoughCoinsScript
+	readvar VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, GoldenrodGameCornerPrizeMonVendor_NoRoomForPrizeScript
+	getmonname STRING_BUFFER_3, VULPIX_ALOLA
+	scall GoldenrodGameCornerPrizeVendor_ConfirmPurchaseScript
+	iffalse GoldenrodGameCornerPrizeVendor_CancelPurchaseScript
+	waitsfx
+	playsound SFX_TRANSACTION
+	writetext GoldenrodGameCornerPrizeVendorHereYouGoText
+	waitbutton
+	loadmonindex 3, VULPIX_ALOLA
+	special GameCornerPrizeMonCheckDex
+	givepoke VULPIX_ALOLA, 15
+	takecoins GOLDENRODGAMECORNER_VULPIX_A_COINS
+	sjump .loop
+
 .MenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 0, 2, 17, TEXTBOX_Y - 1
+	menu_coords 0, 0, 17, TEXTBOX_Y - 1 ; hack: one more row (Alolan Vulpix)
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData:
 	db STATICMENU_CURSOR ; flags
-	db 4 ; items
+	db 5 ; items
 	db "ABRA       {4d:GOLDENRODGAMECORNER_ABRA_COINS}@"
 	db "CUBONE     {4d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
 	db "WOBBUFFET  {4d:GOLDENRODGAMECORNER_WOBBUFFET_COINS}@"
+	db "A.VULPIX   {4d:GOLDENRODGAMECORNER_VULPIX_A_COINS}@" ; hack
 	db "CANCEL@"
 
 GoldenrodGameCornerPharmacistScript:

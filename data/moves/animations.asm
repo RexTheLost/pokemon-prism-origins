@@ -602,6 +602,29 @@ BattleAnimations::
 	dw BattleAnim_Spark
 	dw BattleAnim_Psywave
 	dw BattleAnim_MachPunch
+	dw BattleAnim_Mimic
+	dw BattleAnim_MirrorMove
+	dw BattleAnim_RockSlide
+	dw BattleAnim_Slash
+	dw BattleAnim_Leer
+	dw BattleAnim_SweetScent
+	dw BattleAnim_Acid
+	dw BattleAnim_Outrage
+	dw BattleAnim_FaintAttack
+	dw BattleAnim_BoneClub
+	dw BattleAnim_Smog
+	dw BattleAnim_Protect
+	dw BattleAnim_Extremespeed
+	dw BattleAnim_SludgeBomb
+	dw BattleAnim_Glare
+	dw BattleAnim_NightShade
+	dw BattleAnim_HiJumpKick
+	dw BattleAnim_PsychicM
+	dw BattleAnim_Slash
+	dw BattleAnim_RockSlide
+	dw BattleAnim_Solarbeam
+	dw BattleAnim_FireSpin
+	dw BattleAnim_Bubblebeam
 ; hack: end of generated moves
 	assert_table_length NUM_ATTACKS + 1
 	dw BattleAnim_SweetScent2

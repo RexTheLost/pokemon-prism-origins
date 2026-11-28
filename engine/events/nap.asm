@@ -28,6 +28,35 @@ NapScript::
 	sjump .find_tms
 
 .done
+; hack: sometimes an Egg of a regional variant is found after the nap (NapFindEgg)
+	special NapFindEgg
+	ifequal 1, .egg_slowpoke
+	ifequal 2, .egg_grimer
+	ifequal 3, .egg_sneasel
+	sjump .no_egg
+
+.egg_slowpoke
+	writetext NapFoundEggText
+	promptbutton
+	giveegg SLOWPOKE_GALAR, EGG_LEVEL
+	sjump .got_egg
+
+.egg_grimer
+	writetext NapFoundEggText
+	promptbutton
+	giveegg GRIMER_ALOLA, EGG_LEVEL
+	sjump .got_egg
+
+.egg_sneasel
+	writetext NapFoundEggText
+	promptbutton
+	giveegg SNEASEL_HISUI, EGG_LEVEL
+.got_egg
+	writetext NapGotEggText
+	playsound SFX_GET_EGG
+	waitsfx
+	waitbutton
+.no_egg
 	closetext
 	reloadmap ; the day/night palettes of the new time
 	end
@@ -51,6 +80,40 @@ NapWokeUpText:
 	para "What time is it"
 	line "now?"
 	done
+
+NapFoundEggText: ; hack
+	text "Huh? An EGG was"
+	line "lying next to"
+	cont "<PLAYER>!"
+	done
+
+NapGotEggText:
+	text "<PLAYER> took the"
+	line "EGG."
+	done
+
+NapFindEgg:
+; hack: about 1 nap in 10 leaves an Egg, if the party has room. wScriptVar: 0 none,
+; 1 Galarian Slowpoke (Johto), 2 Alolan Grimer or 3 Hisuian Sneasel (Kanto)
+	xor a
+	ld [wScriptVar], a
+	ld a, [wPartyCount]
+	cp PARTY_LENGTH
+	ret nc
+	call Random
+	cp 26
+	ret nc
+	farcall RegionCheck
+	ld a, e
+	and a
+	ld a, 1
+	jr z, .got
+	call Random
+	and 1
+	add 2
+.got
+	ld [wScriptVar], a
+	ret
 
 NapFoundTMText:
 	text "Huh? Something"

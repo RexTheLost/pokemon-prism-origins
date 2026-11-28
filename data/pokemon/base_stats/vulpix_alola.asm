@@ -1,0 +1,21 @@
+	db 0 ; species ID placeholder
+
+	db  38,  41,  40,  65,  50,  65
+	;   hp  atk  def  spd  sat  sdf
+
+	db ICE, ICE ; type
+	db 190 ; catch rate
+	db 60 ; base exp
+	db NO_ITEM, NO_ITEM ; items
+	db GENDER_F75 ; gender ratio
+	db 100 ; unknown 1
+	db 20 ; step cycles to hatch
+	db 5 ; unknown 2
+	INCBIN "gfx/pokemon/vulpix_alola/front.dimensions"
+	dw NULL, NULL ; unused (beta front/back pics)
+	db GROWTH_MEDIUM_FAST ; growth rate
+	dn EGG_GROUND, EGG_GROUND ; egg groups
+
+	; tm/hm learnset
+	tmhm ROAR, TOXIC, PSYCH_UP, HIDDEN_POWER, SNORE, BLIZZARD, ICY_WIND, PROTECT, RAIN_DANCE, ENDURE, FRUSTRATION, IRON_TAIL, RETURN, DIG, DOUBLE_TEAM, SWAGGER, SLEEP_TALK, SWIFT, REST, ATTRACT, TAKE_DOWN, CHARM, FAKE_TEARS, AGILITY, CONFUSE_RAY, DISARMING_VOICE, CHILLING_WATER, FACADE, HEX, DRAINING_KISS, STORED_POWER, SNOWSCAPE, ZEN_HEADBUTT, FOUL_PLAY, BODY_SLAM, DAZZLING_GLEAM, IMPRISON, DARK_PULSE, SUBSTITUTE, ENCORE, PLAY_ROUGH, HELPING_HAND, BATON_PASS, ICE_BEAM, MISTY_TERRAIN, NASTY_PLOT, SPITE, ICICLE_SPEAR, WEATHER_BALL, PAIN_SPLIT, DOUBLE_EDGE
+	; end

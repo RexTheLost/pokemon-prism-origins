@@ -164,7 +164,19 @@ DEF NUM_HOF_TEAMS EQU 30
 	const EVOLVE_HAPPINESS
 	const EVOLVE_STAT
 	const EVOLVE_PERSONALITY ; hack: level, parity of the Attack DV, species (Wurmple)
+; hack: later generations' methods (engine/pokemon/evolve.asm)
+	const EVOLVE_ITEM_GENDER ; dbbbw: use item, gender (0 male, 1 female), species (Gallade, Froslass)
+	const EVOLVE_MOVE        ; dbww: level up knowing move, species (Ambipom, Mamoswine...)
+	const EVOLVE_HOLD        ; dbbbw: level up holding item (used up), TR_* time, species (Weavile...)
+	const EVOLVE_PARTY       ; dbww: level up with species in the party, species (Mantyke)
+	const EVOLVE_LEVEL_TIME  ; dbbbw: level, TR_* time, species (Obstagoon)
+	const EVOLVE_CRITS       ; dbbbw: critical hits landed in one battle, 0, species (Sirfetch'd)
+	const EVOLVE_MOVE_USES   ; dbww: level up after using move MOVE_USES_TO_EVOLVE times, species
 ; (types from EVOLVE_STAT on have a second parameter)
+
+; hack: EVOLVE_MOVE_USES: uses counted per party slot (wMoveUseCounts), saved
+DEF MOVE_USES_TO_EVOLVE EQU 20
+DEF MOVE_USE_COUNTS_MAGIC EQU $5b ; in sMoveUseCountsMagic once saved
 
 ; hack: EVOLVE_TRADE also happens on level-up from this level (holding the item, if any)
 DEF TRADE_EVOLVE_LEVEL EQU 40
@@ -178,6 +190,7 @@ DEF EVOLUTION_MOVE EQU $ff
 	const TR_ANYTIME
 	const TR_MORNDAY
 	const TR_NITE
+	const TR_FAIRY_MOVE ; hack: knows a Fairy-type move (Sylveon)
 
 ; EVOLVE_STAT triggers
 	const_def 1

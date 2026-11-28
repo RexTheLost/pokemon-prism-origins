@@ -64,3 +64,11 @@
 	tilecoll FLOOR, FLOOR, PIT, FLOOR ; 3f
 	tilecoll NAP, NAP, FLOOR, FLOOR ; 40 (hack: bench on block 02, tools/hack/route_benches.py)
 	tilecoll NAP, NAP, FLOOR, FLOOR ; 41 (hack: bench on block 09, tools/hack/route_benches.py)
+	tilecoll NAP, FLOOR, NAP, FLOOR ; 42 (hack: side-view bench in the left column, backrest left, on block 02)
+	tilecoll FLOOR, NAP, FLOOR, NAP ; 43 (hack: side-view bench in the right column, backrest left, on block 02)
+	tilecoll NAP, FLOOR, NAP, FLOOR ; 44 (hack: side-view bench in the left column, backrest right, on block 02)
+	tilecoll FLOOR, NAP, FLOOR, NAP ; 45 (hack: side-view bench in the right column, backrest right, on block 02)
+	tilecoll NAP, FLOOR, NAP, FLOOR ; 46 (hack: side-view bench in the left column, backrest left, on block 09)
+	tilecoll FLOOR, NAP, FLOOR, NAP ; 47 (hack: side-view bench in the right column, backrest left, on block 09)
+	tilecoll NAP, FLOOR, NAP, FLOOR ; 48 (hack: side-view bench in the left column, backrest right, on block 09)
+	tilecoll FLOOR, NAP, FLOOR, NAP ; 49 (hack: side-view bench in the right column, backrest right, on block 09)

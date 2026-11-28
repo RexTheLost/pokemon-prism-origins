@@ -141,33 +141,33 @@
 	const BASEMENT_KEY ; 85
 	const PASS         ; 86
 	const WOODEN_SWORD ; 87 (hack)
-	const ITEM_88      ; 88
-	const ITEM_89      ; 89
+	const DUSK_STONE ; 88 (hack)
+	const DAWN_STONE ; 89 (hack)
 	const CHARCOAL     ; 8a
 	const BERRY_JUICE  ; 8b
 	const SCOPE_LENS   ; 8c
-	const ITEM_8D      ; 8d
-	const ITEM_8E      ; 8e
+	const SHINY_STONE ; 8d (hack)
+	const ICE_STONE ; 8e (hack)
 	const METAL_COAT   ; 8f
 	const DRAGON_FANG  ; 90
-	const ITEM_91      ; 91
+	const BLACK_AUGURITE ; 91 (hack)
 	const LEFTOVERS    ; 92
-	const ITEM_93      ; 93
-	const ITEM_94      ; 94
-	const ITEM_95      ; 95
+	const PEAT_BLOCK ; 93 (hack)
+	const GALARICA_CUFF ; 94 (hack)
+	const GALARICA_WREATH ; 95 (hack)
 	const MYSTERYBERRY ; 96
 	const DRAGON_SCALE ; 97
 	const BERSERK_GENE ; 98
-	const ITEM_99      ; 99
-	const ITEM_9A      ; 9a
-	const ITEM_9B      ; 9b
+	const RAZOR_CLAW ; 99 (hack)
+	const RAZOR_FANG ; 9a (hack)
+	const PROTECTOR ; 9b (hack)
 	const SACRED_ASH   ; 9c
 	const HEAVY_BALL   ; 9d
 	const FLOWER_MAIL  ; 9e
 	const LEVEL_BALL   ; 9f
 	const LURE_BALL    ; a0
 	const FAST_BALL    ; a1
-	const ITEM_A2      ; a2
+	const ELECTIRIZER ; a2 (hack)
 	const LIGHT_BALL   ; a3
 	const FRIEND_BALL  ; a4
 	const MOON_BALL    ; a5
@@ -176,15 +176,15 @@
 	const GORGEOUS_BOX ; a8
 	const SUN_STONE    ; a9
 	const POLKADOT_BOW ; aa
-	const ITEM_AB      ; ab
+	const MAGMARIZER ; ab (hack)
 	const UP_GRADE     ; ac
 	const BERRY        ; ad
 	const GOLD_BERRY   ; ae
 	const SQUIRTBOTTLE ; af
-	const ITEM_B0      ; b0
+	const DUBIOUS_DISC ; b0 (hack)
 	const PARK_BALL    ; b1
 	const RAINBOW_WING ; b2
-	const ITEM_B3      ; b3
+	const REAPER_CLOTH ; b3 (hack)
 	const BRICK_PIECE  ; b4
 	const SURF_MAIL    ; b5
 	const LITEBLUEMAIL ; b6
@@ -195,7 +195,7 @@
 	const BLUESKY_MAIL ; bb
 	const MUSIC_MAIL   ; bc
 	const MIRAGE_MAIL  ; bd
-	const ITEM_BE      ; be
+	const OVAL_STONE ; be (hack)
 	const ITEM_DC      ; bf
 	const ITEM_C3      ; c0
 	const ITEM_FA      ; c1

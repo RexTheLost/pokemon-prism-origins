@@ -511,6 +511,18 @@ Route44TMWeatherBall:
 Route44TMBrickBreak:
 	tmball BRICK_BREAK
 
+
+
+
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route44IceStoneBall:
+	itemball ICE_STONE
+
 Route44_MapEvents:
 	db 0, 0 ; filler
 
@@ -538,3 +550,4 @@ Route44_MapEvents:
 	object_event 14,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route44MaxRepel, EVENT_ROUTE_44_MAX_REPEL
 	object_event  4, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route44TMWeatherBall, EVENT_ROUTE_44_TM_WEATHER_BALL ; sv_tm_balls
 	object_event 14,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route44TMBrickBreak, EVENT_ROUTE_44_TM_BRICK_BREAK ; sv_tm_balls
+	object_event 10, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route44IceStoneBall, EVENT_ROUTE_44_ICE_STONE ; evo_item_balls

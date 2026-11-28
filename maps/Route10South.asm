@@ -73,6 +73,15 @@ Route10SignText:
 	line "LAVENDER TOWN"
 	done
 
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route10SouthElectirizerBall:
+	itemball ELECTIRIZER
+
 Route10South_MapEvents:
 	db 0, 0 ; filler
 
@@ -87,3 +96,4 @@ Route10South_MapEvents:
 	def_object_events
 	object_event 17,  3, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerHikerJim, -1
 	object_event  8, 10, SPRITE_POKEFAN_M, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerPokefanmRobert, -1
+	object_event  2,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route10SouthElectirizerBall, EVENT_ROUTE_10_SOUTH_ELECTIRIZER ; evo_item_balls

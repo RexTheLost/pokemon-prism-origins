@@ -125,10 +125,11 @@ _GetVarAction::
 	jp .loadstringbuffer2
 
 .count_unown
-	ld hl, wUnownDex
+	ld e, 0
 	ld b, 0
 .loop
-	ld a, [hli]
+	call UnownDexByte ; hack
+	inc e
 	and a
 	ret z
 	inc b

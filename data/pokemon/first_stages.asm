@@ -113,7 +113,7 @@ FirstEvoStages::
 	dw KOFFING
 	dw RHYHORN
 	dw RHYHORN    ;70
-	dw CHANSEY
+	dw HAPPINY ; hack: eggs hatch into the baby
 	dw TANGELA
 	dw KANGASKHAN
 	dw HORSEA
@@ -122,7 +122,7 @@ FirstEvoStages::
 	dw GOLDEEN
 	dw STARYU     ;78
 	dw STARYU
-	dw MR__MIME
+	dw MIME_JR ; hack: eggs hatch into the baby
 	dw SCYTHER
 	dw SMOOCHUM
 	dw ELEKID
@@ -143,7 +143,7 @@ FirstEvoStages::
 	dw KABUTO
 	dw KABUTO
 	dw AERODACTYL
-	dw SNORLAX
+	dw MUNCHLAX ; hack: eggs hatch into the baby
 	dw ARTICUNO   ;90
 	dw ZAPDOS
 	dw MOLTRES
@@ -185,7 +185,7 @@ FirstEvoStages::
 	dw ODDISH
 	dw MARILL
 	dw MARILL     ;b8
-	dw SUDOWOODO
+	dw BONSLY ; hack: eggs hatch into the baby
 	dw POLIWAG
 	dw HOPPIP
 	dw HOPPIP
@@ -226,7 +226,7 @@ FirstEvoStages::
 	dw REMORAID
 	dw REMORAID   ;e0
 	dw DELIBIRD
-	dw MANTINE
+	dw MANTYKE ; hack: eggs hatch into the baby
 	dw SKARMORY
 	dw HOUNDOUR
 	dw HOUNDOUR
@@ -242,7 +242,7 @@ FirstEvoStages::
 	dw ELEKID
 	dw MAGBY      ;f0
 	dw MILTANK
-	dw CHANSEY
+	dw HAPPINY ; hack: eggs hatch into the baby
 	dw RAIKOU
 	dw ENTEI
 	dw SUICUNE
@@ -316,7 +316,7 @@ FirstEvoStages::
 	dw MINUN
 	dw VOLBEAT
 	dw ILLUMISE
-	dw ROSELIA
+	dw BUDEW ; hack: eggs hatch into the baby
 	dw GULPIN
 	dw GULPIN
 	dw CARVANHA
@@ -359,7 +359,7 @@ FirstEvoStages::
 	dw DUSKULL
 	dw DUSKULL
 	dw TROPIUS
-	dw CHIMECHO
+	dw CHINGLING ; hack: eggs hatch into the baby
 	dw ABSOL
 	dw WYNAUT
 	dw SNORUNT
@@ -388,5 +388,93 @@ FirstEvoStages::
 	dw RAYQUAZA
 	dw JIRACHI
 	dw DEOXYS
+	dw EEVEE
+	dw BUDEW
+	dw BUDEW ; hack: eggs hatch into the baby
+	dw AIPOM
+	dw MISDREAVUS
+	dw MURKROW
+	dw CHINGLING
+	dw BONSLY
+	dw MIME_JR
+	dw HAPPINY
+	dw MUNCHLAX
+	dw MANTYKE
+	dw SNEASEL
+	dw MAGNEMITE
+	dw LICKITUNG
+	dw RHYHORN
+	dw TANGELA
+	dw ELEKID
+	dw MAGBY
+	dw TOGEPI
+	dw YANMA
+	dw EEVEE
+	dw EEVEE
+	dw GLIGAR
+	dw SWINUB
+	dw PORYGON
+	dw RALTS
+	dw NOSEPASS
+	dw DUSKULL
+	dw SNORUNT
+	dw ZIGZAGOON_GALAR
+	dw MEOWTH_GALAR
+	dw CORSOLA_GALAR
+	dw FARFETCHD_GALAR
+	dw MR_MIME_GALAR
+	dw STANTLER
+	dw SCYTHER
+	dw TEDDIURSA
+	dw SNEASEL_HISUI
+	dw QWILFISH_HISUI
+	dw MANKEY
+	dw WOOPER_PALDEA
+	dw GIRAFARIG
+	dw DUNSPARCE
+	dw RATTATA_ALOLA
+	dw RATTATA_ALOLA
+	dw RAICHU_ALOLA
+	dw SANDSHREW_ALOLA
+	dw SANDSHREW_ALOLA
+	dw VULPIX_ALOLA
+	dw VULPIX_ALOLA
+	dw DIGLETT_ALOLA
+	dw DIGLETT_ALOLA
+	dw MEOWTH_ALOLA
+	dw MEOWTH_ALOLA
+	dw GEODUDE_ALOLA
+	dw GEODUDE_ALOLA
+	dw GEODUDE_ALOLA
+	dw GRIMER_ALOLA
+	dw GRIMER_ALOLA
+	dw EXEGGUTOR_ALOLA
+	dw MAROWAK_ALOLA
+	dw MEOWTH_GALAR
+	dw PONYTA_GALAR
+	dw PONYTA_GALAR
+	dw SLOWPOKE_GALAR
+	dw SLOWPOKE_GALAR
+	dw FARFETCHD_GALAR
+	dw WEEZING_GALAR
+	dw MR_MIME_GALAR
+	dw ARTICUNO_GALAR
+	dw ZAPDOS_GALAR
+	dw MOLTRES_GALAR
+	dw SLOWPOKE_GALAR
+	dw CORSOLA_GALAR
+	dw ZIGZAGOON_GALAR
+	dw ZIGZAGOON_GALAR
+	dw GROWLITHE_HISUI
+	dw GROWLITHE_HISUI
+	dw VOLTORB_HISUI
+	dw VOLTORB_HISUI
+	dw TYPHLOSION_HISUI
+	dw QWILFISH_HISUI
+	dw SNEASEL_HISUI
+	dw TAUROS_PALDEA_COMBAT
+	dw TAUROS_PALDEA_BLAZE
+	dw TAUROS_PALDEA_AQUA
+	dw WOOPER_PALDEA
 ; hack: end of generated species
 	assert_table_length NUM_POKEMON

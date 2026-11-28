@@ -4,6 +4,13 @@ Adds Pokémon from later generations (hack): reads PokéAPI's data and sprites a
 everything the game needs for each species.
 
 Usage: new_pokemon.py POKEAPI_DIR FIRST LAST     (e.g. D:\\AI\\ref\\pokeapi 252 386)
+       new_pokemon.py POKEAPI_DIR add ID...       (e.g. ... add 700: Sylveon)
+       (an ID above 10000 is a PokéAPI form: a regional variant becomes its own species with
+       the original's name, e.g. 10103 = Alolan Vulpix, VULPIX_ALOLA)
+
+"add" puts single Pokémon from later generations after the ones already there (Sylveon is
+#387 in the game), appending to the generated blocks and the *_hoenn.asm sections instead of
+rewriting them (so later changes to the Gen 3 data stay). Run it once per species.
 
 POKEAPI_DIR has csv/ (PokéAPI's data/v2/csv) and sprites/{front,back,shiny}/<id>.png.
 
@@ -17,7 +24,7 @@ moves, animations...).
 
 Learnsets are the newest available (Scarlet/Violet, else Sword/Shield or Brilliant
 Diamond/Shining Pearl). Evolution methods the engine doesn't have yet are listed in
-UNSUPPORTED_EVOS and skipped (see HACK.md).
+UNSUPPORTED_EVOS and skipped (see HACK.txt).
 """
 import collections
 import csv
@@ -29,7 +36,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 import convert_sprite as cs  # noqa: E402
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
-PREF = [25, 27, 26, 20, 22, 21, 23, 18, 17, 16, 15, 14, 11, 10, 9, 8, 6]   # version groups, newest first
+PREF = [25, 27, 26, 20, 22, 21, 23, 18, 17, 16, 15, 14, 11, 10, 9, 8, 6, 24]   # version groups, newest first
+# (24: Legends: Arceus, last: only for the Hisuian forms it alone has)
 GEN3_PLUS = {5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 25, 26, 27}
 
 STAT_ORDER = [1, 2, 3, 6, 4, 5]          # PokéAPI stat ids in Crystal's order: hp atk def spe sat sdf
@@ -48,6 +56,13 @@ EGG = {'monster': 'EGG_MONSTER', 'water1': 'EGG_WATER_1', 'bug': 'EGG_BUG', 'fly
        'ground': 'EGG_GROUND', 'fairy': 'EGG_FAIRY', 'plant': 'EGG_PLANT', 'humanshape': 'EGG_HUMANSHAPE',
        'water3': 'EGG_WATER_3', 'mineral': 'EGG_MINERAL', 'indeterminate': 'EGG_INDETERMINATE',
        'water2': 'EGG_WATER_2', 'ditto': 'EGG_DITTO', 'dragon': 'EGG_DRAGON', 'no-eggs': 'EGG_NONE'}
+# Sprites whose colours are mapped by hand (source RGB -> shade: 0 white, 1, 2, 3 black) instead
+# of by brightness: Sylveon keeps pink (1) and blue (2) on a white body
+SPRITE_COLOURS = {
+    'sylveon': {(255, 245, 245): 0, (217, 195, 195): 0, (16, 16, 16): 3, (137, 92, 114): 3, (138, 40, 67): 3,
+                (168, 141, 140): 3, (250, 140, 170): 1, (216, 90, 122): 1, (241, 138, 120): 1,
+                (82, 143, 204): 2, (35, 90, 153): 2, (100, 200, 243): 2},
+}
 # Menu icon by body shape (PokéAPI pokemon_shapes); ICON_OVERRIDES below for specific species
 SHAPE_ICON = {'ball': 'ICON_VOLTORB', 'squiggle': 'ICON_SERPENT', 'fish': 'ICON_FISH', 'arms': 'ICON_HUMANSHAPE',
               'blob': 'ICON_BLOB', 'upright': 'ICON_MONSTER', 'legs': 'ICON_HUMANSHAPE',
@@ -99,7 +114,7 @@ def const_name(identifier):
 
 
 def camel(identifier):
-    return ''.join(w.capitalize() for w in identifier.split('-'))
+    return ''.join(w.capitalize() for w in re.split(r'[-_]', identifier))
 
 
 def crystal_moves(moves_csv):
@@ -160,7 +175,7 @@ class Data:
     def __init__(self, d):
         self.d = d
         self.species = {int(r['id']): r for r in rows(d, 'pokemon_species')}
-        self.pokemon = {int(r['id']): r for r in rows(d, 'pokemon') if int(r['id']) < 10000}
+        self.pokemon = {int(r['id']): r for r in rows(d, 'pokemon')}   # (forms: ids above 10000)
         self.names, self.genus = {}, {}
         for r in rows(d, 'pokemon_species_names'):
             if r['local_language_id'] == '9':
@@ -192,11 +207,27 @@ class Data:
             if frm and r['is_default'] == '1' and int(r['version_group_id'] or 0) not in (28, 29):
                 self.evos[int(frm)].append(r)
         self.moves = {int(r['id']): r for r in rows(d, 'moves')}
+        self.base_of = {}   # form id -> original species id
         self.learn = collections.defaultdict(lambda: collections.defaultdict(list))
         for r in rows(d, 'pokemon_moves'):
             pid = int(r['pokemon_id'])
-            if pid < 10000:
-                self.learn[pid][int(r['version_group_id'])].append(r)
+            self.learn[pid][int(r['version_group_id'])].append(r)
+
+    def add_form(self, fid):
+        """A PokéAPI form (regional variant) as a species of its own: the original species' data
+        (name, egg groups...) with the form's identifier, and the evolution it has from another
+        form (FORM_PRE) or none (a stand-alone variant)."""
+        sid = int(self.pokemon[fid]['species_id'])
+        ident = self.pokemon[fid]['identifier'].replace('-breed', '').replace('-', '_')
+        sp = dict(self.species[sid])
+        sp['identifier'] = ident
+        sp['evolves_from_species_id'] = str(FORM_PRE[ident]) if ident in FORM_PRE else ''
+        sp['is_legendary'] = self.species[sid]['is_legendary']
+        self.species[fid] = sp
+        self.names[fid] = self.names[sid]
+        self.genus[fid] = self.genus[sid]
+        self.eggs[fid] = self.eggs[sid]
+        self.base_of[fid] = sid
 
     def learnset(self, pid):
         """(version group, [(level, move)], [evolution moves], [egg moves]) from the newest games
@@ -315,8 +346,50 @@ def item_exists(const):
                                                       encoding='utf-8').read(), re.M) is not None
 
 
+# Regional forms that evolve from another regional form (form id of the previous stage)
+FORM_PRE = {'raticate_alola': 10091, 'sandslash_alola': 10101, 'ninetales_alola': 10103,
+            'dugtrio_alola': 10105, 'persian_alola': 10107, 'graveler_alola': 10109, 'golem_alola': 10110,
+            'muk_alola': 10112, 'rapidash_galar': 10162, 'slowbro_galar': 10164, 'slowking_galar': 10164,
+            'linoone_galar': 10174, 'arcanine_hisui': 10229, 'electrode_hisui': 10231}
+# Evolutions written out here (forms, and methods PokéAPI's rows don't map to by themselves);
+# evolutions into new species from older ones are in the kanto/johto/hoenn files by hand
+SPECIAL_EVOS = {
+    'happiny': ['\tdbbbw EVOLVE_HOLD, OVAL_STONE, TR_MORNDAY, CHANSEY\n'],
+    'mime_jr': ['\tdbww EVOLVE_MOVE, MIMIC, MR__MIME\n'],
+    'bonsly': ['\tdbww EVOLVE_MOVE, MIMIC, SUDOWOODO\n'],
+    'mantyke': ['\tdbww EVOLVE_PARTY, REMORAID, MANTINE\n'],
+    'rattata_alola': ['\tdbbbw EVOLVE_LEVEL_TIME, 20, TR_NITE, RATICATE_ALOLA\n'],
+    'sandshrew_alola': ['\tdbbw EVOLVE_ITEM, ICE_STONE, SANDSLASH_ALOLA\n'],
+    'vulpix_alola': ['\tdbbw EVOLVE_ITEM, ICE_STONE, NINETALES_ALOLA\n'],
+    'diglett_alola': ['\tdbbw EVOLVE_LEVEL, 26, DUGTRIO_ALOLA\n'],
+    'meowth_alola': ['\tdbbw EVOLVE_HAPPINESS, TR_ANYTIME, PERSIAN_ALOLA\n'],
+    'geodude_alola': ['\tdbbw EVOLVE_LEVEL, 25, GRAVELER_ALOLA\n'],
+    'graveler_alola': ['\tdbbw EVOLVE_TRADE, -1, GOLEM_ALOLA\n'],
+    'grimer_alola': ['\tdbbw EVOLVE_LEVEL, 38, MUK_ALOLA\n'],
+    'meowth_galar': ['\tdbbw EVOLVE_LEVEL, 28, PERRSERKER\n'],
+    'ponyta_galar': ['\tdbbw EVOLVE_LEVEL, 40, RAPIDASH_GALAR\n'],
+    'slowpoke_galar': ['\tdbbw EVOLVE_ITEM, GALARICA_CUFF, SLOWBRO_GALAR\n',
+                       '\tdbbw EVOLVE_ITEM, GALARICA_WREATH, SLOWKING_GALAR\n'],
+    'farfetchd_galar': ['\tdbbbw EVOLVE_CRITS, 3, 0, SIRFETCHD\n'],
+    'mr_mime_galar': ['\tdbbw EVOLVE_LEVEL, 42, MR_RIME\n'],
+    'corsola_galar': ['\tdbbw EVOLVE_LEVEL, 38, CURSOLA\n'],
+    'zigzagoon_galar': ['\tdbbw EVOLVE_LEVEL, 20, LINOONE_GALAR\n'],
+    'linoone_galar': ['\tdbbbw EVOLVE_LEVEL_TIME, 35, TR_NITE, OBSTAGOON\n'],
+    'growlithe_hisui': ['\tdbbw EVOLVE_ITEM, FIRE_STONE, ARCANINE_HISUI\n'],
+    'voltorb_hisui': ['\tdbbw EVOLVE_ITEM, LEAF_STONE, ELECTRODE_HISUI\n'],
+    'qwilfish_hisui': ['\tdbww EVOLVE_MOVE_USES, BARB_BARRAGE, OVERQWIL\n'],
+    'sneasel_hisui': ['\tdbbbw EVOLVE_HOLD, RAZOR_CLAW, TR_MORNDAY, SNEASLER\n'],
+    'wooper_paldea': ['\tdbbw EVOLVE_LEVEL, 20, CLODSIRE\n'],
+}
+
+
 def evolutions(data, sid, first, last, skipped):
     out = []
+    ident = data.species[sid]['identifier'].replace('-', '_')
+    if ident in SPECIAL_EVOS:
+        return list(SPECIAL_EVOS[ident])
+    if sid in data.base_of:
+        return []   # (a stand-alone regional variant)
     if data.species[sid]['identifier'] == 'wurmple':
         # about half evolve into each (EVOLVE_PERSONALITY: parity of the Attack DV)
         return ['\tdbbbw EVOLVE_PERSONALITY, 7, 0, SILCOON\n', '\tdbbbw EVOLVE_PERSONALITY, 7, 1, CASCOON\n']
@@ -372,6 +445,15 @@ def wrap(text, width=18):
     return lines
 
 
+NAME_FIXES = {'MR__MIME': 'MR. MIME', 'MR_RIME': 'MR. RIME', 'SIRFETCHD': "SIRFETCH'D"}
+
+
+def display_name(data, i):
+    """The in-game name (10 letters at most): a form keeps the original's name"""
+    disp = data.names[i].upper().replace('É', 'E').replace('’', "'")
+    return {'DUDUNSPARCE': 'DUDUNSPARC'}.get(disp, disp)
+
+
 def dex_text(data, sid):
     """Six short lines (3 per page, 18 tiles each) from the species' data. (The modern games'
     Pokédex text isn't copied.)"""
@@ -384,9 +466,13 @@ def dex_text(data, sid):
     types = '/'.join(t.replace('PSYCHIC_TYPE', 'PSYCHIC') for t in data.types[sid])
     p1 = ['Its type is', types + '.', 'Seen ' + where]
     frm = sp['evolves_from_species_id']
-    nxt = [int(r['evolved_species_id']) for r in data.evos[sid]]
+    nxt = [int(r['evolved_species_id']) for r in data.evos[sid]] if sid not in data.base_of else []
+    special = SPECIAL_EVOS.get(sp['identifier'])
     if frm:
         p2 = ['It evolves from', data.names[int(frm)].upper() + '.']
+    elif special:
+        into = special[0].strip().rsplit(', ', 1)[1]
+        p2 = ['It evolves into', NAME_FIXES.get(into, into.split('_')[0].replace('MR', 'MR.')) + '.']
     elif nxt:
         p2 = ['It evolves into', data.names[nxt[0]].upper() + '.']
     elif sp['is_legendary'] == '1' or sp['is_mythical'] == '1':
@@ -444,13 +530,11 @@ def write_weights(data, last):
           'PokemonWeights:\n\ttable_width 2\n' + rows + '\tassert_table_length NUM_POKEMON\n')
 
 
-def main():
-    d, first, last = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
-    data = Data(d)
+def build_blocks(d, data, ids, first, last):
+    """Writes each species' own files and returns (table blocks, skipped evolutions, missing moves)."""
     mv = crystal_moves(data.moves)
     tms = tm_moves()
-    ids = list(range(first, last + 1))
-    ident = {i: data.species[i]['identifier'] for i in ids}
+    ident = {i: data.species[i]['identifier'].replace('-', '_') for i in ids}
     C = {i: const_name(ident[i]) for i in ids}
     skipped, missing_moves = [], set()
 
@@ -463,15 +547,17 @@ def main():
     blocks = collections.defaultdict(str)
     for i in ids:
         sp, pk, name = data.species[i], data.pokemon[i], ident[i]
-        disp = data.names[i].upper().replace('É', 'E')
+        disp = display_name(data, i)
         assert len(disp) <= 10, disp
         # ---- graphics ----
         g = os.path.join(ROOT, 'gfx', 'pokemon', name)
         os.makedirs(g, exist_ok=True)
         front, tiles, col, shiny = cs.convert_front(os.path.join(d, 'sprites', 'front', '%d.png' % i),
-                                                    os.path.join(d, 'sprites', 'shiny', '%d.png' % i))
+                                                    os.path.join(d, 'sprites', 'shiny', '%d.png' % i),
+                                                    SPRITE_COLOURS.get(name))
         front.save(os.path.join(g, 'front.png'))
-        cs.convert_back(os.path.join(d, 'sprites', 'back', '%d.png' % i), col).save(os.path.join(g, 'back.png'))
+        cs.convert_back(os.path.join(d, 'sprites', 'back', '%d.png' % i), col,
+                        SPRITE_COLOURS.get(name)).save(os.path.join(g, 'back.png'))
         write(os.path.join(g, 'shiny.pal'), '\tRGB %02d, %02d, %02d\n\tRGB %02d, %02d, %02d\n' % (shiny[0] + shiny[1]))
         write(os.path.join(g, 'anim.asm'), '\tframe 0, 08\n\tframe 1, 08\n\tframe 0, 08\n\tframe 1, 08\n\tendanim\n')
         write(os.path.join(g, 'anim_idle.asm'), '\tsetrepeat 2\n\tframe 0, 07\n\tframe 1, 07\n\tdorepeat 1\n\tendanim\n')
@@ -554,7 +640,112 @@ def main():
             root = int(data.species[root]['evolves_from_species_id'])
         blocks['first'] += '\tdw %s\n' % const_name(data.species[root]['identifier'])
         blocks['dex_order'] += '\tdw %s\n' % C[i]
+        if i in data.base_of:   # (a form: the original's menu icon and cry; set in add_species)
+            blocks['form_of'] += '%s %s\n' % (C[i], const_name(data.species[data.base_of[i]]['identifier']))
         blocks['gen1'] += '\tdb 0 ; %s (no Gen 1 equivalent)\n' % C[i]
+    return blocks, skipped, missing_moves
+
+
+TABLES = [  # (block, file, anchor after which the generated block first went)
+    ('consts', ('constants', 'pokemon_constants.asm'), '\tconst CELEBI     ; fb\n'),
+    ('names', ('data', 'pokemon', 'names.asm'), '\tdname "CELEBI"\n'),
+    ('palettes', ('data', 'pokemon', 'palettes.asm'), 'INCLUDE "gfx/pokemon/celebi/shiny.pal"\n'),
+    ('pic_ptrs', ('data', 'pokemon', 'pic_pointers.asm'), '\tdba CelebiBackpic\n'),
+    ('icons', ('data', 'pokemon', 'menu_icons.asm'), '\tdb ICON_HUMANSHAPE  ; CELEBI\n'),
+    ('cries', ('data', 'pokemon', 'cries.asm'), '\tmon_cry CRY_ENTEI,       330,  273 ; CELEBI\n'),
+    ('dex_ptrs', ('data', 'pokemon', 'dex_entry_pointers.asm'), '\tdba CelebiPokedexEntry\n'),
+    ('foot', ('gfx', 'footprints.asm'), 'INCBIN "gfx/footprints/celebi.1bpp"\n'),
+    ('anim_ptrs', ('gfx', 'pokemon', 'anim_pointers.asm'), '\tdw CelebiAnimation\n'),
+    ('idle_ptrs', ('gfx', 'pokemon', 'idle_pointers.asm'), '\tdw CelebiAnimationIdle\n'),
+    ('bitmask_ptrs', ('gfx', 'pokemon', 'bitmask_pointers.asm'), '\tdw CelebiBitmasks\n'),
+    ('frame_ptrs', ('gfx', 'pokemon', 'frame_pointers.asm'), '\tdba CelebiFrames\n'),
+    ('anims', ('gfx', 'pokemon', 'anims.asm'), 'CelebiAnimation:     INCLUDE "gfx/pokemon/celebi/anim.asm"\n'),
+    ('idles', ('gfx', 'pokemon', 'idles.asm'), 'CelebiAnimationIdle:     INCLUDE "gfx/pokemon/celebi/anim_idle.asm"\n'),
+    ('bitmasks', ('gfx', 'pokemon', 'bitmasks.asm'), 'CelebiBitmasks:     INCLUDE "gfx/pokemon/celebi/bitmask.asm"\n'),
+    ('first', ('data', 'pokemon', 'first_stages.asm'), '\tdw CELEBI\n'),
+    ('dex_order', ('data', 'pokemon', 'dex_order_new.asm'), '\tdw CELEBI\n'),
+]
+END_MARK = '; hack: end of generated species\n'
+
+
+def add_species(d, new_ids):
+    """'add' mode: appends NEW_IDS (PokéAPI numbers; forms above 10000) after the species
+    already in the game."""
+    data = Data(d)
+    for i in new_ids:
+        if i > 10000:
+            data.add_form(i)
+    # species that evolve from a regional form (eggs hatch into the form; first_stages.asm)
+    for ident, form in (('perrserker', 10161), ('sirfetchd', 10166), ('mr-rime', 10168), ('cursola', 10173),
+                        ('obstagoon', 10175), ('clodsire', 10253), ('sneasler', 10235), ('overqwil', 10234)):
+        sid = next(k for k, r in data.species.items() if r['identifier'] == ident)
+        if sid in new_ids and form in new_ids:
+            data.species[sid]['evolves_from_species_id'] = str(form)
+    consts = open(os.path.join(ROOT, 'constants', 'pokemon_constants.asm'), encoding='utf-8').read()
+    for i in new_ids:
+        assert re.search(r'\tconst %s\b' % const_name(data.species[i]['identifier']), consts) is None, 'already added: %d' % i
+    blocks, skipped, missing_moves = build_blocks(d, data, new_ids, min(new_ids), max(new_ids))
+    P = lambda *a: os.path.join(ROOT, *a)  # noqa: E731
+    # forms: the original's menu icon and cry
+    icons = open(P('data', 'pokemon', 'menu_icons.asm'), encoding='utf-8').read()
+    cries = open(P('data', 'pokemon', 'cries.asm'), encoding='utf-8').read()
+    base_names = {'FARFETCHD': 'FARFETCH_D', 'MR_MIME': 'MR__MIME'}   # (the original constants' spelling)
+    for line in blocks['form_of'].splitlines():
+        form, base = line.split()
+        base = base_names.get(base, base)
+        icon = re.search(r'\tdb (ICON_\w+)\s*; %s\n' % base, icons).group(1)
+        blocks['icons'] = re.sub(r'\tdb ICON_\w+(\s*); %s\n' % form, '\tdb %-16s ; %s\n' % (icon, form), blocks['icons'])
+        cry = re.search(r'\tmon_cry ([^;\n]*); %s\n' % base, cries).group(1).strip()
+        blocks['cries'] = re.sub(r'\tmon_cry [^;\n]*; %s\n' % form, '\tmon_cry %s ; %s\n' % (cry, form), blocks['cries'])
+
+    def insert(path, text, before):
+        s = open(path, encoding='utf-8', newline='').read()
+        nl = '\r\n' if '\r\n' in s else '\n'
+        s = s.replace('\r\n', '\n')
+        assert s.count(before) >= 1, (path, before)
+        k = s.rindex(before)
+        s = s[:k] + text + s[k:]
+        open(path, 'w', encoding='utf-8', newline='').write(s.replace('\n', nl))
+
+    def append(path, text):
+        s = open(path, encoding='utf-8', newline='').read()
+        nl = '\r\n' if '\r\n' in s else '\n'
+        s = s.replace('\r\n', '\n')
+        open(path, 'w', encoding='utf-8', newline='').write((s.rstrip('\n') + '\n' + text).replace('\n', nl))
+
+    for key, path, _ in TABLES:
+        insert(P(*path), blocks[key], END_MARK)
+    insert(P('data', 'pokemon', 'gen1_order.asm'), blocks['gen1'], END_MARK)
+    insert(P('data', 'pokemon', 'base_stats_hoenn.asm'), blocks['base_stats'], '.IndirectEnd::\n')
+    append(P('gfx', 'pokemon', 'hoenn_frames.asm'), blocks['frames'])
+    append(P('gfx', 'pics_hoenn.asm'), '\n\nSECTION "Pics Later %d", ROMX ; hack (new_pokemon.py add)\n\n'
+           % min(new_ids) + blocks['pics'])
+    append(P('data', 'pokemon', 'dex_entries_hoenn.asm'), blocks['dex'])
+    insert(P('data', 'pokemon', 'evos_attacks_hoenn.asm'), blocks['evo_ptrs'], '.IndirectEnd::\n')
+    append(P('data', 'pokemon', 'evos_attacks_hoenn.asm'), blocks['evos'])
+    insert(P('data', 'pokemon', 'egg_moves_hoenn.asm'), blocks['egg_ptrs'], '.IndirectEnd::\n')
+    if blocks['eggs']:
+        insert(P('data', 'pokemon', 'egg_moves_hoenn.asm'), blocks['eggs'], 'NoEggMoves3:\n')
+    rows = ''.join('\tdw %4d ; %d\n' % (int(data.pokemon[i]['weight']), i) for i in new_ids)
+    insert(P('data', 'pokemon', 'weights.asm'), rows, '\tassert_table_length NUM_POKEMON\n')
+    regen_alpha_order()
+    print('%d species added: %s' % (len(new_ids), ', '.join(data.names[i] for i in new_ids)))
+    if skipped:
+        print('Evolutions not added (need new engine support or items):')
+        for a, b, why in skipped:
+            print('  %s -> %s: %s' % (data.names[a], data.names[b], why))
+    if missing_moves:
+        print('Moves missing from the game (left out of learnsets):', ', '.join(sorted(missing_moves)))
+    print('Evolutions INTO them from older species (like Eevee -> Sylveon) are added by hand.')
+
+
+def main():
+    if sys.argv[2] == 'add':
+        add_species(sys.argv[1], [int(x) for x in sys.argv[3:]])
+        return
+    d, first, last = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
+    data = Data(d)
+    blocks, skipped, missing_moves = build_blocks(d, data, list(range(first, last + 1)), first, last)
 
     P = lambda *a: os.path.join(ROOT, *a)  # noqa: E731
     replace_block(P('constants', 'pokemon_constants.asm'), blocks['consts'], anchor_after='\tconst CELEBI     ; fb\n')

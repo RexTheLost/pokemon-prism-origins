@@ -13,7 +13,52 @@ from collections import defaultdict
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
 OUT = os.path.join(ROOT, 'NEW_POKEMON_AND_ITEMS.txt')
-FIRST_NEW, LAST_NEW = 'TREECKO', 'DEOXYS'
+FIRST_NEW, LAST_NEW = 'TREECKO', 'WOOPER_PALDEA'
+# babies hatched from the eggs of their evolved forms (data/pokemon/first_stages.asm)
+BABIES = [('BUDEW', 'Roselia/Roserade'), ('CHINGLING', 'Chimecho'), ('BONSLY', 'Sudowoodo'),
+          ('MIME_JR', 'Mr. Mime'), ('HAPPINY', 'Chansey/Blissey'), ('MUNCHLAX', 'Snorlax'), ('MANTYKE', 'Mantine')]
+RUMOR = ' on its radio rumor day (Prof. Oak\'s Pokémon Talk tells which one swarms today)'
+# where the regional variants come from (maps/*, engine/events/rumors.asm, engine/events/nap.asm)
+VARIANT_SOURCES = [
+    ('RATTATA_ALOLA', 'Swarms Route 32 at night' + RUMOR),
+    ('SANDSHREW_ALOLA', 'Swarms Ice Path B1F' + RUMOR),
+    ('VULPIX_ALOLA', 'Goldenrod Game Corner prize (1000 coins)'),
+    ('DIGLETT_ALOLA', "Swarms Diglett's Cave" + RUMOR),
+    ('MEOWTH_ALOLA', 'Goldenrod Dept. Store 6F: trade a Meowth'),
+    ('GEODUDE_ALOLA', 'Swarms Route 46' + RUMOR),
+    ('GRIMER_ALOLA', 'An Egg sometimes found after a nap in Kanto'),
+    ('RAICHU_ALOLA', 'Vermilion City beach: a swimmer gives it after you beat Lt. Surge'),
+    ('EXEGGUTOR_ALOLA', 'Cianwood City: an old man gives it (the house of the LUGIA story)'),
+    ('MAROWAK_ALOLA', 'Lavender Town: a gift in the house next to the Name Rater'),
+    ('MEOWTH_GALAR', 'Vermilion Port: a sailor trades it for a Meowth'),
+    ('PONYTA_GALAR', 'Swarms Route 38' + RUMOR),
+    ('SLOWPOKE_GALAR', 'An Egg sometimes found after a nap in Johto'),
+    ('FARFETCHD_GALAR', "Azalea Town: trade a Farfetch'd"),
+    ('WEEZING_GALAR', 'Celadon Mansion 1F: a scientist gives it after the Elite Four'),
+    ('MR_MIME_GALAR', "Saffron City, Mr. Psychic's house: trade a Mr. Mime"),
+    ('CORSOLA_GALAR', 'Swarms Route 34 (surfing)' + RUMOR),
+    ('ZIGZAGOON_GALAR', 'Swarms Route 30' + RUMOR),
+    ('ARTICUNO_GALAR', 'After the Elite Four: Ice Path B3F (once; back after each Elite Four win until caught)'),
+    ('ZAPDOS_GALAR', 'After the Elite Four: Route 10 North (once; back after each Elite Four win until caught)'),
+    ('MOLTRES_GALAR', 'After the Elite Four: outside Mt. Silver (once; back after each Elite Four win until caught)'),
+    ('GROWLITHE_HISUI', 'Celadon Game Corner prize (3333 coins)'),
+    ('VOLTORB_HISUI', 'Swarms Route 10 North' + RUMOR),
+    ('TYPHLOSION_HISUI', 'Burned Tower 1F (Ecruteak): a sage gives it after the Elite Four'),
+    ('QWILFISH_HISUI', 'Fishing on Route 32' + RUMOR),
+    ('SNEASEL_HISUI', 'An Egg sometimes found after a nap in Kanto'),
+    ('TAUROS_PALDEA_COMBAT', 'Swarms Route 39' + RUMOR),
+    ('TAUROS_PALDEA_BLAZE', 'Moomoo Farm (Route 39): a gift after Miltank gets well'),
+    ('TAUROS_PALDEA_AQUA', 'Route 39: trade a Tauros'),
+    ('WOOPER_PALDEA', 'Swarms Union Cave 1F' + RUMOR),
+]
+VARIANT_NAMES = {}
+for _c, _r in (('_ALOLA', 'Alolan '), ('_GALAR', 'Galarian '), ('_HISUI', 'Hisuian '), ('_PALDEA_', 'Paldean '),
+               ('_PALDEA', 'Paldean ')):
+    for _sp, _ in VARIANT_SOURCES:
+        if _c in _sp and _sp not in VARIANT_NAMES:
+            _base, _, _breed = _sp.partition(_c)
+            VARIANT_NAMES[_sp] = _r + _base.replace('_', ' ').title().replace('Farfetchd', "Farfetch'd").replace(
+                'Mr Mime', 'Mr. Mime') + (' (%s Breed)' % _breed.title() if _breed else '')
 GRASS_SLOTS = [30, 30, 20, 10, 5, 4, 1]
 WATER_SLOTS = [60, 30, 10]
 TIMES = ['Morning', 'Day', 'Night']
@@ -142,7 +187,7 @@ def legendaries():
 
 def evolutions(new):
     """species -> [(method text, into)] for the new Pokémon's evolutions"""
-    s = read('data', 'pokemon', 'evos_attacks_hoenn.asm')
+    s = ''.join(read('data', 'pokemon', 'evos_attacks_%s.asm' % r) for r in ('kanto', 'johto', 'hoenn'))
     out = defaultdict(list)
     for name, body in re.findall(r'^(\w+)EvosAttacks:\n(.*?)\tdb 0 ; no more evolutions', s, re.S | re.M):
         for line in body.strip().split('\n'):
@@ -158,11 +203,26 @@ def evolutions(new):
             elif kind == 'EVOLVE_TRADE':
                 text = 'level 40 or trade' + (' (holding %s, used up)' % pretty(args[0]) if args[0] != '-1' else '')
             elif kind == 'EVOLVE_HAPPINESS':
-                text = 'high friendship' + {'TR_ANYTIME': '', 'TR_MORNDAY': ' (day)', 'TR_NITE': ' (night)'}.get(args[0], '')
+                text = 'high friendship' + {'TR_ANYTIME': '', 'TR_MORNDAY': ' (day)', 'TR_NITE': ' (night)',
+                                           'TR_FAIRY_MOVE': ', knowing a Fairy-type move'}.get(args[0], '')
             elif kind == 'EVOLVE_PERSONALITY':
                 text = 'level %s (depends on the Pokémon)' % args[0]
             elif kind == 'EVOLVE_STAT':
                 text = 'level %s (depends on Attack/Defense)' % args[0]
+            elif kind == 'EVOLVE_ITEM_GENDER':
+                text = 'use a %s (%s only)' % (pretty(args[0]), 'male' if args[1] == '0' else 'female')
+            elif kind == 'EVOLVE_MOVE':
+                text = 'level up knowing %s' % pretty(args[0])
+            elif kind == 'EVOLVE_HOLD':
+                text = 'level up holding a %s%s' % (pretty(args[0]), {'TR_MORNDAY': ' by day', 'TR_NITE': ' at night'}.get(args[1], ''))
+            elif kind == 'EVOLVE_PARTY':
+                text = 'level up with %s in the party' % pretty(args[0])
+            elif kind == 'EVOLVE_LEVEL_TIME':
+                text = 'level %s%s' % (args[0], {'TR_MORNDAY': ' by day', 'TR_NITE': ' at night'}.get(args[1], ''))
+            elif kind == 'EVOLVE_CRITS':
+                text = '%s critical hits in one battle' % args[0]
+            elif kind == 'EVOLVE_MOVE_USES':
+                text = 'level up after using %s 20 times' % pretty(args[0])
             else:
                 text = '%s %s' % (kind.replace('EVOLVE_', '').lower(), ' '.join(args))
             out[into].append((text, name))
@@ -336,8 +396,19 @@ def main():
     lines += ['## Breeding', '',
               '| Pokémon | How |', '|---|---|',
               '| Azurill | Leave Marill or Azumarill holding a **Sea Incense** at the Day-Care (Route 34) |',
-              '| Wynaut | Leave Wobbuffet holding a **Lax Incense** at the Day-Care (Route 34) |', '']
-    obtainable |= {'AZURILL', 'WYNAUT'}
+              '| Wynaut | Leave Wobbuffet holding a **Lax Incense** at the Day-Care (Route 34) |']
+    for baby, parents in BABIES:
+        lines.append('| %s | Eggs of %s always hatch into it (Day-Care, Route 34) |' % (pretty(baby), parents))
+    lines.append('')
+    obtainable |= {'AZURILL', 'WYNAUT'} | {b for b, _ in BABIES}
+    # regional variants (they keep the original's name)
+    lines += ['## Regional variants', '',
+              'They have the same names as the originals, but their own types, moves and looks.', '',
+              '| Pokémon | Where |', '|---|---|']
+    for sp, how in VARIANT_SOURCES:
+        lines.append('| %s | %s |' % (VARIANT_NAMES.get(sp, pretty(sp)), how))
+    lines.append('')
+    obtainable |= {sp for sp, _ in VARIANT_SOURCES}
     # evolution only
     lines += ['## Only by evolving', '', '| Pokémon | Evolves from | How |', '|---|---|---|']
     for sp in new:
@@ -357,7 +428,9 @@ def main():
         where = '; '.join(sold.get(it, [])) or ("From Mom in New Bark Town, once she starts saving your money" if it == 'WOODEN_SWORD' else '-')
         price = ' (¥%d)' % prices[it] if it in sold and prices.get(it) else ''
         lines += ['%s%s' % (pretty(it), price), '    Where: %s' % where, '    Use: %s' % ITEM_USES.get(it, ''), '']
-    open(OUT, 'w', encoding='utf-8', newline='\r\n').write('\n'.join(to_text(lines) + sv_tm_section()))
+    import ascii_art
+    art = '\n'.join(l.rstrip() for l in ascii_art.ART['vulpix'].strip('\n').split('\n')) + '\n\n'
+    open(OUT, 'w', encoding='utf-8', newline='\r\n').write(art + '\n'.join(to_text(lines) + sv_tm_section()))
     print('%s: %d wild locations, %d new Pokémon obtainable directly' % (OUT, sum(1 for l in lines if l.startswith('### ')), len(obtainable)))
 
 

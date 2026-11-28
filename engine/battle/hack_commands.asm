@@ -77,6 +77,8 @@ HackBattleCommandPointers:
 	dw BattleCommand_FlingCheck
 	dw BattleCommand_Fling
 	dw BattleCommand_BugBite
+	dw BattleCommand_HackHit
+	dw BattleCommand_HackStatus
 	assert_table_length NUM_HACK_COMMANDS
 
 BattleCommand_StatChanges:

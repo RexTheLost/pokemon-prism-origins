@@ -5,6 +5,8 @@ format: a 4-color picture (white, light, dark, black) of 5x5, 6x6 or 7x7 tiles (
 6x6 tiles (backs), plus the two middle colors as the Pokémon's palette.
 
 Library use: convert_front(front_png, shiny_png) and convert_back(back_png, palette).
+Both take an optional MAPPING {source RGB: shade 0-3} instead of shading by brightness, for
+Pokémon whose two colours aren't a light and a dark one (Sylveon: pink and blue on white).
 """
 from PIL import Image
 
@@ -86,6 +88,26 @@ def quantize(im, shades=None):
     return idx, colors, shades
 
 
+def map_colors(im, mapping):
+    """Like quantize, but each opaque pixel gets the shade of the nearest colour in MAPPING
+    (source RGB -> 0 white, 1, 2, 3 black). Returns (indices, mean colours of shades 1 and 2)."""
+    keys = list(mapping)
+    idx, sums = [], {1: [0, 0, 0, 0], 2: [0, 0, 0, 0]}
+    for p in im.getdata():
+        if p[3] <= 127:
+            idx.append(0)
+            continue
+        c = min(keys, key=lambda k: sum((a - b) ** 2 for a, b in zip(k, p[:3])))
+        k = mapping[c]
+        idx.append(k)
+        if k in sums:
+            for i in range(3):
+                sums[k][i] += c[i]
+            sums[k][3] += 1
+    colors = [tuple(v // sums[k][3] for v in sums[k][:3]) if sums[k][3] else (128, 128, 128) for k in (1, 2)]
+    return idx, colors
+
+
 def to_gbc(rgb):
     return tuple(min(31, round(c * 31 / 255)) for c in rgb)
 
@@ -116,13 +138,16 @@ def place(sprite, tiles, bottom_align=True):
     return box
 
 
-def convert_front(front_png, shiny_png):
+def convert_front(front_png, shiny_png, mapping=None):
     """Returns (front image with 2 frames stacked, tiles, normal colors, shiny colors)."""
     src, shiny_src = load(front_png), load(shiny_png)
     tiles = choose_front_size(src)
     box = place(fit(src, tiles * 8), tiles)
     shiny_box = place(fit(shiny_src, tiles * 8), tiles)
-    idx, colors, shades = quantize(box)
+    if mapping:
+        idx, colors = map_colors(box, mapping)
+    else:
+        idx, colors, shades = quantize(box)
     # shiny: the same pixels' colors in the shiny sprite, averaged per shade
     sums = {1: [0, 0, 0, 0], 2: [0, 0, 0, 0]}
     for k, p in zip(idx, shiny_box.getdata()):
@@ -150,12 +175,15 @@ def convert_front(front_png, shiny_png):
     return out, tiles, [to_gbc(c) for c in colors], [to_gbc(c) for c in shiny]
 
 
-def convert_back(back_png, colors):
+def convert_back(back_png, colors, mapping=None):
     """6x6 back picture using the front's palette (colors: two RGB tuples, GBC 0-31)."""
     src = load(back_png)
     box = place(fit(src, 48), 6)
     # map each pixel to the nearest of the 4 palette shades by luminance, so the back
     # matches the front's colors
-    idx, _, _ = quantize(box)
+    if mapping:
+        idx, _ = map_colors(box, mapping)
+    else:
+        idx, _, _ = quantize(box)
     pal_rgb = [from_gbc(c) for c in colors]
     return paletted(box.size, idx, pal_rgb)

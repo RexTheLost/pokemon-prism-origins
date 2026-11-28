@@ -806,6 +806,182 @@ INCBIN "gfx/pokemon/jirachi/normal.gbcpal", middle_colors
 INCLUDE "gfx/pokemon/jirachi/shiny.pal"
 INCBIN "gfx/pokemon/deoxys/normal.gbcpal", middle_colors
 INCLUDE "gfx/pokemon/deoxys/shiny.pal"
+INCBIN "gfx/pokemon/sylveon/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/sylveon/shiny.pal"
+INCBIN "gfx/pokemon/budew/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/budew/shiny.pal"
+INCBIN "gfx/pokemon/roserade/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/roserade/shiny.pal"
+INCBIN "gfx/pokemon/ambipom/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/ambipom/shiny.pal"
+INCBIN "gfx/pokemon/mismagius/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/mismagius/shiny.pal"
+INCBIN "gfx/pokemon/honchkrow/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/honchkrow/shiny.pal"
+INCBIN "gfx/pokemon/chingling/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/chingling/shiny.pal"
+INCBIN "gfx/pokemon/bonsly/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/bonsly/shiny.pal"
+INCBIN "gfx/pokemon/mime_jr/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/mime_jr/shiny.pal"
+INCBIN "gfx/pokemon/happiny/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/happiny/shiny.pal"
+INCBIN "gfx/pokemon/munchlax/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/munchlax/shiny.pal"
+INCBIN "gfx/pokemon/mantyke/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/mantyke/shiny.pal"
+INCBIN "gfx/pokemon/weavile/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/weavile/shiny.pal"
+INCBIN "gfx/pokemon/magnezone/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/magnezone/shiny.pal"
+INCBIN "gfx/pokemon/lickilicky/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/lickilicky/shiny.pal"
+INCBIN "gfx/pokemon/rhyperior/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/rhyperior/shiny.pal"
+INCBIN "gfx/pokemon/tangrowth/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/tangrowth/shiny.pal"
+INCBIN "gfx/pokemon/electivire/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/electivire/shiny.pal"
+INCBIN "gfx/pokemon/magmortar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/magmortar/shiny.pal"
+INCBIN "gfx/pokemon/togekiss/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/togekiss/shiny.pal"
+INCBIN "gfx/pokemon/yanmega/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/yanmega/shiny.pal"
+INCBIN "gfx/pokemon/leafeon/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/leafeon/shiny.pal"
+INCBIN "gfx/pokemon/glaceon/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/glaceon/shiny.pal"
+INCBIN "gfx/pokemon/gliscor/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/gliscor/shiny.pal"
+INCBIN "gfx/pokemon/mamoswine/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/mamoswine/shiny.pal"
+INCBIN "gfx/pokemon/porygon_z/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/porygon_z/shiny.pal"
+INCBIN "gfx/pokemon/gallade/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/gallade/shiny.pal"
+INCBIN "gfx/pokemon/probopass/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/probopass/shiny.pal"
+INCBIN "gfx/pokemon/dusknoir/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/dusknoir/shiny.pal"
+INCBIN "gfx/pokemon/froslass/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/froslass/shiny.pal"
+INCBIN "gfx/pokemon/obstagoon/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/obstagoon/shiny.pal"
+INCBIN "gfx/pokemon/perrserker/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/perrserker/shiny.pal"
+INCBIN "gfx/pokemon/cursola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/cursola/shiny.pal"
+INCBIN "gfx/pokemon/sirfetchd/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/sirfetchd/shiny.pal"
+INCBIN "gfx/pokemon/mr_rime/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/mr_rime/shiny.pal"
+INCBIN "gfx/pokemon/wyrdeer/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/wyrdeer/shiny.pal"
+INCBIN "gfx/pokemon/kleavor/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/kleavor/shiny.pal"
+INCBIN "gfx/pokemon/ursaluna/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/ursaluna/shiny.pal"
+INCBIN "gfx/pokemon/sneasler/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/sneasler/shiny.pal"
+INCBIN "gfx/pokemon/overqwil/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/overqwil/shiny.pal"
+INCBIN "gfx/pokemon/annihilape/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/annihilape/shiny.pal"
+INCBIN "gfx/pokemon/clodsire/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/clodsire/shiny.pal"
+INCBIN "gfx/pokemon/farigiraf/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/farigiraf/shiny.pal"
+INCBIN "gfx/pokemon/dudunsparce/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/dudunsparce/shiny.pal"
+INCBIN "gfx/pokemon/rattata_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/rattata_alola/shiny.pal"
+INCBIN "gfx/pokemon/raticate_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/raticate_alola/shiny.pal"
+INCBIN "gfx/pokemon/raichu_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/raichu_alola/shiny.pal"
+INCBIN "gfx/pokemon/sandshrew_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/sandshrew_alola/shiny.pal"
+INCBIN "gfx/pokemon/sandslash_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/sandslash_alola/shiny.pal"
+INCBIN "gfx/pokemon/vulpix_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/vulpix_alola/shiny.pal"
+INCBIN "gfx/pokemon/ninetales_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/ninetales_alola/shiny.pal"
+INCBIN "gfx/pokemon/diglett_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/diglett_alola/shiny.pal"
+INCBIN "gfx/pokemon/dugtrio_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/dugtrio_alola/shiny.pal"
+INCBIN "gfx/pokemon/meowth_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/meowth_alola/shiny.pal"
+INCBIN "gfx/pokemon/persian_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/persian_alola/shiny.pal"
+INCBIN "gfx/pokemon/geodude_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/geodude_alola/shiny.pal"
+INCBIN "gfx/pokemon/graveler_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/graveler_alola/shiny.pal"
+INCBIN "gfx/pokemon/golem_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/golem_alola/shiny.pal"
+INCBIN "gfx/pokemon/grimer_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/grimer_alola/shiny.pal"
+INCBIN "gfx/pokemon/muk_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/muk_alola/shiny.pal"
+INCBIN "gfx/pokemon/exeggutor_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/exeggutor_alola/shiny.pal"
+INCBIN "gfx/pokemon/marowak_alola/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/marowak_alola/shiny.pal"
+INCBIN "gfx/pokemon/meowth_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/meowth_galar/shiny.pal"
+INCBIN "gfx/pokemon/ponyta_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/ponyta_galar/shiny.pal"
+INCBIN "gfx/pokemon/rapidash_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/rapidash_galar/shiny.pal"
+INCBIN "gfx/pokemon/slowpoke_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/slowpoke_galar/shiny.pal"
+INCBIN "gfx/pokemon/slowbro_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/slowbro_galar/shiny.pal"
+INCBIN "gfx/pokemon/farfetchd_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/farfetchd_galar/shiny.pal"
+INCBIN "gfx/pokemon/weezing_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/weezing_galar/shiny.pal"
+INCBIN "gfx/pokemon/mr_mime_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/mr_mime_galar/shiny.pal"
+INCBIN "gfx/pokemon/articuno_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/articuno_galar/shiny.pal"
+INCBIN "gfx/pokemon/zapdos_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/zapdos_galar/shiny.pal"
+INCBIN "gfx/pokemon/moltres_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/moltres_galar/shiny.pal"
+INCBIN "gfx/pokemon/slowking_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/slowking_galar/shiny.pal"
+INCBIN "gfx/pokemon/corsola_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/corsola_galar/shiny.pal"
+INCBIN "gfx/pokemon/zigzagoon_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/zigzagoon_galar/shiny.pal"
+INCBIN "gfx/pokemon/linoone_galar/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/linoone_galar/shiny.pal"
+INCBIN "gfx/pokemon/growlithe_hisui/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/growlithe_hisui/shiny.pal"
+INCBIN "gfx/pokemon/arcanine_hisui/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/arcanine_hisui/shiny.pal"
+INCBIN "gfx/pokemon/voltorb_hisui/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/voltorb_hisui/shiny.pal"
+INCBIN "gfx/pokemon/electrode_hisui/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/electrode_hisui/shiny.pal"
+INCBIN "gfx/pokemon/typhlosion_hisui/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/typhlosion_hisui/shiny.pal"
+INCBIN "gfx/pokemon/qwilfish_hisui/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/qwilfish_hisui/shiny.pal"
+INCBIN "gfx/pokemon/sneasel_hisui/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/sneasel_hisui/shiny.pal"
+INCBIN "gfx/pokemon/tauros_paldea_combat/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/tauros_paldea_combat/shiny.pal"
+INCBIN "gfx/pokemon/tauros_paldea_blaze/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/tauros_paldea_blaze/shiny.pal"
+INCBIN "gfx/pokemon/tauros_paldea_aqua/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/tauros_paldea_aqua/shiny.pal"
+INCBIN "gfx/pokemon/wooper_paldea/normal.gbcpal", middle_colors
+INCLUDE "gfx/pokemon/wooper_paldea/shiny.pal"
 ; hack: end of generated species
 
 	assert_table_length NUM_POKEMON + 1

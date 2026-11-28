@@ -21,6 +21,12 @@ DEF NPCTRADE_STRUCT_LENGTH EQU _RS
 	const NPC_TRADE_CHRIS  ; 4
 	const NPC_TRADE_KIM    ; 5
 	const NPC_TRADE_FOREST ; 6
+; hack: regional variants
+	const NPC_TRADE_AKIRA  ; 7 Alolan Meowth (Goldenrod Dept. Store 6F)
+	const NPC_TRADE_BOLT   ; 8 Galarian Meowth (Vermilion Port)
+	const NPC_TRADE_MIRA   ; 9 Galarian Farfetch'd (Azalea Town)
+	const NPC_TRADE_PIERRE ; a Galarian Mr. Mime (Saffron: Mr. Psychic's house)
+	const NPC_TRADE_ROSA   ; b Paldean Tauros, Aqua Breed (Route 39)
 DEF NUM_NPC_TRADES EQU const_value
 
 ; trade gender limits

@@ -1,0 +1,21 @@
+	db 0 ; species ID placeholder
+
+	db  20,  25,  45,  60,  70,  90
+	;   hp  atk  def  spd  sat  sdf
+
+	db PSYCHIC_TYPE, FAIRY ; type
+	db 145 ; catch rate
+	db 62 ; base exp
+	db NO_ITEM, NO_ITEM ; items
+	db GENDER_F50 ; gender ratio
+	db 100 ; unknown 1
+	db 25 ; step cycles to hatch
+	db 5 ; unknown 2
+	INCBIN "gfx/pokemon/mime_jr/front.dimensions"
+	dw NULL, NULL ; unused (beta front/back pics)
+	db GROWTH_MEDIUM_FAST ; growth rate
+	dn EGG_NONE, EGG_NONE ; egg groups
+
+	; tm/hm learnset
+	tmhm HEADBUTT, TOXIC, PSYCH_UP, HIDDEN_POWER, SUNNY_DAY, SNORE, ICY_WIND, PROTECT, RAIN_DANCE, ENDURE, FRUSTRATION, SOLARBEAM, THUNDER, RETURN, PSYCHIC_M, SHADOW_BALL, MUD_SLAP, DOUBLE_TEAM, SWAGGER, SLEEP_TALK, DREAM_EATER, REST, ATTRACT, THIEF, CHARM, FACADE, STORED_POWER, FLING, PSYSHOCK, BRICK_BREAK, DRAIN_PUNCH, REFLECT, LIGHT_SCREEN, DAZZLING_GLEAM, GRASS_KNOT, THUNDER_WAVE, TAUNT, SKILL_SWAP, SUBSTITUTE, TRICK, ENCORE, THUNDERBOLT, CALM_MIND, HELPING_HAND, BATON_PASS, PSYCHIC_TERRAIN, MISTY_TERRAIN, NASTY_PLOT, TRICK_ROOM, UPROAR, FUTURE_SIGHT, FLASH
+	; end

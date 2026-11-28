@@ -351,6 +351,14 @@ PlacePartyMonEvoStoneCompatibility:
 	and a
 	ret z
 	ld c, a
+	ld a, [wCurPartyMon] ; hack: set per Pokémon for the gender check (Dawn Stone)
+	push af
+	call .places
+	pop af
+	ld [wCurPartyMon], a
+	ret
+
+.places
 	ld b, 0
 	hlcoord 12, 2
 .loop
@@ -359,6 +367,8 @@ PlacePartyMonEvoStoneCompatibility:
 	call PartyMenuCheckEgg
 	jr z, .next
 	push hl
+	ld a, b
+	ld [wCurPartyMon], a
 	ld a, b
 	ld bc, PARTYMON_STRUCT_LENGTH
 	ld hl, wPartyMon1Species

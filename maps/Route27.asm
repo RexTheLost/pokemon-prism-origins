@@ -472,6 +472,15 @@ Route27TMThroatChop:
 Route27TMScaryFace:
 	tmball SCARY_FACE
 
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route27RazorFangBall:
+	itemball RAZOR_FANG
+
 Route27_MapEvents:
 	db 0, 0 ; filler
 
@@ -499,3 +508,4 @@ Route27_MapEvents:
 	object_event 21, 10, SPRITE_FISHER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 3, Route27FisherScript, -1
 	object_event 35, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route27TMThroatChop, EVENT_ROUTE_27_TM_THROAT_CHOP ; sv_tm_balls
 	object_event 20, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route27TMScaryFace, EVENT_ROUTE_27_TM_SCARY_FACE ; sv_tm_balls
+	object_event 29,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route27RazorFangBall, EVENT_ROUTE_27_RAZOR_FANG ; evo_item_balls

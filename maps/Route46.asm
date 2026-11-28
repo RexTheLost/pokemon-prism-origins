@@ -255,6 +255,16 @@ Route46TMRockTomb:
 Route46TMBulldoze:
 	tmball BULLDOZE
 
+
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route46BlackAuguriteBall:
+	itemball BLACK_AUGURITE
+
 Route46_MapEvents:
 	db 0, 0 ; filler
 
@@ -277,3 +287,4 @@ Route46_MapEvents:
 	object_event  1, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route46XSpeed, EVENT_ROUTE_46_X_SPEED
 	object_event  9,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route46TMRockTomb, EVENT_ROUTE_46_TM_ROCK_TOMB ; sv_tm_balls
 	object_event 15, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route46TMBulldoze, EVENT_ROUTE_46_TM_BULLDOZE ; sv_tm_balls
+	object_event 12,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route46BlackAuguriteBall, EVENT_ROUTE_46_BLACK_AUGURITE ; evo_item_balls

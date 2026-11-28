@@ -102,7 +102,7 @@ MartGoldenrod2F1:
 	db -1 ; end
 
 MartGoldenrod2F2:
-	db 11 ; # items
+	db 12 ; # items
 	db POKE_BALL
 	db GREAT_BALL
 	db ESCAPE_ROPE
@@ -114,6 +114,7 @@ MartGoldenrod2F2:
 	db SEA_INCENSE ; hack: gen 3 evolution item
 	db LAX_INCENSE ; hack: gen 3 evolution item
 	db FAIRY_FEATHER ; hack
+	db OVAL_STONE ; hack: later-generation evolution item
 	db -1 ; end
 
 MartGoldenrod3F:
@@ -128,12 +129,16 @@ MartGoldenrod3F:
 	db -1 ; end
 
 MartGoldenrod4F:
-	db 5 ; # items
+	db 9 ; # items
 	db PROTEIN
 	db IRON
 	db CARBOS
 	db CALCIUM
 	db HP_UP
+	db DUSK_STONE ; hack: later-generation evolution item
+	db DAWN_STONE ; hack: later-generation evolution item
+	db SHINY_STONE ; hack: later-generation evolution item
+	db ICE_STONE ; hack: later-generation evolution item
 	db -1 ; end
 
 MartGoldenrod5F1:
@@ -206,7 +211,7 @@ MartMahogany1:
 	db -1 ; end
 
 MartMahogany2:
-	db 10 ; # items
+	db 12 ; # items
 	db RAGECANDYBAR
 	db GREAT_BALL
 	db SUPER_POTION
@@ -217,6 +222,8 @@ MartMahogany2:
 	db REVIVE
 	db FLOWER_MAIL
 	db PRISM_SCALE ; hack: gen 3 evolution item
+	db RAZOR_CLAW ; hack: later-generation evolution item
+	db RAZOR_FANG ; hack: later-generation evolution item
 	db -1 ; end
 
 MartBlackthorn:
@@ -294,7 +301,7 @@ MartVermilion:
 	db -1 ; end
 
 MartCeladon2F1:
-	db 7 ; # items
+	db 10 ; # items
 	db POTION
 	db SUPER_POTION
 	db HYPER_POTION
@@ -302,10 +309,13 @@ MartCeladon2F1:
 	db REVIVE
 	db SUPER_REPEL
 	db MAX_REPEL
+	db RAZOR_CLAW ; hack: later-generation evolution item
+	db RAZOR_FANG ; hack: later-generation evolution item
+	db REAPER_CLOTH ; hack: later-generation evolution item
 	db -1 ; end
 
 MartCeladon2F2:
-	db 10 ; # items
+	db 14 ; # items
 	db POKE_BALL
 	db GREAT_BALL
 	db ULTRA_BALL
@@ -316,6 +326,10 @@ MartCeladon2F2:
 	db ICE_HEAL
 	db AWAKENING
 	db PARLYZ_HEAL
+	db PROTECTOR ; hack: later-generation evolution item
+	db ELECTIRIZER ; hack: later-generation evolution item
+	db MAGMARIZER ; hack: later-generation evolution item
+	db DUBIOUS_DISC ; hack: later-generation evolution item
 	db -1 ; end
 
 MartCeladon3F:
@@ -328,10 +342,18 @@ MartCeladon3F:
 	db -1 ; end
 
 MartCeladon4F:
-	db 3 ; # items
+	db 11 ; # items
 	db POKE_DOLL
 	db LOVELY_MAIL
 	db SURF_MAIL
+	db DUSK_STONE ; hack: later-generation evolution item
+	db DAWN_STONE ; hack: later-generation evolution item
+	db SHINY_STONE ; hack: later-generation evolution item
+	db ICE_STONE ; hack: later-generation evolution item
+	db BLACK_AUGURITE ; hack: later-generation evolution item
+	db PEAT_BLOCK ; hack: later-generation evolution item
+	db GALARICA_CUFF ; hack: later-generation evolution item
+	db GALARICA_WREATH ; hack: later-generation evolution item
 	db -1 ; end
 
 MartCeladon5F1:

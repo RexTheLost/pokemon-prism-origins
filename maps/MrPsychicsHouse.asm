@@ -1,5 +1,6 @@
 	object_const_def
 	const MRPSYCHICSHOUSE_FISHING_GURU
+	const MRPSYCHICSHOUSE_PIERRE ; hack: regional variant trade
 
 MrPsychicsHouse_MapScripts:
 	def_scene_scripts
@@ -45,6 +46,15 @@ MrPsychicText2:
 	line "target's SPCL.DEF."
 	done
 
+
+MrPsychicsHousePierreScript: ; hack
+	faceplayer
+	opentext
+	trade NPC_TRADE_PIERRE
+	waitbutton
+	closetext
+	end
+
 MrPsychicsHouse_MapEvents:
 	db 0, 0 ; filler
 
@@ -60,3 +70,4 @@ MrPsychicsHouse_MapEvents:
 
 	def_object_events
 	object_event  5,  3, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, MrPsychic, -1
+	object_event  1,  4, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, MrPsychicsHousePierreScript, -1 ; hack

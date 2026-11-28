@@ -4,6 +4,7 @@ DEF CELADONGAMECORNERPRIZEROOM_TM15_COINS     EQU 7500
 DEF CELADONGAMECORNERPRIZEROOM_PIKACHU_COINS  EQU 2222
 DEF CELADONGAMECORNERPRIZEROOM_PORYGON_COINS  EQU 5555
 DEF CELADONGAMECORNERPRIZEROOM_LARVITAR_COINS EQU 8888
+DEF CELADONGAMECORNERPRIZEROOM_GROWLITHE_H_COINS EQU 3333 ; hack: Hisuian Growlithe
 
 	object_const_def
 	const CELADONGAMECORNERPRIZEROOM_GENTLEMAN
@@ -286,6 +287,7 @@ CeladonGameCornerPrizeRoomPokemonVendor:
 	ifequal 1, .Pikachu
 	ifequal 2, .Porygon
 	ifequal 3, .Larvitar
+	ifequal 4, .GrowlitheHisui ; hack
 	sjump CeladonPrizeRoom_CancelPurchaseScript
 
 .Pikachu:
@@ -342,18 +344,37 @@ CeladonGameCornerPrizeRoomPokemonVendor:
 	takecoins CELADONGAMECORNERPRIZEROOM_LARVITAR_COINS
 	sjump .loop
 
+.GrowlitheHisui: ; hack
+	checkcoins CELADONGAMECORNERPRIZEROOM_GROWLITHE_H_COINS
+	ifequal HAVE_LESS, CeladonPrizeRoom_notenoughcoins
+	readvar VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, CeladonPrizeRoom_notenoughroom
+	getmonname STRING_BUFFER_3, GROWLITHE_HISUI
+	scall CeladonPrizeRoom_askbuy
+	iffalse CeladonPrizeRoom_CancelPurchaseScript
+	waitsfx
+	playsound SFX_TRANSACTION
+	writetext CeladonPrizeRoom_HereYouGoText
+	waitbutton
+	loadmonindex 3, GROWLITHE_HISUI
+	special GameCornerPrizeMonCheckDex
+	givepoke GROWLITHE_HISUI, 30
+	takecoins CELADONGAMECORNERPRIZEROOM_GROWLITHE_H_COINS
+	sjump .loop
+
 .MenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 0, 2, 17, TEXTBOX_Y - 1
+	menu_coords 0, 0, 17, TEXTBOX_Y - 1 ; hack: one more row (Hisuian Growlithe)
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData:
 	db STATICMENU_CURSOR ; flags
-	db 4 ; items
+	db 5 ; items
 	db "PIKACHU    {d:CELADONGAMECORNERPRIZEROOM_PIKACHU_COINS}@"
 	db "PORYGON    {d:CELADONGAMECORNERPRIZEROOM_PORYGON_COINS}@"
 	db "LARVITAR   {d:CELADONGAMECORNERPRIZEROOM_LARVITAR_COINS}@"
+	db "H.GROWLITHE{d:CELADONGAMECORNERPRIZEROOM_GROWLITHE_H_COINS}@" ; hack
 	db "CANCEL@"
 
 CeladonGameCornerPrizeRoomGentlemanText:

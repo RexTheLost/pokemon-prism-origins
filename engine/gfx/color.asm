@@ -670,6 +670,14 @@ GetFrontpicPalettePointer:
 	and a
 	jp nz, GetMonNormalOrShinyPalettePointer
 	ld a, [wTrainerClass]
+	cp KIMONO_GIRL ; hack: Momo (the Sylveon Kimono Girl) has her own colors
+	jr nz, GetTrainerPalettePointer
+	ld a, [wOtherTrainerID]
+	cp MOMO
+	ld a, KIMONO_GIRL
+	jr nz, GetTrainerPalettePointer
+	ld hl, MomoTrainerPalette
+	ret
 
 GetTrainerPalettePointer:
 	ld l, a
@@ -1234,6 +1242,20 @@ LoadMapPals:
 	ld a, BANK(wOBPals1)
 	call FarCopyWRAM
 
+; hack: in the Dance Theater the pink NPC palette is Sylveon's pale pink and blue (Momo)
+	ld a, [wMapGroup]
+	cp GROUP_DANCE_THEATER
+	jr nz, .not_dance_theater
+	ld a, [wMapNumber]
+	cp MAP_DANCE_THEATER
+	jr nz, .not_dance_theater
+	ld hl, MomoSylveonColors
+	ld de, wOBPals1 palette PAL_OW_PINK color 1
+	ld bc, 2 colors
+	ld a, BANK(wOBPals1)
+	call FarCopyWRAM
+.not_dance_theater
+
 	ld a, [wEnvironment]
 	cp TOWN
 	jr z, .outside
@@ -1275,6 +1297,12 @@ INCLUDE "gfx/tilesets/bg_tiles.pal"
 
 MapObjectPals::
 INCLUDE "gfx/overworld/npc_sprites.pal"
+
+MomoSylveonColors: ; hack: colors 1-2 of PAL_OW_PINK in the Dance Theater (skin/sash, kimono)
+	RGB 31,24,26, 11,19,31
+
+MomoTrainerPalette: ; hack: Momo's battle picture (pale pink, blue), like a TrainerPalettes entry
+	RGB 31,24,24, 11,19,31
 
 RoofPals:
 	table_width COLOR_SIZE * 2 * 2

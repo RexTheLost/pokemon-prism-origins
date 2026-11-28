@@ -1,4 +1,4 @@
-; hack: the Scarlet/Violet TM moves (tools/hack/sv_tms.py; HACK.md, "Scarlet/Violet TMs"):
+; hack: the Scarlet/Violet TM moves (tools/hack/sv_tms.py; HACK.txt, "Scarlet/Violet TMs"):
 ; terrains, Trick Room, Gravity, Tailwind, Taunt, Throat Chop, Heal Block, Uproar, hazards,
 ; switching moves (U-turn, Coaching, Helping Hand), Fling, Bug Bite and the rest, with the
 ; engine hooks they need (called from core.asm and effect_commands.asm).
@@ -2397,7 +2397,23 @@ HackVariablePower:
 	jp z, .Fling
 	cp EFFECT_HACK_POWER
 	jr z, .by_move
+	cp EFFECT_HACK_HIT
+	jr z, .hack_hit
 	and a
+	ret
+
+.hack_hit
+; Infernal Parade: x2 if the foe has a status problem (like Hex)
+	ld de, INFERNAL_PARADE
+	call HackCurMoveIs
+	jr nz, .handled
+	ld a, BATTLE_VARS_STATUS_OPP
+	call GetBattleVar
+	and ALL_STATUS
+	jr z, .handled
+	farcall DoubleUserMovePower
+.handled
+	scf
 	ret
 
 .by_move
@@ -2944,4 +2960,114 @@ HackAIAdjustScores::
 .min
 	ld a, 1
 	ld [de], a
+	ret
+
+; ---------------------------------------------------------------- moves of the Pokémon after Sylveon
+
+BattleCommand_HackHit:
+; EFFECT_HACK_HIT: after the hit, the move's own effect (its chance: effectchance)
+	ld a, [wAttackMissed]
+	and a
+	ret nz
+	ld de, DIRE_CLAW
+	call HackCurMoveIs
+	jr z, .DireClaw
+	ld de, EERIE_SPELL
+	call HackCurMoveIs
+	jr z, .EerieSpell
+	ld de, STONE_AXE
+	call HackCurMoveIs
+	jr z, .StoneAxe
+; Infernal Parade: may burn
+	farcall BattleCommand_BurnTarget
+	ret
+
+.DireClaw:
+; poison, paralysis or sleep (one of the three at random)
+	ld a, [wEffectFailed]
+	and a
+	ret nz
+.dire_claw_pick
+	call BattleRandom
+	and %11
+	cp 3
+	jr z, .dire_claw_pick
+	and a
+	jr z, .dire_claw_poison
+	dec a
+	jr z, .dire_claw_paralyze
+	ld a, BATTLE_VARS_STATUS_OPP
+	call GetBattleVar
+	and a
+	ret nz
+	farcall BattleCommand_SleepTarget
+	ret
+.dire_claw_poison
+	farcall BattleCommand_PoisonTarget
+	ret
+.dire_claw_paralyze
+	farcall BattleCommand_ParalyzeTarget
+	ret
+
+.EerieSpell:
+; cuts the PP of the foe's last move (like Spite)
+	ld a, BATTLE_VARS_LAST_COUNTER_MOVE_OPP
+	call GetBattleVar
+	and a
+	ret z
+	farcall BattleCommand_Spite
+	ret
+
+.StoneAxe:
+; pointed stones float around the foe (Stealth Rock), if they aren't already
+	ld hl, wPlayerHazards
+	call HackFoeByte
+	bit HAZARD_STEALTH_ROCK_F, [hl]
+	ret nz
+	set HAZARD_STEALTH_ROCK_F, [hl]
+	ld hl, BattleCommand_StealthRock.FloatText
+	jp StdBattleTextbox
+
+BattleCommand_HackStatus:
+; EFFECT_HACK_STATUS
+	ld a, [wAttackMissed]
+	and a
+	jp nz, HackFailed
+	ld de, VENOM_DRENCH
+	call HackCurMoveIs
+	jr z, .VenomDrench
+; Parting Shot: cuts the foe's ATTACK and SPCL.ATK, then the user switches out
+	call .LowerAttack
+	call .LowerSpAtk
+	call HackUserAndFoeAlive
+	ret z
+	ld a, SWITCHMODE_SWITCH
+	jp HackSwitchUser
+
+.VenomDrench:
+; cuts a poisoned foe's ATTACK, SPCL.ATK and SPEED
+	ld a, BATTLE_VARS_STATUS_OPP
+	call GetBattleVar
+	and 1 << PSN
+	jp z, HackFailed
+	call .LowerAttack
+	call .LowerSpAtk
+	xor a
+	ld [wFailedMessage], a
+	farcall BattleCommand_SpeedDown
+	farcall BattleCommand_StatDownMessage
+	ret
+
+.LowerAttack:
+	xor a
+	ld [wFailedMessage], a
+	farcall BattleCommand_AttackDown
+	farcall BattleCommand_StatDownMessage
+	ret
+
+.LowerSpAtk:
+	xor a
+	ld [wFailedMessage], a
+	farcall BattleCommand_SpecialAttackDown
+	farcall BattleCommand_StatDownMessage
 	ret

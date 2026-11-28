@@ -256,5 +256,7 @@
 	const EFFECT_BUG_BITE
 	const EFFECT_UPROAR
 	const EFFECT_THROAT_CHOP
+	const EFFECT_HACK_HIT    ; hack: Dire Claw, Eerie Spell, Infernal Parade, Stone Axe
+	const EFFECT_HACK_STATUS ; hack: Parting Shot, Venom Drench
 DEF NUM_MOVE_EFFECTS EQU const_value
 	assert NUM_MOVE_EFFECTS <= 256, "move effects are one byte"

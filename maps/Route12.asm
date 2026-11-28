@@ -171,6 +171,15 @@ Route12TMLiquidation:
 Route12TMToxicSpikes:
 	tmball TOXIC_SPIKES
 
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route12ReaperClothBall:
+	itemball REAPER_CLOTH
+
 Route12_MapEvents:
 	db 0, 0 ; filler
 
@@ -193,3 +202,4 @@ Route12_MapEvents:
 	object_event  5, 51, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route12Nugget, EVENT_ROUTE_12_NUGGET
 	object_event  7, 45, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route12TMLiquidation, EVENT_ROUTE_12_TM_LIQUIDATION ; sv_tm_balls
 	object_event  4,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route12TMToxicSpikes, EVENT_ROUTE_12_TM_TOXIC_SPIKES ; sv_tm_balls
+	object_event  4, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route12ReaperClothBall, EVENT_ROUTE_12_REAPER_CLOTH ; evo_item_balls

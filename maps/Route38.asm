@@ -477,6 +477,15 @@ Route38TMGrassKnot:
 Route38TMEndeavor:
 	tmball ENDEAVOR
 
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route38OvalStoneBall:
+	itemball OVAL_STONE
+
 Route38_MapEvents:
 	db 0, 0 ; filler
 
@@ -500,3 +509,4 @@ Route38_MapEvents:
 	object_event  5,  8, SPRITE_BEAUTY, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 1, TrainerBeautyOlivia, -1
 	object_event 20, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route38TMGrassKnot, EVENT_ROUTE_38_TM_GRASS_KNOT ; sv_tm_balls
 	object_event 11,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route38TMEndeavor, EVENT_ROUTE_38_TM_ENDEAVOR ; sv_tm_balls
+	object_event 24, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route38OvalStoneBall, EVENT_ROUTE_38_OVAL_STONE ; evo_item_balls

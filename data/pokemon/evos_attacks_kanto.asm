@@ -1205,6 +1205,7 @@ MankeyEvosAttacks:
 	db 0 ; no more level-up moves
 
 PrimeapeEvosAttacks:
+	dbww EVOLVE_MOVE_USES, RAGE_FIST, ANNIHILAPE ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, SCRATCH
 	dbw 1, LEER
@@ -1660,6 +1661,7 @@ MagnemiteEvosAttacks:
 	db 0 ; no more level-up moves
 
 MagnetonEvosAttacks:
+	dbbw EVOLVE_ITEM, THUNDERSTONE, MAGNEZONE ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 1, SUPERSONIC
@@ -2187,6 +2189,7 @@ HitmonchanEvosAttacks:
 	db 0 ; no more level-up moves
 
 LickitungEvosAttacks:
+	dbww EVOLVE_MOVE, ROLLOUT, LICKILICKY ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, DEFENSE_CURL
 	dbw 1, LICK
@@ -2263,6 +2266,7 @@ RhyhornEvosAttacks:
 	db 0 ; no more level-up moves
 
 RhydonEvosAttacks:
+	dbbw EVOLVE_TRADE, PROTECTOR, RHYPERIOR ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 1, TAIL_WHIP
@@ -2307,6 +2311,7 @@ ChanseyEvosAttacks:
 	db 0 ; no more level-up moves
 
 TangelaEvosAttacks:
+	dbww EVOLVE_MOVE, ANCIENTPOWER, TANGROWTH ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, BIND
 	dbw 1, ABSORB
@@ -2482,6 +2487,7 @@ MrMimeEvosAttacks:
 
 ScytherEvosAttacks:
 	dbbw EVOLVE_TRADE, METAL_COAT, SCIZOR
+	dbbw EVOLVE_ITEM, BLACK_AUGURITE, KLEAVOR ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, LEER
 	dbw 1, QUICK_ATTACK
@@ -2518,6 +2524,7 @@ JynxEvosAttacks:
 	db 0 ; no more level-up moves
 
 ElectabuzzEvosAttacks:
+	dbbw EVOLVE_TRADE, ELECTIRIZER, ELECTIVIRE ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, LEER
 	dbw 1, THUNDERSHOCK
@@ -2537,6 +2544,7 @@ ElectabuzzEvosAttacks:
 	db 0 ; no more level-up moves
 
 MagmarEvosAttacks:
+	dbbw EVOLVE_TRADE, MAGMARIZER, MAGMORTAR ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, LEER
 	dbw 1, EMBER
@@ -2651,8 +2659,11 @@ EeveeEvosAttacks:
 	dbbw EVOLVE_ITEM, THUNDERSTONE, JOLTEON
 	dbbw EVOLVE_ITEM, WATER_STONE, VAPOREON
 	dbbw EVOLVE_ITEM, FIRE_STONE, FLAREON
+	dbbw EVOLVE_HAPPINESS, TR_FAIRY_MOVE, SYLVEON ; hack: checked before Espeon/Umbreon
 	dbbw EVOLVE_HAPPINESS, TR_MORNDAY, ESPEON
 	dbbw EVOLVE_HAPPINESS, TR_NITE, UMBREON
+	dbbw EVOLVE_ITEM, LEAF_STONE, LEAFEON ; hack: later generation
+	dbbw EVOLVE_ITEM, ICE_STONE, GLACEON ; hack: later generation
 	db 0 ; no more evolutions
 	dbw 1, TACKLE
 	dbw 1, TAIL_WHIP

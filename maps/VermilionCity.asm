@@ -5,6 +5,7 @@
 	const VERMILIONCITY_SUPER_NERD
 	const VERMILIONCITY_BIG_SNORLAX
 	const VERMILIONCITY_POKEFAN_M
+	const VERMILIONCITY_SURFER ; hack: regional variant gift
 
 VermilionCity_MapScripts:
 	def_scene_scripts
@@ -265,6 +266,93 @@ VermilionCityPortSignText:
 	line "ENTRANCE"
 	done
 
+
+VermilionCitySurferScript: ; hack
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_RAICHU_ALOLA
+	iftrue .Given
+	checkevent EVENT_BEAT_LTSURGE
+	iffalse .NotYet
+	writetext .IntroText
+	yesorno
+	iffalse .Refused
+	readvar VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, .PartyFull
+	writetext .GiveText
+	promptbutton
+	waitsfx
+	getmonname STRING_BUFFER_3, RAICHU_ALOLA
+	writetext .ReceivedText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	givepoke RAICHU_ALOLA, 30
+	setevent EVENT_GOT_RAICHU_ALOLA
+.Given:
+	writetext .AfterText
+	waitbutton
+	closetext
+	end
+
+.Refused:
+	writetext .RefusedText
+	waitbutton
+	closetext
+	end
+
+.PartyFull:
+	writetext .PartyFullText
+	waitbutton
+	closetext
+	end
+
+.NotYet:
+	writetext .NotYetText
+	waitbutton
+	closetext
+	end
+
+.IntroText:
+	text "My RAICHU surfs"
+	line "on its own tail!"
+	cont "Want it? It came"
+	cont "from a far island."
+	done
+
+.GiveText:
+	text "Here you go!"
+	done
+
+.ReceivedText:
+	text "<PLAYER> received"
+	line "@"
+	text_ram wStringBuffer3
+	text "!"
+	done
+
+.AfterText:
+	text "Its tail makes a"
+	line "great surfboard!"
+	done
+
+.RefusedText:
+	text "Oh… Come back if"
+	line "you change your"
+	cont "mind."
+	done
+
+.PartyFullText:
+	text "You have no room"
+	line "for it in your"
+	cont "party."
+	done
+
+.NotYetText:
+	text "I'm waiting for"
+	line "a trainer who can"
+	cont "beat LT.SURGE."
+	done
+
 VermilionCity_MapEvents:
 	db 0, 0 ; filler
 
@@ -299,3 +387,4 @@ VermilionCity_MapEvents:
 	object_event 14, 16, SPRITE_SUPER_NERD, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, VermilionCitySuperNerdScript, -1
 	object_event 34,  8, SPRITE_BIG_SNORLAX, SPRITEMOVEDATA_BIGDOLLSYM, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VermilionSnorlax, EVENT_VERMILION_CITY_SNORLAX
 	object_event 31, 12, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, VermilionGymBadgeGuy, -1
+	object_event 12, 20, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, VermilionCitySurferScript, -1 ; hack

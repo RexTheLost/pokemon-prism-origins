@@ -10,7 +10,7 @@ TimeCapsule_CatchRateItems:
 	db LAX_INCENSE, BERRY
 	db FAIRY_FEATHER, BERRY
 	db $87, BERRY ; (hack: $87 is now WOODEN_SWORD)
-	db ITEM_BE, BERRY
+	db OVAL_STONE, BERRY
 	db ITEM_C3, BERRY
 	db ITEM_DC, BERRY
 	db ITEM_FA, BERRY

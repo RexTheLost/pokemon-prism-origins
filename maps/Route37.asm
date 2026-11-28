@@ -242,6 +242,18 @@ Route37TMUTurn:
 Route37TMSkitterSmack:
 	tmball SKITTER_SMACK
 
+
+
+
+
+
+
+
+
+; hack: evolution item ball (tools/hack/evo_item_balls.py)
+Route37DuskStoneBall:
+	itemball DUSK_STONE
+
 Route37_MapEvents:
 	db 0, 0 ; filler
 
@@ -263,3 +275,4 @@ Route37_MapEvents:
 	object_event 15,  7, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route37FruitTree3, -1
 	object_event  4,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route37TMUTurn, EVENT_ROUTE_37_TM_U_TURN ; sv_tm_balls
 	object_event  9, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route37TMSkitterSmack, EVENT_ROUTE_37_TM_SKITTER_SMACK ; sv_tm_balls
+	object_event  9,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route37DuskStoneBall, EVENT_ROUTE_37_DUSK_STONE ; evo_item_balls

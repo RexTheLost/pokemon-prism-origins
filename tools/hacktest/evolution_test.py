@@ -9,6 +9,13 @@ then uses a Rare Candy from the bag through the menus, and checks the result.
   - trade evolutions happen at level 40 (holding the trade's item, which is used up):
     Kadabra, Onix with/without Metal Coat, Clamperl with Deep Sea Scale, Slowpoke with a
     King's Rock (Slowking at 40, and no Slowbro at 37 while holding it)
+  - Eevee with high friendship knowing a Fairy-type move (Disarming Voice) -> Sylveon (the
+    Sylveon check comes before Espeon/Umbreon); without one -> Espeon or Umbreon (time of
+    day); low friendship -> no evolution
+  - later generations' methods: Aipom knowing Double Hit -> Ambipom (EVOLVE_MOVE); Mantyke
+    with a Remoraid in the party -> Mantine (EVOLVE_PARTY); Sneasel holding a Razor Claw at
+    night -> Weavile, the item used up (EVOLVE_HOLD; by day it stays); Stantler after 20
+    uses of Psyshield Bash -> Wyrdeer, not after 19 (EVOLVE_MOVE_USES, wMoveUseCounts)
 
 Uses a cached snapshot of the overworld on Route 29 (after the first battle, run away).
 
@@ -135,11 +142,13 @@ def main():
         results.append(ok)
         print('%s  %s (%s)' % ('PASS' if ok else 'FAIL', name, info), flush=True)
 
-    def run(case, species, level, exp, dvs, balls, item=0):
+    def run(case, species, level, exp, dvs, balls, item=0, prep=None):
         p = Autopilot(rom, sym, out)
         p.step((), 2)
         p.emu.load_state(state)
         setup(p, nums[species], level, exp, dvs, balls, item)
+        if prep:
+            prep(p)
         use_rare_candy(p)
         p.shot(case)
         count = p.ram('wPartyCount')
@@ -184,6 +193,73 @@ def main():
     names, _ = run('silcoon', 'SILCOON', 9, exp, 0x8888, 0)
     check('Silcoon evolving into Beautifly learns Gust', names == ['BEAUTIFLY'] and move_nums['GUST'] in moves,
           'party %s, moves %s' % (names, moves))
+
+    # Eevee -> Sylveon (level 21 -> 22: Eevee learns nothing at 22)
+    from battle_lab import Lab
+
+    def eevee(happiness, known):
+        def prep(p):
+            mem = p.emu.memory(2)
+            mem[p.L['wPartyMon1Happiness']] = happiness
+            for k in range(4):
+                mem[p.L['wPartyMon1Moves'] + k] = Lab.alloc(p, move_nums[known[k]]) if k < len(known) else 0
+                mem[p.L['wPartyMon1PP'] + k] = 10 if k < len(known) else 0
+        return prep
+    names, _ = run('eevee_fairy', 'EEVEE', 21, exp, 0x8888, 0, prep=eevee(255, ['TACKLE', 'DISARMING_VOICE']))
+    check('Eevee (friendship 255) knowing Disarming Voice -> Sylveon', names == ['SYLVEON'], 'party %s' % names)
+    names, _ = run('eevee_no_fairy', 'EEVEE', 21, exp, 0x8888, 0, prep=eevee(255, ['TACKLE', 'QUICK_ATTACK']))
+    check('Eevee (friendship 255) without a Fairy move -> Espeon/Umbreon', names in (['ESPEON'], ['UMBREON']),
+          'party %s' % names)
+    names, _ = run('eevee_low', 'EEVEE', 21, exp, 0x8888, 0, prep=eevee(70, ['TACKLE', 'DISARMING_VOICE']))
+    check('Eevee (friendship 70) knowing Disarming Voice stays Eevee', names == ['EEVEE'], 'party %s' % names)
+
+    # later generations' methods
+    def knows(moves_):
+        def prep(p):
+            mem = p.emu.memory(2)
+            for k in range(4):
+                mem[p.L['wPartyMon1Moves'] + k] = Lab.alloc(p, move_nums[moves_[k]]) if k < len(moves_) else 0
+                mem[p.L['wPartyMon1PP'] + k] = 10 if k < len(moves_) else 0
+        return prep
+    names, _ = run('aipom', 'AIPOM', 24, exp, 0x8888, 0, prep=knows(['TACKLE', 'DOUBLE_HIT']))
+    check('Aipom knowing Double Hit -> Ambipom', names == ['AMBIPOM'], 'party %s' % names)
+    names, _ = run('aipom_no', 'AIPOM', 24, exp, 0x8888, 0, prep=knows(['TACKLE']))
+    check('Aipom without Double Hit stays Aipom', names == ['AIPOM'], 'party %s' % names)
+
+    def with_remoraid(p):
+        mem = p.emu.memory(2)
+        size = p.L['wPartyMon2'] - p.L['wPartyMon1']
+        sid = alloc_species(p, nums['REMORAID'])
+        mem[p.L['wPartyCount']] = 2
+        mem[p.L['wPartySpecies'] + 1] = sid
+        mem[p.L['wPartySpecies'] + 2] = 0xff
+        for k in range(size):
+            mem[p.L['wPartyMon2'] + k] = int(mem[p.L['wPartyMon1'] + k])
+        mem[p.L['wPartyMon2Species']] = sid
+    names, _ = run('mantyke', 'MANTYKE', 21, exp, 0x8888, 0, prep=with_remoraid)
+    check('Mantyke with a Remoraid in the party -> Mantine', names == ['MANTINE', 'REMORAID'], 'party %s' % names)
+    names, _ = run('mantyke_alone', 'MANTYKE', 21, exp, 0x8888, 0)
+    check('Mantyke alone stays Mantyke', names == ['MANTYKE'], 'party %s' % names)
+
+    import teleport as tp
+
+    def at_hour(hour):
+        return lambda p: tp.set_hour(p, hour)
+    names, (_, _, held) = run('sneasel_night', 'SNEASEL', 31, exp, 0x8888, 0, items['RAZOR_CLAW'], prep=at_hour(22))
+    check('Sneasel holding a Razor Claw at night -> Weavile (item used up)', names == ['WEAVILE'] and held == 0,
+          'party %s, held %d' % (names, held))
+    names, (_, _, held) = run('sneasel_day', 'SNEASEL', 31, exp, 0x8888, 0, items['RAZOR_CLAW'], prep=at_hour(12))
+    check('by day it stays Sneasel, keeping the claw', names == ['SNEASEL'] and held == items['RAZOR_CLAW'],
+          'party %s, held %d' % (names, held))
+
+    def uses(n):
+        def prep(p):
+            p.emu.memory(2)[p.L['wMoveUseCounts']] = n
+        return prep
+    names, _ = run('stantler_20', 'STANTLER', 31, exp, 0x8888, 0, prep=uses(20))
+    check('Stantler after 20 uses of Psyshield Bash -> Wyrdeer', names == ['WYRDEER'], 'party %s' % names)
+    names, _ = run('stantler_19', 'STANTLER', 31, exp, 0x8888, 0, prep=uses(19))
+    check('after 19 it stays Stantler', names == ['STANTLER'], 'party %s' % names)
     return 0 if all(results) else 1
 
 

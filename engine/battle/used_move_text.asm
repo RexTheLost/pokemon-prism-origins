@@ -1,4 +1,5 @@
 DisplayUsedMoveText:
+	farcall HackCountMoveUse ; hack: Wyrdeer, Annihilape, Overqwil's evolutions
 	ld hl, UsedMoveText
 	call BattleTextbox
 	jp WaitBGMap

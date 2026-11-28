@@ -11,6 +11,7 @@
 	const AZALEATOWN_RIVAL
 	const AZALEATOWN_AZALEA_ROCKET3
 	const AZALEATOWN_KURT_OUTSIDE
+	const AZALEATOWN_MIRA ; hack: regional variant trade
 
 AzaleaTown_MapScripts:
 	def_scene_scripts
@@ -452,6 +453,15 @@ AzaleaTownIlexForestSignText:
 	line "gate."
 	done
 
+
+AzaleaTownMiraScript: ; hack
+	faceplayer
+	opentext
+	trade NPC_TRADE_MIRA
+	waitbutton
+	closetext
+	end
+
 AzaleaTown_MapEvents:
 	db 0, 0 ; filler
 
@@ -494,3 +504,4 @@ AzaleaTown_MapEvents:
 	object_event 11, 10, SPRITE_AZALEA_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_RIVAL_AZALEA_TOWN
 	object_event 10, 16, SPRITE_AZALEA_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, AzaleaTownRocket2Script, EVENT_SLOWPOKE_WELL_ROCKETS
 	object_event  6,  5, SPRITE_KURT_OUTSIDE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, AzaleaTownKurtScript, EVENT_AZALEA_TOWN_KURT
+	object_event 17, 14, SPRITE_LASS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AzaleaTownMiraScript, -1 ; hack
