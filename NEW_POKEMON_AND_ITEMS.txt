@@ -1248,6 +1248,12 @@ Oval Stone (¥2000)
     Where: Goldenrod Dept. Store 2F (right-hand clerk)
     Use:
 
+Sleeping Bag (¥100)
+    Where: MartCherrygroveDex; MartViolet; MartAzalea; Goldenrod Dept. Store 2F (right-
+        hand clerk); MartCeladon2F1
+    Use: Nap on the spot on a route or in a cave (used up); let a Pokémon keep watch! Mom
+        also gives 3 with the Wooden Sword.
+
 
 
 SCARLET/VIOLET TMs

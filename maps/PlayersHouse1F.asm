@@ -156,6 +156,17 @@ MomScript:
 	verbosegiveitem WOODEN_SWORD
 	setevent EVENT_GOT_WOODEN_SWORD
 	writetext MomWoodenSwordAfterText
+	promptbutton
+	writetext MomGivesSleepingBagsText ; hack
+	promptbutton
+	verbosegiveitem SLEEPING_BAG, 3
+	writetext MomSleepingBagsAfterText
+	promptbutton
+	writetext MomGivesRunningShoesText ; hack
+	playsound SFX_ITEM
+	waitsfx
+	setevent EVENT_GOT_RUNNING_SHOES
+	writetext MomRunningShoesAfterText
 	waitbutton
 .NoSword:
 	closetext
@@ -169,6 +180,32 @@ MomGivesWoodenSwordText: ; hack
 	para "It's an old sword"
 	line "from a faraway"
 	cont "land."
+	done
+
+MomGivesRunningShoesText: ; hack
+	text "And these RUNNING"
+	line "SHOES! <PLAYER> put"
+	cont "them on."
+	done
+
+MomRunningShoesAfterText: ; hack
+	text "Hold the B Button"
+	line "to run!"
+	done
+
+MomGivesSleepingBagsText: ; hack
+	text "And take these"
+	line "SLEEPING BAGS for"
+	cont "your journey!"
+	done
+
+MomSleepingBagsAfterText: ; hack
+	text "Roll one out when"
+	line "you're tired, but"
+
+	para "let a #MON keep"
+	line "watch. Wild ones"
+	cont "love snacks!"
 	done
 
 MomWoodenSwordAfterText: ; hack

@@ -76,6 +76,18 @@ POKÉMON
 - The new evolution items are sold (Goldenrod 2F/4F, Mahogany, Celadon 2F/4F) and each is
   also in an item ball on a route.
 - The Dawn Stone shows ABLE only for a male Kirlia or a female Snorunt.
+- Running: Mom also gives Running Shoes with the Wooden Sword; hold B to run (as fast as
+  the bike) on foot.
+- Sleeping Bags: Mom gives 3 with the Wooden Sword; marts sell them cheap (¥100). Use one
+  on a route or in a cave to nap on the spot (used up).
+- Outdoor naps (route and cave benches, Sleeping Bags): a Pokémon can keep watch; it heals
+  too and gains friendship and experience for the hours it watched. About 1 nap in 4
+  something happens: a wild Pokémon goes for your bag (it grabs an item or money and tries
+  to run off with it in battle; a strong enough guard chases it off, and 1 in 10 of those
+  want to join you), a hurt wild Pokémon wants a Berry (it joins you or leaves a gift), an
+  Egg, three items, a TM, or a Burglar tries to make off with your bag.
+- The nap's clock screen is drawn on a clean white screen, and the map comes back in the
+  new time of day's colors straight away.
 - Save files from before the 87 Pokémon don't work: the Pokédex needed more room in the save.
 
 LEGENDARIES (AFTER THE ELITE FOUR)

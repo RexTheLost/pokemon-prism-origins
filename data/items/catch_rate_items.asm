@@ -12,7 +12,7 @@ TimeCapsule_CatchRateItems:
 	db $87, BERRY ; (hack: $87 is now WOODEN_SWORD)
 	db OVAL_STONE, BERRY
 	db ITEM_C3, BERRY
-	db ITEM_DC, BERRY
+	db SLEEPING_BAG, BERRY
 	db ITEM_FA, BERRY
 	db -1,      BERRY
 	db 0 ; end

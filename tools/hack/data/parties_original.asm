@@ -3781,6 +3781,46 @@ BurglarGroup:
 	dw KOFFING
 	db -1 ; end
 
+	next_list_item ; BURGLAR (4)
+	db "SID@", TRAINERTYPE_NORMAL
+	db 7
+	dw RATTATA
+	db 8
+	dw ZUBAT
+	db -1 ; end
+
+	next_list_item ; BURGLAR (5)
+	db "SLY@", TRAINERTYPE_NORMAL
+	db 21
+	dw KOFFING
+	db 22
+	dw MURKROW
+	db 21
+	dw GRIMER
+	db -1 ; end
+
+	next_list_item ; BURGLAR (6)
+	db "VIC@", TRAINERTYPE_NORMAL
+	db 35
+	dw WEEZING
+	db 36
+	dw HOUNDOUR
+	db 37
+	dw SNEASEL
+	db -1 ; end
+
+	next_list_item ; BURGLAR (7)
+	db "MAX@", TRAINERTYPE_NORMAL
+	db 50
+	dw MUK_ALOLA
+	db 52
+	dw HONCHKROW
+	db 51
+	dw WEEZING_GALAR
+	db 52
+	dw WEAVILE
+	db -1 ; end
+
 	end_list_items
 
 FirebreatherGroup:

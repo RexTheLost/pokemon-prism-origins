@@ -191,7 +191,7 @@ ItemDescriptions:
 	dw MusicMailDesc
 	dw MirageMailDesc
 	dw OvalStoneDesc ; hack
-	dw QuestionMarkDesc
+	dw SleepingBagDesc ; hack
 	dw QuestionMarkDesc
 	dw QuestionMarkDesc
 	assert_table_length NUM_ITEMS
@@ -1008,3 +1008,7 @@ ReaperClothDesc: ; hack
 OvalStoneDesc: ; hack
 	db   "An egg-like rock."
 	next "Used: HAPPINY.@"
+
+SleepingBagDesc: ; hack
+	db   "Nap anywhere out-"
+	next "doors. Used once.@"

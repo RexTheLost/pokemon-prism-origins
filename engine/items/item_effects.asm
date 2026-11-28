@@ -193,21 +193,21 @@ ItemEffects:
 	dw PokeBallEffect      ; PARK_BALL
 	dw NoEffect            ; RAINBOW_WING
 	dw NoEffect            ; REAPER_CLOTH (hack)
-	assert_table_length REAPER_CLOTH ; hack: was ITEM_B3
-; The items past REAPER_CLOTH (hack: ITEM_B3) do not have effect entries:
-;	BRICK_PIECE
-;	SURF_MAIL
-;	LITEBLUEMAIL
-;	PORTRAITMAIL
-;	LOVELY_MAIL
-;	EON_MAIL
-;	MORPH_MAIL
-;	BLUESKY_MAIL
-;	MUSIC_MAIL
-;	MIRAGE_MAIL
-;	OVAL_STONE (hack)
-; They all have the ITEMMENU_NOUSE attribute so they can't be used anyway.
-; NoEffect would be appropriate, with the table then being NUM_ITEMS long.
+	dw NoEffect            ; BRICK_PIECE (hack: the table goes on to SLEEPING_BAG)
+	dw NoEffect            ; SURF_MAIL
+	dw NoEffect            ; LITEBLUEMAIL
+	dw NoEffect            ; PORTRAITMAIL
+	dw NoEffect            ; LOVELY_MAIL
+	dw NoEffect            ; EON_MAIL
+	dw NoEffect            ; MORPH_MAIL
+	dw NoEffect            ; BLUESKY_MAIL
+	dw NoEffect            ; MUSIC_MAIL
+	dw NoEffect            ; MIRAGE_MAIL
+	dw NoEffect            ; OVAL_STONE (hack)
+	dw SleepingBagEffect   ; SLEEPING_BAG (hack)
+	assert_table_length SLEEPING_BAG ; hack: was ITEM_B3
+; The items past SLEEPING_BAG (hack) do not have effect entries; they have the
+; ITEMMENU_NOUSE attribute so they can't be used anyway.
 
 PokeBallEffect:
 ; BUG: The Dude's catching tutorial may crash if his Poké Ball can't be used (see docs/bugs_and_glitches.md)
@@ -2528,6 +2528,13 @@ PPRestoredText:
 SquirtbottleEffect:
 	farcall _Squirtbottle
 	ret
+
+SleepingBagEffect: ; hack: nap on the spot outdoors (engine/events/nap.asm)
+	farcall SleepingBagUse
+	jp c, IsntTheTimeMessage
+	ld a, 1
+	ld [wItemEffectSucceeded], a
+	jp UseDisposableItem
 
 WoodenSwordEffect: ; hack
 	farcall _WoodenSword

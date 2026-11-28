@@ -123,6 +123,23 @@ SpecialsPointers::
 	add_special NapSetClock ; hack
 	add_special NapFindTM ; hack: Scarlet/Violet TMs found while napping
 	add_special NapFindEgg ; hack: regional variant Eggs found after napping
+	add_special NapIsOutdoors ; hack: outdoor naps
+	add_special NapNameMon ; hack: outdoor naps
+	add_special NapChooseGuard ; hack: outdoor naps
+	add_special NapNoGuard ; hack: outdoor naps
+	add_special NapGuardReward ; hack: outdoor naps
+	add_special NapOutdoorEvent ; hack: outdoor naps
+	add_special NapThiefSetup ; hack: outdoor naps
+	add_special NapThiefBattle ; hack: outdoor naps
+	add_special NapThiefResult ; hack: outdoor naps
+	add_special NapMaybeJoin ; hack: outdoor naps
+	add_special NapGiveAreaMon ; hack: outdoor naps
+	add_special NapHurtFeed ; hack: outdoor naps
+	add_special NapLootToScriptVar ; hack: outdoor naps
+	add_special NapAreaEgg ; hack: outdoor naps
+	add_special NapRandomItem ; hack: outdoor naps
+	add_special NapRandomTM ; hack: outdoor naps
+	add_special NapBurglarSetup ; hack: outdoor naps
 	add_special NursePoster ; hack
 	add_special FadeOutMusic
 	add_special Diploma

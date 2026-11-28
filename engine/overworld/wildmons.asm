@@ -439,6 +439,38 @@ endr
 	scf
 	ret
 
+NapPickAreaMon::
+; hack: carry and wNapMonSpecies / wNapMonLevel = a random wild Pokemon of this place (its
+; grass/cave table at this time of day; engine/events/nap_events.asm)
+	call LoadWildMonDataPointer
+	ret nc
+	ld bc, 5 ; (the map and the encounter rates)
+	add hl, bc
+	ld a, [wTimeOfDay]
+	cp NITE_F
+	jr c, .time
+	ld a, NITE_F
+.time
+	ld bc, NUM_GRASSMON * 3
+	call AddNTimes
+.pick
+	call Random
+	and 7
+	cp NUM_GRASSMON
+	jr nc, .pick
+	ld bc, 3
+	call AddNTimes
+	ld a, BANK(JohtoGrassWildMons)
+	call GetFarByte
+	ld [wNapMonLevel], a
+	inc hl
+	ld a, BANK(JohtoGrassWildMons)
+	call GetFarWord
+	call GetPokemonIDFromIndex
+	ld [wNapMonSpecies], a
+	scf
+	ret
+
 LoadWildMonDataPointer:
 	call CheckOnWater
 	jr z, _WaterWildmonLookup

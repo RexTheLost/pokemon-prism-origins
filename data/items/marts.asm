@@ -46,16 +46,17 @@ MartCherrygrove:
 	db -1 ; end
 
 MartCherrygroveDex:
-	db 5 ; # items
+	db 6 ; # items
 	db POKE_BALL
 	db POTION
 	db ANTIDOTE
 	db PARLYZ_HEAL
 	db AWAKENING
+	db SLEEPING_BAG ; hack
 	db -1 ; end
 
 MartViolet:
-	db 10 ; # items
+	db 11 ; # items
 	db POKE_BALL
 	db POTION
 	db ESCAPE_ROPE
@@ -66,10 +67,11 @@ MartViolet:
 	db X_ATTACK
 	db X_SPEED
 	db FLOWER_MAIL
+	db SLEEPING_BAG ; hack
 	db -1 ; end
 
 MartAzalea:
-	db 9 ; # items
+	db 10 ; # items
 	db CHARCOAL
 	db POKE_BALL
 	db POTION
@@ -79,6 +81,7 @@ MartAzalea:
 	db ANTIDOTE
 	db PARLYZ_HEAL
 	db FLOWER_MAIL
+	db SLEEPING_BAG ; hack
 	db -1 ; end
 
 MartCianwood:
@@ -102,7 +105,7 @@ MartGoldenrod2F1:
 	db -1 ; end
 
 MartGoldenrod2F2:
-	db 12 ; # items
+	db 13 ; # items
 	db POKE_BALL
 	db GREAT_BALL
 	db ESCAPE_ROPE
@@ -115,6 +118,7 @@ MartGoldenrod2F2:
 	db LAX_INCENSE ; hack: gen 3 evolution item
 	db FAIRY_FEATHER ; hack
 	db OVAL_STONE ; hack: later-generation evolution item
+	db SLEEPING_BAG ; hack
 	db -1 ; end
 
 MartGoldenrod3F:
@@ -301,7 +305,7 @@ MartVermilion:
 	db -1 ; end
 
 MartCeladon2F1:
-	db 10 ; # items
+	db 11 ; # items
 	db POTION
 	db SUPER_POTION
 	db HYPER_POTION
@@ -312,6 +316,7 @@ MartCeladon2F1:
 	db RAZOR_CLAW ; hack: later-generation evolution item
 	db RAZOR_FANG ; hack: later-generation evolution item
 	db REAPER_CLOTH ; hack: later-generation evolution item
+	db SLEEPING_BAG ; hack
 	db -1 ; end
 
 MartCeladon2F2:

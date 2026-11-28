@@ -913,7 +913,7 @@ EvoFlagAction:
 	pop de
 	ret
 
-GetLowestEvolutionStage:
+GetLowestEvolutionStage:: ; (hack: also for nap Eggs)
 ; Return the first mon to evolve into wCurPartySpecies.
 ; Instead of looking it up, we just load it from a table. This is a lot more efficient.
 	ld a, [wCurPartySpecies]

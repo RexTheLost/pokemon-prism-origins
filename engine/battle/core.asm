@@ -786,6 +786,15 @@ TryEnemyFlee:
 	and 1 << FRZ | SLP_MASK
 	jr nz, .Stay
 
+	ld a, [wNapThief] ; hack: a nap thief tries to run off with the loot (1 turn in 3)
+	and a
+	jr z, .not_nap_thief
+	call BattleRandom
+	cp 33 percent
+	jr c, .Flee
+	jr .Stay
+.not_nap_thief
+
 	ld a, [wTempEnemyMonSpecies]
 	call GetPokemonIndexFromID
 	ld b, h

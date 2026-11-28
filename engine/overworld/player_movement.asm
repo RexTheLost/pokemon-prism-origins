@@ -298,6 +298,8 @@ DoPlayerMovement::
 	ret
 
 .walk
+	call .RunCheck ; hack: Running Shoes, B held: bike speed on foot
+	jr z, .fast
 	ld a, STEP_WALK
 	call .DoStep
 	scf
@@ -723,6 +725,33 @@ ENDM
 
 .NotSurfable:
 	scf
+	ret
+
+.RunCheck:
+; hack: z if the player runs: on foot, holding B, with the Running Shoes from Mom
+	ld a, [wPlayerState]
+	cp PLAYER_NORMAL
+	ret nz
+	ldh a, [hJoyDown]
+	and B_BUTTON
+	cp B_BUTTON
+	ret nz
+	push bc
+	push de
+	push hl
+	ld de, EVENT_GOT_RUNNING_SHOES
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	pop hl
+	pop de
+	ld a, c
+	pop bc
+	and a
+	jr z, .not_running
+	xor a
+	ret
+.not_running
+	or 1
 	ret
 
 .BikeCheck:

@@ -196,7 +196,7 @@
 	const MUSIC_MAIL   ; bc
 	const MIRAGE_MAIL  ; bd
 	const OVAL_STONE ; be (hack)
-	const ITEM_DC      ; bf
+	const SLEEPING_BAG ; bf (hack)
 	const ITEM_C3      ; c0
 	const ITEM_FA      ; c1
 DEF NUM_ITEMS EQU const_value - 1

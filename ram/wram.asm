@@ -3602,6 +3602,16 @@ SECTION "16-bit WRAM tables", WRAMX
 	wram_conversion_table wMoveIndexTable, MOVE_TABLE
 
 
+SECTION "Nap Event RAM", WRAM0
+; hack: outdoor naps (engine/events/nap_events.asm)
+wNapGuard:: db ; the party slot + 1 of the Pokemon keeping watch (0 = none)
+wNapThief:: db ; TRUE in the battle with a nap thief (it tries to run: TryEnemyFlee)
+wNapLoot:: db ; what the thief took: an item, or 0 = money (wNapLootAmount, big-endian)
+wNapLootAmount:: dw
+wNapMonSpecies:: db ; this place's wild Pokemon picked for the nap event
+wNapMonLevel:: db
+
+
 SECTION "SV TM Counts", WRAMX
 ; hack: how many of each TM from TM51 on the player has (GetTMCount/SetTMCount);
 ; saved to sSVTMCounts

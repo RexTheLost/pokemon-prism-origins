@@ -505,6 +505,10 @@ DEF KRIS EQU __trainer_class__
 	const DUNCAN
 	const EDDIE
 	const COREY
+	const BURGLAR_NAP_1 ; hack: after a sleeping player (engine/events/nap_events.asm), by badges
+	const BURGLAR_NAP_2
+	const BURGLAR_NAP_3
+	const BURGLAR_NAP_4
 
 	trainerclass FIREBREATHER ; 30
 	const OTIS

@@ -705,6 +705,11 @@ SECTION "Traits", ROMX ; hack
 INCLUDE "engine/pokemon/traits.asm"
 
 
+SECTION "Nap Events", ROMX ; hack: outdoor naps
+
+INCLUDE "engine/events/nap_events.asm"
+
+
 SECTION "Rumors", ROMX ; hack: radio rumors
 
 INCLUDE "engine/events/rumors.asm"

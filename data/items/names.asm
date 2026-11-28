@@ -190,7 +190,7 @@ ItemNames::
 	li "MUSIC MAIL"
 	li "MIRAGE MAIL"
 	li "OVAL STONE"
-	li "TERU-SAMA"
+	li "SLEEPING BAG"
 	li "TERU-SAMA"
 	li "TERU-SAMA"
 	assert_list_length NUM_ITEMS

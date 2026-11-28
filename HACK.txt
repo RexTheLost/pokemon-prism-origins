@@ -427,6 +427,30 @@ seats and sofas, facility sofas (Mr. Pokémon's house, Silph Co., the Ruins rese
 the National Park bench. The Fast Ship beds keep their own script (full heal, arrival).
 tools/hack/tileset_blocks.py NAME OUT.png draws a tileset's blocks, numbered, to find
 furniture; map_ascii.py shows nap tiles as Z. Test: tools/hacktest/nap_test.py.
+Running: player_movement.asm .RunCheck (from .walk): on foot (PLAYER_NORMAL), B held
+(hJoyDown) and EVENT_GOT_RUNNING_SHOES (Mom gives them with the Wooden Sword and the Sleeping
+Bags) -> STEP_BIKE instead of STEP_WALK. Test: tools/hacktest/running_test.py.
+Outdoor naps (engine/events/nap_events.asm, section "Nap Events"; NapOutdoorScript in
+nap.asm): NapIsOutdoors (ROUTE, CAVE, DUNGEON) sends benches there, and the SLEEPING_BAG item
+(slot $bf; the item effect table now reaches it: SleepingBagEffect -> SleepingBagUse queues
+SleepingBagScript), to NapOutdoorScript: the guard question (NapChooseGuard, SelectMonFromParty;
+wNapGuard in WRAM0 "Nap Event RAM"), the nap, NapGuardReward (friendship 2/hour, experience
+level x hours, no level-up until the next battle), then NapOutdoorEvent: 1 in 4 (.chance),
+then by .Table: thief 60%, hurt 25%, Egg 5%, 3 items 5%, TM 3%, Egg + TM 1%, Burglar 1%. The
+wild Pokemon is NapPickAreaMon (wildmons.asm: a random slot of the map's grass/cave table at
+this time). Thief: NapThiefSetup steals an item (70%) or 1/8 of the money (at most 5000), or
+the guard chases it off if its level is at least the thief's (NapMaybeJoin: 1 in 10 join);
+the battle sets wNapThief, and TryEnemyFlee then runs 1 turn in 3; NapThiefResult gives the
+loot back on a win (knocked out or caught). Hurt: NapHurtFeed uses the first Berry in the bag;
+it joins (GivePoke) or leaves a gift (NapGifts). Burglar: BURGLAR_NAP_1-4 by badges (0-2,
+3-5, 6-8, 9+), in parties.asm and parties_original.asm. After the event the usual TM and
+regional Egg checks run. Test: tools/hacktest/nap_events_test.py (patched ROM copies force
+each event).
+NapSetClock fills the attribute map with PAL_BG_TEXT before the clock screen (the cleared
+screen had kept the map's palettes: green with patches, a stray-looking hour digit), and after
+it sets the new time-of-day palette (UpdateTimeOfDayPal) and returns with
+ReturnToMapWithSpeechTextbox, so the map comes back in the new time's colors at once instead
+of flipping in the middle of the next message.
 
 ROUTE BENCHES
 -------------

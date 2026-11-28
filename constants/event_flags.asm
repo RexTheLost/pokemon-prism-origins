@@ -1571,6 +1571,7 @@
 	const EVENT_GOT_WEEZING_GALAR
 	const EVENT_GOT_TYPHLOSION_HISUI
 	const EVENT_GOT_TAUROS_BLAZE
+	const EVENT_GOT_RUNNING_SHOES ; hack: from Mom with the Wooden Sword; hold B to run
 ; hack: evolution item balls (tools/hack/evo_item_balls.py)
 	const EVENT_ROUTE_37_DUSK_STONE
 	const EVENT_ROUTE_36_DAWN_STONE
@@ -1589,7 +1590,7 @@
 	const EVENT_ROUTE_12_REAPER_CLOTH
 	const EVENT_ROUTE_38_OVAL_STONE
 ; hack: end of evolution item balls
-; Unused: next 13 events
+; Unused: next 12 events
 
 	const_next 2048
 DEF NUM_EVENTS EQU const_value ; 800

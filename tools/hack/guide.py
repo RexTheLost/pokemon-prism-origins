@@ -232,6 +232,7 @@ def evolutions(new):
 # --- items ----------------------------------------------------------------------------------
 
 ITEM_USES = {
+    'SLEEPING_BAG': 'Nap on the spot on a route or in a cave (used up); let a Pokémon keep watch! Mom also gives 3 with the Wooden Sword.',
     'DEEP_SEA_TOOTH': 'Clamperl evolves into Huntail holding it (level 40 or trade).',
     'DEEP_SEA_SCALE': 'Clamperl evolves into Gorebyss holding it (level 40 or trade).',
     'PRISM_SCALE': 'Feebas evolves into Milotic holding it (level 40 or trade).',
