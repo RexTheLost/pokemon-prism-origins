@@ -13,7 +13,7 @@ SaffronPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 SaffronPokecenter1FTeacherScript:
-	setval TALKER_173 ; quest
+	setval TALKER_175 ; quest
 	callstd QuestTalkScript ; quest
 	special CheckMobileAdapterStatusSpecial
 	iftrue .mobile
@@ -23,7 +23,7 @@ SaffronPokecenter1FTeacherScript:
 	jumptextfaceplayer SaffronPokecenter1FTeacherMobileText
 
 SaffronPokecenter1FFisherScript:
-	setval TALKER_171 ; quest
+	setval TALKER_173 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -41,7 +41,7 @@ SaffronPokecenter1FFisherScript:
 	end
 
 SaffronPokecenter1FYoungsterScript:
-	setval TALKER_172 ; quest
+	setval TALKER_174 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer SaffronPokecenter1FYoungsterText
 

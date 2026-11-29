@@ -133,7 +133,7 @@ EcruteakTinTowerEntranceWanderingSageScript:
 	end
 
 EcruteakTinTowerEntranceGrampsScript:
-	setval TALKER_51 ; quest
+	setval TALKER_53 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer EcruteakTinTowerEntranceGrampsText
 

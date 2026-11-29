@@ -48,7 +48,7 @@ MrPsychicText2:
 
 
 MrPsychicsHousePierreScript: ; hack
-	setval TALKER_132 ; quest
+	setval TALKER_134 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

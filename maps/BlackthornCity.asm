@@ -61,7 +61,7 @@ BlackthornGramps2Script:
 	jumptextfaceplayer BlackthornGrampsGrantsEntryText
 
 BlackthornBlackBeltScript:
-	setval TALKER_87 ; quest
+	setval TALKER_89 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -79,17 +79,17 @@ BlackthornBlackBeltScript:
 	end
 
 BlackthornCooltrainerF1Script:
-	setval TALKER_86 ; quest
+	setval TALKER_88 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer BlackthornCooltrainerF1Text
 
 BlackthornYoungsterScript:
-	setval TALKER_90 ; quest
+	setval TALKER_92 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer BlackthornYoungsterText
 
 BlackthornCooltrainerF2Script:
-	setval TALKER_83 ; quest
+	setval TALKER_85 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer BlackthornCooltrainerF2Text
 

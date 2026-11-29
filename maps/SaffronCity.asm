@@ -19,7 +19,7 @@ SaffronCityFlypointCallback:
 	endcallback
 
 SaffronCityLass1Script:
-	setval TALKER_135 ; quest
+	setval TALKER_137 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -81,7 +81,7 @@ SaffronCityYoungster2Script:
 	jumptextfaceplayer SaffronCityYoungster2Text
 
 SaffronCityLass2Script:
-	setval TALKER_133 ; quest
+	setval TALKER_135 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer SaffronCityLass2Text
 

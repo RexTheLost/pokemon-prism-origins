@@ -216,7 +216,7 @@ TrainerPicnickerGina1:
 .Script:
 	loadvar VAR_CALLERID, PHONE_PICNICKER_GINA
 	endifjustbattled
-	setval TALKER_39 ; quest
+	setval TALKER_41 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	checkflag ENGINE_GINA_READY_FOR_REMATCH

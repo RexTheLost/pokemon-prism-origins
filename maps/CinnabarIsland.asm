@@ -127,7 +127,7 @@ CinnabarIslandSignText:
 	done
 
 CinnabarIslandGroudonGuardScript:
-	setval TALKER_141 ; quest
+	setval TALKER_143 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CinnabarIslandGroudonGuardText
 
@@ -140,6 +140,7 @@ CinnabarIslandGroudonGuardText:
 	cont "ELITE FOUR may"
 	cont "pass."
 	done
+
 
 
 
@@ -158,7 +159,7 @@ CinnabarIsland_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 16,  6, BGEVENT_READ, QuestFind32 ; quest
+	bg_event 16,  1, BGEVENT_READ, QuestFind32 ; quest
 	bg_event 12, 11, BGEVENT_READ, CinnabarIslandPokecenterSign
 	bg_event  9, 11, BGEVENT_READ, CinnabarIslandGymSign
 	bg_event  7,  7, BGEVENT_READ, CinnabarIslandSign

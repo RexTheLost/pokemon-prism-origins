@@ -25,7 +25,7 @@ TrainerPicnickerHope:
 
 .Script:
 	endifjustbattled
-	setval TALKER_112 ; quest
+	setval TALKER_114 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext PicnickerHopeAfterBattleText

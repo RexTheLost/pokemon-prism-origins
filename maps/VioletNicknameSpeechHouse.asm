@@ -12,7 +12,7 @@ VioletNicknameSpeechHouseTeacherScript:
 	jumptextfaceplayer VioletNicknameSpeechHouseTeacherText
 
 VioletNicknameSpeechHouseLassScript:
-	setval TALKER_24 ; quest
+	setval TALKER_26 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer VioletNicknameSpeechHouseLassText
 

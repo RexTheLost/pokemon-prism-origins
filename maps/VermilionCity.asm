@@ -18,7 +18,7 @@ VermilionCityFlypointCallback:
 	endcallback
 
 VermilionCityTeacherScript:
-	setval TALKER_114 ; quest
+	setval TALKER_116 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer VermilionCityTeacherText
 
@@ -270,7 +270,7 @@ VermilionCityPortSignText:
 
 
 VermilionCitySurferScript: ; hack
-	setval TALKER_115 ; quest
+	setval TALKER_117 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

@@ -16,12 +16,12 @@ MahoganyPokecenter1FPokefanMScript:
 	jumptextfaceplayer MahoganyPokecenter1FPokefanMText
 
 MahoganyPokecenter1FYoungsterScript:
-	setval TALKER_78 ; quest
+	setval TALKER_80 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer MahoganyPokecenter1FYoungsterText
 
 MahoganyPokecenter1FCooltrainerFScript:
-	setval TALKER_79 ; quest
+	setval TALKER_81 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer MahoganyPokecenter1FCooltrainerFText
 

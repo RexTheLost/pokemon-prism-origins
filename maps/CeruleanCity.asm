@@ -33,7 +33,7 @@ CeruleanCityCooltrainerMScript:
 	end
 
 CeruleanCitySuperNerdScript:
-	setval TALKER_113 ; quest
+	setval TALKER_115 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CeruleanCitySuperNerdText
 

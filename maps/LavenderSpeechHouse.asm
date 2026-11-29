@@ -29,7 +29,7 @@ LavenderSpeechHousePokefanFText:
 
 
 LavenderSpeechHouseChannelerScript: ; hack
-	setval TALKER_122 ; quest
+	setval TALKER_124 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

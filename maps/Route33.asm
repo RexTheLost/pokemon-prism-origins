@@ -9,7 +9,7 @@ Route33_MapScripts:
 	def_callbacks
 
 Route33LassScript:
-	setval TALKER_28 ; quest
+	setval TALKER_30 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer Route33LassText
 
@@ -206,6 +206,8 @@ Route33TMChargeBeam:
 
 
 
+
+
 QuestFind46:
 	setval FIND_46
 	jumpstd QuestFindScript
@@ -223,8 +225,8 @@ Route33_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 11, 16, BGEVENT_READ, QuestFind48 ; quest
-	bg_event  5, 14, BGEVENT_READ, QuestFind46 ; quest
+	bg_event 11,  3, BGEVENT_READ, QuestFind48 ; quest
+	bg_event 12,  2, BGEVENT_READ, QuestFind46 ; quest
 	bg_event 11, 11, BGEVENT_READ, Route33Sign
 
 	def_object_events

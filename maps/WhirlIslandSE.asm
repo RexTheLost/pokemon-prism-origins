@@ -8,6 +8,7 @@ WhirlIslandSE_MapScripts:
 
 
 
+
 QuestFind16:
 	setval FIND_16
 	jumpstd QuestFindScript
@@ -22,6 +23,6 @@ WhirlIslandSE_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5,  9, BGEVENT_READ, QuestFind16 ; quest
+	bg_event  8, 12, BGEVENT_READ, QuestFind16 ; quest
 
 	def_object_events

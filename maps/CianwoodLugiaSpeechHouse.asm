@@ -10,17 +10,17 @@ CianwoodLugiaSpeechHouse_MapScripts:
 	def_callbacks
 
 CianwoodLugiaSpeechHouseTeacherScript:
-	setval TALKER_69 ; quest
+	setval TALKER_71 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CianwoodLugiaSpeechHouseTeacherText
 
 CianwoodLugiaSpeechHouseLassScript:
-	setval TALKER_70 ; quest
+	setval TALKER_72 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CianwoodLugiaSpeechHouseLassText
 
 CianwoodLugiaSpeechHouseTwinScript:
-	setval TALKER_68 ; quest
+	setval TALKER_70 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CianwoodLugiaSpeechHouseTwinText
 
@@ -68,7 +68,7 @@ CianwoodLugiaSpeechHouseTwinText:
 
 
 CianwoodLugiaSpeechHouseGrampsScript: ; hack
-	setval TALKER_65 ; quest
+	setval TALKER_67 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

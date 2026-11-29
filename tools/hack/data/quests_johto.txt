@@ -51,7 +51,7 @@ QUEST R19 RUMOUR REGIROCK
   FIND RUINS_OF_ALPH_OUTSIDE "rock braille notes"
     HINT "Find the notes in the RUINS."
     SAY "Notes on a dot code. It reads: a giant of rock sleeps here. Ask the guard."
-  TALK RuinsOfAlphOutside:RuinsOfAlphOutsideChamberGuardScript
+  TALK RuinsOfAlphOutside:RuinsOfAlphOutsideRegirockGuardScript
     HINT "Ask the chamber guard."
     SAY "You can read the dots? Then you know. Prove yourself at the LEAGUE first, and the rock chamber is yours."
   VISIT RUINS_OF_ALPH_REGIROCK_CHAMBER e4
@@ -67,7 +67,7 @@ QUEST R20 RUMOUR REGICE
   FIND ICE_PATH_1F "ice braille notes"
     HINT "Find the notes in ICE PATH."
     SAY "Frozen notes on a dot code. It reads: a giant of ice sleeps here. Ask the guard."
-  TALK RuinsOfAlphOutside:RuinsOfAlphOutsideChamberGuardScript
+  TALK RuinsOfAlphOutside:RuinsOfAlphOutsideRegiceGuardScript
     HINT "Ask the chamber guard."
     SAY "The ice chamber? It stays shut until you've beaten the LEAGUE. Come back as CHAMPION."
   VISIT RUINS_OF_ALPH_REGICE_CHAMBER e4
@@ -83,7 +83,7 @@ QUEST R21 RUMOUR REGISTEEL
   FIND MOUNT_MORTAR_1F_INSIDE "steel braille notes"
     HINT "Find the notes in MT. MORTAR."
     SAY "Notes on a dot code. It reads: a giant of steel sleeps here. Ask the guard."
-  TALK RuinsOfAlphOutside:RuinsOfAlphOutsideChamberGuardScript
+  TALK RuinsOfAlphOutside:RuinsOfAlphOutsideRegisteelGuardScript
     HINT "Ask the chamber guard."
     SAY "The steel chamber hums at night. Only a CHAMPION may go in. Beat the LEAGUE first."
   VISIT RUINS_OF_ALPH_REGISTEEL_CHAMBER e4
@@ -827,6 +827,7 @@ QUEST R67 RUMOUR TRAPINCH
 QUEST J28 JOB
   TITLE "A TRAINING PARTNER"
   TEASER "Wanted: a strong trainer to battle."
+  DAILY
   PAY 3000
   BATTLE IndigoPlateauPokecenter1F:IndigoPlateauPokecenter1FCooltrainerMScript COOLTRAINERM BLAKE
     HINT "Battle the cooltrainer in this CENTER."

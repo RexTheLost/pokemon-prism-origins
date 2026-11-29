@@ -40,6 +40,8 @@ DarkCaveVioletEntranceHiddenElixer:
 
 
 
+
+
 QuestFind2:
 	setval FIND_2
 	jumpstd QuestFindScript
@@ -59,8 +61,8 @@ DarkCaveVioletEntrance_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 39, 11, BGEVENT_READ, QuestFind7 ; quest
-	bg_event 26, 15, BGEVENT_READ, QuestFind2 ; quest
+	bg_event 39, 10, BGEVENT_READ, QuestFind7 ; quest
+	bg_event 26, 14, BGEVENT_READ, QuestFind2 ; quest
 	bg_event 26,  3, BGEVENT_ITEM, DarkCaveVioletEntranceHiddenElixer
 
 	def_object_events

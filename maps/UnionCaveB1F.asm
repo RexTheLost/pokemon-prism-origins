@@ -164,16 +164,15 @@ PokemaniacCalvinAfterBattleText:
 
 
 
+
+
+
 QuestFind3:
 	setval FIND_3
 	jumpstd QuestFindScript
 
 QuestFind4:
 	setval FIND_4
-	jumpstd QuestFindScript
-
-QuestFind42:
-	setval FIND_42
 	jumpstd QuestFindScript
 
 UnionCaveB1F_MapEvents:
@@ -189,9 +188,8 @@ UnionCaveB1F_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 27, BGEVENT_READ, QuestFind42 ; quest
-	bg_event  7, 23, BGEVENT_READ, QuestFind4 ; quest
-	bg_event 14,  4, BGEVENT_READ, QuestFind3 ; quest
+	bg_event  0, 26, BGEVENT_READ, QuestFind4 ; quest
+	bg_event 19, 24, BGEVENT_READ, QuestFind3 ; quest
 
 	def_object_events
 	object_event  9,  4, SPRITE_POKEFAN_M, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerHikerPhillip, -1

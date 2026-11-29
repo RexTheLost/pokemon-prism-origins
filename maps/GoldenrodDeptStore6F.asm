@@ -86,7 +86,7 @@ GoldenrodVendingMachine:
 	db "CANCEL@"
 
 GoldenrodDeptStore6FLassScript:
-	setval TALKER_38 ; quest
+	setval TALKER_40 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer GoldenrodDeptStore6FLassText
 
@@ -154,7 +154,7 @@ GoldenrodDeptStore6FDirectoryText:
 
 
 GoldenrodDeptStore6FAkiraScript: ; hack
-	setval TALKER_37 ; quest
+	setval TALKER_39 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

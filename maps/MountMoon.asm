@@ -173,6 +173,11 @@ MountMoonRivalTextLoss:
 
 
 
+
+
+
+
+
 QuestFind26:
 	setval FIND_26
 	jumpstd QuestFindScript
@@ -209,11 +214,11 @@ MountMoon_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 17, 15, BGEVENT_READ, QuestFind88 ; quest
-	bg_event 19,  2, BGEVENT_READ, QuestFind87 ; quest
-	bg_event  2,  5, BGEVENT_READ, QuestFind86 ; quest
-	bg_event  8, 15, BGEVENT_READ, QuestFind85 ; quest
-	bg_event 13, 12, BGEVENT_READ, QuestFind26 ; quest
+	bg_event 17, 14, BGEVENT_READ, QuestFind88 ; quest
+	bg_event 19,  1, BGEVENT_READ, QuestFind87 ; quest
+	bg_event  2,  0, BGEVENT_READ, QuestFind86 ; quest
+	bg_event  8, 17, BGEVENT_READ, QuestFind85 ; quest
+	bg_event 13, 14, BGEVENT_READ, QuestFind26 ; quest
 
 	def_object_events
 	object_event  7,  3, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_MT_MOON_RIVAL

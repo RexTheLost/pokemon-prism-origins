@@ -17,17 +17,17 @@ AzaleaPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 AzaleaPokecenter1FGentlemanScript:
-	setval TALKER_30 ; quest
+	setval TALKER_32 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer AzaleaPokecenter1FGentlemanText
 
 AzaleaPokecenter1FFishingGuruScript:
-	setval TALKER_152 ; quest
+	setval TALKER_154 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer AzaleaPokecenter1FFishingGuruText
 
 AzaleaPokecenter1FPokefanFScript:
-	setval TALKER_34 ; quest
+	setval TALKER_36 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer AzaleaPokecenter1FPokefanFText
 

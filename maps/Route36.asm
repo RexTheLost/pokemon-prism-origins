@@ -124,7 +124,7 @@ Route36FloriaScript:
 	end
 
 Route36RockSmashGuyScript:
-	setval TALKER_49 ; quest
+	setval TALKER_51 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -172,7 +172,7 @@ TrainerSchoolboyAlan1:
 .Script:
 	loadvar VAR_CALLERID, PHONE_SCHOOLBOY_ALAN
 	endifjustbattled
-	setval TALKER_48 ; quest
+	setval TALKER_50 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	checkflag ENGINE_ALAN_READY_FOR_REMATCH
@@ -690,6 +690,8 @@ Route36DawnStoneBall:
 
 
 
+
+
 QuestFind54:
 	setval FIND_54
 	jumpstd QuestFindScript
@@ -712,8 +714,8 @@ Route36_MapEvents:
 	coord_event 22,  7, SCENE_ROUTE36_SUICUNE, Route36SuicuneScript
 
 	def_bg_events
-	bg_event 26, 15, BGEVENT_READ, QuestFind56 ; quest
-	bg_event 25,  0, BGEVENT_READ, QuestFind54 ; quest
+	bg_event 26,  6, BGEVENT_READ, QuestFind56 ; quest
+	bg_event 49,  6, BGEVENT_READ, QuestFind54 ; quest
 	bg_event 29,  1, BGEVENT_READ, Route36TrainerTips2
 	bg_event 45, 11, BGEVENT_READ, RuinsOfAlphNorthSign
 	bg_event 55,  7, BGEVENT_READ, Route36Sign

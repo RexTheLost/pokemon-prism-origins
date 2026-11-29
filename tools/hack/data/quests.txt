@@ -7,6 +7,7 @@
 # QUEST <id> JOB                (pays at its last step)
 #   TITLE "<two lines of 15>"      TEASER "<board box, two lines of 18>"
 #   NEEDS <quest id>               (its steps only work once that one is finished)
+#   DAILY                          (a job: back on its board the day after it's done)
 #   PAY <money> [<ITEM> [<count>]]
 #   step lines, each followed by HINT (the note's checklist line) and SAY (what's said or
 #   shown when the step happens):

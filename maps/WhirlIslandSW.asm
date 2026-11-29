@@ -9,6 +9,8 @@ WhirlIslandSW_MapScripts:
 WhirlIslandSWUltraBall:
 	itemball ULTRA_BALL
 
+
+
 QuestFind62:
 	setval FIND_62
 	jumpstd QuestFindScript
@@ -30,8 +32,8 @@ WhirlIslandSW_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  6, 10, BGEVENT_READ, QuestFind65 ; quest
-	bg_event 14, 14, BGEVENT_READ, QuestFind62 ; quest
+	bg_event 16, 12, BGEVENT_READ, QuestFind65 ; quest
+	bg_event 12, 10, BGEVENT_READ, QuestFind62 ; quest
 
 	def_object_events
 	object_event 15,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, WhirlIslandSWUltraBall, EVENT_WHIRL_ISLAND_SW_ULTRA_BALL

@@ -848,7 +848,7 @@ QuestPay:
 	farcall NapRandomTM ; (wCurTMNum)
 .not_tm
 	ld a, [wQuestEntry + 7]
-	and $7f
+	and $3f ; (without PAY_COINS_F and QUEST_DAILY_F)
 	ld [wItemQuantityChange], a
 	ld hl, wNumItems
 	call ReceiveItem
@@ -1036,12 +1036,32 @@ QuestDropCarried:
 ; ---- the boards' generic quests ------------------------------------------------------------
 
 QuestRefillBoards::
-; from the daily reset (and the first time a board is read): every slot whose own note was
-; pulled down (or that never had one) and is empty gets a generic quest (a seed, 1-255)
+; from the daily reset (and the first time a board is read): finished daily jobs go back on
+; their boards; then every slot whose own note was pulled down (or that never had one) and
+; is empty gets a generic quest (a seed, 1-255)
 	ld hl, wQuestFlags
 	call QuestRead
 	set 0, a
 	call QuestWrite
+	ld a, 1
+.daily
+	ld [wQuestIter], a
+	call LoadQuestEntry
+	ld a, [wQuestEntry + 7]
+	bit QUEST_DAILY_F, a
+	jr z, .next_daily
+	ld a, [wQuestIter]
+	call QuestStateAddr
+	call QuestRead
+	bit QUEST_DONE_F, a
+	jr z, .next_daily
+	xor a
+	call QuestWrite
+.next_daily
+	ld a, [wQuestIter]
+	inc a
+	cp NUM_QUESTS + 1
+	jr c, .daily
 	ld c, 0 ; board
 .board
 	ld b, 0 ; slot

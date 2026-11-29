@@ -53,6 +53,7 @@ class Quest:
         self.needs = None
         self.pay = (0, None, 0)
         self.coins = False
+        self.daily = False
         self.steps = []
 
 
@@ -87,6 +88,8 @@ def parse():
                 setattr(step, word.lower(), text)
             else:
                 setattr(quest, word.lower(), text)
+        elif word == 'DAILY':                    # back on its board each day once done
+            quest.daily = True
         elif word == 'NEEDS':
             quest.needs = rest.strip()
         elif word == 'PAY':
@@ -401,7 +404,7 @@ def main():
         money, item, count = q.pay
         d += ['\tdw %s' % (q.species if q.kind == 'RUMOUR' else 0),
               '\tdb BOARD_%s, %s' % (q.board, 'QUEST_%s' % q.needs if q.needs else 0),
-              '\tdw %d' % money, '\tdb %s, %d' % (item or 'NO_ITEM', count | (0x80 if q.coins else 0)),
+              '\tdw %d' % money, '\tdb %s, %d' % (item or 'NO_ITEM', count | (0x80 if q.coins else 0) | (0x40 if q.daily else 0)),
               '\tdba QuestTitle_%s' % q.id, '\tdba QuestTeaser_%s' % q.id,
               '\tdba QuestSteps_%s' % q.id, '\tdb %d' % len(q.steps)]
     d += ['', 'SECTION "Generic Quests", ROMX', '', 'GenericTable::',

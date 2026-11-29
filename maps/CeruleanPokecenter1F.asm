@@ -12,7 +12,7 @@ CeruleanPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 CeruleanPokecenter1FSuperNerdScript:
-	setval TALKER_164 ; quest
+	setval TALKER_166 ; quest
 	callstd QuestTalkScript ; quest
 	special CheckMobileAdapterStatusSpecial
 	iftrue .mobile
@@ -22,7 +22,7 @@ CeruleanPokecenter1FSuperNerdScript:
 	jumptextfaceplayer CeruleanPokecenter1FSuperNerdText_Mobile
 
 CeruleanPokecenter1FGymGuideScript:
-	setval TALKER_162 ; quest
+	setval TALKER_164 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CeruleanPokecenter1FGymGuideText
 

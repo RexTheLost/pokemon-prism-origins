@@ -15,7 +15,7 @@ ViridianCityFlypointCallback:
 	endcallback
 
 ViridianCityCoffeeGramps:
-	setval TALKER_103 ; quest
+	setval TALKER_105 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -67,7 +67,7 @@ ViridianCityDreamEaterFisher:
 	end
 
 ViridianCityYoungsterScript:
-	setval TALKER_106 ; quest
+	setval TALKER_108 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer ViridianCityYoungsterText
 

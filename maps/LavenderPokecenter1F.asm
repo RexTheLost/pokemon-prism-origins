@@ -13,17 +13,17 @@ LavenderPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 LavenderPokecenter1FGentlemanScript:
-	setval TALKER_167 ; quest
+	setval TALKER_169 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer LavenderPokecenter1FGentlemanText
 
 LavenderPokecenter1FTeacherScript:
-	setval TALKER_165 ; quest
+	setval TALKER_167 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer LavenderPokecenter1FTeacherText
 
 LavenderPokecenter1FYoungsterScript:
-	setval TALKER_168 ; quest
+	setval TALKER_170 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

@@ -7,7 +7,7 @@ DiglettsCave_MapScripts:
 	def_callbacks
 
 DiglettsCavePokefanMScript:
-	setval TALKER_119 ; quest
+	setval TALKER_121 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer DiglettsCavePokefanMText
 
@@ -21,6 +21,9 @@ DiglettsCavePokefanMText:
 	para "ground! That was"
 	line "shocking."
 	done
+
+
+
 
 
 
@@ -54,9 +57,9 @@ DiglettsCave_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 17, 20, BGEVENT_READ, QuestFind96 ; quest
-	bg_event  6, 25, BGEVENT_READ, QuestFind94 ; quest
-	bg_event  0, 34, BGEVENT_READ, QuestFind93 ; quest
+	bg_event 19,  8, BGEVENT_READ, QuestFind96 ; quest
+	bg_event 13, 20, BGEVENT_READ, QuestFind94 ; quest
+	bg_event  9, 28, BGEVENT_READ, QuestFind93 ; quest
 	bg_event  6, 11, BGEVENT_ITEM, DiglettsCaveHiddenMaxRevive
 
 	def_object_events

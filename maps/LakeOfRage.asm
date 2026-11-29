@@ -121,12 +121,12 @@ LakeOfRageGrampsScript:
 	end
 
 LakeOfRageSuperNerdScript:
-	setval TALKER_81 ; quest
+	setval TALKER_83 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer LakeOfRageSuperNerdText
 
 LakeOfRageCooltrainerFScript:
-	setval TALKER_75 ; quest
+	setval TALKER_77 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer LakeOfRageCooltrainerFText
 
@@ -153,7 +153,7 @@ TrainerFisherAndre:
 
 .Script:
 	endifjustbattled
-	setval TALKER_73 ; quest
+	setval TALKER_75 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext FisherAndreAfterBattleText
@@ -166,7 +166,7 @@ TrainerFisherRaymond:
 
 .Script:
 	endifjustbattled
-	setval TALKER_72 ; quest
+	setval TALKER_74 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext FisherRaymondAfterBattleText
@@ -525,6 +525,8 @@ LakeOfRageJirachiText:
 
 
 
+
+
 QuestFind17:
 	setval FIND_17
 	jumpstd QuestFindScript
@@ -543,8 +545,8 @@ LakeOfRage_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 24, 28, BGEVENT_READ, QuestFind18 ; quest
-	bg_event 35, 15, BGEVENT_READ, QuestFind17 ; quest
+	bg_event 24, 27, BGEVENT_READ, QuestFind18 ; quest
+	bg_event 35, 16, BGEVENT_READ, QuestFind17 ; quest
 	bg_event 21, 27, BGEVENT_READ, LakeOfRageSign
 	bg_event 25, 31, BGEVENT_READ, MagikarpHouseSignScript
 	bg_event 11, 28, BGEVENT_ITEM, LakeOfRageHiddenFullRestore

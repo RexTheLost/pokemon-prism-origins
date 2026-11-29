@@ -200,7 +200,7 @@ GoldenrodCityLassScript:
 	jumptextfaceplayer GoldenrodCityLassText
 
 GoldenrodCityGrampsScript:
-	setval TALKER_40 ; quest
+	setval TALKER_42 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer GoldenrodCityGrampsText
 

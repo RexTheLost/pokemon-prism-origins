@@ -13,7 +13,7 @@ VermilionPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 VermilionPokecenter1FFishingGuruScript:
-	setval TALKER_163 ; quest
+	setval TALKER_165 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -31,12 +31,12 @@ VermilionPokecenter1FFishingGuruScript:
 	end
 
 VermilionPokecenter1FSailorScript:
-	setval TALKER_166 ; quest
+	setval TALKER_168 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer VermilionPokecenter1FSailorText
 
 VermilionPokecenter1FBugCatcherScript:
-	setval TALKER_120 ; quest
+	setval TALKER_122 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer VermilionPokecenter1FBugCatcherText
 

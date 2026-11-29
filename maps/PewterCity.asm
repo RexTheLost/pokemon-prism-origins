@@ -16,17 +16,17 @@ PewterCityFlypointCallback:
 	endcallback
 
 PewterCityCooltrainerFScript:
-	setval TALKER_110 ; quest
+	setval TALKER_112 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer PewterCityCooltrainerFText
 
 PewterCityBugCatcherScript:
-	setval TALKER_109 ; quest
+	setval TALKER_111 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer PewterCityBugCatcherText
 
 PewterCityGrampsScript:
-	setval TALKER_108 ; quest
+	setval TALKER_110 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

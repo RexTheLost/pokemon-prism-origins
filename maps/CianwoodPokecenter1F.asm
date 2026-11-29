@@ -13,12 +13,12 @@ CianwoodPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 CianwoodPokecenter1FLassScript:
-	setval TALKER_71 ; quest
+	setval TALKER_73 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CianwoodPokecenter1FLassText
 
 CianwoodGymGuideScript:
-	setval TALKER_158 ; quest
+	setval TALKER_160 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	checkevent EVENT_BEAT_CHUCK
@@ -37,7 +37,7 @@ CianwoodGymGuideScript:
 	end
 
 CianwoodPokecenter1FSuperNerdScript:
-	setval TALKER_67 ; quest
+	setval TALKER_69 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CianwoodPokecenter1FSuperNerdText
 

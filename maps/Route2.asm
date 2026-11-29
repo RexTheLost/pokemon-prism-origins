@@ -18,7 +18,7 @@ TrainerBugCatcherRob:
 
 .Script:
 	endifjustbattled
-	setval TALKER_104 ; quest
+	setval TALKER_106 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext BugCatcherRobAfterBattleText
@@ -156,6 +156,8 @@ Route2TMElectroweb:
 
 
 
+
+
 QuestFind81:
 	setval FIND_81
 	jumpstd QuestFindScript
@@ -177,8 +179,8 @@ Route2_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 18, 41, BGEVENT_READ, QuestFind84 ; quest
-	bg_event 19, 41, BGEVENT_READ, QuestFind81 ; quest
+	bg_event  0, 17, BGEVENT_READ, QuestFind84 ; quest
+	bg_event  8, 48, BGEVENT_READ, QuestFind81 ; quest
 	bg_event  7, 51, BGEVENT_READ, Route2Sign
 	bg_event 11,  9, BGEVENT_READ, Route2DiglettsCaveSign
 	bg_event  7, 23, BGEVENT_ITEM, Route2HiddenMaxEther

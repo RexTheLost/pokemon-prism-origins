@@ -369,7 +369,7 @@ IlexForestCharcoalMasterScript:
 	end
 
 IlexForestHeadbuttGuyScript:
-	setval TALKER_27 ; quest
+	setval TALKER_29 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -392,7 +392,7 @@ TrainerBugCatcherWayne:
 
 .Script:
 	endifjustbattled
-	setval TALKER_31 ; quest
+	setval TALKER_33 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext BugCatcherWayneAfterBattleText
@@ -401,7 +401,7 @@ TrainerBugCatcherWayne:
 	end
 
 IlexForestLassScript:
-	setval TALKER_26 ; quest
+	setval TALKER_28 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer Text_IlexForestLass
 
@@ -947,6 +947,8 @@ BugCatcherWayneAfterBattleText:
 
 
 
+
+
 QuestFind47:
 	setval FIND_47
 	jumpstd QuestFindScript
@@ -966,8 +968,8 @@ IlexForest_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  6, 17, BGEVENT_READ, QuestFind49 ; quest
-	bg_event 27,  4, BGEVENT_READ, QuestFind47 ; quest
+	bg_event 20, 23, BGEVENT_READ, QuestFind49 ; quest
+	bg_event 28, 35, BGEVENT_READ, QuestFind47 ; quest
 	bg_event  3, 17, BGEVENT_READ, IlexForestSignpost
 	bg_event 11,  7, BGEVENT_ITEM, IlexForestHiddenEther
 	bg_event 22, 14, BGEVENT_ITEM, IlexForestHiddenSuperPotion

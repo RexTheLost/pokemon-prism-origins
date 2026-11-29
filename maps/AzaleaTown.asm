@@ -113,7 +113,7 @@ AzaleaTownRocket2Script:
 	jumptextfaceplayer AzaleaTownRocket2Text
 
 AzaleaTownGrampsScript:
-	setval TALKER_32 ; quest
+	setval TALKER_34 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -131,12 +131,12 @@ AzaleaTownGrampsScript:
 	end
 
 AzaleaTownTeacherScript:
-	setval TALKER_25 ; quest
+	setval TALKER_27 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer AzaleaTownTeacherText
 
 AzaleaTownYoungsterScript:
-	setval TALKER_33 ; quest
+	setval TALKER_35 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer AzaleaTownYoungsterText
 
@@ -461,7 +461,7 @@ AzaleaTownIlexForestSignText:
 
 
 AzaleaTownMiraScript: ; hack
-	setval TALKER_29 ; quest
+	setval TALKER_31 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -469,6 +469,8 @@ AzaleaTownMiraScript: ; hack
 	waitbutton
 	closetext
 	end
+
+
 
 
 
@@ -503,8 +505,8 @@ AzaleaTown_MapEvents:
 	coord_event  9,  6, SCENE_AZALEATOWN_KURT_RETURNS_GS_BALL, AzaleaTownCelebiScene
 
 	def_bg_events
-	bg_event 25,  8, BGEVENT_READ, QuestFind12 ; quest
-	bg_event 38, 14, BGEVENT_READ, QuestFind11 ; quest
+	bg_event 24, 10, BGEVENT_READ, QuestFind12 ; quest
+	bg_event 38, 13, BGEVENT_READ, QuestFind11 ; quest
 	bg_event 19,  9, BGEVENT_READ, AzaleaTownSign
 	bg_event 10,  9, BGEVENT_READ, KurtsHouseSign
 	bg_event 14, 15, BGEVENT_READ, AzaleaGymSign

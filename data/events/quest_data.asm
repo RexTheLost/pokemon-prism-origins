@@ -828,7 +828,7 @@ QuestTable::
 	dw 0
 	db BOARD_INDIGO, 0
 	dw 3000
-	db NO_ITEM, 0
+	db NO_ITEM, 64
 	dba QuestTitle_J28
 	dba QuestTeaser_J28
 	dba QuestSteps_J28
@@ -1616,8 +1616,8 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 400
-	db LEMONADE, 1
+	dw 600
+	db FULL_HEAL, 2
 	dba QuestTitle_G_ROUTE32_22
 	dba QuestTeaser_G_ROUTE32_22
 	dba QuestSteps_G_ROUTE32_22
@@ -1625,22 +1625,22 @@ GenericTable::
 	dw 0
 	db BOARD_ROUTE32, 0
 	dw 500
-	db GREAT_BALL, 2
+	db MOOMOO_MILK, 1
 	dba QuestTitle_G_ROUTE32_23
 	dba QuestTeaser_G_ROUTE32_23
 	dba QuestSteps_G_ROUTE32_23
 	db 1
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 800
-	db ETHER, 1
+	dw 600
+	db GREAT_BALL, 2
 	dba QuestTitle_G_ROUTE32_24
 	dba QuestTeaser_G_ROUTE32_24
 	dba QuestSteps_G_ROUTE32_24
 	db 1
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 400
+	dw 800
 	db ETHER, 1
 	dba QuestTitle_G_ROUTE32_25
 	dba QuestTeaser_G_ROUTE32_25
@@ -1648,48 +1648,48 @@ GenericTable::
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 400
-	db SUPER_REPEL, 1
+	dw 500
+	db FRESH_WATER, 1
 	dba QuestTitle_G_ROUTE32_26
 	dba QuestTeaser_G_ROUTE32_26
 	dba QuestSteps_G_ROUTE32_26
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 700
-	db FRESH_WATER, 1
+	dw 300
+	db SUPER_POTION, 3
 	dba QuestTitle_G_ROUTE32_27
 	dba QuestTeaser_G_ROUTE32_27
 	dba QuestSteps_G_ROUTE32_27
-	db 2
+	db 1
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 600
-	db GREAT_BALL, 1
+	dw 800
+	db FRESH_WATER, 3
 	dba QuestTitle_G_ROUTE32_28
 	dba QuestTeaser_G_ROUTE32_28
 	dba QuestSteps_G_ROUTE32_28
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 800
-	db ESCAPE_ROPE, 2
+	dw 400
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_ROUTE32_29
 	dba QuestTeaser_G_ROUTE32_29
 	dba QuestSteps_G_ROUTE32_29
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 500
-	db MOOMOO_MILK, 1
+	dw 800
+	db LOVE_BALL, 1
 	dba QuestTitle_G_ROUTE32_30
 	dba QuestTeaser_G_ROUTE32_30
 	dba QuestSteps_G_ROUTE32_30
 	db 2
 	dw 0
 	db BOARD_ROUTE32, 0
-	dw 800
-	db POKE_BALL, 1
+	dw 400
+	db POKE_BALL, 2
 	dba QuestTitle_G_ROUTE32_31
 	dba QuestTeaser_G_ROUTE32_31
 	dba QuestSteps_G_ROUTE32_31
@@ -1697,23 +1697,23 @@ GenericTable::
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 800
-	db LEVEL_BALL, 1
+	db HYPER_POTION, 1
 	dba QuestTitle_G_VIOLET_0
 	dba QuestTeaser_G_VIOLET_0
 	dba QuestSteps_G_VIOLET_0
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 800
-	db GOLD_BERRY, 1
+	dw 600
+	db REVIVE, 1
 	dba QuestTitle_G_VIOLET_1
 	dba QuestTeaser_G_VIOLET_1
 	dba QuestSteps_G_VIOLET_1
 	db 1
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 300
-	db HYPER_POTION, 1
+	dw 800
+	db BERRY, 1
 	dba QuestTitle_G_VIOLET_2
 	dba QuestTeaser_G_VIOLET_2
 	dba QuestSteps_G_VIOLET_2
@@ -1721,135 +1721,135 @@ GenericTable::
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 700
-	db AWAKENING, 1
+	db REVIVE, 1
 	dba QuestTitle_G_VIOLET_3
 	dba QuestTeaser_G_VIOLET_3
 	dba QuestSteps_G_VIOLET_3
-	db 1
+	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 400
-	db X_DEFEND, 1
+	dw 800
+	db FAST_BALL, 1
 	dba QuestTitle_G_VIOLET_4
 	dba QuestTeaser_G_VIOLET_4
 	dba QuestSteps_G_VIOLET_4
 	db 1
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 700
-	db ESCAPE_ROPE, 3
+	dw 400
+	db SODA_POP, 3
 	dba QuestTitle_G_VIOLET_5
 	dba QuestTeaser_G_VIOLET_5
 	dba QuestSteps_G_VIOLET_5
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 600
-	db REPEL, 1
+	dw 800
+	db ANTIDOTE, 3
 	dba QuestTitle_G_VIOLET_6
 	dba QuestTeaser_G_VIOLET_6
 	dba QuestSteps_G_VIOLET_6
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 600
-	db HYPER_POTION, 1
+	dw 800
+	db POTION, 3
 	dba QuestTitle_G_VIOLET_7
 	dba QuestTeaser_G_VIOLET_7
 	dba QuestSteps_G_VIOLET_7
 	db 1
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 600
-	db LURE_BALL, 1
+	dw 500
+	db SUPER_POTION, 2
 	dba QuestTitle_G_VIOLET_8
 	dba QuestTeaser_G_VIOLET_8
 	dba QuestSteps_G_VIOLET_8
+	db 3
+	dw 0
+	db BOARD_VIOLET, 0
+	dw 600
+	db X_DEFEND, 1
+	dba QuestTitle_G_VIOLET_9
+	dba QuestTeaser_G_VIOLET_9
+	dba QuestSteps_G_VIOLET_9
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 800
-	db LEVEL_BALL, 1
-	dba QuestTitle_G_VIOLET_9
-	dba QuestTeaser_G_VIOLET_9
-	dba QuestSteps_G_VIOLET_9
-	db 3
-	dw 0
-	db BOARD_VIOLET, 0
-	dw 300
-	db ETHER, 1
+	db SUPER_REPEL, 1
 	dba QuestTitle_G_VIOLET_10
 	dba QuestTeaser_G_VIOLET_10
 	dba QuestSteps_G_VIOLET_10
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 500
-	db FAST_BALL, 1
+	dw 300
+	db HYPER_POTION, 1
 	dba QuestTitle_G_VIOLET_11
 	dba QuestTeaser_G_VIOLET_11
 	dba QuestSteps_G_VIOLET_11
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 300
-	db SUPER_REPEL, 1
+	dw 700
+	db FULL_HEAL, 3
 	dba QuestTitle_G_VIOLET_12
 	dba QuestTeaser_G_VIOLET_12
 	dba QuestSteps_G_VIOLET_12
 	db 3
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 300
-	db PARLYZ_HEAL, 2
+	dw 700
+	db X_ATTACK, 1
 	dba QuestTitle_G_VIOLET_13
 	dba QuestTeaser_G_VIOLET_13
 	dba QuestSteps_G_VIOLET_13
 	db 3
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 300
-	db SUPER_REPEL, 1
+	dw 500
+	db X_ATTACK, 1
 	dba QuestTitle_G_VIOLET_14
 	dba QuestTeaser_G_VIOLET_14
 	dba QuestSteps_G_VIOLET_14
-	db 3
+	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 500
-	db AWAKENING, 1
+	dw 600
+	db MOON_BALL, 1
 	dba QuestTitle_G_VIOLET_15
 	dba QuestTeaser_G_VIOLET_15
 	dba QuestSteps_G_VIOLET_15
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 400
-	db FAST_BALL, 1
+	dw 300
+	db BERRY, 1
 	dba QuestTitle_G_VIOLET_16
 	dba QuestTeaser_G_VIOLET_16
 	dba QuestSteps_G_VIOLET_16
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 300
-	db SODA_POP, 1
+	dw 800
+	db HYPER_POTION, 1
 	dba QuestTitle_G_VIOLET_17
 	dba QuestTeaser_G_VIOLET_17
 	dba QuestSteps_G_VIOLET_17
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 700
-	db PARLYZ_HEAL, 1
+	dw 400
+	db ULTRA_BALL, 1
 	dba QuestTitle_G_VIOLET_18
 	dba QuestTeaser_G_VIOLET_18
 	dba QuestSteps_G_VIOLET_18
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 400
-	db ETHER, 1
+	dw 500
+	db SODA_POP, 2
 	dba QuestTitle_G_VIOLET_19
 	dba QuestTeaser_G_VIOLET_19
 	dba QuestSteps_G_VIOLET_19
@@ -1857,15 +1857,15 @@ GenericTable::
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 500
-	db MOOMOO_MILK, 1
+	db MAX_REPEL, 1
 	dba QuestTitle_G_VIOLET_20
 	dba QuestTeaser_G_VIOLET_20
 	dba QuestSteps_G_VIOLET_20
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 500
-	db PARLYZ_HEAL, 1
+	dw 400
+	db REPEL, 3
 	dba QuestTitle_G_VIOLET_21
 	dba QuestTeaser_G_VIOLET_21
 	dba QuestSteps_G_VIOLET_21
@@ -1873,7 +1873,7 @@ GenericTable::
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 300
-	db LEVEL_BALL, 1
+	db FRESH_WATER, 1
 	dba QuestTitle_G_VIOLET_22
 	dba QuestTeaser_G_VIOLET_22
 	dba QuestSteps_G_VIOLET_22
@@ -1881,7 +1881,7 @@ GenericTable::
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 700
-	db HYPER_POTION, 1
+	db POKE_BALL, 2
 	dba QuestTitle_G_VIOLET_23
 	dba QuestTeaser_G_VIOLET_23
 	dba QuestSteps_G_VIOLET_23
@@ -1889,38 +1889,38 @@ GenericTable::
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 500
-	db ANTIDOTE, 1
+	db MAX_REPEL, 1
 	dba QuestTitle_G_VIOLET_24
 	dba QuestTeaser_G_VIOLET_24
 	dba QuestSteps_G_VIOLET_24
-	db 3
+	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 400
-	db FRESH_WATER, 1
+	dw 800
+	db REVIVE, 1
 	dba QuestTitle_G_VIOLET_25
 	dba QuestTeaser_G_VIOLET_25
 	dba QuestSteps_G_VIOLET_25
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 400
-	db GREAT_BALL, 1
+	dw 300
+	db ETHER, 1
 	dba QuestTitle_G_VIOLET_26
 	dba QuestTeaser_G_VIOLET_26
 	dba QuestSteps_G_VIOLET_26
-	db 2
+	db 3
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 400
-	db MOOMOO_MILK, 1
+	db FULL_HEAL, 3
 	dba QuestTitle_G_VIOLET_27
 	dba QuestTeaser_G_VIOLET_27
 	dba QuestSteps_G_VIOLET_27
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 500
+	dw 800
 	db ULTRA_BALL, 1
 	dba QuestTitle_G_VIOLET_28
 	dba QuestTeaser_G_VIOLET_28
@@ -1928,8 +1928,8 @@ GenericTable::
 	db 1
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 300
-	db X_DEFEND, 1
+	dw 500
+	db FRESH_WATER, 1
 	dba QuestTitle_G_VIOLET_29
 	dba QuestTeaser_G_VIOLET_29
 	dba QuestSteps_G_VIOLET_29
@@ -1937,15 +1937,15 @@ GenericTable::
 	dw 0
 	db BOARD_VIOLET, 0
 	dw 300
-	db ETHER, 1
+	db HYPER_POTION, 1
 	dba QuestTitle_G_VIOLET_30
 	dba QuestTeaser_G_VIOLET_30
 	dba QuestSteps_G_VIOLET_30
 	db 2
 	dw 0
 	db BOARD_VIOLET, 0
-	dw 500
-	db X_SPEED, 1
+	dw 300
+	db GREAT_BALL, 2
 	dba QuestTitle_G_VIOLET_31
 	dba QuestTeaser_G_VIOLET_31
 	dba QuestSteps_G_VIOLET_31
@@ -11162,12 +11162,11 @@ QuestSay_G_ROUTE32_11_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "scientist in RUINS"
-	cont "OF ALPH RESEARCH"
-	cont "CENTER."
+	cont "trainer in RUINS"
+	cont "OF ALPH OUTSIDE."
 	prompt
 QuestHint_G_ROUTE32_11_2:
-	db "Take it to the<LF>scientist.@"
+	db "Take it to the<LF>trainer.@"
 QuestSay_G_ROUTE32_11_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11348,11 +11347,11 @@ QuestSay_G_ROUTE32_19_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "scientist in RUINS"
-	cont "OF ALPH OUTSIDE."
+	cont "gentleman in the"
+	cont "VIOLET CENTER."
 	prompt
 QuestHint_G_ROUTE32_19_2:
-	db "Take it to the<LF>scientist.@"
+	db "Take it to the<LF>gentleman.@"
 QuestSay_G_ROUTE32_19_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11404,11 +11403,11 @@ QuestSay_G_ROUTE32_21_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "trainer in RUINS"
-	cont "OF ALPH OUTSIDE."
+	cont "gentleman in the"
+	cont "VIOLET CENTER."
 	prompt
 QuestHint_G_ROUTE32_21_2:
-	db "Take it to the<LF>trainer.@"
+	db "Take it to the<LF>gentleman.@"
 QuestSay_G_ROUTE32_21_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11421,7 +11420,7 @@ QuestTeaser_G_ROUTE32_21:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE32_22_1:
-	db "Ask<LF>FIREBREATHER<LF>RAY.@"
+	db "Ask FISHER<LF>RALPH.@"
 QuestSay_G_ROUTE32_22_1:
 	text "There are huge"
 	line "footprints on"
@@ -11439,7 +11438,7 @@ QuestSay_G_ROUTE32_22_2:
 	cont "feet."
 	prompt
 QuestHint_G_ROUTE32_22_3:
-	db "Tell<LF>FIREBREATHER<LF>RAY.@"
+	db "Tell FISHER<LF>RALPH.@"
 QuestSay_G_ROUTE32_22_3:
 	text "Tiny feet in big"
 	line "leaves? Ha!"
@@ -11452,61 +11451,61 @@ QuestTeaser_G_ROUTE32_22:
 	db "Giant footprints?!@"
 
 QuestHint_G_ROUTE32_23_1:
-	db "Show CAMPER<LF>ROLAND an ONIX.@"
+	db "Show HIKER<LF>PHILLIP a<LF>HOPPIP.@"
 QuestSay_G_ROUTE32_23_1:
-	text "An ONIX! I have"
+	text "A HOPPIP! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ROUTE32_23:
-	db "SHOW ME AN ONIX@"
+	db "SHOW ME A<LF>HOPPIP@"
 QuestTeaser_G_ROUTE32_23:
-	db "Wanted: a look at<LF>an ONIX.@"
+	db "Wanted: a look at<LF>a HOPPIP.@"
 
 QuestHint_G_ROUTE32_24_1:
-	db "Show FISHER<LF>RALPH a<LF>RATTATA.@"
+	db "Show FISHER<LF>JUSTIN an ONIX.@"
 QuestSay_G_ROUTE32_24_1:
-	text "A RATTATA! I have"
+	text "An ONIX! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_ROUTE32_24:
-	db "SHOW ME A<LF>RATTATA@"
+	db "SHOW ME AN ONIX@"
 QuestTeaser_G_ROUTE32_24:
-	db "Wanted: a look at<LF>a RATTATA.@"
+	db "Wanted: a look at<LF>an ONIX.@"
 
 QuestHint_G_ROUTE32_25_1:
-	db "Knock out 4<LF>WOOPER on UNION<LF>CAVE.@"
+	db "Knock out 8<LF>ONIX on UNION<LF>CAVE.@"
 QuestSay_G_ROUTE32_25_1:
 	text "That is enough"
-	line "WOOPER for now."
+	line "ONIX for now."
 	prompt
 QuestHint_G_ROUTE32_25_2:
-	db "Report to<LF>CAMPER ROLAND.@"
+	db "Report to<LF>FISHER RALPH.@"
 QuestSay_G_ROUTE32_25_2:
 	text "You calmed the"
-	line "WOOPER down? Thank"
+	line "ONIX down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_ROUTE32_25:
-	db "4 WOOPER<LF>TROUBLE@"
+	db "8 ONIX TROUBLE@"
 QuestTeaser_G_ROUTE32_25:
-	db "Too many WOOPER on<LF>UNION CAVE!@"
+	db "Too many ONIX on<LF>UNION CAVE!@"
 
 QuestHint_G_ROUTE32_26_1:
-	db "Get the parcel<LF>from the<LF>fishing guru.@"
+	db "Get the parcel<LF>from FISHER<LF>HENRY.@"
 QuestSay_G_ROUTE32_26_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "fisher in RUINS OF"
-	cont "ALPH OUTSIDE."
+	cont "scientist in RUINS"
+	cont "OF ALPH OUTSIDE."
 	prompt
 QuestHint_G_ROUTE32_26_2:
-	db "Take it to the<LF>fisher.@"
+	db "Take it to the<LF>scientist.@"
 QuestSay_G_ROUTE32_26_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11519,39 +11518,29 @@ QuestTeaser_G_ROUTE32_26:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_ROUTE32_27_1:
-	db "Get the parcel<LF>from CAMPER<LF>ROLAND.@"
+	db "Show the<LF>fishing guru a<LF>RATTATA.@"
 QuestSay_G_ROUTE32_27_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "scientist in RUINS"
-	cont "OF ALPH RESEARCH"
-	cont "CENTER."
-	prompt
-QuestHint_G_ROUTE32_27_2:
-	db "Take it to the<LF>scientist.@"
-QuestSay_G_ROUTE32_27_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "A RATTATA! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_ROUTE32_27:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "SHOW ME A<LF>RATTATA@"
 QuestTeaser_G_ROUTE32_27:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Wanted: a look at<LF>a RATTATA.@"
 
 QuestHint_G_ROUTE32_28_1:
-	db "Ask the trainer<LF>in the ROUTE 32<LF>CENTER.@"
+	db "Ask CAMPER<LF>ROLAND.@"
 QuestSay_G_ROUTE32_28_1:
 	text "I would love to"
-	line "raise a HOOTHOOT"
+	line "raise a SANDSHREW"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_ROUTE32_28_2:
-	db "Bring the<LF>trainer a<LF>HOOTHOOT EGG.@"
+	db "Bring CAMPER<LF>ROLAND a<LF>SANDSHREW EGG.@"
 QuestSay_G_ROUTE32_28_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -11562,19 +11551,19 @@ QuestSay_G_ROUTE32_28_2:
 QuestTitle_G_ROUTE32_28:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_ROUTE32_28:
-	db "Wanted: a HOOTHOOT<LF>EGG.@"
+	db "Wanted: a<LF>SANDSHREW EGG.@"
 
 QuestHint_G_ROUTE32_29_1:
-	db "Ask FISHER<LF>HENRY.@"
+	db "Ask HIKER<LF>DANIEL.@"
 QuestSay_G_ROUTE32_29_1:
 	text "I would love to"
-	line "raise an ONIX from"
-	cont "an EGG. The"
+	line "raise a WINGULL"
+	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_ROUTE32_29_2:
-	db "Bring FISHER<LF>HENRY an ONIX<LF>EGG.@"
+	db "Bring HIKER<LF>DANIEL a<LF>WINGULL EGG.@"
 QuestSay_G_ROUTE32_29_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -11585,19 +11574,19 @@ QuestSay_G_ROUTE32_29_2:
 QuestTitle_G_ROUTE32_29:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_ROUTE32_29:
-	db "Wanted: an ONIX<LF>EGG.@"
+	db "Wanted: a WINGULL<LF>EGG.@"
 
 QuestHint_G_ROUTE32_30_1:
-	db "Ask the fishing<LF>guru in OLIVINE<LF>PORT.@"
+	db "Ask CAMPER<LF>ROLAND.@"
 QuestSay_G_ROUTE32_30_1:
 	text "I would love to"
-	line "raise an EKANS"
-	cont "from an EGG. The"
+	line "raise a ZUBAT from"
+	cont "an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_ROUTE32_30_2:
-	db "Bring the<LF>fishing guru an<LF>EKANS EGG.@"
+	db "Bring CAMPER<LF>ROLAND a ZUBAT<LF>EGG.@"
 QuestSay_G_ROUTE32_30_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -11608,45 +11597,44 @@ QuestSay_G_ROUTE32_30_2:
 QuestTitle_G_ROUTE32_30:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_ROUTE32_30:
-	db "Wanted: an EKANS<LF>EGG.@"
+	db "Wanted: a ZUBAT<LF>EGG.@"
 
 QuestHint_G_ROUTE32_31_1:
-	db "Ask FISHER<LF>RALPH.@"
+	db "Ask CAMPER<LF>ROLAND.@"
 QuestSay_G_ROUTE32_31_1:
-	text "I lost my glasses"
-	line "on UNION CAVE."
+	text "I lost my lucky"
+	line "hat on ROUTE 32."
 	cont "Could you look for"
 	cont "it?"
 	prompt
 QuestHint_G_ROUTE32_31_2:
-	db "Search UNION<LF>CAVE for the<LF>glasses.@"
+	db "Search ROUTE 32<LF>for the lucky<LF>hat.@"
 QuestSay_G_ROUTE32_31_2:
-	text "Found it! A"
-	line "glasses, just like"
-	cont "the note said."
+	text "Found it! A lucky"
+	line "hat, just like the"
+	cont "note said."
 	prompt
 QuestHint_G_ROUTE32_31_3:
-	db "Return it to<LF>FISHER RALPH.@"
+	db "Return it to<LF>CAMPER ROLAND.@"
 QuestSay_G_ROUTE32_31_3:
-	text "My glasses! Thank"
-	line "you so much!"
+	text "My lucky hat!"
+	line "Thank you so much!"
 	prompt
 QuestTitle_G_ROUTE32_31:
-	db "LOST: MY<LF>GLASSES@"
+	db "LOST: MY LUCKY<LF>HAT@"
 QuestTeaser_G_ROUTE32_31:
-	db "Lost: a glasses on<LF>UNION CAVE.@"
+	db "Lost: a lucky hat<LF>on ROUTE 32.@"
 
 QuestHint_G_VIOLET_0_1:
-	db "Get the parcel<LF>from the<LF>fisher.@"
+	db "Get the parcel<LF>from the<LF>gentleman.@"
 QuestSay_G_VIOLET_0_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "guy in ILEX"
-	cont "FOREST."
+	cont "teacher in AZALEA."
 	prompt
 QuestHint_G_VIOLET_0_2:
-	db "Take it to the<LF>guy in ILEX<LF>FOREST.@"
+	db "Take it to the<LF>teacher in<LF>AZALEA.@"
 QuestSay_G_VIOLET_0_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11659,29 +11647,29 @@ QuestTeaser_G_VIOLET_0:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIOLET_1_1:
-	db "Show the girl a<LF>TEDDIURSA.@"
+	db "Show the boy a<LF>SWINUB.@"
 QuestSay_G_VIOLET_1_1:
-	text "A TEDDIURSA! I"
-	line "have wanted to see"
-	cont "one up close."
-	cont "Thank you!"
+	text "A SWINUB! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_VIOLET_1:
-	db "SHOW ME A<LF>TEDDIURSA@"
+	db "SHOW ME A<LF>SWINUB@"
 QuestTeaser_G_VIOLET_1:
-	db "Wanted: a look at<LF>a TEDDIURSA.@"
+	db "Wanted: a look at<LF>a SWINUB.@"
 
 QuestHint_G_VIOLET_2_1:
-	db "Ask the fisher<LF>in RUINS OF<LF>ALPH OUTSIDE.@"
+	db "Ask the girl in<LF>a VIOLET house.@"
 QuestSay_G_VIOLET_2_1:
 	text "I would love to"
-	line "raise a BALTOY"
+	line "raise a SMEARGLE"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_VIOLET_2_2:
-	db "Bring the<LF>fisher a BALTOY<LF>EGG.@"
+	db "Bring the girl<LF>a SMEARGLE EGG.@"
 QuestSay_G_VIOLET_2_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -11692,44 +11680,53 @@ QuestSay_G_VIOLET_2_2:
 QuestTitle_G_VIOLET_2:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_VIOLET_2:
-	db "Wanted: a BALTOY<LF>EGG.@"
+	db "Wanted: a SMEARGLE<LF>EGG.@"
 
 QuestHint_G_VIOLET_3_1:
-	db "Show the boy a<LF>SNORUNT.@"
+	db "Get the parcel<LF>from the kid.@"
 QuestSay_G_VIOLET_3_1:
-	text "A SNORUNT! I have"
-	line "wanted to see one"
-	cont "up close. Thank"
-	cont "you!"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "teacher in AZALEA."
+	prompt
+QuestHint_G_VIOLET_3_2:
+	db "Take it to the<LF>teacher in<LF>AZALEA.@"
+QuestSay_G_VIOLET_3_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_VIOLET_3:
-	db "SHOW ME A<LF>SNORUNT@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_VIOLET_3:
-	db "Wanted: a look at<LF>a SNORUNT.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIOLET_4_1:
-	db "Show the<LF>trainer a<LF>GOLBAT.@"
+	db "Show the fisher<LF>a MEDITITE.@"
 QuestSay_G_VIOLET_4_1:
-	text "A GOLBAT! I have"
+	text "A MEDITITE! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VIOLET_4:
-	db "SHOW ME A<LF>GOLBAT@"
+	db "SHOW ME A<LF>MEDITITE@"
 QuestTeaser_G_VIOLET_4:
-	db "Wanted: a look at<LF>a GOLBAT.@"
+	db "Wanted: a look at<LF>a MEDITITE.@"
 
 QuestHint_G_VIOLET_5_1:
-	db "Get the parcel<LF>from the girl.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_VIOLET_5_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "girl on ROUTE 33."
+	cont "guy in ILEX"
+	cont "FOREST."
 	prompt
 QuestHint_G_VIOLET_5_2:
-	db "Take it to the<LF>girl on ROUTE<LF>33.@"
+	db "Take it to the<LF>guy in ILEX<LF>FOREST.@"
 QuestSay_G_VIOLET_5_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11742,16 +11739,16 @@ QuestTeaser_G_VIOLET_5:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIOLET_6_1:
-	db "Ask the boy in<LF>the VIOLET<LF>CENTER.@"
+	db "Ask the kid in<LF>the VIOLET<LF>CENTER.@"
 QuestSay_G_VIOLET_6_1:
 	text "I would love to"
-	line "raise a DUNSPARCE"
+	line "raise a SNORUNT"
 	cont "from an EGG. The"
 	cont "DAY-CARE can help"
 	cont "you."
 	prompt
 QuestHint_G_VIOLET_6_2:
-	db "Bring the boy a<LF>DUNSPARCE EGG.@"
+	db "Bring the kid a<LF>SNORUNT EGG.@"
 QuestSay_G_VIOLET_6_2:
 	text "This EGG is just"
 	line "right! I will"
@@ -11762,225 +11759,220 @@ QuestSay_G_VIOLET_6_2:
 QuestTitle_G_VIOLET_6:
 	db "WANTED: AN EGG@"
 QuestTeaser_G_VIOLET_6:
-	db "Wanted: a<LF>DUNSPARCE EGG.@"
+	db "Wanted: a SNORUNT<LF>EGG.@"
 
 QuestHint_G_VIOLET_7_1:
-	db "Show the kid a<LF>DUNSPARCE.@"
+	db "Show the girl a<LF>MEDITITE.@"
 QuestSay_G_VIOLET_7_1:
-	text "A DUNSPARCE! I"
-	line "have wanted to see"
-	cont "one up close."
-	cont "Thank you!"
+	text "A MEDITITE! I have"
+	line "wanted to see one"
+	cont "up close. Thank"
+	cont "you!"
 	prompt
 QuestTitle_G_VIOLET_7:
-	db "SHOW ME A<LF>DUNSPARCE@"
+	db "SHOW ME A<LF>MEDITITE@"
 QuestTeaser_G_VIOLET_7:
-	db "Wanted: a look at<LF>a DUNSPARCE.@"
+	db "Wanted: a look at<LF>a MEDITITE.@"
 
 QuestHint_G_VIOLET_8_1:
 	db "Ask the<LF>scientist.@"
 QuestSay_G_VIOLET_8_1:
-	text "I packed a picnic"
-	line "but forgot the"
-	cont "best part: a"
-	cont "BERRY. Could you"
-	cont "bring one?"
+	text "There are huge"
+	line "footprints on"
+	cont "RUINS OF ALPH"
+	cont "OUTSIDE! Could you"
+	cont "see what made"
+	cont "them?"
 	prompt
 QuestHint_G_VIOLET_8_2:
-	db "Bring the<LF>scientist a<LF>BERRY.@"
+	db "Go look on<LF>RUINS OF ALPH<LF>OUTSIDE.@"
 QuestSay_G_VIOLET_8_2:
-	text "Now it is a real"
-	line "picnic! Share this"
-	cont "with your POKéMON."
+	text "The footprints"
+	line "lead to a tiny"
+	cont "POKéMON wearing"
+	cont "big leaves on its"
+	cont "feet."
+	prompt
+QuestHint_G_VIOLET_8_3:
+	db "Tell the<LF>scientist.@"
+QuestSay_G_VIOLET_8_3:
+	text "Tiny feet in big"
+	line "leaves? Ha!"
+	cont "Mystery solved."
+	cont "Thanks!"
 	prompt
 QuestTitle_G_VIOLET_8:
-	db "PICNIC FOR ONE@"
+	db "FOOTPRINT<LF>MYSTERY@"
 QuestTeaser_G_VIOLET_8:
-	db "My picnic needs<LF>one more thing.@"
+	db "Giant footprints?!@"
 
 QuestHint_G_VIOLET_9_1:
-	db "Ask the<LF>scientist.@"
+	db "Ask the trainer<LF>in RUINS OF<LF>ALPH OUTSIDE.@"
 QuestSay_G_VIOLET_9_1:
-	text "I lost my glasses"
-	line "on ICE PATH. Could"
-	cont "you look for it?"
+	text "I want a POKéMON"
+	line "friend. Is a"
+	cont "RATICATE nice?"
+	cont "Show me yours,"
+	cont "please!"
 	prompt
 QuestHint_G_VIOLET_9_2:
-	db "Search ICE PATH<LF>for the<LF>glasses.@"
+	db "Show the<LF>trainer a<LF>RATICATE.@"
 QuestSay_G_VIOLET_9_2:
-	text "Found it! A"
-	line "glasses, just like"
-	cont "the note said."
-	prompt
-QuestHint_G_VIOLET_9_3:
-	db "Return it to<LF>the scientist.@"
-QuestSay_G_VIOLET_9_3:
-	text "My glasses! Thank"
-	line "you so much!"
+	text "It is so friendly!"
+	line "I want one now."
+	cont "Thanks for showing"
+	cont "me!"
 	prompt
 QuestTitle_G_VIOLET_9:
-	db "LOST: MY<LF>GLASSES@"
+	db "BEST FRIENDS@"
 QuestTeaser_G_VIOLET_9:
-	db "Lost: a glasses on<LF>ICE PATH.@"
+	db "Is a RATICATE a<LF>good friend?@"
 
 QuestHint_G_VIOLET_10_1:
-	db "Knock out 8<LF>DELIBIRD on ICE<LF>PATH.@"
+	db "Knock out 4<LF>ZUBAT on ICE<LF>PATH.@"
 QuestSay_G_VIOLET_10_1:
 	text "That is enough"
-	line "DELIBIRD for now."
+	line "ZUBAT for now."
 	prompt
 QuestHint_G_VIOLET_10_2:
 	db "Report to the<LF>fisher.@"
 QuestSay_G_VIOLET_10_2:
 	text "You calmed the"
-	line "DELIBIRD down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
+	line "ZUBAT down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
 	prompt
 QuestTitle_G_VIOLET_10:
-	db "8 DELIBIRD<LF>TROUBLE@"
+	db "4 ZUBAT TROUBLE@"
 QuestTeaser_G_VIOLET_10:
-	db "Too many DELIBIRD<LF>on ICE PATH!@"
+	db "Too many ZUBAT on<LF>ICE PATH!@"
 
 QuestHint_G_VIOLET_11_1:
-	db "Get the parcel<LF>from the boy.@"
+	db "Ask the trainer<LF>in RUINS OF<LF>ALPH OUTSIDE.@"
 QuestSay_G_VIOLET_11_1:
+	text "I paint POKéMON,"
+	line "and I need a"
+	cont "RATTATA to sit for"
+	cont "me. Will yours"
+	cont "pose?"
+	prompt
+QuestHint_G_VIOLET_11_2:
+	db "Show the<LF>trainer a<LF>RATTATA.@"
+QuestSay_G_VIOLET_11_2:
+	text "Hold still…"
+	line "perfect! A"
+	cont "masterpiece. Here"
+	cont "is your model fee."
+	prompt
+QuestTitle_G_VIOLET_11:
+	db "POKéMON<LF>PORTRAIT@"
+QuestTeaser_G_VIOLET_11:
+	db "Painter wants a<LF>RATTATA model.@"
+
+QuestHint_G_VIOLET_12_1:
+	db "Ask the<LF>scientist.@"
+QuestSay_G_VIOLET_12_1:
+	text "I lost my compass"
+	line "on ICE PATH. Could"
+	cont "you look for it?"
+	prompt
+QuestHint_G_VIOLET_12_2:
+	db "Search ICE PATH<LF>for the<LF>compass.@"
+QuestSay_G_VIOLET_12_2:
+	text "Found it! A"
+	line "compass, just like"
+	cont "the note said."
+	prompt
+QuestHint_G_VIOLET_12_3:
+	db "Return it to<LF>the scientist.@"
+QuestSay_G_VIOLET_12_3:
+	text "My compass! Thank"
+	line "you so much!"
+	prompt
+QuestTitle_G_VIOLET_12:
+	db "LOST: MY<LF>COMPASS@"
+QuestTeaser_G_VIOLET_12:
+	db "Lost: a compass on<LF>ICE PATH.@"
+
+QuestHint_G_VIOLET_13_1:
+	db "Ask the<LF>scientist.@"
+QuestSay_G_VIOLET_13_1:
+	text "I lost my glasses"
+	line "on ICE PATH. Could"
+	cont "you look for it?"
+	prompt
+QuestHint_G_VIOLET_13_2:
+	db "Search ICE PATH<LF>for the<LF>glasses.@"
+QuestSay_G_VIOLET_13_2:
+	text "Found it! A"
+	line "glasses, just like"
+	cont "the note said."
+	prompt
+QuestHint_G_VIOLET_13_3:
+	db "Return it to<LF>the scientist.@"
+QuestSay_G_VIOLET_13_3:
+	text "My glasses! Thank"
+	line "you so much!"
+	prompt
+QuestTitle_G_VIOLET_13:
+	db "LOST: MY<LF>GLASSES@"
+QuestTeaser_G_VIOLET_13:
+	db "Lost: a glasses on<LF>ICE PATH.@"
+
+QuestHint_G_VIOLET_14_1:
+	db "Get the parcel<LF>from the<LF>scientist.@"
+QuestSay_G_VIOLET_14_1:
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "girl on ROUTE 33."
+	prompt
+QuestHint_G_VIOLET_14_2:
+	db "Take it to the<LF>girl on ROUTE<LF>33.@"
+QuestSay_G_VIOLET_14_2:
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
+	prompt
+QuestTitle_G_VIOLET_14:
+	db "PLEASE DELIVER<LF>A PARCEL@"
+QuestTeaser_G_VIOLET_14:
+	db "Wanted: someone to<LF>carry a parcel.@"
+
+
+SECTION "Quest Text 10", ROMX
+
+QuestHint_G_VIOLET_15_1:
+	db "Knock out 6<LF>ZUBAT on ICE<LF>PATH.@"
+QuestSay_G_VIOLET_15_1:
+	text "That is enough"
+	line "ZUBAT for now."
+	prompt
+QuestHint_G_VIOLET_15_2:
+	db "Report to the<LF>scientist.@"
+QuestSay_G_VIOLET_15_2:
+	text "You calmed the"
+	line "ZUBAT down? Thank"
+	cont "you! Things will"
+	cont "be quiet again."
+	prompt
+QuestTitle_G_VIOLET_15:
+	db "6 ZUBAT TROUBLE@"
+QuestTeaser_G_VIOLET_15:
+	db "Too many ZUBAT on<LF>ICE PATH!@"
+
+QuestHint_G_VIOLET_16_1:
+	db "Get the parcel<LF>from the<LF>scientist.@"
+QuestSay_G_VIOLET_16_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
 	cont "woman in the"
 	cont "AZALEA CENTER."
 	prompt
-QuestHint_G_VIOLET_11_2:
-	db "Take it to the<LF>woman in the<LF>AZALEA CENTER.@"
-QuestSay_G_VIOLET_11_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
-	prompt
-QuestTitle_G_VIOLET_11:
-	db "PLEASE DELIVER<LF>A PARCEL@"
-QuestTeaser_G_VIOLET_11:
-	db "Wanted: someone to<LF>carry a parcel.@"
-
-QuestHint_G_VIOLET_12_1:
-	db "Ask the girl in<LF>a VIOLET house.@"
-QuestSay_G_VIOLET_12_1:
-	text "I lost my scarf on"
-	line "ICE PATH. Could"
-	cont "you look for it?"
-	prompt
-QuestHint_G_VIOLET_12_2:
-	db "Search ICE PATH<LF>for the scarf.@"
-QuestSay_G_VIOLET_12_2:
-	text "Found it! A scarf,"
-	line "just like the note"
-	cont "said."
-	prompt
-QuestHint_G_VIOLET_12_3:
-	db "Return it to<LF>the girl in a<LF>VIOLET house.@"
-QuestSay_G_VIOLET_12_3:
-	text "My scarf! Thank"
-	line "you so much!"
-	prompt
-QuestTitle_G_VIOLET_12:
-	db "LOST: MY SCARF@"
-QuestTeaser_G_VIOLET_12:
-	db "Lost: a scarf on<LF>ICE PATH.@"
-
-QuestHint_G_VIOLET_13_1:
-	db "Ask the<LF>scientist.@"
-QuestSay_G_VIOLET_13_1:
-	text "I lost my"
-	line "sketchbook on ICE"
-	cont "PATH. Could you"
-	cont "look for it?"
-	prompt
-QuestHint_G_VIOLET_13_2:
-	db "Search ICE PATH<LF>for the<LF>sketchbook.@"
-QuestSay_G_VIOLET_13_2:
-	text "Found it! A"
-	line "sketchbook, just"
-	cont "like the note"
-	cont "said."
-	prompt
-QuestHint_G_VIOLET_13_3:
-	db "Return it to<LF>the scientist.@"
-QuestSay_G_VIOLET_13_3:
-	text "My sketchbook!"
-	line "Thank you so much!"
-	prompt
-QuestTitle_G_VIOLET_13:
-	db "LOST: MY<LF>SKETCHBOOK@"
-QuestTeaser_G_VIOLET_13:
-	db "Lost: a sketchbook<LF>on ICE PATH.@"
-
-QuestHint_G_VIOLET_14_1:
-	db "Ask the<LF>gentleman.@"
-QuestSay_G_VIOLET_14_1:
-	text "Every morning a"
-	line "BERRY sits on my"
-	cont "doorstep. I bet a"
-	cont "POKéMON from RUINS"
-	cont "OF ALPH OUTSIDE"
-	cont "leaves it. Go see?"
-	prompt
-QuestHint_G_VIOLET_14_2:
-	db "Go look on<LF>RUINS OF ALPH<LF>OUTSIDE.@"
-QuestSay_G_VIOLET_14_2:
-	text "Little paw prints"
-	line "and BERRY juice. A"
-	cont "shy POKéMON lives"
-	cont "around here!"
-	prompt
-QuestHint_G_VIOLET_14_3:
-	db "Tell the<LF>gentleman.@"
-QuestSay_G_VIOLET_14_3:
-	text "A shy POKéMON? How"
-	line "sweet! Here, for"
-	cont "your trouble."
-	prompt
-QuestTitle_G_VIOLET_14:
-	db "A BERRY A DAY@"
-QuestTeaser_G_VIOLET_14:
-	db "Someone leaves a<LF>BERRY at my door.@"
-
-
-SECTION "Quest Text 10", ROMX
-
-QuestHint_G_VIOLET_15_1:
-	db "Knock out 6<LF>DELIBIRD on ICE<LF>PATH.@"
-QuestSay_G_VIOLET_15_1:
-	text "That is enough"
-	line "DELIBIRD for now."
-	prompt
-QuestHint_G_VIOLET_15_2:
-	db "Report to the<LF>fisher.@"
-QuestSay_G_VIOLET_15_2:
-	text "You calmed the"
-	line "DELIBIRD down?"
-	cont "Thank you! Things"
-	cont "will be quiet"
-	cont "again."
-	prompt
-QuestTitle_G_VIOLET_15:
-	db "6 DELIBIRD<LF>TROUBLE@"
-QuestTeaser_G_VIOLET_15:
-	db "Too many DELIBIRD<LF>on ICE PATH!@"
-
-QuestHint_G_VIOLET_16_1:
-	db "Get the parcel<LF>from the girl.@"
-QuestSay_G_VIOLET_16_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "fishing guru in"
-	cont "the AZALEA CENTER."
-	prompt
 QuestHint_G_VIOLET_16_2:
-	db "Take it to the<LF>fishing guru.@"
+	db "Take it to the<LF>woman in the<LF>AZALEA CENTER.@"
 QuestSay_G_VIOLET_16_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -11993,48 +11985,47 @@ QuestTeaser_G_VIOLET_16:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIOLET_17_1:
-	db "Ask the<LF>scientist.@"
+	db "Ask the fisher<LF>in RUINS OF<LF>ALPH OUTSIDE.@"
 QuestSay_G_VIOLET_17_1:
-	text "My friend says"
-	line "nobody here has a"
-	cont "cute SNORUNT. Show"
-	cont "me one so I can"
-	cont "win the argument!"
+	text "My friend always"
+	line "wins at"
+	cont "rock-paper-scissors."
+	cont "Maybe a GEODUDE"
+	cont "can teach me. Show"
+	cont "me yours?"
 	prompt
 QuestHint_G_VIOLET_17_2:
-	db "Show the<LF>scientist a<LF>SNORUNT.@"
+	db "Show the fisher<LF>a GEODUDE.@"
 QuestSay_G_VIOLET_17_2:
-	text "Ha! That SNORUNT"
-	line "is adorable. I"
-	cont "win! Here, a prize"
-	cont "for you."
+	text "I see… it always"
+	line "picks rock. Now I"
+	cont "will win! Here!"
 	prompt
 QuestTitle_G_VIOLET_17:
-	db "SHOW-OFF<LF>CONTEST@"
+	db "ROCK PAPER@"
 QuestTeaser_G_VIOLET_17:
-	db "Who has a cute<LF>SNORUNT?@"
+	db "Help me win<LF>rock-paper-scissors.@"
 
 QuestHint_G_VIOLET_18_1:
 	db "Ask the trainer<LF>in RUINS OF<LF>ALPH OUTSIDE.@"
 QuestSay_G_VIOLET_18_1:
-	text "I paint POKéMON,"
-	line "and I need a"
-	cont "MACHOP to sit for"
-	cont "me. Will yours"
-	cont "pose?"
+	text "I trained all day"
+	line "and forgot to"
+	cont "bring a drink!"
+	cont "Please, a SODA"
+	cont "POP, quick!"
 	prompt
 QuestHint_G_VIOLET_18_2:
-	db "Show the<LF>trainer a<LF>MACHOP.@"
+	db "Bring the<LF>trainer a SODA<LF>POP.@"
 QuestSay_G_VIOLET_18_2:
-	text "Hold still…"
-	line "perfect! A"
-	cont "masterpiece. Here"
-	cont "is your model fee."
+	text "Gulp gulp… Ahh!"
+	line "You saved me! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_VIOLET_18:
-	db "POKéMON<LF>PORTRAIT@"
+	db "SODA EMERGENCY@"
 QuestTeaser_G_VIOLET_18:
-	db "Painter wants a<LF>MACHOP model.@"
+	db "Urgent: I need a<LF>drink!@"
 
 QuestHint_G_VIOLET_19_1:
 	db "Ask the<LF>scientist.@"
@@ -12060,28 +12051,28 @@ QuestTeaser_G_VIOLET_19:
 	db "Wanted: a GOLBAT<LF>EGG.@"
 
 QuestHint_G_VIOLET_20_1:
-	db "Ask the kid in<LF>the VIOLET<LF>CENTER.@"
+	db "Ask the girl in<LF>VIOLET.@"
 QuestSay_G_VIOLET_20_1:
-	text "It is my mom's"
-	line "birthday and I"
-	cont "have no gift! A"
-	cont "BERRY would make"
-	cont "her smile."
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: a FRESH"
+	cont "WATER. Could you"
+	cont "bring one?"
 	prompt
 QuestHint_G_VIOLET_20_2:
-	db "Bring the kid<LF>in the VIOLET<LF>CENTER a BERRY.@"
+	db "Bring the girl<LF>in VIOLET a<LF>FRESH WATER.@"
 QuestSay_G_VIOLET_20_2:
-	text "She will love it!"
-	line "Thank you so much."
-	cont "Here, take this."
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
 	prompt
 QuestTitle_G_VIOLET_20:
-	db "A GIFT FOR MOM@"
+	db "PICNIC FOR ONE@"
 QuestTeaser_G_VIOLET_20:
-	db "I need a gift for<LF>my mom.@"
+	db "My picnic needs<LF>one more thing.@"
 
 QuestHint_G_VIOLET_21_1:
-	db "Get the parcel<LF>from the<LF>scientist.@"
+	db "Get the parcel<LF>from the<LF>trainer.@"
 QuestSay_G_VIOLET_21_1:
 	text "Oh, you took my"
 	line "note! Please take"
@@ -12103,20 +12094,20 @@ QuestTeaser_G_VIOLET_21:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIOLET_22_1:
-	db "Show the<LF>scientist a<LF>SWINUB.@"
+	db "Show the girl<LF>in a VIOLET<LF>house a MAWILE.@"
 QuestSay_G_VIOLET_22_1:
-	text "A SWINUB! I have"
+	text "A MAWILE! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VIOLET_22:
-	db "SHOW ME A<LF>SWINUB@"
+	db "SHOW ME A<LF>MAWILE@"
 QuestTeaser_G_VIOLET_22:
-	db "Wanted: a look at<LF>a SWINUB.@"
+	db "Wanted: a look at<LF>a MAWILE.@"
 
 QuestHint_G_VIOLET_23_1:
-	db "Knock out 4<LF>ZUBAT on ICE<LF>PATH.@"
+	db "Knock out 6<LF>ZUBAT on ICE<LF>PATH.@"
 QuestSay_G_VIOLET_23_1:
 	text "That is enough"
 	line "ZUBAT for now."
@@ -12130,51 +12121,42 @@ QuestSay_G_VIOLET_23_2:
 	cont "be quiet again."
 	prompt
 QuestTitle_G_VIOLET_23:
-	db "4 ZUBAT TROUBLE@"
+	db "6 ZUBAT TROUBLE@"
 QuestTeaser_G_VIOLET_23:
 	db "Too many ZUBAT on<LF>ICE PATH!@"
 
 QuestHint_G_VIOLET_24_1:
-	db "Ask the trainer<LF>in RUINS OF<LF>ALPH OUTSIDE.@"
+	db "Ask the<LF>scientist.@"
 QuestSay_G_VIOLET_24_1:
-	text "There are huge"
-	line "footprints on ICE"
-	cont "PATH! Could you"
-	cont "see what made"
-	cont "them?"
+	text "I packed a picnic"
+	line "but forgot the"
+	cont "best part: an"
+	cont "ESCAPE ROPE. Could"
+	cont "you bring one?"
 	prompt
 QuestHint_G_VIOLET_24_2:
-	db "Go look on ICE<LF>PATH.@"
+	db "Bring the<LF>scientist an<LF>ESCAPE ROPE.@"
 QuestSay_G_VIOLET_24_2:
-	text "The footprints"
-	line "lead to a tiny"
-	cont "POKéMON wearing"
-	cont "big leaves on its"
-	cont "feet."
-	prompt
-QuestHint_G_VIOLET_24_3:
-	db "Tell the<LF>trainer.@"
-QuestSay_G_VIOLET_24_3:
-	text "Tiny feet in big"
-	line "leaves? Ha!"
-	cont "Mystery solved."
-	cont "Thanks!"
+	text "Now it is a real"
+	line "picnic! Share this"
+	cont "with your POKéMON."
 	prompt
 QuestTitle_G_VIOLET_24:
-	db "FOOTPRINT<LF>MYSTERY@"
+	db "PICNIC FOR ONE@"
 QuestTeaser_G_VIOLET_24:
-	db "Giant footprints?!@"
+	db "My picnic needs<LF>one more thing.@"
 
 QuestHint_G_VIOLET_25_1:
-	db "Get the parcel<LF>from the<LF>gentleman.@"
+	db "Get the parcel<LF>from the boy.@"
 QuestSay_G_VIOLET_25_1:
 	text "Oh, you took my"
 	line "note! Please take"
 	cont "this parcel to the"
-	cont "boy in AZALEA."
+	cont "fishing guru in"
+	cont "the AZALEA CENTER."
 	prompt
 QuestHint_G_VIOLET_25_2:
-	db "Take it to the<LF>boy in AZALEA.@"
+	db "Take it to the<LF>fishing guru.@"
 QuestSay_G_VIOLET_25_2:
 	text "A parcel for me?"
 	line "How nice! Thank"
@@ -12187,120 +12169,125 @@ QuestTeaser_G_VIOLET_25:
 	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_VIOLET_26_1:
-	db "Get the parcel<LF>from the<LF>fisher.@"
+	db "Ask the trainer<LF>in RUINS OF<LF>ALPH OUTSIDE.@"
 QuestSay_G_VIOLET_26_1:
-	text "Oh, you took my"
-	line "note! Please take"
-	cont "this parcel to the"
-	cont "old man in AZALEA."
+	text "I lost my scarf on"
+	line "ICE PATH. Could"
+	cont "you look for it?"
 	prompt
 QuestHint_G_VIOLET_26_2:
-	db "Take it to the<LF>old man in<LF>AZALEA.@"
+	db "Search ICE PATH<LF>for the scarf.@"
 QuestSay_G_VIOLET_26_2:
-	text "A parcel for me?"
-	line "How nice! Thank"
-	cont "you for bringing"
-	cont "it."
+	text "Found it! A scarf,"
+	line "just like the note"
+	cont "said."
+	prompt
+QuestHint_G_VIOLET_26_3:
+	db "Return it to<LF>the trainer.@"
+QuestSay_G_VIOLET_26_3:
+	text "My scarf! Thank"
+	line "you so much!"
 	prompt
 QuestTitle_G_VIOLET_26:
-	db "PLEASE DELIVER<LF>A PARCEL@"
+	db "LOST: MY SCARF@"
 QuestTeaser_G_VIOLET_26:
-	db "Wanted: someone to<LF>carry a parcel.@"
+	db "Lost: a scarf on<LF>ICE PATH.@"
 
 QuestHint_G_VIOLET_27_1:
 	db "Ask the<LF>scientist.@"
 QuestSay_G_VIOLET_27_1:
-	text "I want a POKéMON"
-	line "friend. Is a"
-	cont "SWINUB nice? Show"
-	cont "me yours, please!"
+	text "I named my"
+	line "MAGIKARP KING. A"
+	cont "king needs a"
+	cont "crown! Bring me an"
+	cont "AWAKENING, it is"
+	cont "shiny enough."
 	prompt
 QuestHint_G_VIOLET_27_2:
-	db "Show the<LF>scientist a<LF>SWINUB.@"
+	db "Bring the<LF>scientist an<LF>AWAKENING.@"
 QuestSay_G_VIOLET_27_2:
-	text "It is so friendly!"
-	line "I want one now."
-	cont "Thanks for showing"
-	cont "me!"
+	text "Perfect! KING"
+	line "looks so royal"
+	cont "now. Splash! Take"
+	cont "this!"
 	prompt
 QuestTitle_G_VIOLET_27:
-	db "BEST FRIENDS@"
+	db "KING NEEDS A<LF>CROWN@"
 QuestTeaser_G_VIOLET_27:
-	db "Is a SWINUB a good<LF>friend?@"
+	db "My MAGIKARP KING<LF>needs a crown.@"
 
 QuestHint_G_VIOLET_28_1:
-	db "Show the<LF>scientist a<LF>ZUBAT.@"
+	db "Show the fisher<LF>a NATU.@"
 QuestSay_G_VIOLET_28_1:
-	text "A ZUBAT! I have"
+	text "A NATU! I have"
 	line "wanted to see one"
 	cont "up close. Thank"
 	cont "you!"
 	prompt
 QuestTitle_G_VIOLET_28:
-	db "SHOW ME A ZUBAT@"
+	db "SHOW ME A NATU@"
 QuestTeaser_G_VIOLET_28:
-	db "Wanted: a look at<LF>a ZUBAT.@"
+	db "Wanted: a look at<LF>a NATU.@"
 
 QuestHint_G_VIOLET_29_1:
-	db "Knock out 4<LF>SWINUB on ICE<LF>PATH.@"
+	db "Knock out 8<LF>ZUBAT on ICE<LF>PATH.@"
 QuestSay_G_VIOLET_29_1:
 	text "That is enough"
-	line "SWINUB for now."
+	line "ZUBAT for now."
 	prompt
 QuestHint_G_VIOLET_29_2:
-	db "Report to the<LF>scientist.@"
+	db "Report to the<LF>trainer.@"
 QuestSay_G_VIOLET_29_2:
 	text "You calmed the"
-	line "SWINUB down? Thank"
+	line "ZUBAT down? Thank"
 	cont "you! Things will"
 	cont "be quiet again."
 	prompt
 QuestTitle_G_VIOLET_29:
-	db "4 SWINUB<LF>TROUBLE@"
+	db "8 ZUBAT TROUBLE@"
 QuestTeaser_G_VIOLET_29:
-	db "Too many SWINUB on<LF>ICE PATH!@"
+	db "Too many ZUBAT on<LF>ICE PATH!@"
 
 QuestHint_G_VIOLET_30_1:
-	db "Knock out 4<LF>SNORUNT on ICE<LF>PATH.@"
+	db "Knock out 5<LF>DELIBIRD on ICE<LF>PATH.@"
 QuestSay_G_VIOLET_30_1:
 	text "That is enough"
-	line "SNORUNT for now."
+	line "DELIBIRD for now."
 	prompt
 QuestHint_G_VIOLET_30_2:
 	db "Report to the<LF>scientist.@"
 QuestSay_G_VIOLET_30_2:
 	text "You calmed the"
-	line "SNORUNT down?"
+	line "DELIBIRD down?"
 	cont "Thank you! Things"
 	cont "will be quiet"
 	cont "again."
 	prompt
 QuestTitle_G_VIOLET_30:
-	db "4 SNORUNT<LF>TROUBLE@"
+	db "5 DELIBIRD<LF>TROUBLE@"
 QuestTeaser_G_VIOLET_30:
-	db "Too many SNORUNT<LF>on ICE PATH!@"
+	db "Too many DELIBIRD<LF>on ICE PATH!@"
 
 QuestHint_G_VIOLET_31_1:
-	db "Ask the<LF>scientist.@"
+	db "Get the parcel<LF>from the kid.@"
 QuestSay_G_VIOLET_31_1:
-	text "My friend has been"
-	line "napping for hours."
-	cont "A POTION might"
-	cont "wake them. Got"
-	cont "one?"
+	text "Oh, you took my"
+	line "note! Please take"
+	cont "this parcel to the"
+	cont "girl on ROUTE 33."
 	prompt
 QuestHint_G_VIOLET_31_2:
-	db "Bring the<LF>scientist a<LF>POTION.@"
+	db "Take it to the<LF>girl on ROUTE<LF>33.@"
 QuestSay_G_VIOLET_31_2:
-	text "Ah! They are"
-	line "awake! Thanks, we"
-	cont "were going to be"
-	cont "late."
+	text "A parcel for me?"
+	line "How nice! Thank"
+	cont "you for bringing"
+	cont "it."
 	prompt
 QuestTitle_G_VIOLET_31:
-	db "THE BIG NAP@"
+	db "PLEASE DELIVER<LF>A PARCEL@"
 QuestTeaser_G_VIOLET_31:
-	db "My SNORLAX friend<LF>will not wake up.@"
+	db "Wanted: someone to<LF>carry a parcel.@"
 
 QuestHint_G_AZALEA_0_1:
 	db "Show the girl<LF>in ILEX FOREST<LF>an ODDISH.@"
@@ -25519,16 +25506,16 @@ QuestSteps_R20:
 	dba QuestHint_R20_1, QuestSay_R20_1
 	db QSTEP_FIND, FIND_9, 0, 0, 0, 0
 	dba QuestHint_R20_2, QuestSay_R20_2
-	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_23, 0, 0, 0, 0
 	dba QuestHint_R20_3, QuestSay_R20_3
 	db QSTEP_VISIT, GROUP_RUINS_OF_ALPH_REGICE_CHAMBER, MAP_RUINS_OF_ALPH_REGICE_CHAMBER, 0, 0, 1
 	dba QuestHint_R20_4, QuestSay_R20_4
 QuestSteps_R21:
-	db QSTEP_TALK, TALKER_23, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_24, 0, 0, 0, 0
 	dba QuestHint_R21_1, QuestSay_R21_1
 	db QSTEP_FIND, FIND_10, 0, 0, 0, 0
 	dba QuestHint_R21_2, QuestSay_R21_2
-	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_25, 0, 0, 0, 0
 	dba QuestHint_R21_3, QuestSay_R21_3
 	db QSTEP_VISIT, GROUP_RUINS_OF_ALPH_REGISTEEL_CHAMBER, MAP_RUINS_OF_ALPH_REGISTEEL_CHAMBER, 0, 0, 1
 	dba QuestHint_R21_4, QuestSay_R21_4
@@ -25536,197 +25523,197 @@ QuestSteps_J7:
 	db QSTEP_SHOW, TALKER_17, 0, $ff, 0, 0
 	dba QuestHint_J7_1, QuestSay_J7_1
 QuestSteps_J8:
-	db QSTEP_SHOW, TALKER_24, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
+	db QSTEP_SHOW, TALKER_26, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
 	dba QuestHint_J8_1, QuestSay_J8_1
 QuestSteps_R22:
-	db QSTEP_TALK, TALKER_25, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
 	dba QuestHint_R22_1, QuestSay_R22_1
-	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
 	dba QuestHint_R22_2, QuestSay_R22_2
 	db QSTEP_VISIT, GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 3, 0, 0
 	dba QuestHint_R22_3, QuestSay_R22_3
 QuestSteps_R23:
-	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_29, 0, 0, 0, 0
 	dba QuestHint_R23_1, QuestSay_R23_1
 	db QSTEP_VISIT, GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 3, 0, 0
 	dba QuestHint_R23_2, QuestSay_R23_2
 QuestSteps_R24:
-	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_R24_1, QuestSay_R24_1
 	db QSTEP_VISIT, GROUP_ROUTE_33, MAP_ROUTE_33, 3, 0, 0
 	dba QuestHint_R24_2, QuestSay_R24_2
 QuestSteps_R25:
-	db QSTEP_TALK, TALKER_29, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_31, 0, 0, 0, 0
 	dba QuestHint_R25_1, QuestSay_R25_1
 QuestSteps_R26:
-	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
 	dba QuestHint_R26_1, QuestSay_R26_1
-	db QSTEP_BATTLE, TALKER_31, BUG_CATCHER, WAYNE, 0, 0
+	db QSTEP_BATTLE, TALKER_33, BUG_CATCHER, WAYNE, 0, 0
 	dba QuestHint_R26_2, QuestSay_R26_2
 QuestSteps_R27:
-	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
 	dba QuestHint_R27_1, QuestSay_R27_1
 	db QSTEP_NAP, 1, 0, 0, 0, 0
 	dba QuestHint_R27_2, QuestSay_R27_2
 QuestSteps_R28:
-	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_35, 0, 0, 0, 0
 	dba QuestHint_R28_1, QuestSay_R28_1
 	db QSTEP_FIND, FIND_11, 0, 0, 0, 0
 	dba QuestHint_R28_2, QuestSay_R28_2
 QuestSteps_R29:
-	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_35, 0, 0, 0, 0
 	dba QuestHint_R29_1, QuestSay_R29_1
 	db QSTEP_FIND, FIND_12, 0, 0, 0, 0
 	dba QuestHint_R29_2, QuestSay_R29_2
 QuestSteps_J9:
-	db QSTEP_SHOW, TALKER_29, LOW(FARFETCHD_GALAR), HIGH(FARFETCHD_GALAR), 0, 0
+	db QSTEP_SHOW, TALKER_31, LOW(FARFETCHD_GALAR), HIGH(FARFETCHD_GALAR), 0, 0
 	dba QuestHint_J9_1, QuestSay_J9_1
 QuestSteps_J10:
-	db QSTEP_SHOW, TALKER_32, LOW(SLOWPOKE_GALAR), HIGH(SLOWPOKE_GALAR), 0, 0
+	db QSTEP_SHOW, TALKER_34, LOW(SLOWPOKE_GALAR), HIGH(SLOWPOKE_GALAR), 0, 0
 	dba QuestHint_J10_1, QuestSay_J10_1
 QuestSteps_J11:
-	db QSTEP_GIVE, TALKER_34, RED_APRICORN, 1, 0, 0
+	db QSTEP_GIVE, TALKER_36, RED_APRICORN, 1, 0, 0
 	dba QuestHint_J11_1, QuestSay_J11_1
-	db QSTEP_GIVE, TALKER_34, BLU_APRICORN, 1, 0, 0
+	db QSTEP_GIVE, TALKER_36, BLU_APRICORN, 1, 0, 0
 	dba QuestHint_J11_2, QuestSay_J11_2
-	db QSTEP_GIVE, TALKER_34, YLW_APRICORN, 1, 0, 0
+	db QSTEP_GIVE, TALKER_36, YLW_APRICORN, 1, 0, 0
 	dba QuestHint_J11_3, QuestSay_J11_3
-	db QSTEP_GIVE, TALKER_34, GRN_APRICORN, 1, 0, 0
+	db QSTEP_GIVE, TALKER_36, GRN_APRICORN, 1, 0, 0
 	dba QuestHint_J11_4, QuestSay_J11_4
-	db QSTEP_GIVE, TALKER_34, WHT_APRICORN, 1, 0, 0
+	db QSTEP_GIVE, TALKER_36, WHT_APRICORN, 1, 0, 0
 	dba QuestHint_J11_5, QuestSay_J11_5
-	db QSTEP_GIVE, TALKER_34, PNK_APRICORN, 1, 0, 0
+	db QSTEP_GIVE, TALKER_36, PNK_APRICORN, 1, 0, 0
 	dba QuestHint_J11_6, QuestSay_J11_6
-	db QSTEP_GIVE, TALKER_34, BLK_APRICORN, 1, 0, 0
+	db QSTEP_GIVE, TALKER_36, BLK_APRICORN, 1, 0, 0
 	dba QuestHint_J11_7, QuestSay_J11_7
 QuestSteps_R30:
-	db QSTEP_TALK, TALKER_35, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_37, 0, 0, 0, 0
 	dba QuestHint_R30_1, QuestSay_R30_1
 QuestSteps_R31:
-	db QSTEP_TALK, TALKER_36, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_38, 0, 0, 0, 0
 	dba QuestHint_R31_1, QuestSay_R31_1
 QuestSteps_R32:
-	db QSTEP_TALK, TALKER_37, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
 	dba QuestHint_R32_1, QuestSay_R32_1
 QuestSteps_R33:
-	db QSTEP_TALK, TALKER_38, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
 	dba QuestHint_R33_1, QuestSay_R33_1
 QuestSteps_R34:
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
 	dba QuestHint_R34_1, QuestSay_R34_1
 	db QSTEP_VISIT, GROUP_ROUTE_34, MAP_ROUTE_34, 0, 6, 0
 	dba QuestHint_R34_2, QuestSay_R34_2
 QuestSteps_R35:
-	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
 	dba QuestHint_R35_1, QuestSay_R35_1
 	db QSTEP_VISIT, GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0, 0, 0
 	dba QuestHint_R35_2, QuestSay_R35_2
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
 	dba QuestHint_R35_3, QuestSay_R35_3
 QuestSteps_R36:
-	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
-	dba QuestHint_R36_1, QuestSay_R36_1
-	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
-	dba QuestHint_R36_2, QuestSay_R36_2
 	db QSTEP_TALK, TALKER_43, 0, 0, 0, 0
+	dba QuestHint_R36_1, QuestSay_R36_1
+	db QSTEP_TALK, TALKER_44, 0, 0, 0, 0
+	dba QuestHint_R36_2, QuestSay_R36_2
+	db QSTEP_TALK, TALKER_45, 0, 0, 0, 0
 	dba QuestHint_R36_3, QuestSay_R36_3
 	db QSTEP_FIND, FIND_13, 0, 0, 0, 0
 	dba QuestHint_R36_4, QuestSay_R36_4
 	db QSTEP_GRASS, 0, 0, 0, 0, 1
 	dba QuestHint_R36_5, QuestSay_R36_5
 QuestSteps_J12:
-	db QSTEP_GIVE, TALKER_44, LEMONADE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_46, LEMONADE, 1, 0, 0
 	dba QuestHint_J12_1, QuestSay_J12_1
 QuestSteps_J13:
-	db QSTEP_SHOW, TALKER_37, LOW(PERSIAN_ALOLA), HIGH(PERSIAN_ALOLA), 0, 0
+	db QSTEP_SHOW, TALKER_39, LOW(PERSIAN_ALOLA), HIGH(PERSIAN_ALOLA), 0, 0
 	dba QuestHint_J13_1, QuestSay_J13_1
 QuestSteps_J14:
-	db QSTEP_GIVE, TALKER_39, PEARL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_41, PEARL, 1, 0, 0
 	dba QuestHint_J14_1, QuestSay_J14_1
 QuestSteps_J15:
-	db QSTEP_TALK, TALKER_45, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
 	dba QuestHint_J15_1, QuestSay_J15_1
-	db QSTEP_TALK, TALKER_46, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_48, 0, 0, 0, 0
 	dba QuestHint_J15_2, QuestSay_J15_2
 QuestSteps_R37:
-	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
 	dba QuestHint_R37_1, QuestSay_R37_1
-	db QSTEP_TALK, TALKER_48, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_50, 0, 0, 0, 0
 	dba QuestHint_R37_2, QuestSay_R37_2
 	db QSTEP_VISIT, GROUP_ROUTE_36, MAP_ROUTE_36, 0, 0, 0
 	dba QuestHint_R37_3, QuestSay_R37_3
 QuestSteps_R38:
-	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_51, 0, 0, 0, 0
 	dba QuestHint_R38_1, QuestSay_R38_1
 	db QSTEP_VISIT, GROUP_ROUTE_36, MAP_ROUTE_36, 3, 0, 0
 	dba QuestHint_R38_2, QuestSay_R38_2
 QuestSteps_R39:
-	db QSTEP_TALK, TALKER_50, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_52, 0, 0, 0, 0
 	dba QuestHint_R39_1, QuestSay_R39_1
-	db QSTEP_TALK, TALKER_51, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
 	dba QuestHint_R39_2, QuestSay_R39_2
 	db QSTEP_VISIT, GROUP_TIN_TOWER_2F, MAP_TIN_TOWER_2F, 3, 0, 0
 	dba QuestHint_R39_3, QuestSay_R39_3
 QuestSteps_R40:
-	db QSTEP_TALK, TALKER_52, 0, 0, 0, 1
+	db QSTEP_TALK, TALKER_54, 0, 0, 0, 1
 	dba QuestHint_R40_1, QuestSay_R40_1
 	db QSTEP_FIND, FIND_14, 0, 0, 0, 0
 	dba QuestHint_R40_2, QuestSay_R40_2
-	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_55, 0, 0, 0, 0
 	dba QuestHint_R40_3, QuestSay_R40_3
 QuestSteps_R41:
-	db QSTEP_TALK, TALKER_54, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
 	dba QuestHint_R41_1, QuestSay_R41_1
 	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 5, 0
 	dba QuestHint_R41_2, QuestSay_R41_2
 QuestSteps_R42:
-	db QSTEP_TALK, TALKER_55, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_57, 0, 0, 0, 0
 	dba QuestHint_R42_1, QuestSay_R42_1
 QuestSteps_R43:
-	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
 	dba QuestHint_R43_1, QuestSay_R43_1
 	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 1, 0, 0
 	dba QuestHint_R43_2, QuestSay_R43_2
 QuestSteps_R44:
-	db QSTEP_TALK, TALKER_57, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_59, 0, 0, 0, 0
 	dba QuestHint_R44_1, QuestSay_R44_1
 	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 2, 0, 0
 	dba QuestHint_R44_2, QuestSay_R44_2
 QuestSteps_J16:
-	db QSTEP_SHOW, TALKER_54, LOW(PONYTA_GALAR), HIGH(PONYTA_GALAR), 0, 0
+	db QSTEP_SHOW, TALKER_56, LOW(PONYTA_GALAR), HIGH(PONYTA_GALAR), 0, 0
 	dba QuestHint_J16_1, QuestSay_J16_1
 QuestSteps_J17:
-	db QSTEP_SHOW, TALKER_53, 1, $ff, 0, 0
+	db QSTEP_SHOW, TALKER_55, 1, $ff, 0, 0
 	dba QuestHint_J17_1, QuestSay_J17_1
 QuestSteps_J18:
-	db QSTEP_GIVE, TALKER_58, PSNCUREBERRY, 1, 0, 0
+	db QSTEP_GIVE, TALKER_60, PSNCUREBERRY, 1, 0, 0
 	dba QuestHint_J18_1, QuestSay_J18_1
 QuestSteps_R45:
-	db QSTEP_TALK, TALKER_59, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
 	dba QuestHint_R45_1, QuestSay_R45_1
 	db QSTEP_VISIT, GROUP_ROUTE_39, MAP_ROUTE_39, 0, 10, 0
 	dba QuestHint_R45_2, QuestSay_R45_2
 QuestSteps_R46:
-	db QSTEP_TALK, TALKER_60, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
 	dba QuestHint_R46_1, QuestSay_R46_1
-	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
 	dba QuestHint_R46_2, QuestSay_R46_2
 QuestSteps_R47:
-	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_R47_1, QuestSay_R47_1
 QuestSteps_J19:
-	db QSTEP_SHOW, TALKER_59, 2, $ff, 0, 0
+	db QSTEP_SHOW, TALKER_61, 2, $ff, 0, 0
 	dba QuestHint_J19_1, QuestSay_J19_1
 QuestSteps_J20:
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
 	dba QuestHint_J20_1, QuestSay_J20_1
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
 	dba QuestHint_J20_2, QuestSay_J20_2
 QuestSteps_R48:
-	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
 	dba QuestHint_R48_1, QuestSay_R48_1
 QuestSteps_R49:
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
 	dba QuestHint_R49_1, QuestSay_R49_1
 	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_NW, MAP_WHIRL_ISLAND_NW, 0, 0, 0
 	dba QuestHint_R49_2, QuestSay_R49_2
@@ -25735,302 +25722,302 @@ QuestSteps_R49:
 QuestSteps_R50:
 	db QSTEP_FIND, FIND_15, 0, 0, 0, 0
 	dba QuestHint_R50_1, QuestSay_R50_1
-	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
 	dba QuestHint_R50_2, QuestSay_R50_2
 	db QSTEP_FISH, GROUP_WHIRL_ISLAND_SW, MAP_WHIRL_ISLAND_SW, 2, 0, 0
 	dba QuestHint_R50_3, QuestSay_R50_3
 QuestSteps_R51:
-	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_R51_1, QuestSay_R51_1
 	db QSTEP_FIND, FIND_16, 0, 0, 0, 0
 	dba QuestHint_R51_2, QuestSay_R51_2
-	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
 	dba QuestHint_R51_3, QuestSay_R51_3
 	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_B2F, MAP_WHIRL_ISLAND_B2F, 0, 0, 0
 	dba QuestHint_R51_4, QuestSay_R51_4
 	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_KYOGRE_CHAMBER, MAP_WHIRL_ISLAND_KYOGRE_CHAMBER, 0, 0, 1
 	dba QuestHint_R51_5, QuestSay_R51_5
 QuestSteps_J21:
-	db QSTEP_SHOW, TALKER_70, LOW(EXEGGUTOR_ALOLA), HIGH(EXEGGUTOR_ALOLA), 0, 0
+	db QSTEP_SHOW, TALKER_72, LOW(EXEGGUTOR_ALOLA), HIGH(EXEGGUTOR_ALOLA), 0, 0
 	dba QuestHint_J21_1, QuestSay_J21_1
 QuestSteps_J22:
-	db QSTEP_GIVE, TALKER_71, BERRY_JUICE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_73, BERRY_JUICE, 1, 0, 0
 	dba QuestHint_J22_1, QuestSay_J22_1
 QuestSteps_R52:
-	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
 	dba QuestHint_R52_1, QuestSay_R52_1
 	db QSTEP_FIND, FIND_17, 0, 0, 0, 0
 	dba QuestHint_R52_2, QuestSay_R52_2
-	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_75, 0, 0, 0, 0
 	dba QuestHint_R52_3, QuestSay_R52_3
 	db QSTEP_VISIT, GROUP_LAKE_OF_RAGE, MAP_LAKE_OF_RAGE, 0, 0, 0
 	dba QuestHint_R52_4, QuestSay_R52_4
 QuestSteps_R53:
-	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_76, 0, 0, 0, 0
 	dba QuestHint_R53_1, QuestSay_R53_1
 	db QSTEP_VISIT, GROUP_LAKE_OF_RAGE, MAP_LAKE_OF_RAGE, 4, 0, 0
 	dba QuestHint_R53_2, QuestSay_R53_2
 	db QSTEP_FIND, FIND_18, 0, 0, 0, 0
 	dba QuestHint_R53_3, QuestSay_R53_3
-	db QSTEP_TALK, TALKER_75, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
 	dba QuestHint_R53_4, QuestSay_R53_4
 	db QSTEP_VISIT, GROUP_LAKE_OF_RAGE, MAP_LAKE_OF_RAGE, 4, 0, 1
 	dba QuestHint_R53_5, QuestSay_R53_5
 QuestSteps_R54:
-	db QSTEP_TALK, TALKER_76, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
 	dba QuestHint_R54_1, QuestSay_R54_1
 	db QSTEP_VISIT, GROUP_ROUTE_42, MAP_ROUTE_42, 3, 0, 0
 	dba QuestHint_R54_2, QuestSay_R54_2
 QuestSteps_R55:
-	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
 	dba QuestHint_R55_1, QuestSay_R55_1
-	db QSTEP_BATTLE, TALKER_77, CAMPER, SPENCER, 0, 0
+	db QSTEP_BATTLE, TALKER_79, CAMPER, SPENCER, 0, 0
 	dba QuestHint_R55_2, QuestSay_R55_2
 	db QSTEP_VISIT, GROUP_ROUTE_43, MAP_ROUTE_43, 3, 0, 0
 	dba QuestHint_R55_3, QuestSay_R55_3
 QuestSteps_R56:
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_R56_1, QuestSay_R56_1
 	db QSTEP_VISIT, GROUP_ICE_PATH_B1F, MAP_ICE_PATH_B1F, 0, 2, 0
 	dba QuestHint_R56_2, QuestSay_R56_2
 QuestSteps_R57:
-	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
 	dba QuestHint_R57_1, QuestSay_R57_1
 QuestSteps_R58:
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_R58_1, QuestSay_R58_1
 	db QSTEP_FIND, FIND_19, 0, 0, 0, 0
 	dba QuestHint_R58_2, QuestSay_R58_2
-	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
 	dba QuestHint_R58_3, QuestSay_R58_3
 	db QSTEP_VISIT, GROUP_ICE_PATH_B3F, MAP_ICE_PATH_B3F, 0, 12, 1
 	dba QuestHint_R58_4, QuestSay_R58_4
 QuestSteps_J23:
-	db QSTEP_SHOW, TALKER_78, LOW(SANDSHREW_ALOLA), HIGH(SANDSHREW_ALOLA), 0, 0
+	db QSTEP_SHOW, TALKER_80, LOW(SANDSHREW_ALOLA), HIGH(SANDSHREW_ALOLA), 0, 0
 	dba QuestHint_J23_1, QuestSay_J23_1
 QuestSteps_J24:
-	db QSTEP_GIVE, TALKER_80, RAGECANDYBAR, 3, 0, 0
+	db QSTEP_GIVE, TALKER_82, RAGECANDYBAR, 3, 0, 0
 	dba QuestHint_J24_1, QuestSay_J24_1
 QuestSteps_J25:
-	db QSTEP_SHOW, TALKER_72, LOW(MAGIKARP), HIGH(MAGIKARP), 0, 0
+	db QSTEP_SHOW, TALKER_74, LOW(MAGIKARP), HIGH(MAGIKARP), 0, 0
 	dba QuestHint_J25_1, QuestSay_J25_1
 QuestSteps_R59:
-	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
 	dba QuestHint_R59_1, QuestSay_R59_1
 	db QSTEP_VISIT, GROUP_DARK_CAVE_BLACKTHORN_ENTRANCE, MAP_DARK_CAVE_BLACKTHORN_ENTRANCE, 4, 0, 0
 	dba QuestHint_R59_2, QuestSay_R59_2
 QuestSteps_R60:
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
 	dba QuestHint_R60_1, QuestSay_R60_1
 	db QSTEP_VISIT, GROUP_ROUTE_45, MAP_ROUTE_45, 4, 0, 0
 	dba QuestHint_R60_2, QuestSay_R60_2
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
 	dba QuestHint_R60_3, QuestSay_R60_3
 QuestSteps_R61:
-	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
 	dba QuestHint_R61_1, QuestSay_R61_1
 	db QSTEP_FIND, FIND_20, 0, 0, 0, 0
 	dba QuestHint_R61_2, QuestSay_R61_2
 	db QSTEP_VISIT, GROUP_ROUTE_44, MAP_ROUTE_44, 3, 0, 0
 	dba QuestHint_R61_3, QuestSay_R61_3
 QuestSteps_R62:
-	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_88, 0, 0, 0, 0
 	dba QuestHint_R62_1, QuestSay_R62_1
 	db QSTEP_VISIT, GROUP_ROUTE_44, MAP_ROUTE_44, 2, 0, 0
 	dba QuestHint_R62_2, QuestSay_R62_2
 QuestSteps_R63:
-	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_89, 0, 0, 0, 0
 	dba QuestHint_R63_1, QuestSay_R63_1
 	db QSTEP_FIND, FIND_21, 0, 0, 0, 0
 	dba QuestHint_R63_2, QuestSay_R63_2
-	db QSTEP_TALK, TALKER_88, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
 	dba QuestHint_R63_3, QuestSay_R63_3
-	db QSTEP_BATTLE, TALKER_89, COOLTRAINERM, RYAN, 0, 0
+	db QSTEP_BATTLE, TALKER_91, COOLTRAINERM, RYAN, 0, 0
 	dba QuestHint_R63_4, QuestSay_R63_4
 	db QSTEP_VISIT, GROUP_DRAGONS_DEN_B1F, MAP_DRAGONS_DEN_B1F, 0, 0, 1
 	dba QuestHint_R63_5, QuestSay_R63_5
 QuestSteps_J26:
-	db QSTEP_SHOW, TALKER_90, LOW(DRATINI), HIGH(DRATINI), 0, 0
+	db QSTEP_SHOW, TALKER_92, LOW(DRATINI), HIGH(DRATINI), 0, 0
 	dba QuestHint_J26_1, QuestSay_J26_1
 QuestSteps_J27:
 	db QSTEP_FIND, FIND_22, 0, 0, 0, 0
 	dba QuestHint_J27_1, QuestSay_J27_1
-	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_93, 0, 0, 0, 0
 	dba QuestHint_J27_2, QuestSay_J27_2
 QuestSteps_R64:
-	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
 	dba QuestHint_R64_1, QuestSay_R64_1
-	db QSTEP_BATTLE, TALKER_93, COOLTRAINERM, BLAKE, 0, 0
+	db QSTEP_BATTLE, TALKER_95, COOLTRAINERM, BLAKE, 0, 0
 	dba QuestHint_R64_2, QuestSay_R64_2
 	db QSTEP_VISIT, GROUP_VICTORY_ROAD, MAP_VICTORY_ROAD, 3, 0, 0
 	dba QuestHint_R64_3, QuestSay_R64_3
 QuestSteps_R65:
-	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_R65_1, QuestSay_R65_1
 	db QSTEP_VISIT, GROUP_VICTORY_ROAD, MAP_VICTORY_ROAD, 4, 0, 0
 	dba QuestHint_R65_2, QuestSay_R65_2
 QuestSteps_R66:
-	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
 	dba QuestHint_R66_1, QuestSay_R66_1
 	db QSTEP_VISIT, GROUP_ROUTE_27, MAP_ROUTE_27, 3, 0, 0
 	dba QuestHint_R66_2, QuestSay_R66_2
 QuestSteps_R67:
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_R67_1, QuestSay_R67_1
 	db QSTEP_VISIT, GROUP_ROUTE_26, MAP_ROUTE_26, 3, 0, 0
 	dba QuestHint_R67_2, QuestSay_R67_2
 QuestSteps_J28:
-	db QSTEP_BATTLE, TALKER_92, COOLTRAINERM, BLAKE, 0, 0
+	db QSTEP_BATTLE, TALKER_94, COOLTRAINERM, BLAKE, 0, 0
 	dba QuestHint_J28_1, QuestSay_J28_1
 QuestSteps_J29:
-	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_J29_1, QuestSay_J29_1
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_J29_2, QuestSay_J29_2
 QuestSteps_R68:
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_R68_1, QuestSay_R68_1
 	db QSTEP_FIND, FIND_23, 0, 0, 0, 0
 	dba QuestHint_R68_2, QuestSay_R68_2
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
 	dba QuestHint_R68_3, QuestSay_R68_3
 	db QSTEP_VISIT, GROUP_SILVER_CAVE_ITEM_ROOMS, MAP_SILVER_CAVE_ITEM_ROOMS, 0, 0, 0
 	dba QuestHint_R68_4, QuestSay_R68_4
 QuestSteps_R69:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_R69_1, QuestSay_R69_1
 	db QSTEP_VISIT, GROUP_SILVER_CAVE_OUTSIDE, MAP_SILVER_CAVE_OUTSIDE, 3, 0, 0
 	dba QuestHint_R69_2, QuestSay_R69_2
 QuestSteps_R70:
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_R70_1, QuestSay_R70_1
 	db QSTEP_FIND, FIND_24, 0, 0, 0, 0
 	dba QuestHint_R70_2, QuestSay_R70_2
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
 	dba QuestHint_R70_3, QuestSay_R70_3
 	db QSTEP_VISIT, GROUP_SILVER_CAVE_OUTSIDE, MAP_SILVER_CAVE_OUTSIDE, 0, 14, 1
 	dba QuestHint_R70_4, QuestSay_R70_4
 QuestSteps_J30:
-	db QSTEP_SHOW, TALKER_99, 3, $ff, 0, 0
+	db QSTEP_SHOW, TALKER_101, 3, $ff, 0, 0
 	dba QuestHint_J30_1, QuestSay_J30_1
 QuestSteps_R71:
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
-	dba QuestHint_R71_1, QuestSay_R71_1
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
-	dba QuestHint_R71_2, QuestSay_R71_2
 	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
+	dba QuestHint_R71_1, QuestSay_R71_1
+	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	dba QuestHint_R71_2, QuestSay_R71_2
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_R71_3, QuestSay_R71_3
 	db QSTEP_FIND, FIND_25, 0, 0, 0, 0
 	dba QuestHint_R71_4, QuestSay_R71_4
 	db QSTEP_GRASS, 0, 0, 0, 0, 1
 	dba QuestHint_R71_5, QuestSay_R71_5
 QuestSteps_J31:
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_J31_1, QuestSay_J31_1
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_J31_2, QuestSay_J31_2
 QuestSteps_R72:
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_R72_1, QuestSay_R72_1
 	db QSTEP_VISIT, GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 3, 0, 0
 	dba QuestHint_R72_2, QuestSay_R72_2
 QuestSteps_R73:
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_R73_1, QuestSay_R73_1
 	db QSTEP_VISIT, GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 4, 0, 0
 	dba QuestHint_R73_2, QuestSay_R73_2
 QuestSteps_R74:
-	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_R74_1, QuestSay_R74_1
 	db QSTEP_FIND, FIND_26, 0, 0, 0, 0
 	dba QuestHint_R74_2, QuestSay_R74_2
-	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
 	dba QuestHint_R74_3, QuestSay_R74_3
 	db QSTEP_VISIT, GROUP_MOUNT_MOON_SQUARE, MAP_MOUNT_MOON_SQUARE, 4, 0, 0
 	dba QuestHint_R74_4, QuestSay_R74_4
 	db QSTEP_VISIT, GROUP_MOUNT_MOON_SQUARE, MAP_MOUNT_MOON_SQUARE, 0, 0, 1
 	dba QuestHint_R74_5, QuestSay_R74_5
 QuestSteps_J32:
-	db QSTEP_GIVE, TALKER_108, MOON_STONE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_110, MOON_STONE, 1, 0, 0
 	dba QuestHint_J32_1, QuestSay_J32_1
 QuestSteps_R75:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
 	dba QuestHint_R75_1, QuestSay_R75_1
 	db QSTEP_VISIT, GROUP_ROUTE_4, MAP_ROUTE_4, 3, 0, 0
 	dba QuestHint_R75_2, QuestSay_R75_2
 QuestSteps_J33:
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_J33_1, QuestSay_J33_1
 	db QSTEP_FIND, FIND_27, 0, 0, 0, 0
 	dba QuestHint_J33_2, QuestSay_J33_2
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_J33_3, QuestSay_J33_3
 QuestSteps_R76:
-	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
 	dba QuestHint_R76_1, QuestSay_R76_1
-	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
 	dba QuestHint_R76_2, QuestSay_R76_2
 QuestSteps_R77:
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_R77_1, QuestSay_R77_1
 QuestSteps_R78:
-	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
 	dba QuestHint_R78_1, QuestSay_R78_1
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_R78_2, QuestSay_R78_2
-	db QSTEP_BATTLE, TALKER_118, SAILOR, HARRY, 0, 0
+	db QSTEP_BATTLE, TALKER_120, SAILOR, HARRY, 0, 0
 	dba QuestHint_R78_3, QuestSay_R78_3
 QuestSteps_R79:
-	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
 	dba QuestHint_R79_1, QuestSay_R79_1
 	db QSTEP_VISIT, GROUP_DIGLETTS_CAVE, MAP_DIGLETTS_CAVE, 0, 3, 0
 	dba QuestHint_R79_2, QuestSay_R79_2
 QuestSteps_R80:
-	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
 	dba QuestHint_R80_1, QuestSay_R80_1
 QuestSteps_J34:
-	db QSTEP_SHOW, TALKER_115, LOW(PIKACHU), HIGH(PIKACHU), 0, 0
+	db QSTEP_SHOW, TALKER_117, LOW(PIKACHU), HIGH(PIKACHU), 0, 0
 	dba QuestHint_J34_1, QuestSay_J34_1
 QuestSteps_J35:
-	db QSTEP_SHOW, TALKER_116, LOW(PERRSERKER), HIGH(PERRSERKER), 0, 0
+	db QSTEP_SHOW, TALKER_118, LOW(PERRSERKER), HIGH(PERRSERKER), 0, 0
 	dba QuestHint_J35_1, QuestSay_J35_1
 QuestSteps_J36:
-	db QSTEP_GIVE, TALKER_119, SOFT_SAND, 1, 0, 0
+	db QSTEP_GIVE, TALKER_121, SOFT_SAND, 1, 0, 0
 	dba QuestHint_J36_1, QuestSay_J36_1
 QuestSteps_R81:
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
 	dba QuestHint_R81_1, QuestSay_R81_1
-	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
 	dba QuestHint_R81_2, QuestSay_R81_2
 QuestSteps_J37:
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_J37_1, QuestSay_J37_1
-	db QSTEP_GIVE, TALKER_124, BERRY, 1, 0, 0
+	db QSTEP_GIVE, TALKER_126, BERRY, 1, 0, 0
 	dba QuestHint_J37_2, QuestSay_J37_2
 QuestSteps_R82:
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_R82_1, QuestSay_R82_1
-	db QSTEP_TALK, TALKER_126, 0, 0, 0, 1
+	db QSTEP_TALK, TALKER_128, 0, 0, 0, 1
 	dba QuestHint_R82_2, QuestSay_R82_2
 QuestSteps_R83:
-	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
 	dba QuestHint_R83_1, QuestSay_R83_1
 QuestSteps_R84:
-	db QSTEP_TALK, TALKER_128, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_130, 0, 0, 0, 0
 	dba QuestHint_R84_1, QuestSay_R84_1
 QuestSteps_R85:
-	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
 	dba QuestHint_R85_1, QuestSay_R85_1
 	db QSTEP_NAP, 2, 0, 0, 0, 0
 	dba QuestHint_R85_2, QuestSay_R85_2
 QuestSteps_R86:
-	db QSTEP_TALK, TALKER_130, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
 	dba QuestHint_R86_1, QuestSay_R86_1
 QuestSteps_J38:
-	db QSTEP_GIVE, TALKER_131, SMOKE_BALL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_133, SMOKE_BALL, 1, 0, 0
 	dba QuestHint_J38_1, QuestSay_J38_1
 QuestSteps_J39:
-	db QSTEP_SHOW, TALKER_127, LOW(ARCANINE_HISUI), HIGH(ARCANINE_HISUI), 0, 0
+	db QSTEP_SHOW, TALKER_129, LOW(ARCANINE_HISUI), HIGH(ARCANINE_HISUI), 0, 0
 	dba QuestHint_J39_1, QuestSay_J39_1
 QuestSteps_J40:
 	db QSTEP_FIND, FIND_28, 0, 0, 0, 0
@@ -26039,71 +26026,71 @@ QuestSteps_J40:
 	dba QuestHint_J40_2, QuestSay_J40_2
 	db QSTEP_FIND, FIND_30, 0, 0, 0, 0
 	dba QuestHint_J40_3, QuestSay_J40_3
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_J40_4, QuestSay_J40_4
 QuestSteps_R87:
-	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_R87_1, QuestSay_R87_1
 QuestSteps_R88:
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
 	dba QuestHint_R88_1, QuestSay_R88_1
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_R88_2, QuestSay_R88_2
-	db QSTEP_BATTLE, TALKER_134, PSYCHIC_T, FIDEL, 0, 0
+	db QSTEP_BATTLE, TALKER_136, PSYCHIC_T, FIDEL, 0, 0
 	dba QuestHint_R88_3, QuestSay_R88_3
 QuestSteps_J41:
-	db QSTEP_SHOW, TALKER_135, LOW(MR_MIME_GALAR), HIGH(MR_MIME_GALAR), 0, 0
+	db QSTEP_SHOW, TALKER_137, LOW(MR_MIME_GALAR), HIGH(MR_MIME_GALAR), 0, 0
 	dba QuestHint_J41_1, QuestSay_J41_1
 QuestSteps_R89:
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_R89_1, QuestSay_R89_1
 	db QSTEP_NAP, 2, 0, 0, 0, 0
 	dba QuestHint_R89_2, QuestSay_R89_2
 QuestSteps_R90:
 	db QSTEP_FIND, FIND_31, 0, 0, 0, 0
 	dba QuestHint_R90_1, QuestSay_R90_1
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_R90_2, QuestSay_R90_2
 QuestSteps_J42:
-	db QSTEP_GIVE, TALKER_138, RAZOR_CLAW, 0, 0, 0
+	db QSTEP_GIVE, TALKER_140, RAZOR_CLAW, 0, 0, 0
 	dba QuestHint_J42_1, QuestSay_J42_1
 QuestSteps_R91:
-	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_R91_1, QuestSay_R91_1
 	db QSTEP_FIND, FIND_32, 0, 0, 0, 0
 	dba QuestHint_R91_2, QuestSay_R91_2
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_R91_3, QuestSay_R91_3
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_R91_4, QuestSay_R91_4
 	db QSTEP_VISIT, GROUP_CINNABAR_VOLCANO, MAP_CINNABAR_VOLCANO, 0, 0, 1
 	dba QuestHint_R91_5, QuestSay_R91_5
 QuestSteps_R92:
-	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_R92_1, QuestSay_R92_1
 	db QSTEP_VISIT, GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0, 8, 0
 	dba QuestHint_R92_2, QuestSay_R92_2
 QuestSteps_R93:
-	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_R93_1, QuestSay_R93_1
 QuestSteps_R94:
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
 	dba QuestHint_R94_1, QuestSay_R94_1
 	db QSTEP_FIND, FIND_33, 0, 0, 0, 0
 	dba QuestHint_R94_2, QuestSay_R94_2
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
 	dba QuestHint_R94_3, QuestSay_R94_3
 	db QSTEP_VISIT, GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0, 13, 1
 	dba QuestHint_R94_4, QuestSay_R94_4
 QuestSteps_J43:
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
 	dba QuestHint_J43_1, QuestSay_J43_1
 	db QSTEP_FIND, FIND_34, 0, 0, 0, 0
 	dba QuestHint_J43_2, QuestSay_J43_2
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
 	dba QuestHint_J43_3, QuestSay_J43_3
 QuestSteps_J44:
-	db QSTEP_SHOW, TALKER_145, 4, $ff, 0, 0
+	db QSTEP_SHOW, TALKER_147, 4, $ff, 0, 0
 	dba QuestHint_J44_1, QuestSay_J44_1
 
 SECTION "Generic Quest Steps 1", ROMX
@@ -26121,14 +26108,14 @@ QuestSteps_G_CHERRYGROVE_1:
 	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_1_3, QuestSay_G_CHERRYGROVE_1_3
 QuestSteps_G_CHERRYGROVE_2:
-	db QSTEP_SHOW, TALKER_147, LOW(ARON), HIGH(ARON), 0, 0
+	db QSTEP_SHOW, TALKER_149, LOW(ARON), HIGH(ARON), 0, 0
 	dba QuestHint_G_CHERRYGROVE_2_1, QuestSay_G_CHERRYGROVE_2_1
 QuestSteps_G_CHERRYGROVE_3:
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_3_1, QuestSay_G_CHERRYGROVE_3_1
 	db QSTEP_FIND, FIND_35, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_3_2, QuestSay_G_CHERRYGROVE_3_2
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_3_3, QuestSay_G_CHERRYGROVE_3_3
 QuestSteps_G_CHERRYGROVE_4:
 	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
@@ -26151,9 +26138,9 @@ QuestSteps_G_CHERRYGROVE_7:
 	db QSTEP_EGG, TALKER_4, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
 	dba QuestHint_G_CHERRYGROVE_7_2, QuestSay_G_CHERRYGROVE_7_2
 QuestSteps_G_CHERRYGROVE_8:
-	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_150, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_8_1, QuestSay_G_CHERRYGROVE_8_1
-	db QSTEP_GIVE, TALKER_148, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_150, REPEL, 1, 0, 0
 	dba QuestHint_G_CHERRYGROVE_8_2, QuestSay_G_CHERRYGROVE_8_2
 QuestSteps_G_CHERRYGROVE_9:
 	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
@@ -26268,7 +26255,7 @@ QuestSteps_G_CHERRYGROVE_30:
 	db QSTEP_TALK, TALKER_14, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_30_2, QuestSay_G_CHERRYGROVE_30_2
 QuestSteps_G_CHERRYGROVE_31:
-	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_150, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_31_1, QuestSay_G_CHERRYGROVE_31_1
 	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
 	dba QuestHint_G_CHERRYGROVE_31_2, QuestSay_G_CHERRYGROVE_31_2
@@ -26380,7 +26367,7 @@ QuestSteps_G_ROUTE32_18:
 QuestSteps_G_ROUTE32_19:
 	db QSTEP_TALK, TALKER_8, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_19_1, QuestSay_G_ROUTE32_19_1
-	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_19_2, QuestSay_G_ROUTE32_19_2
 QuestSteps_G_ROUTE32_20:
 	db QSTEP_TALK, TALKER_11, 0, 0, 0, 0
@@ -26392,152 +26379,150 @@ QuestSteps_G_ROUTE32_20:
 QuestSteps_G_ROUTE32_21:
 	db QSTEP_TALK, TALKER_7, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_21_1, QuestSay_G_ROUTE32_21_1
-	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_21_2, QuestSay_G_ROUTE32_21_2
 QuestSteps_G_ROUTE32_22:
-	db QSTEP_TALK, TALKER_11, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_22_1, QuestSay_G_ROUTE32_22_1
 	db QSTEP_VISIT, GROUP_UNION_CAVE_1F, MAP_UNION_CAVE_1F, 0, 0, 0
 	dba QuestHint_G_ROUTE32_22_2, QuestSay_G_ROUTE32_22_2
-	db QSTEP_TALK, TALKER_11, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_22_3, QuestSay_G_ROUTE32_22_3
 QuestSteps_G_ROUTE32_23:
-	db QSTEP_SHOW, TALKER_13, LOW(ONIX), HIGH(ONIX), 0, 0
+	db QSTEP_SHOW, TALKER_15, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
 	dba QuestHint_G_ROUTE32_23_1, QuestSay_G_ROUTE32_23_1
 QuestSteps_G_ROUTE32_24:
-	db QSTEP_SHOW, TALKER_16, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_8, LOW(ONIX), HIGH(ONIX), 0, 0
 	dba QuestHint_G_ROUTE32_24_1, QuestSay_G_ROUTE32_24_1
 QuestSteps_G_ROUTE32_25:
-	db QSTEP_KO, LOW(WOOPER), HIGH(WOOPER), GROUP_UNION_CAVE_1F, MAP_UNION_CAVE_1F, 0 | (4 << 1)
+	db QSTEP_KO, LOW(ONIX), HIGH(ONIX), GROUP_UNION_CAVE_1F, MAP_UNION_CAVE_1F, 0 | (8 << 1)
 	dba QuestHint_G_ROUTE32_25_1, QuestSay_G_ROUTE32_25_1
-	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_25_2, QuestSay_G_ROUTE32_25_2
 QuestSteps_G_ROUTE32_26:
-	db QSTEP_TALK, TALKER_7, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_26_1, QuestSay_G_ROUTE32_26_1
-	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_26_2, QuestSay_G_ROUTE32_26_2
 QuestSteps_G_ROUTE32_27:
-	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_7, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_ROUTE32_27_1, QuestSay_G_ROUTE32_27_1
-	db QSTEP_TALK, TALKER_23, 0, 0, 0, 0
-	dba QuestHint_G_ROUTE32_27_2, QuestSay_G_ROUTE32_27_2
 QuestSteps_G_ROUTE32_28:
-	db QSTEP_TALK, TALKER_12, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_28_1, QuestSay_G_ROUTE32_28_1
-	db QSTEP_EGG, TALKER_12, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
+	db QSTEP_EGG, TALKER_13, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
 	dba QuestHint_G_ROUTE32_28_2, QuestSay_G_ROUTE32_28_2
 QuestSteps_G_ROUTE32_29:
-	db QSTEP_TALK, TALKER_9, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_14, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_29_1, QuestSay_G_ROUTE32_29_1
-	db QSTEP_EGG, TALKER_9, LOW(ONIX), HIGH(ONIX), 0, 0
+	db QSTEP_EGG, TALKER_14, LOW(WINGULL), HIGH(WINGULL), 0, 0
 	dba QuestHint_G_ROUTE32_29_2, QuestSay_G_ROUTE32_29_2
 QuestSteps_G_ROUTE32_30:
-	db QSTEP_TALK, TALKER_10, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_30_1, QuestSay_G_ROUTE32_30_1
-	db QSTEP_EGG, TALKER_10, LOW(EKANS), HIGH(EKANS), 0, 0
+	db QSTEP_EGG, TALKER_13, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_ROUTE32_30_2, QuestSay_G_ROUTE32_30_2
 QuestSteps_G_ROUTE32_31:
-	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_31_1, QuestSay_G_ROUTE32_31_1
 	db QSTEP_FIND, FIND_42, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_31_2, QuestSay_G_ROUTE32_31_2
-	db QSTEP_TALK, TALKER_16, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_13, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE32_31_3, QuestSay_G_ROUTE32_31_3
 QuestSteps_G_VIOLET_0:
-	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_0_1, QuestSay_G_VIOLET_0_1
 	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_0_2, QuestSay_G_VIOLET_0_2
 QuestSteps_G_VIOLET_1:
-	db QSTEP_SHOW, TALKER_24, LOW(TEDDIURSA), HIGH(TEDDIURSA), 0, 0
+	db QSTEP_SHOW, TALKER_152, LOW(SWINUB), HIGH(SWINUB), 0, 0
 	dba QuestHint_G_VIOLET_1_1, QuestSay_G_VIOLET_1_1
 QuestSteps_G_VIOLET_2:
-	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_2_1, QuestSay_G_VIOLET_2_1
-	db QSTEP_EGG, TALKER_18, LOW(BALTOY), HIGH(BALTOY), 0, 0
+	db QSTEP_EGG, TALKER_26, LOW(SMEARGLE), HIGH(SMEARGLE), 0, 0
 	dba QuestHint_G_VIOLET_2_2, QuestSay_G_VIOLET_2_2
 QuestSteps_G_VIOLET_3:
-	db QSTEP_SHOW, TALKER_149, LOW(SNORUNT), HIGH(SNORUNT), 0, 0
+	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_3_1, QuestSay_G_VIOLET_3_1
+	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
+	dba QuestHint_G_VIOLET_3_2, QuestSay_G_VIOLET_3_2
 QuestSteps_G_VIOLET_4:
-	db QSTEP_SHOW, TALKER_21, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_SHOW, TALKER_18, LOW(MEDITITE), HIGH(MEDITITE), 0, 0
 	dba QuestHint_G_VIOLET_4_1, QuestSay_G_VIOLET_4_1
 QuestSteps_G_VIOLET_5:
-	db QSTEP_TALK, TALKER_24, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_5_1, QuestSay_G_VIOLET_5_1
-	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_29, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_5_2, QuestSay_G_VIOLET_5_2
 QuestSteps_G_VIOLET_6:
-	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_6_1, QuestSay_G_VIOLET_6_1
-	db QSTEP_EGG, TALKER_149, LOW(DUNSPARCE), HIGH(DUNSPARCE), 0, 0
+	db QSTEP_EGG, TALKER_153, LOW(SNORUNT), HIGH(SNORUNT), 0, 0
 	dba QuestHint_G_VIOLET_6_2, QuestSay_G_VIOLET_6_2
 QuestSteps_G_VIOLET_7:
-	db QSTEP_SHOW, TALKER_150, LOW(DUNSPARCE), HIGH(DUNSPARCE), 0, 0
+	db QSTEP_SHOW, TALKER_26, LOW(MEDITITE), HIGH(MEDITITE), 0, 0
 	dba QuestHint_G_VIOLET_7_1, QuestSay_G_VIOLET_7_1
 QuestSteps_G_VIOLET_8:
-	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_22, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_8_1, QuestSay_G_VIOLET_8_1
-	db QSTEP_GIVE, TALKER_17, BERRY, 1, 0, 0
+	db QSTEP_VISIT, GROUP_RUINS_OF_ALPH_OUTSIDE, MAP_RUINS_OF_ALPH_OUTSIDE, 0, 0, 0
 	dba QuestHint_G_VIOLET_8_2, QuestSay_G_VIOLET_8_2
+	db QSTEP_TALK, TALKER_22, 0, 0, 0, 0
+	dba QuestHint_G_VIOLET_8_3, QuestSay_G_VIOLET_8_3
 QuestSteps_G_VIOLET_9:
-	db QSTEP_TALK, TALKER_22, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_9_1, QuestSay_G_VIOLET_9_1
-	db QSTEP_FIND, FIND_43, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_21, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_VIOLET_9_2, QuestSay_G_VIOLET_9_2
-	db QSTEP_TALK, TALKER_22, 0, 0, 0, 0
-	dba QuestHint_G_VIOLET_9_3, QuestSay_G_VIOLET_9_3
 QuestSteps_G_VIOLET_10:
-	db QSTEP_KO, LOW(DELIBIRD), HIGH(DELIBIRD), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (8 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (4 << 1)
 	dba QuestHint_G_VIOLET_10_1, QuestSay_G_VIOLET_10_1
 	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_10_2, QuestSay_G_VIOLET_10_2
 QuestSteps_G_VIOLET_11:
-	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_23, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_11_1, QuestSay_G_VIOLET_11_1
-	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
+	db QSTEP_SHOW, TALKER_23, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_VIOLET_11_2, QuestSay_G_VIOLET_11_2
 QuestSteps_G_VIOLET_12:
-	db QSTEP_TALK, TALKER_24, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_12_1, QuestSay_G_VIOLET_12_1
-	db QSTEP_FIND, FIND_44, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_43, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_12_2, QuestSay_G_VIOLET_12_2
-	db QSTEP_TALK, TALKER_24, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_12_3, QuestSay_G_VIOLET_12_3
 QuestSteps_G_VIOLET_13:
-	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_13_1, QuestSay_G_VIOLET_13_1
-	db QSTEP_FIND, FIND_45, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_44, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_13_2, QuestSay_G_VIOLET_13_2
-	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_13_3, QuestSay_G_VIOLET_13_3
 QuestSteps_G_VIOLET_14:
-	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_14_1, QuestSay_G_VIOLET_14_1
-	db QSTEP_VISIT, GROUP_RUINS_OF_ALPH_OUTSIDE, MAP_RUINS_OF_ALPH_OUTSIDE, 0, 0, 0
+	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_14_2, QuestSay_G_VIOLET_14_2
-	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
-	dba QuestHint_G_VIOLET_14_3, QuestSay_G_VIOLET_14_3
 QuestSteps_G_VIOLET_15:
-	db QSTEP_KO, LOW(DELIBIRD), HIGH(DELIBIRD), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (6 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (6 << 1)
 	dba QuestHint_G_VIOLET_15_1, QuestSay_G_VIOLET_15_1
-	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_22, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_15_2, QuestSay_G_VIOLET_15_2
 QuestSteps_G_VIOLET_16:
-	db QSTEP_TALK, TALKER_24, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_16_1, QuestSay_G_VIOLET_16_1
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_36, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_16_2, QuestSay_G_VIOLET_16_2
 QuestSteps_G_VIOLET_17:
-	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_17_1, QuestSay_G_VIOLET_17_1
-	db QSTEP_SHOW, TALKER_17, LOW(SNORUNT), HIGH(SNORUNT), 0, 0
+	db QSTEP_SHOW, TALKER_18, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
 	dba QuestHint_G_VIOLET_17_2, QuestSay_G_VIOLET_17_2
 QuestSteps_G_VIOLET_18:
 	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_18_1, QuestSay_G_VIOLET_18_1
-	db QSTEP_SHOW, TALKER_21, LOW(MACHOP), HIGH(MACHOP), 0, 0
+	db QSTEP_GIVE, TALKER_21, SODA_POP, 1, 0, 0
 	dba QuestHint_G_VIOLET_18_2, QuestSay_G_VIOLET_18_2
 QuestSteps_G_VIOLET_19:
 	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
@@ -26545,3153 +26530,3153 @@ QuestSteps_G_VIOLET_19:
 	db QSTEP_EGG, TALKER_20, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_VIOLET_19_2, QuestSay_G_VIOLET_19_2
 QuestSteps_G_VIOLET_20:
-	db QSTEP_TALK, TALKER_150, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_19, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_20_1, QuestSay_G_VIOLET_20_1
-	db QSTEP_GIVE, TALKER_150, BERRY, 1, 0, 0
+	db QSTEP_GIVE, TALKER_19, FRESH_WATER, 1, 0, 0
 	dba QuestHint_G_VIOLET_20_2, QuestSay_G_VIOLET_20_2
 QuestSteps_G_VIOLET_21:
-	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_21_1, QuestSay_G_VIOLET_21_1
-	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_29, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_21_2, QuestSay_G_VIOLET_21_2
 QuestSteps_G_VIOLET_22:
-	db QSTEP_SHOW, TALKER_20, LOW(SWINUB), HIGH(SWINUB), 0, 0
+	db QSTEP_SHOW, TALKER_26, LOW(MAWILE), HIGH(MAWILE), 0, 0
 	dba QuestHint_G_VIOLET_22_1, QuestSay_G_VIOLET_22_1
 QuestSteps_G_VIOLET_23:
-	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (4 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (6 << 1)
 	dba QuestHint_G_VIOLET_23_1, QuestSay_G_VIOLET_23_1
 	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_23_2, QuestSay_G_VIOLET_23_2
 QuestSteps_G_VIOLET_24:
-	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_22, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_24_1, QuestSay_G_VIOLET_24_1
-	db QSTEP_VISIT, GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0, 0, 0
+	db QSTEP_GIVE, TALKER_22, ESCAPE_ROPE, 1, 0, 0
 	dba QuestHint_G_VIOLET_24_2, QuestSay_G_VIOLET_24_2
-	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
-	dba QuestHint_G_VIOLET_24_3, QuestSay_G_VIOLET_24_3
 QuestSteps_G_VIOLET_25:
-	db QSTEP_TALK, TALKER_151, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_25_1, QuestSay_G_VIOLET_25_1
-	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_25_2, QuestSay_G_VIOLET_25_2
 QuestSteps_G_VIOLET_26:
-	db QSTEP_TALK, TALKER_18, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_23, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_26_1, QuestSay_G_VIOLET_26_1
-	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
+	db QSTEP_FIND, FIND_45, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_26_2, QuestSay_G_VIOLET_26_2
+	db QSTEP_TALK, TALKER_23, 0, 0, 0, 0
+	dba QuestHint_G_VIOLET_26_3, QuestSay_G_VIOLET_26_3
 QuestSteps_G_VIOLET_27:
-	db QSTEP_TALK, TALKER_22, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_27_1, QuestSay_G_VIOLET_27_1
-	db QSTEP_SHOW, TALKER_22, LOW(SWINUB), HIGH(SWINUB), 0, 0
+	db QSTEP_GIVE, TALKER_20, AWAKENING, 1, 0, 0
 	dba QuestHint_G_VIOLET_27_2, QuestSay_G_VIOLET_27_2
 QuestSteps_G_VIOLET_28:
-	db QSTEP_SHOW, TALKER_23, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
+	db QSTEP_SHOW, TALKER_18, LOW(NATU), HIGH(NATU), 0, 0
 	dba QuestHint_G_VIOLET_28_1, QuestSay_G_VIOLET_28_1
 QuestSteps_G_VIOLET_29:
-	db QSTEP_KO, LOW(SWINUB), HIGH(SWINUB), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (4 << 1)
+	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (8 << 1)
 	dba QuestHint_G_VIOLET_29_1, QuestSay_G_VIOLET_29_1
-	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_21, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_29_2, QuestSay_G_VIOLET_29_2
 QuestSteps_G_VIOLET_30:
-	db QSTEP_KO, LOW(SNORUNT), HIGH(SNORUNT), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (4 << 1)
+	db QSTEP_KO, LOW(DELIBIRD), HIGH(DELIBIRD), GROUP_ICE_PATH_1F, MAP_ICE_PATH_1F, 0 | (5 << 1)
 	dba QuestHint_G_VIOLET_30_1, QuestSay_G_VIOLET_30_1
-	db QSTEP_TALK, TALKER_22, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_17, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_30_2, QuestSay_G_VIOLET_30_2
 QuestSteps_G_VIOLET_31:
-	db QSTEP_TALK, TALKER_20, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_31_1, QuestSay_G_VIOLET_31_1
-	db QSTEP_GIVE, TALKER_20, POTION, 1, 0, 0
+	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_G_VIOLET_31_2, QuestSay_G_VIOLET_31_2
 QuestSteps_G_AZALEA_0:
-	db QSTEP_SHOW, TALKER_26, LOW(ODDISH), HIGH(ODDISH), 0, 0
+	db QSTEP_SHOW, TALKER_28, LOW(ODDISH), HIGH(ODDISH), 0, 0
 	dba QuestHint_G_AZALEA_0_1, QuestSay_G_AZALEA_0_1
 QuestSteps_G_AZALEA_1:
-	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_1_1, QuestSay_G_AZALEA_1_1
 	db QSTEP_FIND, FIND_46, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_1_2, QuestSay_G_AZALEA_1_2
-	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_1_3, QuestSay_G_AZALEA_1_3
 QuestSteps_G_AZALEA_2:
-	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_2_1, QuestSay_G_AZALEA_2_1
 	db QSTEP_FIND, FIND_47, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_2_2, QuestSay_G_AZALEA_2_2
-	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_2_3, QuestSay_G_AZALEA_2_3
 QuestSteps_G_AZALEA_3:
 	db QSTEP_KO, LOW(RATTATA), HIGH(RATTATA), GROUP_ROUTE_33, MAP_ROUTE_33, 0 | (6 << 1)
 	dba QuestHint_G_AZALEA_3_1, QuestSay_G_AZALEA_3_1
-	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_35, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_3_2, QuestSay_G_AZALEA_3_2
 QuestSteps_G_AZALEA_4:
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_4_1, QuestSay_G_AZALEA_4_1
 	db QSTEP_FIND, FIND_48, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_4_2, QuestSay_G_AZALEA_4_2
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_4_3, QuestSay_G_AZALEA_4_3
 QuestSteps_G_AZALEA_5:
 	db QSTEP_KO, LOW(CASCOON), HIGH(CASCOON), GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0 | (8 << 1)
 	dba QuestHint_G_AZALEA_5_1, QuestSay_G_AZALEA_5_1
-	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_5_2, QuestSay_G_AZALEA_5_2
 QuestSteps_G_AZALEA_6:
-	db QSTEP_TALK, TALKER_25, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_6_1, QuestSay_G_AZALEA_6_1
-	db QSTEP_TALK, TALKER_43, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_45, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_6_2, QuestSay_G_AZALEA_6_2
 QuestSteps_G_AZALEA_7:
-	db QSTEP_SHOW, TALKER_33, LOW(VENONAT), HIGH(VENONAT), 0, 0
+	db QSTEP_SHOW, TALKER_35, LOW(VENONAT), HIGH(VENONAT), 0, 0
 	dba QuestHint_G_AZALEA_7_1, QuestSay_G_AZALEA_7_1
 QuestSteps_G_AZALEA_8:
-	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_8_1, QuestSay_G_AZALEA_8_1
 	db QSTEP_VISIT, GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0, 0, 0
 	dba QuestHint_G_AZALEA_8_2, QuestSay_G_AZALEA_8_2
-	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_8_3, QuestSay_G_AZALEA_8_3
 QuestSteps_G_AZALEA_9:
-	db QSTEP_SHOW, TALKER_26, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_SHOW, TALKER_28, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_AZALEA_9_1, QuestSay_G_AZALEA_9_1
 QuestSteps_G_AZALEA_10:
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_10_1, QuestSay_G_AZALEA_10_1
-	db QSTEP_TALK, TALKER_44, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_46, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_10_2, QuestSay_G_AZALEA_10_2
 QuestSteps_G_AZALEA_11:
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_11_1, QuestSay_G_AZALEA_11_1
 	db QSTEP_FIND, FIND_49, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_11_2, QuestSay_G_AZALEA_11_2
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_11_3, QuestSay_G_AZALEA_11_3
 QuestSteps_G_AZALEA_12:
-	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_12_1, QuestSay_G_AZALEA_12_1
-	db QSTEP_EGG, TALKER_30, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_EGG, TALKER_32, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_AZALEA_12_2, QuestSay_G_AZALEA_12_2
 QuestSteps_G_AZALEA_13:
-	db QSTEP_SHOW, TALKER_33, LOW(METAPOD), HIGH(METAPOD), 0, 0
+	db QSTEP_SHOW, TALKER_35, LOW(METAPOD), HIGH(METAPOD), 0, 0
 	dba QuestHint_G_AZALEA_13_1, QuestSay_G_AZALEA_13_1
 QuestSteps_G_AZALEA_14:
-	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_14_1, QuestSay_G_AZALEA_14_1
 	db QSTEP_VISIT, GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0, 0, 0
 	dba QuestHint_G_AZALEA_14_2, QuestSay_G_AZALEA_14_2
-	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_14_3, QuestSay_G_AZALEA_14_3
 QuestSteps_G_AZALEA_15:
-	db QSTEP_TALK, TALKER_152, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_15_1, QuestSay_G_AZALEA_15_1
-	db QSTEP_EGG, TALKER_152, LOW(CASCOON), HIGH(CASCOON), 0, 0
+	db QSTEP_EGG, TALKER_154, LOW(CASCOON), HIGH(CASCOON), 0, 0
 	dba QuestHint_G_AZALEA_15_2, QuestSay_G_AZALEA_15_2
 QuestSteps_G_AZALEA_16:
 	db QSTEP_KO, LOW(SHROOMISH), HIGH(SHROOMISH), GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0 | (4 << 1)
 	dba QuestHint_G_AZALEA_16_1, QuestSay_G_AZALEA_16_1
-	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_16_2, QuestSay_G_AZALEA_16_2
 QuestSteps_G_AZALEA_17:
-	db QSTEP_SHOW, TALKER_34, LOW(CASCOON), HIGH(CASCOON), 0, 0
+	db QSTEP_SHOW, TALKER_36, LOW(CASCOON), HIGH(CASCOON), 0, 0
 	dba QuestHint_G_AZALEA_17_1, QuestSay_G_AZALEA_17_1
 QuestSteps_G_AZALEA_18:
-	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_35, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_18_1, QuestSay_G_AZALEA_18_1
-	db QSTEP_TALK, TALKER_43, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_45, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_18_2, QuestSay_G_AZALEA_18_2
 QuestSteps_G_AZALEA_19:
-	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_19_1, QuestSay_G_AZALEA_19_1
-	db QSTEP_EGG, TALKER_28, LOW(ZUBAT), HIGH(ZUBAT), LOW(DEFOG), 0 | (HIGH(DEFOG) << 1)
+	db QSTEP_EGG, TALKER_30, LOW(ZUBAT), HIGH(ZUBAT), LOW(DEFOG), 0 | (HIGH(DEFOG) << 1)
 	dba QuestHint_G_AZALEA_19_2, QuestSay_G_AZALEA_19_2
 QuestSteps_G_AZALEA_20:
-	db QSTEP_TALK, TALKER_25, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_20_1, QuestSay_G_AZALEA_20_1
-	db QSTEP_TALK, TALKER_35, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_37, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_20_2, QuestSay_G_AZALEA_20_2
 QuestSteps_G_AZALEA_21:
-	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_36, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_21_1, QuestSay_G_AZALEA_21_1
-	db QSTEP_SHOW, TALKER_34, LOW(CASCOON), HIGH(CASCOON), 0, 0
+	db QSTEP_SHOW, TALKER_36, LOW(CASCOON), HIGH(CASCOON), 0, 0
 	dba QuestHint_G_AZALEA_21_2, QuestSay_G_AZALEA_21_2
 QuestSteps_G_AZALEA_22:
-	db QSTEP_TALK, TALKER_25, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_27, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_22_1, QuestSay_G_AZALEA_22_1
-	db QSTEP_SHOW, TALKER_25, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_SHOW, TALKER_27, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_AZALEA_22_2, QuestSay_G_AZALEA_22_2
 QuestSteps_G_AZALEA_23:
-	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_36, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_23_1, QuestSay_G_AZALEA_23_1
 	db QSTEP_VISIT, GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0, 0, 0
 	dba QuestHint_G_AZALEA_23_2, QuestSay_G_AZALEA_23_2
-	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_36, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_23_3, QuestSay_G_AZALEA_23_3
 QuestSteps_G_AZALEA_24:
-	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_34, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_24_1, QuestSay_G_AZALEA_24_1
-	db QSTEP_TALK, TALKER_36, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_38, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_24_2, QuestSay_G_AZALEA_24_2
 QuestSteps_G_AZALEA_25:
-	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_25_1, QuestSay_G_AZALEA_25_1
 	db QSTEP_VISIT, GROUP_ROUTE_33, MAP_ROUTE_33, 0, 0, 0
 	dba QuestHint_G_AZALEA_25_2, QuestSay_G_AZALEA_25_2
-	db QSTEP_TALK, TALKER_26, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_25_3, QuestSay_G_AZALEA_25_3
 QuestSteps_G_AZALEA_26:
-	db QSTEP_SHOW, TALKER_29, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
+	db QSTEP_SHOW, TALKER_31, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
 	dba QuestHint_G_AZALEA_26_1, QuestSay_G_AZALEA_26_1
 QuestSteps_G_AZALEA_27:
-	db QSTEP_SHOW, TALKER_28, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
+	db QSTEP_SHOW, TALKER_30, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
 	dba QuestHint_G_AZALEA_27_1, QuestSay_G_AZALEA_27_1
 QuestSteps_G_AZALEA_28:
-	db QSTEP_TALK, TALKER_29, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_31, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_28_1, QuestSay_G_AZALEA_28_1
-	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_44, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_28_2, QuestSay_G_AZALEA_28_2
 QuestSteps_G_AZALEA_29:
 	db QSTEP_KO, LOW(PARAS), HIGH(PARAS), GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0 | (5 << 1)
 	dba QuestHint_G_AZALEA_29_1, QuestSay_G_AZALEA_29_1
-	db QSTEP_TALK, TALKER_33, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_35, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_29_2, QuestSay_G_AZALEA_29_2
 QuestSteps_G_AZALEA_30:
-	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_30_1, QuestSay_G_AZALEA_30_1
 	db QSTEP_VISIT, GROUP_ROUTE_33, MAP_ROUTE_33, 0, 0, 0
 	dba QuestHint_G_AZALEA_30_2, QuestSay_G_AZALEA_30_2
-	db QSTEP_TALK, TALKER_28, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_30_3, QuestSay_G_AZALEA_30_3
 QuestSteps_G_AZALEA_31:
 	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_ILEX_FOREST, MAP_ILEX_FOREST, 0 | (6 << 1)
 	dba QuestHint_G_AZALEA_31_1, QuestSay_G_AZALEA_31_1
-	db QSTEP_TALK, TALKER_30, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_32, 0, 0, 0, 0
 	dba QuestHint_G_AZALEA_31_2, QuestSay_G_AZALEA_31_2
 QuestSteps_G_GOLDENROD_0:
-	db QSTEP_TALK, TALKER_36, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_38, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_0_1, QuestSay_G_GOLDENROD_0_1
-	db QSTEP_SHOW, TALKER_36, LOW(SNUBBULL), HIGH(SNUBBULL), 0, 0
+	db QSTEP_SHOW, TALKER_38, LOW(SNUBBULL), HIGH(SNUBBULL), 0, 0
 	dba QuestHint_G_GOLDENROD_0_2, QuestSay_G_GOLDENROD_0_2
 QuestSteps_G_GOLDENROD_1:
 	db QSTEP_KO, LOW(RALTS), HIGH(RALTS), GROUP_ROUTE_34, MAP_ROUTE_34, 0 | (5 << 1)
 	dba QuestHint_G_GOLDENROD_1_1, QuestSay_G_GOLDENROD_1_1
-	db QSTEP_TALK, TALKER_46, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_48, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_1_2, QuestSay_G_GOLDENROD_1_2
 QuestSteps_G_GOLDENROD_2:
-	db QSTEP_SHOW, TALKER_44, LOW(VOLBEAT), HIGH(VOLBEAT), 0, 0
+	db QSTEP_SHOW, TALKER_46, LOW(VOLBEAT), HIGH(VOLBEAT), 0, 0
 	dba QuestHint_G_GOLDENROD_2_1, QuestSay_G_GOLDENROD_2_1
 QuestSteps_G_GOLDENROD_3:
-	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_43, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_3_1, QuestSay_G_GOLDENROD_3_1
 	db QSTEP_VISIT, GROUP_NATIONAL_PARK, MAP_NATIONAL_PARK, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_3_2, QuestSay_G_GOLDENROD_3_2
-	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_43, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_3_3, QuestSay_G_GOLDENROD_3_3
 QuestSteps_G_GOLDENROD_4:
-	db QSTEP_TALK, TALKER_45, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_4_1, QuestSay_G_GOLDENROD_4_1
 	db QSTEP_FIND, FIND_50, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_4_2, QuestSay_G_GOLDENROD_4_2
-	db QSTEP_TALK, TALKER_45, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_4_3, QuestSay_G_GOLDENROD_4_3
 QuestSteps_G_GOLDENROD_5:
-	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_5_1, QuestSay_G_GOLDENROD_5_1
 	db QSTEP_VISIT, GROUP_ROUTE_34, MAP_ROUTE_34, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_5_2, QuestSay_G_GOLDENROD_5_2
-	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_5_3, QuestSay_G_GOLDENROD_5_3
 QuestSteps_G_GOLDENROD_6:
-	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_44, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_6_1, QuestSay_G_GOLDENROD_6_1
 	db QSTEP_FIND, FIND_51, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_6_2, QuestSay_G_GOLDENROD_6_2
-	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_44, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_6_3, QuestSay_G_GOLDENROD_6_3
 QuestSteps_G_GOLDENROD_7:
-	db QSTEP_SHOW, TALKER_43, LOW(JIGGLYPUFF), HIGH(JIGGLYPUFF), 0, 0
+	db QSTEP_SHOW, TALKER_45, LOW(JIGGLYPUFF), HIGH(JIGGLYPUFF), 0, 0
 	dba QuestHint_G_GOLDENROD_7_1, QuestSay_G_GOLDENROD_7_1
 QuestSteps_G_GOLDENROD_8:
-	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_43, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_8_1, QuestSay_G_GOLDENROD_8_1
-	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_8_2, QuestSay_G_GOLDENROD_8_2
 QuestSteps_G_GOLDENROD_9:
-	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_9_1, QuestSay_G_GOLDENROD_9_1
-	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_9_2, QuestSay_G_GOLDENROD_9_2
 QuestSteps_G_GOLDENROD_10:
-	db QSTEP_SHOW, TALKER_41, LOW(ILLUMISE), HIGH(ILLUMISE), 0, 0
+	db QSTEP_SHOW, TALKER_43, LOW(ILLUMISE), HIGH(ILLUMISE), 0, 0
 	dba QuestHint_G_GOLDENROD_10_1, QuestSay_G_GOLDENROD_10_1
 QuestSteps_G_GOLDENROD_11:
-	db QSTEP_TALK, TALKER_38, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_11_1, QuestSay_G_GOLDENROD_11_1
-	db QSTEP_SHOW, TALKER_38, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_40, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_GOLDENROD_11_2, QuestSay_G_GOLDENROD_11_2
 QuestSteps_G_GOLDENROD_12:
-	db QSTEP_TALK, TALKER_35, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_37, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_12_1, QuestSay_G_GOLDENROD_12_1
-	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_51, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_12_2, QuestSay_G_GOLDENROD_12_2
 QuestSteps_G_GOLDENROD_13:
-	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_13_1, QuestSay_G_GOLDENROD_13_1
-	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_13_2, QuestSay_G_GOLDENROD_13_2
 QuestSteps_G_GOLDENROD_14:
-	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_14_1, QuestSay_G_GOLDENROD_14_1
-	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_51, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_14_2, QuestSay_G_GOLDENROD_14_2
 QuestSteps_G_GOLDENROD_15:
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_15_1, QuestSay_G_GOLDENROD_15_1
-	db QSTEP_EGG, TALKER_39, LOW(SUNKERN), HIGH(SUNKERN), 0, 0
+	db QSTEP_EGG, TALKER_41, LOW(SUNKERN), HIGH(SUNKERN), 0, 0
 	dba QuestHint_G_GOLDENROD_15_2, QuestSay_G_GOLDENROD_15_2
 QuestSteps_G_GOLDENROD_16:
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_16_1, QuestSay_G_GOLDENROD_16_1
 	db QSTEP_VISIT, GROUP_ROUTE_34, MAP_ROUTE_34, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_16_2, QuestSay_G_GOLDENROD_16_2
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_16_3, QuestSay_G_GOLDENROD_16_3
 QuestSteps_G_GOLDENROD_17:
-	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_44, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_17_1, QuestSay_G_GOLDENROD_17_1
 	db QSTEP_FIND, FIND_52, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_17_2, QuestSay_G_GOLDENROD_17_2
-	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_44, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_17_3, QuestSay_G_GOLDENROD_17_3
 QuestSteps_G_GOLDENROD_18:
 	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_NATIONAL_PARK, MAP_NATIONAL_PARK, 0 | (5 << 1)
 	dba QuestHint_G_GOLDENROD_18_1, QuestSay_G_GOLDENROD_18_1
-	db QSTEP_TALK, TALKER_35, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_37, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_18_2, QuestSay_G_GOLDENROD_18_2
 QuestSteps_G_GOLDENROD_19:
-	db QSTEP_SHOW, TALKER_37, LOW(RALTS), HIGH(RALTS), 0, 0
+	db QSTEP_SHOW, TALKER_39, LOW(RALTS), HIGH(RALTS), 0, 0
 	dba QuestHint_G_GOLDENROD_19_1, QuestSay_G_GOLDENROD_19_1
 QuestSteps_G_GOLDENROD_20:
-	db QSTEP_TALK, TALKER_45, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_20_1, QuestSay_G_GOLDENROD_20_1
-	db QSTEP_SHOW, TALKER_45, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_47, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_GOLDENROD_20_2, QuestSay_G_GOLDENROD_20_2
 QuestSteps_G_GOLDENROD_21:
-	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_43, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_21_1, QuestSay_G_GOLDENROD_21_1
-	db QSTEP_EGG, TALKER_41, LOW(RATTATA), HIGH(RATTATA), LOW(SCREECH), 0 | (HIGH(SCREECH) << 1)
+	db QSTEP_EGG, TALKER_43, LOW(RATTATA), HIGH(RATTATA), LOW(SCREECH), 0 | (HIGH(SCREECH) << 1)
 	dba QuestHint_G_GOLDENROD_21_2, QuestSay_G_GOLDENROD_21_2
 QuestSteps_G_GOLDENROD_22:
 	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_NATIONAL_PARK, MAP_NATIONAL_PARK, 0 | (5 << 1)
 	dba QuestHint_G_GOLDENROD_22_1, QuestSay_G_GOLDENROD_22_1
-	db QSTEP_TALK, TALKER_46, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_48, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_22_2, QuestSay_G_GOLDENROD_22_2
 QuestSteps_G_GOLDENROD_23:
-	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_43, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_23_1, QuestSay_G_GOLDENROD_23_1
-	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_51, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_23_2, QuestSay_G_GOLDENROD_23_2
 QuestSteps_G_GOLDENROD_24:
 	db QSTEP_KO, LOW(RATTATA), HIGH(RATTATA), GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0 | (6 << 1)
 	dba QuestHint_G_GOLDENROD_24_1, QuestSay_G_GOLDENROD_24_1
-	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_24_2, QuestSay_G_GOLDENROD_24_2
 QuestSteps_G_GOLDENROD_25:
-	db QSTEP_TALK, TALKER_153, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_25_1, QuestSay_G_GOLDENROD_25_1
-	db QSTEP_SHOW, TALKER_153, LOW(NUMEL), HIGH(NUMEL), 0, 0
+	db QSTEP_SHOW, TALKER_155, LOW(NUMEL), HIGH(NUMEL), 0, 0
 	dba QuestHint_G_GOLDENROD_25_2, QuestSay_G_GOLDENROD_25_2
 QuestSteps_G_GOLDENROD_26:
-	db QSTEP_TALK, TALKER_36, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_38, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_26_1, QuestSay_G_GOLDENROD_26_1
-	db QSTEP_EGG, TALKER_36, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
+	db QSTEP_EGG, TALKER_38, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
 	dba QuestHint_G_GOLDENROD_26_2, QuestSay_G_GOLDENROD_26_2
 QuestSteps_G_GOLDENROD_27:
-	db QSTEP_SHOW, TALKER_43, LOW(RALTS), HIGH(RALTS), 0, 0
+	db QSTEP_SHOW, TALKER_45, LOW(RALTS), HIGH(RALTS), 0, 0
 	dba QuestHint_G_GOLDENROD_27_1, QuestSay_G_GOLDENROD_27_1
 QuestSteps_G_GOLDENROD_28:
 	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_NATIONAL_PARK, MAP_NATIONAL_PARK, 0 | (5 << 1)
 	dba QuestHint_G_GOLDENROD_28_1, QuestSay_G_GOLDENROD_28_1
-	db QSTEP_TALK, TALKER_44, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_46, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_28_2, QuestSay_G_GOLDENROD_28_2
 QuestSteps_G_GOLDENROD_29:
-	db QSTEP_TALK, TALKER_40, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_42, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_29_1, QuestSay_G_GOLDENROD_29_1
-	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_29_2, QuestSay_G_GOLDENROD_29_2
 QuestSteps_G_GOLDENROD_30:
-	db QSTEP_SHOW, TALKER_40, LOW(NUMEL), HIGH(NUMEL), 0, 0
+	db QSTEP_SHOW, TALKER_42, LOW(NUMEL), HIGH(NUMEL), 0, 0
 	dba QuestHint_G_GOLDENROD_30_1, QuestSay_G_GOLDENROD_30_1
 QuestSteps_G_GOLDENROD_31:
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_31_1, QuestSay_G_GOLDENROD_31_1
 	db QSTEP_FIND, FIND_53, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_31_2, QuestSay_G_GOLDENROD_31_2
-	db QSTEP_TALK, TALKER_39, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_41, 0, 0, 0, 0
 	dba QuestHint_G_GOLDENROD_31_3, QuestSay_G_GOLDENROD_31_3
 QuestSteps_G_ECRUTEAK_0:
-	db QSTEP_TALK, TALKER_54, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_0_1, QuestSay_G_ECRUTEAK_0_1
-	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_0_2, QuestSay_G_ECRUTEAK_0_2
 QuestSteps_G_ECRUTEAK_1:
-	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_51, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_1_1, QuestSay_G_ECRUTEAK_1_1
-	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_1_2, QuestSay_G_ECRUTEAK_1_2
 QuestSteps_G_ECRUTEAK_2:
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_2_1, QuestSay_G_ECRUTEAK_2_1
 	db QSTEP_VISIT, GROUP_TIN_TOWER_1F, MAP_TIN_TOWER_1F, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_2_2, QuestSay_G_ECRUTEAK_2_2
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_2_3, QuestSay_G_ECRUTEAK_2_3
 QuestSteps_G_ECRUTEAK_3:
-	db QSTEP_TALK, TALKER_48, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_50, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_3_1, QuestSay_G_ECRUTEAK_3_1
-	db QSTEP_EGG, TALKER_48, LOW(DUSKULL), HIGH(DUSKULL), 0, 0
+	db QSTEP_EGG, TALKER_50, LOW(DUSKULL), HIGH(DUSKULL), 0, 0
 	dba QuestHint_G_ECRUTEAK_3_2, QuestSay_G_ECRUTEAK_3_2
 QuestSteps_G_ECRUTEAK_4:
-	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_55, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_4_1, QuestSay_G_ECRUTEAK_4_1
-	db QSTEP_SHOW, TALKER_53, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_55, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_ECRUTEAK_4_2, QuestSay_G_ECRUTEAK_4_2
 QuestSteps_G_ECRUTEAK_5:
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_5_1, QuestSay_G_ECRUTEAK_5_1
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_5_2, QuestSay_G_ECRUTEAK_5_2
 QuestSteps_G_ECRUTEAK_6:
-	db QSTEP_SHOW, TALKER_156, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
+	db QSTEP_SHOW, TALKER_158, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
 	dba QuestHint_G_ECRUTEAK_6_1, QuestSay_G_ECRUTEAK_6_1
 QuestSteps_G_ECRUTEAK_7:
-	db QSTEP_SHOW, TALKER_48, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_SHOW, TALKER_50, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
 	dba QuestHint_G_ECRUTEAK_7_1, QuestSay_G_ECRUTEAK_7_1
 QuestSteps_G_ECRUTEAK_8:
-	db QSTEP_SHOW, TALKER_56, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_SHOW, TALKER_58, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
 	dba QuestHint_G_ECRUTEAK_8_1, QuestSay_G_ECRUTEAK_8_1
 QuestSteps_G_ECRUTEAK_9:
-	db QSTEP_TALK, TALKER_52, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_54, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_9_1, QuestSay_G_ECRUTEAK_9_1
 	db QSTEP_VISIT, GROUP_TIN_TOWER_1F, MAP_TIN_TOWER_1F, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_9_2, QuestSay_G_ECRUTEAK_9_2
-	db QSTEP_TALK, TALKER_52, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_54, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_9_3, QuestSay_G_ECRUTEAK_9_3
 QuestSteps_G_ECRUTEAK_10:
-	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_60, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_10_1, QuestSay_G_ECRUTEAK_10_1
 	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_10_2, QuestSay_G_ECRUTEAK_10_2
-	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_60, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_10_3, QuestSay_G_ECRUTEAK_10_3
 QuestSteps_G_ECRUTEAK_11:
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_11_1, QuestSay_G_ECRUTEAK_11_1
-	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_11_2, QuestSay_G_ECRUTEAK_11_2
 QuestSteps_G_ECRUTEAK_12:
 	db QSTEP_KO, LOW(SPINARAK), HIGH(SPINARAK), GROUP_ROUTE_36, MAP_ROUTE_36, 0 | (4 << 1)
 	dba QuestHint_G_ECRUTEAK_12_1, QuestSay_G_ECRUTEAK_12_1
-	db QSTEP_TALK, TALKER_48, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_50, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_12_2, QuestSay_G_ECRUTEAK_12_2
 QuestSteps_G_ECRUTEAK_13:
-	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_60, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_13_1, QuestSay_G_ECRUTEAK_13_1
 	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_13_2, QuestSay_G_ECRUTEAK_13_2
-	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_60, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_13_3, QuestSay_G_ECRUTEAK_13_3
 QuestSteps_G_ECRUTEAK_14:
-	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_55, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_14_1, QuestSay_G_ECRUTEAK_14_1
 	db QSTEP_FIND, FIND_54, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_14_2, QuestSay_G_ECRUTEAK_14_2
-	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_55, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_14_3, QuestSay_G_ECRUTEAK_14_3
 QuestSteps_G_ECRUTEAK_15:
-	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_15_1, QuestSay_G_ECRUTEAK_15_1
-	db QSTEP_GIVE, TALKER_47, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_49, REPEL, 1, 0, 0
 	dba QuestHint_G_ECRUTEAK_15_2, QuestSay_G_ECRUTEAK_15_2
 QuestSteps_G_ECRUTEAK_16:
 	db QSTEP_KO, LOW(RATICATE), HIGH(RATICATE), GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0 | (4 << 1)
 	dba QuestHint_G_ECRUTEAK_16_1, QuestSay_G_ECRUTEAK_16_1
-	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_55, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_16_2, QuestSay_G_ECRUTEAK_16_2
 QuestSteps_G_ECRUTEAK_17:
 	db QSTEP_KO, LOW(RATTATA), HIGH(RATTATA), GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0 | (5 << 1)
 	dba QuestHint_G_ECRUTEAK_17_1, QuestSay_G_ECRUTEAK_17_1
-	db QSTEP_TALK, TALKER_55, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_57, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_17_2, QuestSay_G_ECRUTEAK_17_2
 QuestSteps_G_ECRUTEAK_18:
-	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_18_1, QuestSay_G_ECRUTEAK_18_1
 	db QSTEP_VISIT, GROUP_BURNED_TOWER_1F, MAP_BURNED_TOWER_1F, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_18_2, QuestSay_G_ECRUTEAK_18_2
-	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_18_3, QuestSay_G_ECRUTEAK_18_3
 QuestSteps_G_ECRUTEAK_19:
-	db QSTEP_TALK, TALKER_155, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_19_1, QuestSay_G_ECRUTEAK_19_1
-	db QSTEP_SHOW, TALKER_155, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
+	db QSTEP_SHOW, TALKER_157, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
 	dba QuestHint_G_ECRUTEAK_19_2, QuestSay_G_ECRUTEAK_19_2
 QuestSteps_G_ECRUTEAK_20:
-	db QSTEP_SHOW, TALKER_55, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_57, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_ECRUTEAK_20_1, QuestSay_G_ECRUTEAK_20_1
 QuestSteps_G_ECRUTEAK_21:
-	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_60, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_21_1, QuestSay_G_ECRUTEAK_21_1
 	db QSTEP_FIND, FIND_55, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_21_2, QuestSay_G_ECRUTEAK_21_2
-	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_60, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_21_3, QuestSay_G_ECRUTEAK_21_3
 QuestSteps_G_ECRUTEAK_22:
-	db QSTEP_SHOW, TALKER_55, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
+	db QSTEP_SHOW, TALKER_57, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
 	dba QuestHint_G_ECRUTEAK_22_1, QuestSay_G_ECRUTEAK_22_1
 QuestSteps_G_ECRUTEAK_23:
-	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_60, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_23_1, QuestSay_G_ECRUTEAK_23_1
-	db QSTEP_EGG, TALKER_58, LOW(GROWLITHE), HIGH(GROWLITHE), 0, 0
+	db QSTEP_EGG, TALKER_60, LOW(GROWLITHE), HIGH(GROWLITHE), 0, 0
 	dba QuestHint_G_ECRUTEAK_23_2, QuestSay_G_ECRUTEAK_23_2
 QuestSteps_G_ECRUTEAK_24:
-	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_24_1, QuestSay_G_ECRUTEAK_24_1
 	db QSTEP_FIND, FIND_56, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_24_2, QuestSay_G_ECRUTEAK_24_2
-	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_24_3, QuestSay_G_ECRUTEAK_24_3
 QuestSteps_G_ECRUTEAK_25:
 	db QSTEP_KO, LOW(MEOWTH), HIGH(MEOWTH), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (8 << 1)
 	dba QuestHint_G_ECRUTEAK_25_1, QuestSay_G_ECRUTEAK_25_1
-	db QSTEP_TALK, TALKER_54, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_56, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_25_2, QuestSay_G_ECRUTEAK_25_2
 QuestSteps_G_ECRUTEAK_26:
-	db QSTEP_TALK, TALKER_47, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_49, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_26_1, QuestSay_G_ECRUTEAK_26_1
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_26_2, QuestSay_G_ECRUTEAK_26_2
 QuestSteps_G_ECRUTEAK_27:
-	db QSTEP_TALK, TALKER_51, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_53, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_27_1, QuestSay_G_ECRUTEAK_27_1
-	db QSTEP_EGG, TALKER_51, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_EGG, TALKER_53, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_ECRUTEAK_27_2, QuestSay_G_ECRUTEAK_27_2
 QuestSteps_G_ECRUTEAK_28:
-	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_60, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_28_1, QuestSay_G_ECRUTEAK_28_1
 	db QSTEP_FIND, FIND_57, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_28_2, QuestSay_G_ECRUTEAK_28_2
-	db QSTEP_TALK, TALKER_58, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_60, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_28_3, QuestSay_G_ECRUTEAK_28_3
 QuestSteps_G_ECRUTEAK_29:
 	db QSTEP_KO, LOW(GASTLY), HIGH(GASTLY), GROUP_ROUTE_36, MAP_ROUTE_36, 0 | (8 << 1)
 	dba QuestHint_G_ECRUTEAK_29_1, QuestSay_G_ECRUTEAK_29_1
-	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
 	dba QuestHint_G_ECRUTEAK_29_2, QuestSay_G_ECRUTEAK_29_2
 QuestSteps_G_ECRUTEAK_30:
-	db QSTEP_SHOW, TALKER_156, LOW(NUMEL), HIGH(NUMEL), 0, 0
+	db QSTEP_SHOW, TALKER_158, LOW(NUMEL), HIGH(NUMEL), 0, 0
 	dba QuestHint_G_ECRUTEAK_30_1, QuestSay_G_ECRUTEAK_30_1
 QuestSteps_G_ECRUTEAK_31:
-	db QSTEP_SHOW, TALKER_53, LOW(DUSKULL), HIGH(DUSKULL), 0, 0
+	db QSTEP_SHOW, TALKER_55, LOW(DUSKULL), HIGH(DUSKULL), 0, 0
 	dba QuestHint_G_ECRUTEAK_31_1, QuestSay_G_ECRUTEAK_31_1
 QuestSteps_G_OLIVINE_0:
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_0_1, QuestSay_G_OLIVINE_0_1
-	db QSTEP_SHOW, TALKER_64, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_66, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_OLIVINE_0_2, QuestSay_G_OLIVINE_0_2
 QuestSteps_G_OLIVINE_1:
-	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_1_1, QuestSay_G_OLIVINE_1_1
 	db QSTEP_FIND, FIND_58, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_1_2, QuestSay_G_OLIVINE_1_2
-	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_1_3, QuestSay_G_OLIVINE_1_3
 QuestSteps_G_OLIVINE_2:
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_2_1, QuestSay_G_OLIVINE_2_1
-	db QSTEP_SHOW, TALKER_64, LOW(ELECTRIKE), HIGH(ELECTRIKE), 0, 0
+	db QSTEP_SHOW, TALKER_66, LOW(ELECTRIKE), HIGH(ELECTRIKE), 0, 0
 	dba QuestHint_G_OLIVINE_2_2, QuestSay_G_OLIVINE_2_2
 QuestSteps_G_OLIVINE_3:
-	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_3_1, QuestSay_G_OLIVINE_3_1
-	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_3_2, QuestSay_G_OLIVINE_3_2
 QuestSteps_G_OLIVINE_4:
-	db QSTEP_SHOW, TALKER_61, LOW(MILTANK), HIGH(MILTANK), 0, 0
+	db QSTEP_SHOW, TALKER_63, LOW(MILTANK), HIGH(MILTANK), 0, 0
 	dba QuestHint_G_OLIVINE_4_1, QuestSay_G_OLIVINE_4_1
 QuestSteps_G_OLIVINE_5:
-	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_5_1, QuestSay_G_OLIVINE_5_1
 	db QSTEP_FIND, FIND_59, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_5_2, QuestSay_G_OLIVINE_5_2
-	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_5_3, QuestSay_G_OLIVINE_5_3
 QuestSteps_G_OLIVINE_6:
-	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_6_1, QuestSay_G_OLIVINE_6_1
-	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_6_2, QuestSay_G_OLIVINE_6_2
 QuestSteps_G_OLIVINE_7:
 	db QSTEP_KO, LOW(ELECTRIKE), HIGH(ELECTRIKE), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (8 << 1)
 	dba QuestHint_G_OLIVINE_7_1, QuestSay_G_OLIVINE_7_1
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_7_2, QuestSay_G_OLIVINE_7_2
 
 SECTION "Generic Quest Steps 2", ROMX
 
 QuestSteps_G_OLIVINE_8:
-	db QSTEP_SHOW, TALKER_154, LOW(MILTANK), HIGH(MILTANK), 0, 0
+	db QSTEP_SHOW, TALKER_156, LOW(MILTANK), HIGH(MILTANK), 0, 0
 	dba QuestHint_G_OLIVINE_8_1, QuestSay_G_OLIVINE_8_1
 QuestSteps_G_OLIVINE_9:
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_9_1, QuestSay_G_OLIVINE_9_1
 	db QSTEP_VISIT, GROUP_ROUTE_39, MAP_ROUTE_39, 0, 0, 0
 	dba QuestHint_G_OLIVINE_9_2, QuestSay_G_OLIVINE_9_2
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_9_3, QuestSay_G_OLIVINE_9_3
 QuestSteps_G_OLIVINE_10:
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_10_1, QuestSay_G_OLIVINE_10_1
 	db QSTEP_FIND, FIND_60, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_10_2, QuestSay_G_OLIVINE_10_2
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_10_3, QuestSay_G_OLIVINE_10_3
 QuestSteps_G_OLIVINE_11:
-	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_11_1, QuestSay_G_OLIVINE_11_1
-	db QSTEP_GIVE, TALKER_157, SODA_POP, 1, 0, 0
+	db QSTEP_GIVE, TALKER_159, SODA_POP, 1, 0, 0
 	dba QuestHint_G_OLIVINE_11_2, QuestSay_G_OLIVINE_11_2
 QuestSteps_G_OLIVINE_12:
-	db QSTEP_SHOW, TALKER_157, LOW(TAUROS), HIGH(TAUROS), 0, 0
+	db QSTEP_SHOW, TALKER_159, LOW(TAUROS), HIGH(TAUROS), 0, 0
 	dba QuestHint_G_OLIVINE_12_1, QuestSay_G_OLIVINE_12_1
 QuestSteps_G_OLIVINE_13:
 	db QSTEP_KO, LOW(MAGNEMITE), HIGH(MAGNEMITE), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (4 << 1)
 	dba QuestHint_G_OLIVINE_13_1, QuestSay_G_OLIVINE_13_1
-	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_13_2, QuestSay_G_OLIVINE_13_2
 QuestSteps_G_OLIVINE_14:
 	db QSTEP_KO, LOW(NOCTOWL), HIGH(NOCTOWL), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (4 << 1)
 	dba QuestHint_G_OLIVINE_14_1, QuestSay_G_OLIVINE_14_1
-	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_14_2, QuestSay_G_OLIVINE_14_2
 QuestSteps_G_OLIVINE_15:
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_15_1, QuestSay_G_OLIVINE_15_1
-	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_15_2, QuestSay_G_OLIVINE_15_2
 QuestSteps_G_OLIVINE_16:
 	db QSTEP_KO, LOW(ELECTRIKE), HIGH(ELECTRIKE), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (4 << 1)
 	dba QuestHint_G_OLIVINE_16_1, QuestSay_G_OLIVINE_16_1
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_16_2, QuestSay_G_OLIVINE_16_2
 QuestSteps_G_OLIVINE_17:
-	db QSTEP_SHOW, TALKER_62, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_64, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_OLIVINE_17_1, QuestSay_G_OLIVINE_17_1
 QuestSteps_G_OLIVINE_18:
-	db QSTEP_SHOW, TALKER_64, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
+	db QSTEP_SHOW, TALKER_66, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
 	dba QuestHint_G_OLIVINE_18_1, QuestSay_G_OLIVINE_18_1
 QuestSteps_G_OLIVINE_19:
-	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_19_1, QuestSay_G_OLIVINE_19_1
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_19_2, QuestSay_G_OLIVINE_19_2
 QuestSteps_G_OLIVINE_20:
-	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_20_1, QuestSay_G_OLIVINE_20_1
 	db QSTEP_VISIT, GROUP_ROUTE_39, MAP_ROUTE_39, 0, 0, 0
 	dba QuestHint_G_OLIVINE_20_2, QuestSay_G_OLIVINE_20_2
-	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_20_3, QuestSay_G_OLIVINE_20_3
 QuestSteps_G_OLIVINE_21:
-	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_21_1, QuestSay_G_OLIVINE_21_1
 	db QSTEP_FIND, FIND_61, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_21_2, QuestSay_G_OLIVINE_21_2
-	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_21_3, QuestSay_G_OLIVINE_21_3
 QuestSteps_G_OLIVINE_22:
 	db QSTEP_KO, LOW(NOCTOWL), HIGH(NOCTOWL), GROUP_ROUTE_39, MAP_ROUTE_39, 0 | (6 << 1)
 	dba QuestHint_G_OLIVINE_22_1, QuestSay_G_OLIVINE_22_1
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_22_2, QuestSay_G_OLIVINE_22_2
 QuestSteps_G_OLIVINE_23:
-	db QSTEP_SHOW, TALKER_62, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
+	db QSTEP_SHOW, TALKER_64, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
 	dba QuestHint_G_OLIVINE_23_1, QuestSay_G_OLIVINE_23_1
 QuestSteps_G_OLIVINE_24:
-	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_24_1, QuestSay_G_OLIVINE_24_1
 	db QSTEP_VISIT, GROUP_ROUTE_39, MAP_ROUTE_39, 0, 0, 0
 	dba QuestHint_G_OLIVINE_24_2, QuestSay_G_OLIVINE_24_2
-	db QSTEP_TALK, TALKER_154, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_156, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_24_3, QuestSay_G_OLIVINE_24_3
 QuestSteps_G_OLIVINE_25:
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_25_1, QuestSay_G_OLIVINE_25_1
-	db QSTEP_EGG, TALKER_63, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_EGG, TALKER_65, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_OLIVINE_25_2, QuestSay_G_OLIVINE_25_2
 QuestSteps_G_OLIVINE_26:
-	db QSTEP_SHOW, TALKER_61, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_63, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_OLIVINE_26_1, QuestSay_G_OLIVINE_26_1
 QuestSteps_G_OLIVINE_27:
-	db QSTEP_TALK, TALKER_157, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_27_1, QuestSay_G_OLIVINE_27_1
-	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_27_2, QuestSay_G_OLIVINE_27_2
 QuestSteps_G_OLIVINE_28:
-	db QSTEP_TALK, TALKER_61, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_28_1, QuestSay_G_OLIVINE_28_1
-	db QSTEP_EGG, TALKER_61, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_EGG, TALKER_63, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_OLIVINE_28_2, QuestSay_G_OLIVINE_28_2
 QuestSteps_G_OLIVINE_29:
-	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_29_1, QuestSay_G_OLIVINE_29_1
-	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_29_2, QuestSay_G_OLIVINE_29_2
 QuestSteps_G_OLIVINE_30:
-	db QSTEP_TALK, TALKER_63, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_30_1, QuestSay_G_OLIVINE_30_1
-	db QSTEP_EGG, TALKER_63, LOW(ELECTRIKE), HIGH(ELECTRIKE), 0, 0
+	db QSTEP_EGG, TALKER_65, LOW(ELECTRIKE), HIGH(ELECTRIKE), 0, 0
 	dba QuestHint_G_OLIVINE_30_2, QuestSay_G_OLIVINE_30_2
 QuestSteps_G_OLIVINE_31:
-	db QSTEP_TALK, TALKER_62, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_64, 0, 0, 0, 0
 	dba QuestHint_G_OLIVINE_31_1, QuestSay_G_OLIVINE_31_1
-	db QSTEP_SHOW, TALKER_62, LOW(MAGNEMITE), HIGH(MAGNEMITE), 0, 0
+	db QSTEP_SHOW, TALKER_64, LOW(MAGNEMITE), HIGH(MAGNEMITE), 0, 0
 	dba QuestHint_G_OLIVINE_31_2, QuestSay_G_OLIVINE_31_2
 QuestSteps_G_CIANWOOD_0:
-	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_0_1, QuestSay_G_CIANWOOD_0_1
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_0_2, QuestSay_G_CIANWOOD_0_2
 QuestSteps_G_CIANWOOD_1:
-	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_1_1, QuestSay_G_CIANWOOD_1_1
 	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_SW, MAP_WHIRL_ISLAND_SW, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_1_2, QuestSay_G_CIANWOOD_1_2
-	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_1_3, QuestSay_G_CIANWOOD_1_3
 QuestSteps_G_CIANWOOD_2:
-	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_2_1, QuestSay_G_CIANWOOD_2_1
-	db QSTEP_EGG, TALKER_65, LOW(SEEL), HIGH(SEEL), 0, 0
+	db QSTEP_EGG, TALKER_67, LOW(SEEL), HIGH(SEEL), 0, 0
 	dba QuestHint_G_CIANWOOD_2_2, QuestSay_G_CIANWOOD_2_2
 QuestSteps_G_CIANWOOD_3:
 	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_WHIRL_ISLAND_NW, MAP_WHIRL_ISLAND_NW, 0 | (6 << 1)
 	dba QuestHint_G_CIANWOOD_3_1, QuestSay_G_CIANWOOD_3_1
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_3_2, QuestSay_G_CIANWOOD_3_2
 QuestSteps_G_CIANWOOD_4:
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_4_1, QuestSay_G_CIANWOOD_4_1
 	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_B1F, MAP_WHIRL_ISLAND_B1F, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_4_2, QuestSay_G_CIANWOOD_4_2
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_4_3, QuestSay_G_CIANWOOD_4_3
 QuestSteps_G_CIANWOOD_5:
-	db QSTEP_SHOW, TALKER_71, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_SHOW, TALKER_73, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_CIANWOOD_5_1, QuestSay_G_CIANWOOD_5_1
 QuestSteps_G_CIANWOOD_6:
-	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_6_1, QuestSay_G_CIANWOOD_6_1
-	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_6_2, QuestSay_G_CIANWOOD_6_2
 QuestSteps_G_CIANWOOD_7:
-	db QSTEP_SHOW, TALKER_158, LOW(SPHEAL), HIGH(SPHEAL), 0, 0
+	db QSTEP_SHOW, TALKER_160, LOW(SPHEAL), HIGH(SPHEAL), 0, 0
 	dba QuestHint_G_CIANWOOD_7_1, QuestSay_G_CIANWOOD_7_1
 QuestSteps_G_CIANWOOD_8:
 	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_WHIRL_ISLAND_NW, MAP_WHIRL_ISLAND_NW, 0 | (5 << 1)
 	dba QuestHint_G_CIANWOOD_8_1, QuestSay_G_CIANWOOD_8_1
-	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_8_2, QuestSay_G_CIANWOOD_8_2
 QuestSteps_G_CIANWOOD_9:
-	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_9_1, QuestSay_G_CIANWOOD_9_1
 	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_SW, MAP_WHIRL_ISLAND_SW, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_9_2, QuestSay_G_CIANWOOD_9_2
-	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_9_3, QuestSay_G_CIANWOOD_9_3
 QuestSteps_G_CIANWOOD_10:
-	db QSTEP_TALK, TALKER_65, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_10_1, QuestSay_G_CIANWOOD_10_1
-	db QSTEP_EGG, TALKER_65, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_EGG, TALKER_67, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_CIANWOOD_10_2, QuestSay_G_CIANWOOD_10_2
 QuestSteps_G_CIANWOOD_11:
-	db QSTEP_SHOW, TALKER_67, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_SHOW, TALKER_69, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_CIANWOOD_11_1, QuestSay_G_CIANWOOD_11_1
 QuestSteps_G_CIANWOOD_12:
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_12_1, QuestSay_G_CIANWOOD_12_1
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_12_2, QuestSay_G_CIANWOOD_12_2
 QuestSteps_G_CIANWOOD_13:
-	db QSTEP_SHOW, TALKER_158, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
+	db QSTEP_SHOW, TALKER_160, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_CIANWOOD_13_1, QuestSay_G_CIANWOOD_13_1
 QuestSteps_G_CIANWOOD_14:
-	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_14_1, QuestSay_G_CIANWOOD_14_1
-	db QSTEP_GIVE, TALKER_68, BERRY, 1, 0, 0
+	db QSTEP_GIVE, TALKER_70, BERRY, 1, 0, 0
 	dba QuestHint_G_CIANWOOD_14_2, QuestSay_G_CIANWOOD_14_2
 QuestSteps_G_CIANWOOD_15:
-	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_15_1, QuestSay_G_CIANWOOD_15_1
 	db QSTEP_FIND, FIND_62, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_15_2, QuestSay_G_CIANWOOD_15_2
-	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_15_3, QuestSay_G_CIANWOOD_15_3
 QuestSteps_G_CIANWOOD_16:
-	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_16_1, QuestSay_G_CIANWOOD_16_1
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_16_2, QuestSay_G_CIANWOOD_16_2
 QuestSteps_G_CIANWOOD_17:
 	db QSTEP_KO, LOW(KRABBY), HIGH(KRABBY), GROUP_WHIRL_ISLAND_SW, MAP_WHIRL_ISLAND_SW, 0 | (6 << 1)
 	dba QuestHint_G_CIANWOOD_17_1, QuestSay_G_CIANWOOD_17_1
-	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_17_2, QuestSay_G_CIANWOOD_17_2
 QuestSteps_G_CIANWOOD_18:
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_18_1, QuestSay_G_CIANWOOD_18_1
 	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_B1F, MAP_WHIRL_ISLAND_B1F, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_18_2, QuestSay_G_CIANWOOD_18_2
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_18_3, QuestSay_G_CIANWOOD_18_3
 QuestSteps_G_CIANWOOD_19:
-	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_19_1, QuestSay_G_CIANWOOD_19_1
 	db QSTEP_FIND, FIND_63, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_19_2, QuestSay_G_CIANWOOD_19_2
-	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_19_3, QuestSay_G_CIANWOOD_19_3
 QuestSteps_G_CIANWOOD_20:
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_20_1, QuestSay_G_CIANWOOD_20_1
-	db QSTEP_EGG, TALKER_66, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_EGG, TALKER_68, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_CIANWOOD_20_2, QuestSay_G_CIANWOOD_20_2
 QuestSteps_G_CIANWOOD_21:
-	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_21_1, QuestSay_G_CIANWOOD_21_1
 	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_NW, MAP_WHIRL_ISLAND_NW, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_21_2, QuestSay_G_CIANWOOD_21_2
-	db QSTEP_TALK, TALKER_67, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_21_3, QuestSay_G_CIANWOOD_21_3
 QuestSteps_G_CIANWOOD_22:
 	db QSTEP_KO, LOW(GOLBAT), HIGH(GOLBAT), GROUP_WHIRL_ISLAND_SE, MAP_WHIRL_ISLAND_SE, 0 | (4 << 1)
 	dba QuestHint_G_CIANWOOD_22_1, QuestSay_G_CIANWOOD_22_1
-	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_22_2, QuestSay_G_CIANWOOD_22_2
 QuestSteps_G_CIANWOOD_23:
-	db QSTEP_TALK, TALKER_158, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_23_1, QuestSay_G_CIANWOOD_23_1
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_23_2, QuestSay_G_CIANWOOD_23_2
 QuestSteps_G_CIANWOOD_24:
-	db QSTEP_SHOW, TALKER_71, LOW(SPHEAL), HIGH(SPHEAL), 0, 0
+	db QSTEP_SHOW, TALKER_73, LOW(SPHEAL), HIGH(SPHEAL), 0, 0
 	dba QuestHint_G_CIANWOOD_24_1, QuestSay_G_CIANWOOD_24_1
 QuestSteps_G_CIANWOOD_25:
-	db QSTEP_SHOW, TALKER_65, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
+	db QSTEP_SHOW, TALKER_67, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_CIANWOOD_25_1, QuestSay_G_CIANWOOD_25_1
 QuestSteps_G_CIANWOOD_26:
-	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_26_1, QuestSay_G_CIANWOOD_26_1
 	db QSTEP_FIND, FIND_64, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_26_2, QuestSay_G_CIANWOOD_26_2
-	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_26_3, QuestSay_G_CIANWOOD_26_3
 QuestSteps_G_CIANWOOD_27:
-	db QSTEP_TALK, TALKER_69, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_71, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_27_1, QuestSay_G_CIANWOOD_27_1
-	db QSTEP_GIVE, TALKER_69, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_71, REPEL, 1, 0, 0
 	dba QuestHint_G_CIANWOOD_27_2, QuestSay_G_CIANWOOD_27_2
 QuestSteps_G_CIANWOOD_28:
 	db QSTEP_KO, LOW(GOLBAT), HIGH(GOLBAT), GROUP_WHIRL_ISLAND_SE, MAP_WHIRL_ISLAND_SE, 0 | (4 << 1)
 	dba QuestHint_G_CIANWOOD_28_1, QuestSay_G_CIANWOOD_28_1
-	db QSTEP_TALK, TALKER_66, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_68, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_28_2, QuestSay_G_CIANWOOD_28_2
 QuestSteps_G_CIANWOOD_29:
-	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_29_1, QuestSay_G_CIANWOOD_29_1
-	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_76, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_29_2, QuestSay_G_CIANWOOD_29_2
 QuestSteps_G_CIANWOOD_30:
-	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_30_1, QuestSay_G_CIANWOOD_30_1
 	db QSTEP_FIND, FIND_65, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_30_2, QuestSay_G_CIANWOOD_30_2
-	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_30_3, QuestSay_G_CIANWOOD_30_3
 QuestSteps_G_CIANWOOD_31:
-	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_31_1, QuestSay_G_CIANWOOD_31_1
 	db QSTEP_VISIT, GROUP_WHIRL_ISLAND_SE, MAP_WHIRL_ISLAND_SE, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_31_2, QuestSay_G_CIANWOOD_31_2
-	db QSTEP_TALK, TALKER_70, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
 	dba QuestHint_G_CIANWOOD_31_3, QuestSay_G_CIANWOOD_31_3
 QuestSteps_G_MAHOGANY_0:
 	db QSTEP_KO, LOW(FURRET), HIGH(FURRET), GROUP_ROUTE_43, MAP_ROUTE_43, 0 | (8 << 1)
 	dba QuestHint_G_MAHOGANY_0_1, QuestSay_G_MAHOGANY_0_1
-	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_0_2, QuestSay_G_MAHOGANY_0_2
 QuestSteps_G_MAHOGANY_1:
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_1_1, QuestSay_G_MAHOGANY_1_1
-	db QSTEP_EGG, TALKER_78, LOW(MARILL), HIGH(MARILL), LOW(SING), 0 | (HIGH(SING) << 1)
+	db QSTEP_EGG, TALKER_80, LOW(MARILL), HIGH(MARILL), LOW(SING), 0 | (HIGH(SING) << 1)
 	dba QuestHint_G_MAHOGANY_1_2, QuestSay_G_MAHOGANY_1_2
 QuestSteps_G_MAHOGANY_2:
-	db QSTEP_SHOW, TALKER_77, LOW(FARFETCH_D), HIGH(FARFETCH_D), 0, 0
+	db QSTEP_SHOW, TALKER_79, LOW(FARFETCH_D), HIGH(FARFETCH_D), 0, 0
 	dba QuestHint_G_MAHOGANY_2_1, QuestSay_G_MAHOGANY_2_1
 QuestSteps_G_MAHOGANY_3:
-	db QSTEP_SHOW, TALKER_81, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_SHOW, TALKER_83, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_MAHOGANY_3_1, QuestSay_G_MAHOGANY_3_1
 QuestSteps_G_MAHOGANY_4:
-	db QSTEP_TALK, TALKER_75, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_4_1, QuestSay_G_MAHOGANY_4_1
-	db QSTEP_SHOW, TALKER_75, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_SHOW, TALKER_77, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_MAHOGANY_4_2, QuestSay_G_MAHOGANY_4_2
 QuestSteps_G_MAHOGANY_5:
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_5_1, QuestSay_G_MAHOGANY_5_1
 	db QSTEP_FIND, FIND_66, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_5_2, QuestSay_G_MAHOGANY_5_2
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_5_3, QuestSay_G_MAHOGANY_5_3
 QuestSteps_G_MAHOGANY_6:
-	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_6_1, QuestSay_G_MAHOGANY_6_1
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_6_2, QuestSay_G_MAHOGANY_6_2
 QuestSteps_G_MAHOGANY_7:
-	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_7_1, QuestSay_G_MAHOGANY_7_1
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_7_2, QuestSay_G_MAHOGANY_7_2
 QuestSteps_G_MAHOGANY_8:
-	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_8_1, QuestSay_G_MAHOGANY_8_1
-	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_93, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_8_2, QuestSay_G_MAHOGANY_8_2
 QuestSteps_G_MAHOGANY_9:
-	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_9_1, QuestSay_G_MAHOGANY_9_1
-	db QSTEP_SHOW, TALKER_79, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_81, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_MAHOGANY_9_2, QuestSay_G_MAHOGANY_9_2
 QuestSteps_G_MAHOGANY_10:
-	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_10_1, QuestSay_G_MAHOGANY_10_1
 	db QSTEP_VISIT, GROUP_ROUTE_43, MAP_ROUTE_43, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_10_2, QuestSay_G_MAHOGANY_10_2
-	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_10_3, QuestSay_G_MAHOGANY_10_3
 QuestSteps_G_MAHOGANY_11:
-	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_11_1, QuestSay_G_MAHOGANY_11_1
-	db QSTEP_SHOW, TALKER_72, LOW(DELIBIRD), HIGH(DELIBIRD), 0, 0
+	db QSTEP_SHOW, TALKER_74, LOW(DELIBIRD), HIGH(DELIBIRD), 0, 0
 	dba QuestHint_G_MAHOGANY_11_2, QuestSay_G_MAHOGANY_11_2
 QuestSteps_G_MAHOGANY_12:
-	db QSTEP_TALK, TALKER_75, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_12_1, QuestSay_G_MAHOGANY_12_1
-	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_88, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_12_2, QuestSay_G_MAHOGANY_12_2
 QuestSteps_G_MAHOGANY_13:
 	db QSTEP_KO, LOW(SPHEAL), HIGH(SPHEAL), GROUP_ICE_PATH_B1F, MAP_ICE_PATH_B1F, 0 | (6 << 1)
 	dba QuestHint_G_MAHOGANY_13_1, QuestSay_G_MAHOGANY_13_1
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_13_2, QuestSay_G_MAHOGANY_13_2
 QuestSteps_G_MAHOGANY_14:
-	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_14_1, QuestSay_G_MAHOGANY_14_1
 	db QSTEP_FIND, FIND_67, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_14_2, QuestSay_G_MAHOGANY_14_2
-	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_14_3, QuestSay_G_MAHOGANY_14_3
 QuestSteps_G_MAHOGANY_15:
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_15_1, QuestSay_G_MAHOGANY_15_1
-	db QSTEP_EGG, TALKER_80, LOW(JYNX), HIGH(JYNX), 0, 0
+	db QSTEP_EGG, TALKER_82, LOW(JYNX), HIGH(JYNX), 0, 0
 	dba QuestHint_G_MAHOGANY_15_2, QuestSay_G_MAHOGANY_15_2
 QuestSteps_G_MAHOGANY_16:
-	db QSTEP_SHOW, TALKER_72, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
+	db QSTEP_SHOW, TALKER_74, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_MAHOGANY_16_1, QuestSay_G_MAHOGANY_16_1
 QuestSteps_G_MAHOGANY_17:
-	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_75, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_17_1, QuestSay_G_MAHOGANY_17_1
 	db QSTEP_FIND, FIND_68, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_17_2, QuestSay_G_MAHOGANY_17_2
-	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_75, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_17_3, QuestSay_G_MAHOGANY_17_3
 QuestSteps_G_MAHOGANY_18:
-	db QSTEP_TALK, TALKER_72, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_18_1, QuestSay_G_MAHOGANY_18_1
-	db QSTEP_GIVE, TALKER_72, ESCAPE_ROPE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_74, ESCAPE_ROPE, 1, 0, 0
 	dba QuestHint_G_MAHOGANY_18_2, QuestSay_G_MAHOGANY_18_2
 QuestSteps_G_MAHOGANY_19:
-	db QSTEP_SHOW, TALKER_79, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
+	db QSTEP_SHOW, TALKER_81, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_MAHOGANY_19_1, QuestSay_G_MAHOGANY_19_1
 QuestSteps_G_MAHOGANY_20:
-	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_81, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_20_1, QuestSay_G_MAHOGANY_20_1
-	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_20_2, QuestSay_G_MAHOGANY_20_2
 QuestSteps_G_MAHOGANY_21:
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_21_1, QuestSay_G_MAHOGANY_21_1
-	db QSTEP_EGG, TALKER_78, LOW(SPHEAL), HIGH(SPHEAL), 0, 0
+	db QSTEP_EGG, TALKER_80, LOW(SPHEAL), HIGH(SPHEAL), 0, 0
 	dba QuestHint_G_MAHOGANY_21_2, QuestSay_G_MAHOGANY_21_2
 QuestSteps_G_MAHOGANY_22:
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_22_1, QuestSay_G_MAHOGANY_22_1
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_22_2, QuestSay_G_MAHOGANY_22_2
 QuestSteps_G_MAHOGANY_23:
 	db QSTEP_KO, LOW(SENTRET), HIGH(SENTRET), GROUP_ROUTE_43, MAP_ROUTE_43, 0 | (4 << 1)
 	dba QuestHint_G_MAHOGANY_23_1, QuestSay_G_MAHOGANY_23_1
-	db QSTEP_TALK, TALKER_78, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_23_2, QuestSay_G_MAHOGANY_23_2
 QuestSteps_G_MAHOGANY_24:
 	db QSTEP_KO, LOW(RATICATE), HIGH(RATICATE), GROUP_ROUTE_42, MAP_ROUTE_42, 0 | (6 << 1)
 	dba QuestHint_G_MAHOGANY_24_1, QuestSay_G_MAHOGANY_24_1
-	db QSTEP_TALK, TALKER_73, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_75, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_24_2, QuestSay_G_MAHOGANY_24_2
 QuestSteps_G_MAHOGANY_25:
-	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_25_1, QuestSay_G_MAHOGANY_25_1
 	db QSTEP_VISIT, GROUP_ROUTE_42, MAP_ROUTE_42, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_25_2, QuestSay_G_MAHOGANY_25_2
-	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_25_3, QuestSay_G_MAHOGANY_25_3
 QuestSteps_G_MAHOGANY_26:
-	db QSTEP_SHOW, TALKER_79, LOW(JYNX), HIGH(JYNX), 0, 0
+	db QSTEP_SHOW, TALKER_81, LOW(JYNX), HIGH(JYNX), 0, 0
 	dba QuestHint_G_MAHOGANY_26_1, QuestSay_G_MAHOGANY_26_1
 QuestSteps_G_MAHOGANY_27:
-	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_79, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_27_1, QuestSay_G_MAHOGANY_27_1
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_27_2, QuestSay_G_MAHOGANY_27_2
 QuestSteps_G_MAHOGANY_28:
-	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_76, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_28_1, QuestSay_G_MAHOGANY_28_1
 	db QSTEP_FIND, FIND_69, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_28_2, QuestSay_G_MAHOGANY_28_2
-	db QSTEP_TALK, TALKER_74, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_76, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_28_3, QuestSay_G_MAHOGANY_28_3
 QuestSteps_G_MAHOGANY_29:
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_29_1, QuestSay_G_MAHOGANY_29_1
 	db QSTEP_VISIT, GROUP_ROUTE_42, MAP_ROUTE_42, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_29_2, QuestSay_G_MAHOGANY_29_2
-	db QSTEP_TALK, TALKER_80, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_29_3, QuestSay_G_MAHOGANY_29_3
 QuestSteps_G_MAHOGANY_30:
 	db QSTEP_KO, LOW(DELIBIRD), HIGH(DELIBIRD), GROUP_ICE_PATH_B1F, MAP_ICE_PATH_B1F, 0 | (6 << 1)
 	dba QuestHint_G_MAHOGANY_30_1, QuestSay_G_MAHOGANY_30_1
-	db QSTEP_TALK, TALKER_75, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_77, 0, 0, 0, 0
 	dba QuestHint_G_MAHOGANY_30_2, QuestSay_G_MAHOGANY_30_2
 QuestSteps_G_MAHOGANY_31:
-	db QSTEP_SHOW, TALKER_75, LOW(FEAROW), HIGH(FEAROW), 0, 0
+	db QSTEP_SHOW, TALKER_77, LOW(FEAROW), HIGH(FEAROW), 0, 0
 	dba QuestHint_G_MAHOGANY_31_1, QuestSay_G_MAHOGANY_31_1
 QuestSteps_G_BLACKTHORN_0:
-	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_0_1, QuestSay_G_BLACKTHORN_0_1
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_0_2, QuestSay_G_BLACKTHORN_0_2
 QuestSteps_G_BLACKTHORN_1:
-	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_93, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_1_1, QuestSay_G_BLACKTHORN_1_1
 	db QSTEP_FIND, FIND_70, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_1_2, QuestSay_G_BLACKTHORN_1_2
-	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_93, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_1_3, QuestSay_G_BLACKTHORN_1_3
 QuestSteps_G_BLACKTHORN_2:
-	db QSTEP_SHOW, TALKER_84, LOW(BELLSPROUT), HIGH(BELLSPROUT), 0, 0
+	db QSTEP_SHOW, TALKER_86, LOW(BELLSPROUT), HIGH(BELLSPROUT), 0, 0
 	dba QuestHint_G_BLACKTHORN_2_1, QuestSay_G_BLACKTHORN_2_1
 QuestSteps_G_BLACKTHORN_3:
-	db QSTEP_SHOW, TALKER_82, LOW(WOBBUFFET), HIGH(WOBBUFFET), 0, 0
+	db QSTEP_SHOW, TALKER_84, LOW(WOBBUFFET), HIGH(WOBBUFFET), 0, 0
 	dba QuestHint_G_BLACKTHORN_3_1, QuestSay_G_BLACKTHORN_3_1
 QuestSteps_G_BLACKTHORN_4:
-	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_89, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_4_1, QuestSay_G_BLACKTHORN_4_1
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_4_2, QuestSay_G_BLACKTHORN_4_2
 QuestSteps_G_BLACKTHORN_5:
-	db QSTEP_TALK, TALKER_88, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_5_1, QuestSay_G_BLACKTHORN_5_1
-	db QSTEP_GIVE, TALKER_88, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_90, REPEL, 1, 0, 0
 	dba QuestHint_G_BLACKTHORN_5_2, QuestSay_G_BLACKTHORN_5_2
 QuestSteps_G_BLACKTHORN_6:
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_6_1, QuestSay_G_BLACKTHORN_6_1
 	db QSTEP_FIND, FIND_71, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_6_2, QuestSay_G_BLACKTHORN_6_2
-	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_6_3, QuestSay_G_BLACKTHORN_6_3
 QuestSteps_G_BLACKTHORN_7:
-	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_93, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_7_1, QuestSay_G_BLACKTHORN_7_1
-	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_7_2, QuestSay_G_BLACKTHORN_7_2
 QuestSteps_G_BLACKTHORN_8:
-	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_8_1, QuestSay_G_BLACKTHORN_8_1
-	db QSTEP_EGG, TALKER_90, LOW(DONPHAN), HIGH(DONPHAN), 0, 0
+	db QSTEP_EGG, TALKER_92, LOW(DONPHAN), HIGH(DONPHAN), 0, 0
 	dba QuestHint_G_BLACKTHORN_8_2, QuestSay_G_BLACKTHORN_8_2
 QuestSteps_G_BLACKTHORN_9:
 	db QSTEP_KO, LOW(PHANPY), HIGH(PHANPY), GROUP_ROUTE_45, MAP_ROUTE_45, 0 | (5 << 1)
 	dba QuestHint_G_BLACKTHORN_9_1, QuestSay_G_BLACKTHORN_9_1
-	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_93, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_9_2, QuestSay_G_BLACKTHORN_9_2
 QuestSteps_G_BLACKTHORN_10:
-	db QSTEP_SHOW, TALKER_87, LOW(WOBBUFFET), HIGH(WOBBUFFET), 0, 0
+	db QSTEP_SHOW, TALKER_89, LOW(WOBBUFFET), HIGH(WOBBUFFET), 0, 0
 	dba QuestHint_G_BLACKTHORN_10_1, QuestSay_G_BLACKTHORN_10_1
 QuestSteps_G_BLACKTHORN_11:
-	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_89, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_11_1, QuestSay_G_BLACKTHORN_11_1
-	db QSTEP_GIVE, TALKER_87, BERRY, 1, 0, 0
+	db QSTEP_GIVE, TALKER_89, BERRY, 1, 0, 0
 	dba QuestHint_G_BLACKTHORN_11_2, QuestSay_G_BLACKTHORN_11_2
 QuestSteps_G_BLACKTHORN_12:
-	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_93, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_12_1, QuestSay_G_BLACKTHORN_12_1
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_12_2, QuestSay_G_BLACKTHORN_12_2
 QuestSteps_G_BLACKTHORN_13:
-	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_13_1, QuestSay_G_BLACKTHORN_13_1
 	db QSTEP_VISIT, GROUP_DARK_CAVE_BLACKTHORN_ENTRANCE, MAP_DARK_CAVE_BLACKTHORN_ENTRANCE, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_13_2, QuestSay_G_BLACKTHORN_13_2
-	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_13_3, QuestSay_G_BLACKTHORN_13_3
 QuestSteps_G_BLACKTHORN_14:
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_14_1, QuestSay_G_BLACKTHORN_14_1
-	db QSTEP_EGG, TALKER_83, LOW(ZUBAT), HIGH(ZUBAT), LOW(CURSE), 0 | (HIGH(CURSE) << 1)
+	db QSTEP_EGG, TALKER_85, LOW(ZUBAT), HIGH(ZUBAT), LOW(CURSE), 0 | (HIGH(CURSE) << 1)
 	dba QuestHint_G_BLACKTHORN_14_2, QuestSay_G_BLACKTHORN_14_2
 QuestSteps_G_BLACKTHORN_15:
-	db QSTEP_SHOW, TALKER_91, LOW(PHANPY), HIGH(PHANPY), 0, 0
+	db QSTEP_SHOW, TALKER_93, LOW(PHANPY), HIGH(PHANPY), 0, 0
 	dba QuestHint_G_BLACKTHORN_15_1, QuestSay_G_BLACKTHORN_15_1
 QuestSteps_G_BLACKTHORN_16:
-	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_16_1, QuestSay_G_BLACKTHORN_16_1
-	db QSTEP_SHOW, TALKER_82, LOW(TANGELA), HIGH(TANGELA), 0, 0
+	db QSTEP_SHOW, TALKER_84, LOW(TANGELA), HIGH(TANGELA), 0, 0
 	dba QuestHint_G_BLACKTHORN_16_2, QuestSay_G_BLACKTHORN_16_2
 QuestSteps_G_BLACKTHORN_17:
-	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_93, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_17_1, QuestSay_G_BLACKTHORN_17_1
 	db QSTEP_VISIT, GROUP_DARK_CAVE_BLACKTHORN_ENTRANCE, MAP_DARK_CAVE_BLACKTHORN_ENTRANCE, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_17_2, QuestSay_G_BLACKTHORN_17_2
-	db QSTEP_TALK, TALKER_91, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_93, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_17_3, QuestSay_G_BLACKTHORN_17_3
 QuestSteps_G_BLACKTHORN_18:
-	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_88, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_18_1, QuestSay_G_BLACKTHORN_18_1
 	db QSTEP_FIND, FIND_72, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_18_2, QuestSay_G_BLACKTHORN_18_2
-	db QSTEP_TALK, TALKER_86, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_88, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_18_3, QuestSay_G_BLACKTHORN_18_3
 QuestSteps_G_BLACKTHORN_19:
-	db QSTEP_SHOW, TALKER_86, LOW(SKARMORY), HIGH(SKARMORY), 0, 0
+	db QSTEP_SHOW, TALKER_88, LOW(SKARMORY), HIGH(SKARMORY), 0, 0
 	dba QuestHint_G_BLACKTHORN_19_1, QuestSay_G_BLACKTHORN_19_1
 QuestSteps_G_BLACKTHORN_20:
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_20_1, QuestSay_G_BLACKTHORN_20_1
-	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_20_2, QuestSay_G_BLACKTHORN_20_2
 QuestSteps_G_BLACKTHORN_21:
-	db QSTEP_TALK, TALKER_88, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_21_1, QuestSay_G_BLACKTHORN_21_1
-	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_21_2, QuestSay_G_BLACKTHORN_21_2
 QuestSteps_G_BLACKTHORN_22:
-	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_22_1, QuestSay_G_BLACKTHORN_22_1
 	db QSTEP_FIND, FIND_73, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_22_2, QuestSay_G_BLACKTHORN_22_2
-	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_22_3, QuestSay_G_BLACKTHORN_22_3
 QuestSteps_G_BLACKTHORN_23:
 	db QSTEP_KO, LOW(KECLEON), HIGH(KECLEON), GROUP_ROUTE_44, MAP_ROUTE_44, 0 | (8 << 1)
 	dba QuestHint_G_BLACKTHORN_23_1, QuestSay_G_BLACKTHORN_23_1
-	db QSTEP_TALK, TALKER_90, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_23_2, QuestSay_G_BLACKTHORN_23_2
 QuestSteps_G_BLACKTHORN_24:
-	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_24_1, QuestSay_G_BLACKTHORN_24_1
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_24_2, QuestSay_G_BLACKTHORN_24_2
 QuestSteps_G_BLACKTHORN_25:
 	db QSTEP_KO, LOW(PHANPY), HIGH(PHANPY), GROUP_ROUTE_45, MAP_ROUTE_45, 0 | (5 << 1)
 	dba QuestHint_G_BLACKTHORN_25_1, QuestSay_G_BLACKTHORN_25_1
-	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_25_2, QuestSay_G_BLACKTHORN_25_2
 QuestSteps_G_BLACKTHORN_26:
 	db QSTEP_KO, LOW(KECLEON), HIGH(KECLEON), GROUP_ROUTE_44, MAP_ROUTE_44, 0 | (5 << 1)
 	dba QuestHint_G_BLACKTHORN_26_1, QuestSay_G_BLACKTHORN_26_1
-	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_26_2, QuestSay_G_BLACKTHORN_26_2
 QuestSteps_G_BLACKTHORN_27:
-	db QSTEP_SHOW, TALKER_82, LOW(POLIWHIRL), HIGH(POLIWHIRL), 0, 0
+	db QSTEP_SHOW, TALKER_84, LOW(POLIWHIRL), HIGH(POLIWHIRL), 0, 0
 	dba QuestHint_G_BLACKTHORN_27_1, QuestSay_G_BLACKTHORN_27_1
 QuestSteps_G_BLACKTHORN_28:
-	db QSTEP_SHOW, TALKER_87, LOW(GRAVELER), HIGH(GRAVELER), 0, 0
+	db QSTEP_SHOW, TALKER_89, LOW(GRAVELER), HIGH(GRAVELER), 0, 0
 	dba QuestHint_G_BLACKTHORN_28_1, QuestSay_G_BLACKTHORN_28_1
 QuestSteps_G_BLACKTHORN_29:
 	db QSTEP_KO, LOW(SKARMORY), HIGH(SKARMORY), GROUP_ROUTE_45, MAP_ROUTE_45, 0 | (5 << 1)
 	dba QuestHint_G_BLACKTHORN_29_1, QuestSay_G_BLACKTHORN_29_1
-	db QSTEP_TALK, TALKER_83, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_85, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_29_2, QuestSay_G_BLACKTHORN_29_2
 QuestSteps_G_BLACKTHORN_30:
-	db QSTEP_TALK, TALKER_82, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_84, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_30_1, QuestSay_G_BLACKTHORN_30_1
-	db QSTEP_SHOW, TALKER_82, LOW(SNEASEL), HIGH(SNEASEL), 0, 0
+	db QSTEP_SHOW, TALKER_84, LOW(SNEASEL), HIGH(SNEASEL), 0, 0
 	dba QuestHint_G_BLACKTHORN_30_2, QuestSay_G_BLACKTHORN_30_2
 QuestSteps_G_BLACKTHORN_31:
-	db QSTEP_TALK, TALKER_87, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_89, 0, 0, 0, 0
 	dba QuestHint_G_BLACKTHORN_31_1, QuestSay_G_BLACKTHORN_31_1
-	db QSTEP_EGG, TALKER_87, LOW(KECLEON), HIGH(KECLEON), 0, 0
+	db QSTEP_EGG, TALKER_89, LOW(KECLEON), HIGH(KECLEON), 0, 0
 	dba QuestHint_G_BLACKTHORN_31_2, QuestSay_G_BLACKTHORN_31_2
 QuestSteps_G_INDIGO_0:
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_0_1, QuestSay_G_INDIGO_0_1
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_0_2, QuestSay_G_INDIGO_0_2
 QuestSteps_G_INDIGO_1:
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_1_1, QuestSay_G_INDIGO_1_1
 	db QSTEP_VISIT, GROUP_ROUTE_27, MAP_ROUTE_27, 0, 0, 0
 	dba QuestHint_G_INDIGO_1_2, QuestSay_G_INDIGO_1_2
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_1_3, QuestSay_G_INDIGO_1_3
 QuestSteps_G_INDIGO_2:
-	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_2_1, QuestSay_G_INDIGO_2_1
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_2_2, QuestSay_G_INDIGO_2_2
 QuestSteps_G_INDIGO_3:
-	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_3_1, QuestSay_G_INDIGO_3_1
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_3_2, QuestSay_G_INDIGO_3_2
 QuestSteps_G_INDIGO_4:
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_4_1, QuestSay_G_INDIGO_4_1
-	db QSTEP_SHOW, TALKER_159, LOW(QUAGSIRE), HIGH(QUAGSIRE), 0, 0
+	db QSTEP_SHOW, TALKER_161, LOW(QUAGSIRE), HIGH(QUAGSIRE), 0, 0
 	dba QuestHint_G_INDIGO_4_2, QuestSay_G_INDIGO_4_2
 QuestSteps_G_INDIGO_5:
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_5_1, QuestSay_G_INDIGO_5_1
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_5_2, QuestSay_G_INDIGO_5_2
 QuestSteps_G_INDIGO_6:
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_6_1, QuestSay_G_INDIGO_6_1
-	db QSTEP_GIVE, TALKER_159, ESCAPE_ROPE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_161, ESCAPE_ROPE, 1, 0, 0
 	dba QuestHint_G_INDIGO_6_2, QuestSay_G_INDIGO_6_2
 QuestSteps_G_INDIGO_7:
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_7_1, QuestSay_G_INDIGO_7_1
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_7_2, QuestSay_G_INDIGO_7_2
 QuestSteps_G_INDIGO_8:
-	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_8_1, QuestSay_G_INDIGO_8_1
-	db QSTEP_SHOW, TALKER_97, LOW(DODRIO), HIGH(DODRIO), 0, 0
+	db QSTEP_SHOW, TALKER_99, LOW(DODRIO), HIGH(DODRIO), 0, 0
 	dba QuestHint_G_INDIGO_8_2, QuestSay_G_INDIGO_8_2
 QuestSteps_G_INDIGO_9:
 	db QSTEP_KO, LOW(DODUO), HIGH(DODUO), GROUP_ROUTE_27, MAP_ROUTE_27, 0 | (4 << 1)
 	dba QuestHint_G_INDIGO_9_1, QuestSay_G_INDIGO_9_1
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_9_2, QuestSay_G_INDIGO_9_2
 QuestSteps_G_INDIGO_10:
 	db QSTEP_KO, LOW(ARBOK), HIGH(ARBOK), GROUP_ROUTE_27, MAP_ROUTE_27, 0 | (6 << 1)
 	dba QuestHint_G_INDIGO_10_1, QuestSay_G_INDIGO_10_1
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_10_2, QuestSay_G_INDIGO_10_2
 QuestSteps_G_INDIGO_11:
-	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_11_1, QuestSay_G_INDIGO_11_1
-	db QSTEP_SHOW, TALKER_95, LOW(LAIRON), HIGH(LAIRON), 0, 0
+	db QSTEP_SHOW, TALKER_97, LOW(LAIRON), HIGH(LAIRON), 0, 0
 	dba QuestHint_G_INDIGO_11_2, QuestSay_G_INDIGO_11_2
 QuestSteps_G_INDIGO_12:
 	db QSTEP_KO, LOW(LAIRON), HIGH(LAIRON), GROUP_VICTORY_ROAD, MAP_VICTORY_ROAD, 0 | (4 << 1)
 	dba QuestHint_G_INDIGO_12_1, QuestSay_G_INDIGO_12_1
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_12_2, QuestSay_G_INDIGO_12_2
 QuestSteps_G_INDIGO_13:
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_13_1, QuestSay_G_INDIGO_13_1
 	db QSTEP_FIND, FIND_74, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_13_2, QuestSay_G_INDIGO_13_2
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_13_3, QuestSay_G_INDIGO_13_3
 QuestSteps_G_INDIGO_14:
-	db QSTEP_SHOW, TALKER_98, LOW(GRAVELER), HIGH(GRAVELER), 0, 0
+	db QSTEP_SHOW, TALKER_100, LOW(GRAVELER), HIGH(GRAVELER), 0, 0
 	dba QuestHint_G_INDIGO_14_1, QuestSay_G_INDIGO_14_1
 QuestSteps_G_INDIGO_15:
-	db QSTEP_TALK, TALKER_95, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_15_1, QuestSay_G_INDIGO_15_1
-	db QSTEP_EGG, TALKER_95, LOW(DODRIO), HIGH(DODRIO), 0, 0
+	db QSTEP_EGG, TALKER_97, LOW(DODRIO), HIGH(DODRIO), 0, 0
 	dba QuestHint_G_INDIGO_15_2, QuestSay_G_INDIGO_15_2
 QuestSteps_G_INDIGO_16:
-	db QSTEP_SHOW, TALKER_92, LOW(PONYTA), HIGH(PONYTA), 0, 0
+	db QSTEP_SHOW, TALKER_94, LOW(PONYTA), HIGH(PONYTA), 0, 0
 	dba QuestHint_G_INDIGO_16_1, QuestSay_G_INDIGO_16_1
 QuestSteps_G_INDIGO_17:
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_17_1, QuestSay_G_INDIGO_17_1
 	db QSTEP_VISIT, GROUP_VICTORY_ROAD, MAP_VICTORY_ROAD, 0, 0, 0
 	dba QuestHint_G_INDIGO_17_2, QuestSay_G_INDIGO_17_2
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_17_3, QuestSay_G_INDIGO_17_3
 QuestSteps_G_INDIGO_18:
-	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_18_1, QuestSay_G_INDIGO_18_1
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_18_2, QuestSay_G_INDIGO_18_2
 QuestSteps_G_INDIGO_19:
-	db QSTEP_SHOW, TALKER_95, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
+	db QSTEP_SHOW, TALKER_97, LOW(GOLBAT), HIGH(GOLBAT), 0, 0
 	dba QuestHint_G_INDIGO_19_1, QuestSay_G_INDIGO_19_1
 QuestSteps_G_INDIGO_20:
-	db QSTEP_TALK, TALKER_92, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_20_1, QuestSay_G_INDIGO_20_1
-	db QSTEP_EGG, TALKER_92, LOW(RHYDON), HIGH(RHYDON), 0, 0
+	db QSTEP_EGG, TALKER_94, LOW(RHYDON), HIGH(RHYDON), 0, 0
 	dba QuestHint_G_INDIGO_20_2, QuestSay_G_INDIGO_20_2
 QuestSteps_G_INDIGO_21:
-	db QSTEP_TALK, TALKER_97, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_21_1, QuestSay_G_INDIGO_21_1
-	db QSTEP_SHOW, TALKER_97, LOW(DODRIO), HIGH(DODRIO), 0, 0
+	db QSTEP_SHOW, TALKER_99, LOW(DODRIO), HIGH(DODRIO), 0, 0
 	dba QuestHint_G_INDIGO_21_2, QuestSay_G_INDIGO_21_2
 QuestSteps_G_INDIGO_22:
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_22_1, QuestSay_G_INDIGO_22_1
-	db QSTEP_SHOW, TALKER_96, LOW(LAIRON), HIGH(LAIRON), 0, 0
+	db QSTEP_SHOW, TALKER_98, LOW(LAIRON), HIGH(LAIRON), 0, 0
 	dba QuestHint_G_INDIGO_22_2, QuestSay_G_INDIGO_22_2
 QuestSteps_G_INDIGO_23:
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_23_1, QuestSay_G_INDIGO_23_1
 	db QSTEP_FIND, FIND_75, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_23_2, QuestSay_G_INDIGO_23_2
-	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_23_3, QuestSay_G_INDIGO_23_3
 QuestSteps_G_INDIGO_24:
-	db QSTEP_SHOW, TALKER_98, LOW(DODRIO), HIGH(DODRIO), 0, 0
+	db QSTEP_SHOW, TALKER_100, LOW(DODRIO), HIGH(DODRIO), 0, 0
 	dba QuestHint_G_INDIGO_24_1, QuestSay_G_INDIGO_24_1
 QuestSteps_G_INDIGO_25:
 	db QSTEP_KO, LOW(DODUO), HIGH(DODUO), GROUP_ROUTE_26, MAP_ROUTE_26, 0 | (4 << 1)
 	dba QuestHint_G_INDIGO_25_1, QuestSay_G_INDIGO_25_1
-	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_25_2, QuestSay_G_INDIGO_25_2
 QuestSteps_G_INDIGO_26:
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
-	dba QuestHint_G_INDIGO_26_1, QuestSay_G_INDIGO_26_1
 	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	dba QuestHint_G_INDIGO_26_1, QuestSay_G_INDIGO_26_1
+	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_26_2, QuestSay_G_INDIGO_26_2
 QuestSteps_G_INDIGO_27:
-	db QSTEP_SHOW, TALKER_97, LOW(QUAGSIRE), HIGH(QUAGSIRE), 0, 0
+	db QSTEP_SHOW, TALKER_99, LOW(QUAGSIRE), HIGH(QUAGSIRE), 0, 0
 	dba QuestHint_G_INDIGO_27_1, QuestSay_G_INDIGO_27_1
 QuestSteps_G_INDIGO_28:
-	db QSTEP_TALK, TALKER_98, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_28_1, QuestSay_G_INDIGO_28_1
-	db QSTEP_EGG, TALKER_98, LOW(RHYHORN), HIGH(RHYHORN), 0, 0
+	db QSTEP_EGG, TALKER_100, LOW(RHYHORN), HIGH(RHYHORN), 0, 0
 	dba QuestHint_G_INDIGO_28_2, QuestSay_G_INDIGO_28_2
 QuestSteps_G_INDIGO_29:
 	db QSTEP_KO, LOW(RATICATE), HIGH(RATICATE), GROUP_ROUTE_27, MAP_ROUTE_27, 0 | (8 << 1)
 	dba QuestHint_G_INDIGO_29_1, QuestSay_G_INDIGO_29_1
-	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_29_2, QuestSay_G_INDIGO_29_2
 QuestSteps_G_INDIGO_30:
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_30_1, QuestSay_G_INDIGO_30_1
 	db QSTEP_FIND, FIND_76, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_30_2, QuestSay_G_INDIGO_30_2
-	db QSTEP_TALK, TALKER_159, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_30_3, QuestSay_G_INDIGO_30_3
 QuestSteps_G_INDIGO_31:
-	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_31_1, QuestSay_G_INDIGO_31_1
 	db QSTEP_FIND, FIND_77, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_31_2, QuestSay_G_INDIGO_31_2
-	db QSTEP_TALK, TALKER_94, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_96, 0, 0, 0, 0
 	dba QuestHint_G_INDIGO_31_3, QuestSay_G_INDIGO_31_3
 QuestSteps_G_SILVERCAVE_0:
-	db QSTEP_SHOW, TALKER_100, LOW(DODUO), HIGH(DODUO), 0, 0
+	db QSTEP_SHOW, TALKER_102, LOW(DODUO), HIGH(DODUO), 0, 0
 	dba QuestHint_G_SILVERCAVE_0_1, QuestSay_G_SILVERCAVE_0_1
 QuestSteps_G_SILVERCAVE_1:
-	db QSTEP_SHOW, TALKER_101, LOW(LARVITAR), HIGH(LARVITAR), 0, 0
+	db QSTEP_SHOW, TALKER_103, LOW(LARVITAR), HIGH(LARVITAR), 0, 0
 	dba QuestHint_G_SILVERCAVE_1_1, QuestSay_G_SILVERCAVE_1_1
 QuestSteps_G_SILVERCAVE_2:
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_2_1, QuestSay_G_SILVERCAVE_2_1
 	db QSTEP_VISIT, GROUP_ROUTE_27, MAP_ROUTE_27, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_2_2, QuestSay_G_SILVERCAVE_2_2
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_2_3, QuestSay_G_SILVERCAVE_2_3
 QuestSteps_G_SILVERCAVE_3:
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_3_1, QuestSay_G_SILVERCAVE_3_1
-	db QSTEP_GIVE, TALKER_99, BERRY, 1, 0, 0
+	db QSTEP_GIVE, TALKER_101, BERRY, 1, 0, 0
 	dba QuestHint_G_SILVERCAVE_3_2, QuestSay_G_SILVERCAVE_3_2
 QuestSteps_G_SILVERCAVE_4:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_4_1, QuestSay_G_SILVERCAVE_4_1
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_4_2, QuestSay_G_SILVERCAVE_4_2
 QuestSteps_G_SILVERCAVE_5:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_5_1, QuestSay_G_SILVERCAVE_5_1
 	db QSTEP_FIND, FIND_78, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_5_2, QuestSay_G_SILVERCAVE_5_2
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_5_3, QuestSay_G_SILVERCAVE_5_3
 QuestSteps_G_SILVERCAVE_6:
 	db QSTEP_KO, LOW(PONYTA), HIGH(PONYTA), GROUP_ROUTE_28, MAP_ROUTE_28, 0 | (5 << 1)
 	dba QuestHint_G_SILVERCAVE_6_1, QuestSay_G_SILVERCAVE_6_1
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_6_2, QuestSay_G_SILVERCAVE_6_2
 QuestSteps_G_SILVERCAVE_7:
 	db QSTEP_KO, LOW(DODRIO), HIGH(DODRIO), GROUP_ROUTE_28, MAP_ROUTE_28, 0 | (5 << 1)
 	dba QuestHint_G_SILVERCAVE_7_1, QuestSay_G_SILVERCAVE_7_1
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_7_2, QuestSay_G_SILVERCAVE_7_2
 QuestSteps_G_SILVERCAVE_8:
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_8_1, QuestSay_G_SILVERCAVE_8_1
 	db QSTEP_VISIT, GROUP_SILVER_CAVE_ITEM_ROOMS, MAP_SILVER_CAVE_ITEM_ROOMS, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_8_2, QuestSay_G_SILVERCAVE_8_2
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_8_3, QuestSay_G_SILVERCAVE_8_3
 QuestSteps_G_SILVERCAVE_9:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_9_1, QuestSay_G_SILVERCAVE_9_1
 	db QSTEP_VISIT, GROUP_ROUTE_27, MAP_ROUTE_27, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_9_2, QuestSay_G_SILVERCAVE_9_2
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_9_3, QuestSay_G_SILVERCAVE_9_3
 QuestSteps_G_SILVERCAVE_10:
-	db QSTEP_SHOW, TALKER_99, LOW(PARASECT), HIGH(PARASECT), 0, 0
+	db QSTEP_SHOW, TALKER_101, LOW(PARASECT), HIGH(PARASECT), 0, 0
 	dba QuestHint_G_SILVERCAVE_10_1, QuestSay_G_SILVERCAVE_10_1
 QuestSteps_G_SILVERCAVE_11:
 	db QSTEP_KO, LOW(QUAGSIRE), HIGH(QUAGSIRE), GROUP_ROUTE_27, MAP_ROUTE_27, 0 | (6 << 1)
 	dba QuestHint_G_SILVERCAVE_11_1, QuestSay_G_SILVERCAVE_11_1
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_11_2, QuestSay_G_SILVERCAVE_11_2
 QuestSteps_G_SILVERCAVE_12:
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_12_1, QuestSay_G_SILVERCAVE_12_1
 	db QSTEP_FIND, FIND_79, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_12_2, QuestSay_G_SILVERCAVE_12_2
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_12_3, QuestSay_G_SILVERCAVE_12_3
 QuestSteps_G_SILVERCAVE_13:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_13_1, QuestSay_G_SILVERCAVE_13_1
-	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_13_2, QuestSay_G_SILVERCAVE_13_2
 QuestSteps_G_SILVERCAVE_14:
-	db QSTEP_SHOW, TALKER_100, LOW(ARBOK), HIGH(ARBOK), 0, 0
+	db QSTEP_SHOW, TALKER_102, LOW(ARBOK), HIGH(ARBOK), 0, 0
 	dba QuestHint_G_SILVERCAVE_14_1, QuestSay_G_SILVERCAVE_14_1
 QuestSteps_G_SILVERCAVE_15:
 	db QSTEP_KO, LOW(PONYTA), HIGH(PONYTA), GROUP_ROUTE_28, MAP_ROUTE_28, 0 | (8 << 1)
 	dba QuestHint_G_SILVERCAVE_15_1, QuestSay_G_SILVERCAVE_15_1
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_15_2, QuestSay_G_SILVERCAVE_15_2
 QuestSteps_G_SILVERCAVE_16:
-	db QSTEP_SHOW, TALKER_102, LOW(MAGMAR), HIGH(MAGMAR), 0, 0
+	db QSTEP_SHOW, TALKER_104, LOW(MAGMAR), HIGH(MAGMAR), 0, 0
 	dba QuestHint_G_SILVERCAVE_16_1, QuestSay_G_SILVERCAVE_16_1
 QuestSteps_G_SILVERCAVE_17:
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_17_1, QuestSay_G_SILVERCAVE_17_1
-	db QSTEP_EGG, TALKER_99, LOW(TANGELA), HIGH(TANGELA), 0, 0
+	db QSTEP_EGG, TALKER_101, LOW(TANGELA), HIGH(TANGELA), 0, 0
 	dba QuestHint_G_SILVERCAVE_17_2, QuestSay_G_SILVERCAVE_17_2
 QuestSteps_G_SILVERCAVE_18:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_18_1, QuestSay_G_SILVERCAVE_18_1
-	db QSTEP_EGG, TALKER_101, LOW(ARBOK), HIGH(ARBOK), 0, 0
+	db QSTEP_EGG, TALKER_103, LOW(ARBOK), HIGH(ARBOK), 0, 0
 	dba QuestHint_G_SILVERCAVE_18_2, QuestSay_G_SILVERCAVE_18_2
 QuestSteps_G_SILVERCAVE_19:
-	db QSTEP_SHOW, TALKER_102, LOW(DODRIO), HIGH(DODRIO), 0, 0
+	db QSTEP_SHOW, TALKER_104, LOW(DODRIO), HIGH(DODRIO), 0, 0
 	dba QuestHint_G_SILVERCAVE_19_1, QuestSay_G_SILVERCAVE_19_1
 QuestSteps_G_SILVERCAVE_20:
-	db QSTEP_SHOW, TALKER_100, LOW(PONYTA), HIGH(PONYTA), 0, 0
+	db QSTEP_SHOW, TALKER_102, LOW(PONYTA), HIGH(PONYTA), 0, 0
 	dba QuestHint_G_SILVERCAVE_20_1, QuestSay_G_SILVERCAVE_20_1
 QuestSteps_G_SILVERCAVE_21:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_21_1, QuestSay_G_SILVERCAVE_21_1
 	db QSTEP_VISIT, GROUP_SILVER_CAVE_ROOM_1, MAP_SILVER_CAVE_ROOM_1, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_21_2, QuestSay_G_SILVERCAVE_21_2
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_21_3, QuestSay_G_SILVERCAVE_21_3
 QuestSteps_G_SILVERCAVE_22:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_22_1, QuestSay_G_SILVERCAVE_22_1
-	db QSTEP_EGG, TALKER_101, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_EGG, TALKER_103, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_SILVERCAVE_22_2, QuestSay_G_SILVERCAVE_22_2
 QuestSteps_G_SILVERCAVE_23:
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_23_1, QuestSay_G_SILVERCAVE_23_1
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_23_2, QuestSay_G_SILVERCAVE_23_2
 QuestSteps_G_SILVERCAVE_24:
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_24_1, QuestSay_G_SILVERCAVE_24_1
 	db QSTEP_VISIT, GROUP_SILVER_CAVE_ROOM_1, MAP_SILVER_CAVE_ROOM_1, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_24_2, QuestSay_G_SILVERCAVE_24_2
-	db QSTEP_TALK, TALKER_100, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_24_3, QuestSay_G_SILVERCAVE_24_3
 QuestSteps_G_SILVERCAVE_25:
 	db QSTEP_KO, LOW(TANGELA), HIGH(TANGELA), GROUP_ROUTE_28, MAP_ROUTE_28, 0 | (6 << 1)
 	dba QuestHint_G_SILVERCAVE_25_1, QuestSay_G_SILVERCAVE_25_1
-	db QSTEP_TALK, TALKER_102, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_25_2, QuestSay_G_SILVERCAVE_25_2
 QuestSteps_G_SILVERCAVE_26:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_26_1, QuestSay_G_SILVERCAVE_26_1
-	db QSTEP_GIVE, TALKER_101, AWAKENING, 1, 0, 0
+	db QSTEP_GIVE, TALKER_103, AWAKENING, 1, 0, 0
 	dba QuestHint_G_SILVERCAVE_26_2, QuestSay_G_SILVERCAVE_26_2
 QuestSteps_G_SILVERCAVE_27:
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_27_1, QuestSay_G_SILVERCAVE_27_1
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_27_2, QuestSay_G_SILVERCAVE_27_2
 QuestSteps_G_SILVERCAVE_28:
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_28_1, QuestSay_G_SILVERCAVE_28_1
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_28_2, QuestSay_G_SILVERCAVE_28_2
 QuestSteps_G_SILVERCAVE_29:
-	db QSTEP_SHOW, TALKER_102, LOW(MAGMAR), HIGH(MAGMAR), 0, 0
+	db QSTEP_SHOW, TALKER_104, LOW(MAGMAR), HIGH(MAGMAR), 0, 0
 	dba QuestHint_G_SILVERCAVE_29_1, QuestSay_G_SILVERCAVE_29_1
 QuestSteps_G_SILVERCAVE_30:
-	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_30_1, QuestSay_G_SILVERCAVE_30_1
-	db QSTEP_GIVE, TALKER_101, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_103, REPEL, 1, 0, 0
 	dba QuestHint_G_SILVERCAVE_30_2, QuestSay_G_SILVERCAVE_30_2
 QuestSteps_G_SILVERCAVE_31:
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_31_1, QuestSay_G_SILVERCAVE_31_1
 	db QSTEP_FIND, FIND_80, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_31_2, QuestSay_G_SILVERCAVE_31_2
-	db QSTEP_TALK, TALKER_99, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_101, 0, 0, 0, 0
 	dba QuestHint_G_SILVERCAVE_31_3, QuestSay_G_SILVERCAVE_31_3
 QuestSteps_G_VIRIDIAN_0:
-	db QSTEP_SHOW, TALKER_160, LOW(PONYTA), HIGH(PONYTA), 0, 0
+	db QSTEP_SHOW, TALKER_162, LOW(PONYTA), HIGH(PONYTA), 0, 0
 	dba QuestHint_G_VIRIDIAN_0_1, QuestSay_G_VIRIDIAN_0_1
 QuestSteps_G_VIRIDIAN_1:
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
-	dba QuestHint_G_VIRIDIAN_1_1, QuestSay_G_VIRIDIAN_1_1
 	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	dba QuestHint_G_VIRIDIAN_1_1, QuestSay_G_VIRIDIAN_1_1
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_1_2, QuestSay_G_VIRIDIAN_1_2
 QuestSteps_G_VIRIDIAN_2:
 	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (5 << 1)
 	dba QuestHint_G_VIRIDIAN_2_1, QuestSay_G_VIRIDIAN_2_1
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_2_2, QuestSay_G_VIRIDIAN_2_2
 QuestSteps_G_VIRIDIAN_3:
-	db QSTEP_SHOW, TALKER_107, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_109, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_VIRIDIAN_3_1, QuestSay_G_VIRIDIAN_3_1
 QuestSteps_G_VIRIDIAN_4:
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_4_1, QuestSay_G_VIRIDIAN_4_1
 	db QSTEP_FIND, FIND_81, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_4_2, QuestSay_G_VIRIDIAN_4_2
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_4_3, QuestSay_G_VIRIDIAN_4_3
 QuestSteps_G_VIRIDIAN_5:
-	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_5_1, QuestSay_G_VIRIDIAN_5_1
 	db QSTEP_FIND, FIND_82, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_5_2, QuestSay_G_VIRIDIAN_5_2
-	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_5_3, QuestSay_G_VIRIDIAN_5_3
 QuestSteps_G_VIRIDIAN_6:
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_6_1, QuestSay_G_VIRIDIAN_6_1
-	db QSTEP_SHOW, TALKER_161, LOW(LEDIAN), HIGH(LEDIAN), 0, 0
+	db QSTEP_SHOW, TALKER_163, LOW(LEDIAN), HIGH(LEDIAN), 0, 0
 	dba QuestHint_G_VIRIDIAN_6_2, QuestSay_G_VIRIDIAN_6_2
 QuestSteps_G_VIRIDIAN_7:
-	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_7_1, QuestSay_G_VIRIDIAN_7_1
-	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_7_2, QuestSay_G_VIRIDIAN_7_2
 QuestSteps_G_VIRIDIAN_8:
-	db QSTEP_TALK, TALKER_104, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_8_1, QuestSay_G_VIRIDIAN_8_1
-	db QSTEP_EGG, TALKER_104, LOW(LEDIAN), HIGH(LEDIAN), 0, 0
+	db QSTEP_EGG, TALKER_106, LOW(LEDIAN), HIGH(LEDIAN), 0, 0
 	dba QuestHint_G_VIRIDIAN_8_2, QuestSay_G_VIRIDIAN_8_2
 QuestSteps_G_VIRIDIAN_9:
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_9_1, QuestSay_G_VIRIDIAN_9_1
-	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_9_2, QuestSay_G_VIRIDIAN_9_2
 QuestSteps_G_VIRIDIAN_10:
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_10_1, QuestSay_G_VIRIDIAN_10_1
-	db QSTEP_SHOW, TALKER_103, LOW(DODUO), HIGH(DODUO), 0, 0
+	db QSTEP_SHOW, TALKER_105, LOW(DODUO), HIGH(DODUO), 0, 0
 	dba QuestHint_G_VIRIDIAN_10_2, QuestSay_G_VIRIDIAN_10_2
 QuestSteps_G_VIRIDIAN_11:
-	db QSTEP_SHOW, TALKER_160, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
+	db QSTEP_SHOW, TALKER_162, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
 	dba QuestHint_G_VIRIDIAN_11_1, QuestSay_G_VIRIDIAN_11_1
 QuestSteps_G_VIRIDIAN_12:
 	db QSTEP_KO, LOW(CATERPIE), HIGH(CATERPIE), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (4 << 1)
 	dba QuestHint_G_VIRIDIAN_12_1, QuestSay_G_VIRIDIAN_12_1
-	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_12_2, QuestSay_G_VIRIDIAN_12_2
 QuestSteps_G_VIRIDIAN_13:
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_13_1, QuestSay_G_VIRIDIAN_13_1
-	db QSTEP_EGG, TALKER_161, LOW(BUTTERFREE), HIGH(BUTTERFREE), 0, 0
+	db QSTEP_EGG, TALKER_163, LOW(BUTTERFREE), HIGH(BUTTERFREE), 0, 0
 	dba QuestHint_G_VIRIDIAN_13_2, QuestSay_G_VIRIDIAN_13_2
 QuestSteps_G_VIRIDIAN_14:
-	db QSTEP_SHOW, TALKER_107, LOW(FEAROW), HIGH(FEAROW), 0, 0
+	db QSTEP_SHOW, TALKER_109, LOW(FEAROW), HIGH(FEAROW), 0, 0
 	dba QuestHint_G_VIRIDIAN_14_1, QuestSay_G_VIRIDIAN_14_1
 QuestSteps_G_VIRIDIAN_15:
 	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (4 << 1)
 	dba QuestHint_G_VIRIDIAN_15_1, QuestSay_G_VIRIDIAN_15_1
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_15_2, QuestSay_G_VIRIDIAN_15_2
 
 SECTION "Generic Quest Steps 3", ROMX
 
 QuestSteps_G_VIRIDIAN_16:
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_16_1, QuestSay_G_VIRIDIAN_16_1
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_16_2, QuestSay_G_VIRIDIAN_16_2
 QuestSteps_G_VIRIDIAN_17:
 	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (5 << 1)
 	dba QuestHint_G_VIRIDIAN_17_1, QuestSay_G_VIRIDIAN_17_1
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_17_2, QuestSay_G_VIRIDIAN_17_2
 QuestSteps_G_VIRIDIAN_18:
-	db QSTEP_SHOW, TALKER_107, LOW(SPEAROW), HIGH(SPEAROW), 0, 0
+	db QSTEP_SHOW, TALKER_109, LOW(SPEAROW), HIGH(SPEAROW), 0, 0
 	dba QuestHint_G_VIRIDIAN_18_1, QuestSay_G_VIRIDIAN_18_1
 QuestSteps_G_VIRIDIAN_19:
 	db QSTEP_KO, LOW(ARIADOS), HIGH(ARIADOS), GROUP_ROUTE_2, MAP_ROUTE_2, 0 | (6 << 1)
 	dba QuestHint_G_VIRIDIAN_19_1, QuestSay_G_VIRIDIAN_19_1
-	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_19_2, QuestSay_G_VIRIDIAN_19_2
 QuestSteps_G_VIRIDIAN_20:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_20_1, QuestSay_G_VIRIDIAN_20_1
-	db QSTEP_GIVE, TALKER_107, ESCAPE_ROPE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_109, ESCAPE_ROPE, 1, 0, 0
 	dba QuestHint_G_VIRIDIAN_20_2, QuestSay_G_VIRIDIAN_20_2
 QuestSteps_G_VIRIDIAN_21:
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_21_1, QuestSay_G_VIRIDIAN_21_1
-	db QSTEP_EGG, TALKER_161, LOW(ARIADOS), HIGH(ARIADOS), 0, 0
+	db QSTEP_EGG, TALKER_163, LOW(ARIADOS), HIGH(ARIADOS), 0, 0
 	dba QuestHint_G_VIRIDIAN_21_2, QuestSay_G_VIRIDIAN_21_2
 QuestSteps_G_VIRIDIAN_22:
-	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_22_1, QuestSay_G_VIRIDIAN_22_1
-	db QSTEP_GIVE, TALKER_105, LEMONADE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_107, LEMONADE, 1, 0, 0
 	dba QuestHint_G_VIRIDIAN_22_2, QuestSay_G_VIRIDIAN_22_2
 QuestSteps_G_VIRIDIAN_23:
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_23_1, QuestSay_G_VIRIDIAN_23_1
 	db QSTEP_VISIT, GROUP_ROUTE_22, MAP_ROUTE_22, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_23_2, QuestSay_G_VIRIDIAN_23_2
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_23_3, QuestSay_G_VIRIDIAN_23_3
 QuestSteps_G_VIRIDIAN_24:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_24_1, QuestSay_G_VIRIDIAN_24_1
 	db QSTEP_FIND, FIND_83, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_24_2, QuestSay_G_VIRIDIAN_24_2
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_24_3, QuestSay_G_VIRIDIAN_24_3
 QuestSteps_G_VIRIDIAN_25:
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_25_1, QuestSay_G_VIRIDIAN_25_1
 	db QSTEP_VISIT, GROUP_ROUTE_2, MAP_ROUTE_2, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_25_2, QuestSay_G_VIRIDIAN_25_2
-	db QSTEP_TALK, TALKER_161, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_25_3, QuestSay_G_VIRIDIAN_25_3
 QuestSteps_G_VIRIDIAN_26:
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_26_1, QuestSay_G_VIRIDIAN_26_1
 	db QSTEP_VISIT, GROUP_ROUTE_2, MAP_ROUTE_2, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_26_2, QuestSay_G_VIRIDIAN_26_2
-	db QSTEP_TALK, TALKER_106, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_26_3, QuestSay_G_VIRIDIAN_26_3
 QuestSteps_G_VIRIDIAN_27:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_27_1, QuestSay_G_VIRIDIAN_27_1
 	db QSTEP_FIND, FIND_84, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_27_2, QuestSay_G_VIRIDIAN_27_2
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_27_3, QuestSay_G_VIRIDIAN_27_3
 QuestSteps_G_VIRIDIAN_28:
-	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_28_1, QuestSay_G_VIRIDIAN_28_1
-	db QSTEP_SHOW, TALKER_105, LOW(ARIADOS), HIGH(ARIADOS), 0, 0
+	db QSTEP_SHOW, TALKER_107, LOW(ARIADOS), HIGH(ARIADOS), 0, 0
 	dba QuestHint_G_VIRIDIAN_28_2, QuestSay_G_VIRIDIAN_28_2
 QuestSteps_G_VIRIDIAN_29:
-	db QSTEP_TALK, TALKER_103, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_29_1, QuestSay_G_VIRIDIAN_29_1
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_29_2, QuestSay_G_VIRIDIAN_29_2
 QuestSteps_G_VIRIDIAN_30:
-	db QSTEP_TALK, TALKER_160, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_30_1, QuestSay_G_VIRIDIAN_30_1
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_30_2, QuestSay_G_VIRIDIAN_30_2
 QuestSteps_G_VIRIDIAN_31:
-	db QSTEP_TALK, TALKER_105, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_31_1, QuestSay_G_VIRIDIAN_31_1
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_VIRIDIAN_31_2, QuestSay_G_VIRIDIAN_31_2
 QuestSteps_G_PEWTER_0:
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_0_1, QuestSay_G_PEWTER_0_1
 	db QSTEP_VISIT, GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0, 0, 0
 	dba QuestHint_G_PEWTER_0_2, QuestSay_G_PEWTER_0_2
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_0_3, QuestSay_G_PEWTER_0_3
 QuestSteps_G_PEWTER_1:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_1_1, QuestSay_G_PEWTER_1_1
 	db QSTEP_FIND, FIND_85, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_1_2, QuestSay_G_PEWTER_1_2
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_1_3, QuestSay_G_PEWTER_1_3
 QuestSteps_G_PEWTER_2:
-	db QSTEP_SHOW, TALKER_107, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
+	db QSTEP_SHOW, TALKER_109, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
 	dba QuestHint_G_PEWTER_2_1, QuestSay_G_PEWTER_2_1
 QuestSteps_G_PEWTER_3:
 	db QSTEP_KO, LOW(GEODUDE), HIGH(GEODUDE), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (8 << 1)
 	dba QuestHint_G_PEWTER_3_1, QuestSay_G_PEWTER_3_1
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_3_2, QuestSay_G_PEWTER_3_2
 QuestSteps_G_PEWTER_4:
-	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_4_1, QuestSay_G_PEWTER_4_1
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_4_2, QuestSay_G_PEWTER_4_2
 QuestSteps_G_PEWTER_5:
 	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (4 << 1)
 	dba QuestHint_G_PEWTER_5_1, QuestSay_G_PEWTER_5_1
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_5_2, QuestSay_G_PEWTER_5_2
 QuestSteps_G_PEWTER_6:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_6_1, QuestSay_G_PEWTER_6_1
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_6_2, QuestSay_G_PEWTER_6_2
 QuestSteps_G_PEWTER_7:
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_7_1, QuestSay_G_PEWTER_7_1
-	db QSTEP_GIVE, TALKER_108, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_110, REPEL, 1, 0, 0
 	dba QuestHint_G_PEWTER_7_2, QuestSay_G_PEWTER_7_2
 QuestSteps_G_PEWTER_8:
 	db QSTEP_KO, LOW(CLEFAIRY), HIGH(CLEFAIRY), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (8 << 1)
 	dba QuestHint_G_PEWTER_8_1, QuestSay_G_PEWTER_8_1
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_8_2, QuestSay_G_PEWTER_8_2
 QuestSteps_G_PEWTER_9:
-	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_9_1, QuestSay_G_PEWTER_9_1
 	db QSTEP_VISIT, GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0, 0, 0
 	dba QuestHint_G_PEWTER_9_2, QuestSay_G_PEWTER_9_2
-	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_9_3, QuestSay_G_PEWTER_9_3
 QuestSteps_G_PEWTER_10:
-	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_10_1, QuestSay_G_PEWTER_10_1
 	db QSTEP_VISIT, GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0, 0, 0
 	dba QuestHint_G_PEWTER_10_2, QuestSay_G_PEWTER_10_2
-	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_10_3, QuestSay_G_PEWTER_10_3
 QuestSteps_G_PEWTER_11:
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_11_1, QuestSay_G_PEWTER_11_1
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_11_2, QuestSay_G_PEWTER_11_2
 QuestSteps_G_PEWTER_12:
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_12_1, QuestSay_G_PEWTER_12_1
 	db QSTEP_FIND, FIND_86, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_12_2, QuestSay_G_PEWTER_12_2
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_12_3, QuestSay_G_PEWTER_12_3
 QuestSteps_G_PEWTER_13:
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_13_1, QuestSay_G_PEWTER_13_1
 	db QSTEP_VISIT, GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0, 0, 0
 	dba QuestHint_G_PEWTER_13_2, QuestSay_G_PEWTER_13_2
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_13_3, QuestSay_G_PEWTER_13_3
 QuestSteps_G_PEWTER_14:
-	db QSTEP_SHOW, TALKER_108, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
+	db QSTEP_SHOW, TALKER_110, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
 	dba QuestHint_G_PEWTER_14_1, QuestSay_G_PEWTER_14_1
 QuestSteps_G_PEWTER_15:
 	db QSTEP_KO, LOW(SANDSHREW), HIGH(SANDSHREW), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (8 << 1)
 	dba QuestHint_G_PEWTER_15_1, QuestSay_G_PEWTER_15_1
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_15_2, QuestSay_G_PEWTER_15_2
 QuestSteps_G_PEWTER_16:
-	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
-	dba QuestHint_G_PEWTER_16_1, QuestSay_G_PEWTER_16_1
 	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	dba QuestHint_G_PEWTER_16_1, QuestSay_G_PEWTER_16_1
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_16_2, QuestSay_G_PEWTER_16_2
 QuestSteps_G_PEWTER_17:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_17_1, QuestSay_G_PEWTER_17_1
-	db QSTEP_EGG, TALKER_107, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
+	db QSTEP_EGG, TALKER_109, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
 	dba QuestHint_G_PEWTER_17_2, QuestSay_G_PEWTER_17_2
 QuestSteps_G_PEWTER_18:
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_18_1, QuestSay_G_PEWTER_18_1
 	db QSTEP_VISIT, GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0, 0, 0
 	dba QuestHint_G_PEWTER_18_2, QuestSay_G_PEWTER_18_2
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_18_3, QuestSay_G_PEWTER_18_3
 QuestSteps_G_PEWTER_19:
-	db QSTEP_SHOW, TALKER_110, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
+	db QSTEP_SHOW, TALKER_112, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
 	dba QuestHint_G_PEWTER_19_1, QuestSay_G_PEWTER_19_1
 QuestSteps_G_PEWTER_20:
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_20_1, QuestSay_G_PEWTER_20_1
-	db QSTEP_GIVE, TALKER_108, AWAKENING, 1, 0, 0
+	db QSTEP_GIVE, TALKER_110, AWAKENING, 1, 0, 0
 	dba QuestHint_G_PEWTER_20_2, QuestSay_G_PEWTER_20_2
 QuestSteps_G_PEWTER_21:
-	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_21_1, QuestSay_G_PEWTER_21_1
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_21_2, QuestSay_G_PEWTER_21_2
 QuestSteps_G_PEWTER_22:
 	db QSTEP_KO, LOW(PARAS), HIGH(PARAS), GROUP_MOUNT_MOON, MAP_MOUNT_MOON, 0 | (8 << 1)
 	dba QuestHint_G_PEWTER_22_1, QuestSay_G_PEWTER_22_1
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_22_2, QuestSay_G_PEWTER_22_2
 QuestSteps_G_PEWTER_23:
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_23_1, QuestSay_G_PEWTER_23_1
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_23_2, QuestSay_G_PEWTER_23_2
 QuestSteps_G_PEWTER_24:
-	db QSTEP_SHOW, TALKER_108, LOW(PARAS), HIGH(PARAS), 0, 0
+	db QSTEP_SHOW, TALKER_110, LOW(PARAS), HIGH(PARAS), 0, 0
 	dba QuestHint_G_PEWTER_24_1, QuestSay_G_PEWTER_24_1
 QuestSteps_G_PEWTER_25:
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_25_1, QuestSay_G_PEWTER_25_1
 	db QSTEP_FIND, FIND_87, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_25_2, QuestSay_G_PEWTER_25_2
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_25_3, QuestSay_G_PEWTER_25_3
 QuestSteps_G_PEWTER_26:
-	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_111, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_26_1, QuestSay_G_PEWTER_26_1
-	db QSTEP_EGG, TALKER_109, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
+	db QSTEP_EGG, TALKER_111, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
 	dba QuestHint_G_PEWTER_26_2, QuestSay_G_PEWTER_26_2
 QuestSteps_G_PEWTER_27:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_27_1, QuestSay_G_PEWTER_27_1
-	db QSTEP_SHOW, TALKER_107, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
+	db QSTEP_SHOW, TALKER_109, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
 	dba QuestHint_G_PEWTER_27_2, QuestSay_G_PEWTER_27_2
 QuestSteps_G_PEWTER_28:
-	db QSTEP_SHOW, TALKER_108, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
+	db QSTEP_SHOW, TALKER_110, LOW(SANDSHREW), HIGH(SANDSHREW), 0, 0
 	dba QuestHint_G_PEWTER_28_1, QuestSay_G_PEWTER_28_1
 QuestSteps_G_PEWTER_29:
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_29_1, QuestSay_G_PEWTER_29_1
 	db QSTEP_FIND, FIND_88, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_29_2, QuestSay_G_PEWTER_29_2
-	db QSTEP_TALK, TALKER_108, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_29_3, QuestSay_G_PEWTER_29_3
 QuestSteps_G_PEWTER_30:
-	db QSTEP_TALK, TALKER_110, 0, 0, 0, 0
-	dba QuestHint_G_PEWTER_30_1, QuestSay_G_PEWTER_30_1
 	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	dba QuestHint_G_PEWTER_30_1, QuestSay_G_PEWTER_30_1
+	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_30_2, QuestSay_G_PEWTER_30_2
 QuestSteps_G_PEWTER_31:
-	db QSTEP_TALK, TALKER_107, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_109, 0, 0, 0, 0
 	dba QuestHint_G_PEWTER_31_1, QuestSay_G_PEWTER_31_1
-	db QSTEP_EGG, TALKER_107, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
+	db QSTEP_EGG, TALKER_109, LOW(CLEFAIRY), HIGH(CLEFAIRY), 0, 0
 	dba QuestHint_G_PEWTER_31_2, QuestSay_G_PEWTER_31_2
 QuestSteps_G_CERULEAN_0:
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
-	dba QuestHint_G_CERULEAN_0_1, QuestSay_G_CERULEAN_0_1
 	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
+	dba QuestHint_G_CERULEAN_0_1, QuestSay_G_CERULEAN_0_1
+	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_0_2, QuestSay_G_CERULEAN_0_2
 QuestSteps_G_CERULEAN_1:
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_1_1, QuestSay_G_CERULEAN_1_1
-	db QSTEP_EGG, TALKER_113, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_EGG, TALKER_115, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_CERULEAN_1_2, QuestSay_G_CERULEAN_1_2
 QuestSteps_G_CERULEAN_2:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_2_1, QuestSay_G_CERULEAN_2_1
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_2_2, QuestSay_G_CERULEAN_2_2
 QuestSteps_G_CERULEAN_3:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_3_1, QuestSay_G_CERULEAN_3_1
-	db QSTEP_GIVE, TALKER_112, FRESH_WATER, 1, 0, 0
+	db QSTEP_GIVE, TALKER_114, FRESH_WATER, 1, 0, 0
 	dba QuestHint_G_CERULEAN_3_2, QuestSay_G_CERULEAN_3_2
 QuestSteps_G_CERULEAN_4:
-	db QSTEP_SHOW, TALKER_113, LOW(BEAUTIFLY), HIGH(BEAUTIFLY), 0, 0
+	db QSTEP_SHOW, TALKER_115, LOW(BEAUTIFLY), HIGH(BEAUTIFLY), 0, 0
 	dba QuestHint_G_CERULEAN_4_1, QuestSay_G_CERULEAN_4_1
 QuestSteps_G_CERULEAN_5:
-	db QSTEP_SHOW, TALKER_112, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_114, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_CERULEAN_5_1, QuestSay_G_CERULEAN_5_1
 QuestSteps_G_CERULEAN_6:
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_6_1, QuestSay_G_CERULEAN_6_1
-	db QSTEP_GIVE, TALKER_162, AWAKENING, 1, 0, 0
+	db QSTEP_GIVE, TALKER_164, AWAKENING, 1, 0, 0
 	dba QuestHint_G_CERULEAN_6_2, QuestSay_G_CERULEAN_6_2
 QuestSteps_G_CERULEAN_7:
-	db QSTEP_SHOW, TALKER_162, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
+	db QSTEP_SHOW, TALKER_164, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
 	dba QuestHint_G_CERULEAN_7_1, QuestSay_G_CERULEAN_7_1
 QuestSteps_G_CERULEAN_8:
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_8_1, QuestSay_G_CERULEAN_8_1
 	db QSTEP_FIND, FIND_89, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_8_2, QuestSay_G_CERULEAN_8_2
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_8_3, QuestSay_G_CERULEAN_8_3
 QuestSteps_G_CERULEAN_9:
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_9_1, QuestSay_G_CERULEAN_9_1
-	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_9_2, QuestSay_G_CERULEAN_9_2
 QuestSteps_G_CERULEAN_10:
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_10_1, QuestSay_G_CERULEAN_10_1
-	db QSTEP_EGG, TALKER_162, LOW(PIDGEY), HIGH(PIDGEY), LOW(AIR_SLASH), 0 | (HIGH(AIR_SLASH) << 1)
+	db QSTEP_EGG, TALKER_164, LOW(PIDGEY), HIGH(PIDGEY), LOW(AIR_SLASH), 0 | (HIGH(AIR_SLASH) << 1)
 	dba QuestHint_G_CERULEAN_10_2, QuestSay_G_CERULEAN_10_2
 QuestSteps_G_CERULEAN_11:
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_11_1, QuestSay_G_CERULEAN_11_1
-	db QSTEP_GIVE, TALKER_113, POTION, 1, 0, 0
+	db QSTEP_GIVE, TALKER_115, POTION, 1, 0, 0
 	dba QuestHint_G_CERULEAN_11_2, QuestSay_G_CERULEAN_11_2
 QuestSteps_G_CERULEAN_12:
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_12_1, QuestSay_G_CERULEAN_12_1
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_12_2, QuestSay_G_CERULEAN_12_2
 QuestSteps_G_CERULEAN_13:
 	db QSTEP_KO, LOW(CLEFAIRY), HIGH(CLEFAIRY), GROUP_ROUTE_4, MAP_ROUTE_4, 0 | (5 << 1)
 	dba QuestHint_G_CERULEAN_13_1, QuestSay_G_CERULEAN_13_1
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_13_2, QuestSay_G_CERULEAN_13_2
 QuestSteps_G_CERULEAN_14:
-	db QSTEP_SHOW, TALKER_112, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
+	db QSTEP_SHOW, TALKER_114, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
 	dba QuestHint_G_CERULEAN_14_1, QuestSay_G_CERULEAN_14_1
 QuestSteps_G_CERULEAN_15:
 	db QSTEP_KO, LOW(CLEFAIRY), HIGH(CLEFAIRY), GROUP_ROUTE_4, MAP_ROUTE_4, 0 | (8 << 1)
 	dba QuestHint_G_CERULEAN_15_1, QuestSay_G_CERULEAN_15_1
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_15_2, QuestSay_G_CERULEAN_15_2
 QuestSteps_G_CERULEAN_16:
 	db QSTEP_KO, LOW(RATICATE), HIGH(RATICATE), GROUP_ROUTE_4, MAP_ROUTE_4, 0 | (8 << 1)
 	dba QuestHint_G_CERULEAN_16_1, QuestSay_G_CERULEAN_16_1
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_16_2, QuestSay_G_CERULEAN_16_2
 QuestSteps_G_CERULEAN_17:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_17_1, QuestSay_G_CERULEAN_17_1
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_17_2, QuestSay_G_CERULEAN_17_2
 QuestSteps_G_CERULEAN_18:
-	db QSTEP_SHOW, TALKER_164, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_166, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_CERULEAN_18_1, QuestSay_G_CERULEAN_18_1
 QuestSteps_G_CERULEAN_19:
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_19_1, QuestSay_G_CERULEAN_19_1
 	db QSTEP_FIND, FIND_90, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_19_2, QuestSay_G_CERULEAN_19_2
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_19_3, QuestSay_G_CERULEAN_19_3
 QuestSteps_G_CERULEAN_20:
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_20_1, QuestSay_G_CERULEAN_20_1
-	db QSTEP_GIVE, TALKER_164, POTION, 1, 0, 0
+	db QSTEP_GIVE, TALKER_166, POTION, 1, 0, 0
 	dba QuestHint_G_CERULEAN_20_2, QuestSay_G_CERULEAN_20_2
 QuestSteps_G_CERULEAN_21:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_21_1, QuestSay_G_CERULEAN_21_1
-	db QSTEP_GIVE, TALKER_112, POTION, 1, 0, 0
+	db QSTEP_GIVE, TALKER_114, POTION, 1, 0, 0
 	dba QuestHint_G_CERULEAN_21_2, QuestSay_G_CERULEAN_21_2
 QuestSteps_G_CERULEAN_22:
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_22_1, QuestSay_G_CERULEAN_22_1
 	db QSTEP_FIND, FIND_91, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_22_2, QuestSay_G_CERULEAN_22_2
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_22_3, QuestSay_G_CERULEAN_22_3
 QuestSteps_G_CERULEAN_23:
 	db QSTEP_KO, LOW(SPEAROW), HIGH(SPEAROW), GROUP_ROUTE_4, MAP_ROUTE_4, 0 | (4 << 1)
 	dba QuestHint_G_CERULEAN_23_1, QuestSay_G_CERULEAN_23_1
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_23_2, QuestSay_G_CERULEAN_23_2
 QuestSteps_G_CERULEAN_24:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_24_1, QuestSay_G_CERULEAN_24_1
-	db QSTEP_SHOW, TALKER_112, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
+	db QSTEP_SHOW, TALKER_114, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_CERULEAN_24_2, QuestSay_G_CERULEAN_24_2
 QuestSteps_G_CERULEAN_25:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_25_1, QuestSay_G_CERULEAN_25_1
 	db QSTEP_FIND, FIND_92, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_25_2, QuestSay_G_CERULEAN_25_2
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_25_3, QuestSay_G_CERULEAN_25_3
 QuestSteps_G_CERULEAN_26:
 	db QSTEP_KO, LOW(VENONAT), HIGH(VENONAT), GROUP_ROUTE_25, MAP_ROUTE_25, 0 | (6 << 1)
 	dba QuestHint_G_CERULEAN_26_1, QuestSay_G_CERULEAN_26_1
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_26_2, QuestSay_G_CERULEAN_26_2
 QuestSteps_G_CERULEAN_27:
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_27_1, QuestSay_G_CERULEAN_27_1
 	db QSTEP_VISIT, GROUP_ROUTE_4, MAP_ROUTE_4, 0, 0, 0
 	dba QuestHint_G_CERULEAN_27_2, QuestSay_G_CERULEAN_27_2
-	db QSTEP_TALK, TALKER_162, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_27_3, QuestSay_G_CERULEAN_27_3
 QuestSteps_G_CERULEAN_28:
-	db QSTEP_SHOW, TALKER_164, LOW(METAPOD), HIGH(METAPOD), 0, 0
+	db QSTEP_SHOW, TALKER_166, LOW(METAPOD), HIGH(METAPOD), 0, 0
 	dba QuestHint_G_CERULEAN_28_1, QuestSay_G_CERULEAN_28_1
 QuestSteps_G_CERULEAN_29:
-	db QSTEP_TALK, TALKER_113, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_29_1, QuestSay_G_CERULEAN_29_1
-	db QSTEP_EGG, TALKER_113, LOW(SPEAROW), HIGH(SPEAROW), 0, 0
+	db QSTEP_EGG, TALKER_115, LOW(SPEAROW), HIGH(SPEAROW), 0, 0
 	dba QuestHint_G_CERULEAN_29_2, QuestSay_G_CERULEAN_29_2
 QuestSteps_G_CERULEAN_30:
-	db QSTEP_TALK, TALKER_112, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_114, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_30_1, QuestSay_G_CERULEAN_30_1
-	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_30_2, QuestSay_G_CERULEAN_30_2
 QuestSteps_G_CERULEAN_31:
-	db QSTEP_TALK, TALKER_164, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_31_1, QuestSay_G_CERULEAN_31_1
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_CERULEAN_31_2, QuestSay_G_CERULEAN_31_2
 QuestSteps_G_VERMILION_0:
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_0_1, QuestSay_G_VERMILION_0_1
 	db QSTEP_FIND, FIND_93, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_0_2, QuestSay_G_VERMILION_0_2
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_0_3, QuestSay_G_VERMILION_0_3
 QuestSteps_G_VERMILION_1:
-	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_1_1, QuestSay_G_VERMILION_1_1
-	db QSTEP_EGG, TALKER_115, LOW(PIDGEOTTO), HIGH(PIDGEOTTO), 0, 0
+	db QSTEP_EGG, TALKER_117, LOW(PIDGEOTTO), HIGH(PIDGEOTTO), 0, 0
 	dba QuestHint_G_VERMILION_1_2, QuestSay_G_VERMILION_1_2
 QuestSteps_G_VERMILION_2:
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_2_1, QuestSay_G_VERMILION_2_1
-	db QSTEP_GIVE, TALKER_163, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_165, REPEL, 1, 0, 0
 	dba QuestHint_G_VERMILION_2_2, QuestSay_G_VERMILION_2_2
 QuestSteps_G_VERMILION_3:
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_3_1, QuestSay_G_VERMILION_3_1
-	db QSTEP_GIVE, TALKER_118, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_120, REPEL, 1, 0, 0
 	dba QuestHint_G_VERMILION_3_2, QuestSay_G_VERMILION_3_2
 QuestSteps_G_VERMILION_4:
-	db QSTEP_SHOW, TALKER_120, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_122, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_VERMILION_4_1, QuestSay_G_VERMILION_4_1
 QuestSteps_G_VERMILION_5:
-	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_5_1, QuestSay_G_VERMILION_5_1
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_5_2, QuestSay_G_VERMILION_5_2
 QuestSteps_G_VERMILION_6:
-	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
-	dba QuestHint_G_VERMILION_6_1, QuestSay_G_VERMILION_6_1
 	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
+	dba QuestHint_G_VERMILION_6_1, QuestSay_G_VERMILION_6_1
+	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_6_2, QuestSay_G_VERMILION_6_2
 QuestSteps_G_VERMILION_7:
 	db QSTEP_KO, LOW(DUGTRIO), HIGH(DUGTRIO), GROUP_DIGLETTS_CAVE, MAP_DIGLETTS_CAVE, 0 | (6 << 1)
 	dba QuestHint_G_VERMILION_7_1, QuestSay_G_VERMILION_7_1
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_7_2, QuestSay_G_VERMILION_7_2
 QuestSteps_G_VERMILION_8:
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_8_1, QuestSay_G_VERMILION_8_1
 	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 0, 0
 	dba QuestHint_G_VERMILION_8_2, QuestSay_G_VERMILION_8_2
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_8_3, QuestSay_G_VERMILION_8_3
 QuestSteps_G_VERMILION_9:
-	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_9_1, QuestSay_G_VERMILION_9_1
-	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_9_2, QuestSay_G_VERMILION_9_2
 QuestSteps_G_VERMILION_10:
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_10_1, QuestSay_G_VERMILION_10_1
-	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_10_2, QuestSay_G_VERMILION_10_2
 QuestSteps_G_VERMILION_11:
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_11_1, QuestSay_G_VERMILION_11_1
 	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 0, 0
 	dba QuestHint_G_VERMILION_11_2, QuestSay_G_VERMILION_11_2
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_11_3, QuestSay_G_VERMILION_11_3
 QuestSteps_G_VERMILION_12:
-	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_12_1, QuestSay_G_VERMILION_12_1
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_12_2, QuestSay_G_VERMILION_12_2
 QuestSteps_G_VERMILION_13:
-	db QSTEP_SHOW, TALKER_120, LOW(MILTANK), HIGH(MILTANK), 0, 0
+	db QSTEP_SHOW, TALKER_122, LOW(MILTANK), HIGH(MILTANK), 0, 0
 	dba QuestHint_G_VERMILION_13_1, QuestSay_G_VERMILION_13_1
 QuestSteps_G_VERMILION_14:
-	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_14_1, QuestSay_G_VERMILION_14_1
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_14_2, QuestSay_G_VERMILION_14_2
 QuestSteps_G_VERMILION_15:
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_15_1, QuestSay_G_VERMILION_15_1
 	db QSTEP_VISIT, GROUP_ROUTE_38, MAP_ROUTE_38, 0, 0, 0
 	dba QuestHint_G_VERMILION_15_2, QuestSay_G_VERMILION_15_2
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_15_3, QuestSay_G_VERMILION_15_3
 QuestSteps_G_VERMILION_16:
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_16_1, QuestSay_G_VERMILION_16_1
-	db QSTEP_SHOW, TALKER_116, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_118, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_VERMILION_16_2, QuestSay_G_VERMILION_16_2
 QuestSteps_G_VERMILION_17:
 	db QSTEP_KO, LOW(MILTANK), HIGH(MILTANK), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (4 << 1)
 	dba QuestHint_G_VERMILION_17_1, QuestSay_G_VERMILION_17_1
-	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_17_2, QuestSay_G_VERMILION_17_2
 QuestSteps_G_VERMILION_18:
 	db QSTEP_KO, LOW(DIGLETT), HIGH(DIGLETT), GROUP_DIGLETTS_CAVE, MAP_DIGLETTS_CAVE, 0 | (6 << 1)
 	dba QuestHint_G_VERMILION_18_1, QuestSay_G_VERMILION_18_1
-	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_18_2, QuestSay_G_VERMILION_18_2
 QuestSteps_G_VERMILION_19:
 	db QSTEP_KO, LOW(PIDGEOTTO), HIGH(PIDGEOTTO), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (8 << 1)
 	dba QuestHint_G_VERMILION_19_1, QuestSay_G_VERMILION_19_1
-	db QSTEP_TALK, TALKER_116, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_19_2, QuestSay_G_VERMILION_19_2
 QuestSteps_G_VERMILION_20:
-	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_20_1, QuestSay_G_VERMILION_20_1
 	db QSTEP_FIND, FIND_94, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_20_2, QuestSay_G_VERMILION_20_2
-	db QSTEP_TALK, TALKER_115, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_20_3, QuestSay_G_VERMILION_20_3
 QuestSteps_G_VERMILION_21:
-	db QSTEP_SHOW, TALKER_117, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_119, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_VERMILION_21_1, QuestSay_G_VERMILION_21_1
 QuestSteps_G_VERMILION_22:
-	db QSTEP_SHOW, TALKER_116, LOW(MAGNEMITE), HIGH(MAGNEMITE), 0, 0
+	db QSTEP_SHOW, TALKER_118, LOW(MAGNEMITE), HIGH(MAGNEMITE), 0, 0
 	dba QuestHint_G_VERMILION_22_1, QuestSay_G_VERMILION_22_1
 QuestSteps_G_VERMILION_23:
 	db QSTEP_KO, LOW(MILTANK), HIGH(MILTANK), GROUP_ROUTE_38, MAP_ROUTE_38, 0 | (8 << 1)
 	dba QuestHint_G_VERMILION_23_1, QuestSay_G_VERMILION_23_1
-	db QSTEP_TALK, TALKER_118, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_23_2, QuestSay_G_VERMILION_23_2
 QuestSteps_G_VERMILION_24:
-	db QSTEP_SHOW, TALKER_115, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_117, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_VERMILION_24_1, QuestSay_G_VERMILION_24_1
 QuestSteps_G_VERMILION_25:
-	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_168, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_25_1, QuestSay_G_VERMILION_25_1
 	db QSTEP_FIND, FIND_95, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_25_2, QuestSay_G_VERMILION_25_2
-	db QSTEP_TALK, TALKER_166, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_168, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_25_3, QuestSay_G_VERMILION_25_3
 QuestSteps_G_VERMILION_26:
-	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_26_1, QuestSay_G_VERMILION_26_1
-	db QSTEP_EGG, TALKER_120, LOW(MILTANK), HIGH(MILTANK), 0, 0
+	db QSTEP_EGG, TALKER_122, LOW(MILTANK), HIGH(MILTANK), 0, 0
 	dba QuestHint_G_VERMILION_26_2, QuestSay_G_VERMILION_26_2
 QuestSteps_G_VERMILION_27:
-	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_27_1, QuestSay_G_VERMILION_27_1
 	db QSTEP_FIND, FIND_96, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_27_2, QuestSay_G_VERMILION_27_2
-	db QSTEP_TALK, TALKER_117, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_119, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_27_3, QuestSay_G_VERMILION_27_3
 QuestSteps_G_VERMILION_28:
-	db QSTEP_SHOW, TALKER_115, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
+	db QSTEP_SHOW, TALKER_117, LOW(MEOWTH), HIGH(MEOWTH), 0, 0
 	dba QuestHint_G_VERMILION_28_1, QuestSay_G_VERMILION_28_1
 QuestSteps_G_VERMILION_29:
-	db QSTEP_SHOW, TALKER_163, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_165, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_VERMILION_29_1, QuestSay_G_VERMILION_29_1
 QuestSteps_G_VERMILION_30:
-	db QSTEP_TALK, TALKER_163, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_30_1, QuestSay_G_VERMILION_30_1
-	db QSTEP_SHOW, TALKER_163, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_165, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_VERMILION_30_2, QuestSay_G_VERMILION_30_2
 QuestSteps_G_VERMILION_31:
-	db QSTEP_TALK, TALKER_120, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
 	dba QuestHint_G_VERMILION_31_1, QuestSay_G_VERMILION_31_1
-	db QSTEP_EGG, TALKER_120, LOW(DIGLETT), HIGH(DIGLETT), 0, 0
+	db QSTEP_EGG, TALKER_122, LOW(DIGLETT), HIGH(DIGLETT), 0, 0
 	dba QuestHint_G_VERMILION_31_2, QuestSay_G_VERMILION_31_2
 QuestSteps_G_LAVENDER_0:
 	db QSTEP_KO, LOW(HOPPIP), HIGH(HOPPIP), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (4 << 1)
 	dba QuestHint_G_LAVENDER_0_1, QuestSay_G_LAVENDER_0_1
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_0_2, QuestSay_G_LAVENDER_0_2
 QuestSteps_G_LAVENDER_1:
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_1_1, QuestSay_G_LAVENDER_1_1
 	db QSTEP_VISIT, GROUP_ROUTE_31, MAP_ROUTE_31, 0, 0, 0
 	dba QuestHint_G_LAVENDER_1_2, QuestSay_G_LAVENDER_1_2
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_1_3, QuestSay_G_LAVENDER_1_3
 QuestSteps_G_LAVENDER_2:
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_2_1, QuestSay_G_LAVENDER_2_1
-	db QSTEP_TALK, TALKER_130, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_2_2, QuestSay_G_LAVENDER_2_2
 QuestSteps_G_LAVENDER_3:
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_3_1, QuestSay_G_LAVENDER_3_1
-	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_3_2, QuestSay_G_LAVENDER_3_2
 QuestSteps_G_LAVENDER_4:
-	db QSTEP_SHOW, TALKER_123, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
+	db QSTEP_SHOW, TALKER_125, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
 	dba QuestHint_G_LAVENDER_4_1, QuestSay_G_LAVENDER_4_1
 QuestSteps_G_LAVENDER_5:
-	db QSTEP_SHOW, TALKER_122, LOW(GASTLY), HIGH(GASTLY), 0, 0
+	db QSTEP_SHOW, TALKER_124, LOW(GASTLY), HIGH(GASTLY), 0, 0
 	dba QuestHint_G_LAVENDER_5_1, QuestSay_G_LAVENDER_5_1
 QuestSteps_G_LAVENDER_6:
-	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_6_1, QuestSay_G_LAVENDER_6_1
-	db QSTEP_EGG, TALKER_165, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_EGG, TALKER_167, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_LAVENDER_6_2, QuestSay_G_LAVENDER_6_2
 QuestSteps_G_LAVENDER_7:
 	db QSTEP_KO, LOW(POLIWAG), HIGH(POLIWAG), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (6 << 1)
 	dba QuestHint_G_LAVENDER_7_1, QuestSay_G_LAVENDER_7_1
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_7_2, QuestSay_G_LAVENDER_7_2
 QuestSteps_G_LAVENDER_8:
-	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_8_1, QuestSay_G_LAVENDER_8_1
-	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_8_2, QuestSay_G_LAVENDER_8_2
 QuestSteps_G_LAVENDER_9:
-	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_9_1, QuestSay_G_LAVENDER_9_1
 	db QSTEP_FIND, FIND_97, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_9_2, QuestSay_G_LAVENDER_9_2
-	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_9_3, QuestSay_G_LAVENDER_9_3
 QuestSteps_G_LAVENDER_10:
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_10_1, QuestSay_G_LAVENDER_10_1
 	db QSTEP_FIND, FIND_98, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_10_2, QuestSay_G_LAVENDER_10_2
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_10_3, QuestSay_G_LAVENDER_10_3
 QuestSteps_G_LAVENDER_11:
 	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (5 << 1)
 	dba QuestHint_G_LAVENDER_11_1, QuestSay_G_LAVENDER_11_1
-	db QSTEP_TALK, TALKER_168, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_170, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_11_2, QuestSay_G_LAVENDER_11_2
 QuestSteps_G_LAVENDER_12:
-	db QSTEP_SHOW, TALKER_167, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
+	db QSTEP_SHOW, TALKER_169, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
 	dba QuestHint_G_LAVENDER_12_1, QuestSay_G_LAVENDER_12_1
 QuestSteps_G_LAVENDER_13:
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_13_1, QuestSay_G_LAVENDER_13_1
 	db QSTEP_FIND, FIND_99, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_13_2, QuestSay_G_LAVENDER_13_2
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_13_3, QuestSay_G_LAVENDER_13_3
 QuestSteps_G_LAVENDER_14:
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_14_1, QuestSay_G_LAVENDER_14_1
 	db QSTEP_FIND, FIND_100, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_14_2, QuestSay_G_LAVENDER_14_2
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_14_3, QuestSay_G_LAVENDER_14_3
 QuestSteps_G_LAVENDER_15:
-	db QSTEP_SHOW, TALKER_121, LOW(TAILLOW), HIGH(TAILLOW), 0, 0
+	db QSTEP_SHOW, TALKER_123, LOW(TAILLOW), HIGH(TAILLOW), 0, 0
 	dba QuestHint_G_LAVENDER_15_1, QuestSay_G_LAVENDER_15_1
 QuestSteps_G_LAVENDER_16:
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_16_1, QuestSay_G_LAVENDER_16_1
 	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
 	dba QuestHint_G_LAVENDER_16_2, QuestSay_G_LAVENDER_16_2
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_16_3, QuestSay_G_LAVENDER_16_3
 QuestSteps_G_LAVENDER_17:
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_17_1, QuestSay_G_LAVENDER_17_1
 	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
 	dba QuestHint_G_LAVENDER_17_2, QuestSay_G_LAVENDER_17_2
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_17_3, QuestSay_G_LAVENDER_17_3
 QuestSteps_G_LAVENDER_18:
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_18_1, QuestSay_G_LAVENDER_18_1
-	db QSTEP_EGG, TALKER_121, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_EGG, TALKER_123, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_LAVENDER_18_2, QuestSay_G_LAVENDER_18_2
 QuestSteps_G_LAVENDER_19:
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_19_1, QuestSay_G_LAVENDER_19_1
 	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
 	dba QuestHint_G_LAVENDER_19_2, QuestSay_G_LAVENDER_19_2
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_19_3, QuestSay_G_LAVENDER_19_3
 QuestSteps_G_LAVENDER_20:
-	db QSTEP_SHOW, TALKER_124, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_SHOW, TALKER_126, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
 	dba QuestHint_G_LAVENDER_20_1, QuestSay_G_LAVENDER_20_1
 QuestSteps_G_LAVENDER_21:
-	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_21_1, QuestSay_G_LAVENDER_21_1
-	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_21_2, QuestSay_G_LAVENDER_21_2
 QuestSteps_G_LAVENDER_22:
 	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (4 << 1)
 	dba QuestHint_G_LAVENDER_22_1, QuestSay_G_LAVENDER_22_1
-	db QSTEP_TALK, TALKER_122, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_22_2, QuestSay_G_LAVENDER_22_2
 QuestSteps_G_LAVENDER_23:
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_23_1, QuestSay_G_LAVENDER_23_1
 	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
 	dba QuestHint_G_LAVENDER_23_2, QuestSay_G_LAVENDER_23_2
-	db QSTEP_TALK, TALKER_124, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_23_3, QuestSay_G_LAVENDER_23_3
 QuestSteps_G_LAVENDER_24:
-	db QSTEP_SHOW, TALKER_167, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
+	db QSTEP_SHOW, TALKER_169, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
 	dba QuestHint_G_LAVENDER_24_1, QuestSay_G_LAVENDER_24_1
 QuestSteps_G_LAVENDER_25:
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_25_1, QuestSay_G_LAVENDER_25_1
-	db QSTEP_GIVE, TALKER_121, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_123, REPEL, 1, 0, 0
 	dba QuestHint_G_LAVENDER_25_2, QuestSay_G_LAVENDER_25_2
 QuestSteps_G_LAVENDER_26:
-	db QSTEP_TALK, TALKER_168, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_170, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_26_1, QuestSay_G_LAVENDER_26_1
-	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_26_2, QuestSay_G_LAVENDER_26_2
 QuestSteps_G_LAVENDER_27:
-	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_27_1, QuestSay_G_LAVENDER_27_1
-	db QSTEP_TALK, TALKER_130, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_27_2, QuestSay_G_LAVENDER_27_2
 QuestSteps_G_LAVENDER_28:
 	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
 	dba QuestHint_G_LAVENDER_28_1, QuestSay_G_LAVENDER_28_1
-	db QSTEP_TALK, TALKER_121, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_123, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_28_2, QuestSay_G_LAVENDER_28_2
 QuestSteps_G_LAVENDER_29:
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_29_1, QuestSay_G_LAVENDER_29_1
 	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
 	dba QuestHint_G_LAVENDER_29_2, QuestSay_G_LAVENDER_29_2
-	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_29_3, QuestSay_G_LAVENDER_29_3
 QuestSteps_G_LAVENDER_30:
-	db QSTEP_SHOW, TALKER_124, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
+	db QSTEP_SHOW, TALKER_126, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
 	dba QuestHint_G_LAVENDER_30_1, QuestSay_G_LAVENDER_30_1
 QuestSteps_G_LAVENDER_31:
-	db QSTEP_TALK, TALKER_165, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_167, 0, 0, 0, 0
 	dba QuestHint_G_LAVENDER_31_1, QuestSay_G_LAVENDER_31_1
-	db QSTEP_EGG, TALKER_165, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_EGG, TALKER_167, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_LAVENDER_31_2, QuestSay_G_LAVENDER_31_2
 QuestSteps_G_CELADON_0:
-	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_128, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_0_1, QuestSay_G_CELADON_0_1
-	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_0_2, QuestSay_G_CELADON_0_2
 QuestSteps_G_CELADON_1:
 	db QSTEP_KO, LOW(HOPPIP), HIGH(HOPPIP), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (5 << 1)
 	dba QuestHint_G_CELADON_1_1, QuestSay_G_CELADON_1_1
-	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_171, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_1_2, QuestSay_G_CELADON_1_2
 QuestSteps_G_CELADON_2:
-	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_171, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_2_1, QuestSay_G_CELADON_2_1
-	db QSTEP_EGG, TALKER_169, LOW(SENTRET), HIGH(SENTRET), 0, 0
+	db QSTEP_EGG, TALKER_171, LOW(SENTRET), HIGH(SENTRET), 0, 0
 	dba QuestHint_G_CELADON_2_2, QuestSay_G_CELADON_2_2
 QuestSteps_G_CELADON_3:
-	db QSTEP_TALK, TALKER_128, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_130, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_3_1, QuestSay_G_CELADON_3_1
 	db QSTEP_FIND, FIND_101, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_3_2, QuestSay_G_CELADON_3_2
-	db QSTEP_TALK, TALKER_128, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_130, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_3_3, QuestSay_G_CELADON_3_3
 QuestSteps_G_CELADON_4:
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_4_1, QuestSay_G_CELADON_4_1
 	db QSTEP_FIND, FIND_102, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_4_2, QuestSay_G_CELADON_4_2
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_4_3, QuestSay_G_CELADON_4_3
 QuestSteps_G_CELADON_5:
-	db QSTEP_TALK, TALKER_170, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_5_1, QuestSay_G_CELADON_5_1
 	db QSTEP_FIND, FIND_103, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_5_2, QuestSay_G_CELADON_5_2
-	db QSTEP_TALK, TALKER_170, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_5_3, QuestSay_G_CELADON_5_3
 QuestSteps_G_CELADON_6:
-	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_6_1, QuestSay_G_CELADON_6_1
-	db QSTEP_GIVE, TALKER_127, AWAKENING, 1, 0, 0
+	db QSTEP_GIVE, TALKER_129, AWAKENING, 1, 0, 0
 	dba QuestHint_G_CELADON_6_2, QuestSay_G_CELADON_6_2
 QuestSteps_G_CELADON_7:
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_7_1, QuestSay_G_CELADON_7_1
-	db QSTEP_GIVE, TALKER_125, ANTIDOTE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_127, ANTIDOTE, 1, 0, 0
 	dba QuestHint_G_CELADON_7_2, QuestSay_G_CELADON_7_2
 QuestSteps_G_CELADON_8:
-	db QSTEP_SHOW, TALKER_128, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
+	db QSTEP_SHOW, TALKER_130, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
 	dba QuestHint_G_CELADON_8_1, QuestSay_G_CELADON_8_1
 QuestSteps_G_CELADON_9:
-	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_128, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_9_1, QuestSay_G_CELADON_9_1
-	db QSTEP_TALK, TALKER_171, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_173, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_9_2, QuestSay_G_CELADON_9_2
 QuestSteps_G_CELADON_10:
-	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_10_1, QuestSay_G_CELADON_10_1
-	db QSTEP_GIVE, TALKER_131, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_133, REPEL, 1, 0, 0
 	dba QuestHint_G_CELADON_10_2, QuestSay_G_CELADON_10_2
 QuestSteps_G_CELADON_11:
-	db QSTEP_TALK, TALKER_170, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_11_1, QuestSay_G_CELADON_11_1
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_11_2, QuestSay_G_CELADON_11_2
 QuestSteps_G_CELADON_12:
 	db QSTEP_KO, LOW(PIDGEY), HIGH(PIDGEY), GROUP_ROUTE_29, MAP_ROUTE_29, 0 | (8 << 1)
 	dba QuestHint_G_CELADON_12_1, QuestSay_G_CELADON_12_1
-	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_12_2, QuestSay_G_CELADON_12_2
 QuestSteps_G_CELADON_13:
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_13_1, QuestSay_G_CELADON_13_1
-	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_13_2, QuestSay_G_CELADON_13_2
 QuestSteps_G_CELADON_14:
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_14_1, QuestSay_G_CELADON_14_1
-	db QSTEP_SHOW, TALKER_125, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
+	db QSTEP_SHOW, TALKER_127, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_CELADON_14_2, QuestSay_G_CELADON_14_2
 QuestSteps_G_CELADON_15:
 	db QSTEP_KO, LOW(HOPPIP), HIGH(HOPPIP), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (5 << 1)
 	dba QuestHint_G_CELADON_15_1, QuestSay_G_CELADON_15_1
-	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_128, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_15_2, QuestSay_G_CELADON_15_2
 QuestSteps_G_CELADON_16:
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_16_1, QuestSay_G_CELADON_16_1
 	db QSTEP_FIND, FIND_104, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_16_2, QuestSay_G_CELADON_16_2
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_16_3, QuestSay_G_CELADON_16_3
 QuestSteps_G_CELADON_17:
 	db QSTEP_KO, LOW(LEDYBA), HIGH(LEDYBA), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (4 << 1)
 	dba QuestHint_G_CELADON_17_1, QuestSay_G_CELADON_17_1
-	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_171, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_17_2, QuestSay_G_CELADON_17_2
 QuestSteps_G_CELADON_18:
-	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_18_1, QuestSay_G_CELADON_18_1
-	db QSTEP_EGG, TALKER_131, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
+	db QSTEP_EGG, TALKER_133, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
 	dba QuestHint_G_CELADON_18_2, QuestSay_G_CELADON_18_2
 QuestSteps_G_CELADON_19:
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_19_1, QuestSay_G_CELADON_19_1
 	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
 	dba QuestHint_G_CELADON_19_2, QuestSay_G_CELADON_19_2
-	db QSTEP_TALK, TALKER_125, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_127, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_19_3, QuestSay_G_CELADON_19_3
 QuestSteps_G_CELADON_20:
 	db QSTEP_KO, LOW(HOOTHOOT), HIGH(HOOTHOOT), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (6 << 1)
 	dba QuestHint_G_CELADON_20_1, QuestSay_G_CELADON_20_1
-	db QSTEP_TALK, TALKER_126, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_128, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_20_2, QuestSay_G_CELADON_20_2
 QuestSteps_G_CELADON_21:
-	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_21_1, QuestSay_G_CELADON_21_1
 	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
 	dba QuestHint_G_CELADON_21_2, QuestSay_G_CELADON_21_2
-	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_21_3, QuestSay_G_CELADON_21_3
 QuestSteps_G_CELADON_22:
-	db QSTEP_SHOW, TALKER_128, LOW(GASTLY), HIGH(GASTLY), 0, 0
+	db QSTEP_SHOW, TALKER_130, LOW(GASTLY), HIGH(GASTLY), 0, 0
 	dba QuestHint_G_CELADON_22_1, QuestSay_G_CELADON_22_1
 QuestSteps_G_CELADON_23:
-	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_23_1, QuestSay_G_CELADON_23_1
-	db QSTEP_SHOW, TALKER_129, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
+	db QSTEP_SHOW, TALKER_131, LOW(CATERPIE), HIGH(CATERPIE), 0, 0
 	dba QuestHint_G_CELADON_23_2, QuestSay_G_CELADON_23_2
 QuestSteps_G_CELADON_24:
-	db QSTEP_SHOW, TALKER_130, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
+	db QSTEP_SHOW, TALKER_132, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
 	dba QuestHint_G_CELADON_24_1, QuestSay_G_CELADON_24_1
 QuestSteps_G_CELADON_25:
-	db QSTEP_SHOW, TALKER_129, LOW(POOCHYENA), HIGH(POOCHYENA), 0, 0
+	db QSTEP_SHOW, TALKER_131, LOW(POOCHYENA), HIGH(POOCHYENA), 0, 0
 	dba QuestHint_G_CELADON_25_1, QuestSay_G_CELADON_25_1
 QuestSteps_G_CELADON_26:
-	db QSTEP_SHOW, TALKER_169, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
+	db QSTEP_SHOW, TALKER_171, LOW(ZUBAT), HIGH(ZUBAT), 0, 0
 	dba QuestHint_G_CELADON_26_1, QuestSay_G_CELADON_26_1
 QuestSteps_G_CELADON_27:
-	db QSTEP_SHOW, TALKER_125, LOW(SEEDOT), HIGH(SEEDOT), 0, 0
+	db QSTEP_SHOW, TALKER_127, LOW(SEEDOT), HIGH(SEEDOT), 0, 0
 	dba QuestHint_G_CELADON_27_1, QuestSay_G_CELADON_27_1
 QuestSteps_G_CELADON_28:
-	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_28_1, QuestSay_G_CELADON_28_1
 	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
 	dba QuestHint_G_CELADON_28_2, QuestSay_G_CELADON_28_2
-	db QSTEP_TALK, TALKER_129, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_28_3, QuestSay_G_CELADON_28_3
 QuestSteps_G_CELADON_29:
-	db QSTEP_TALK, TALKER_131, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_29_1, QuestSay_G_CELADON_29_1
-	db QSTEP_EGG, TALKER_131, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_EGG, TALKER_133, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
 	dba QuestHint_G_CELADON_29_2, QuestSay_G_CELADON_29_2
 QuestSteps_G_CELADON_30:
-	db QSTEP_TALK, TALKER_128, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_130, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_30_1, QuestSay_G_CELADON_30_1
-	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_30_2, QuestSay_G_CELADON_30_2
 QuestSteps_G_CELADON_31:
-	db QSTEP_TALK, TALKER_169, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_171, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_31_1, QuestSay_G_CELADON_31_1
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_CELADON_31_2, QuestSay_G_CELADON_31_2
 QuestSteps_G_SAFFRON_0:
 	db QSTEP_KO, LOW(MAGNEMITE), HIGH(MAGNEMITE), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (8 << 1)
 	dba QuestHint_G_SAFFRON_0_1, QuestSay_G_SAFFRON_0_1
-	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_0_2, QuestSay_G_SAFFRON_0_2
 QuestSteps_G_SAFFRON_1:
-	db QSTEP_TALK, TALKER_173, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_175, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_1_1, QuestSay_G_SAFFRON_1_1
-	db QSTEP_EGG, TALKER_173, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_EGG, TALKER_175, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_SAFFRON_1_2, QuestSay_G_SAFFRON_1_2
 QuestSteps_G_SAFFRON_2:
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
-	dba QuestHint_G_SAFFRON_2_1, QuestSay_G_SAFFRON_2_1
 	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	dba QuestHint_G_SAFFRON_2_1, QuestSay_G_SAFFRON_2_1
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_2_2, QuestSay_G_SAFFRON_2_2
 QuestSteps_G_SAFFRON_3:
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_3_1, QuestSay_G_SAFFRON_3_1
-	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_3_2, QuestSay_G_SAFFRON_3_2
 QuestSteps_G_SAFFRON_4:
-	db QSTEP_SHOW, TALKER_132, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_134, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_SAFFRON_4_1, QuestSay_G_SAFFRON_4_1
 QuestSteps_G_SAFFRON_5:
-	db QSTEP_SHOW, TALKER_173, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_175, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_SAFFRON_5_1, QuestSay_G_SAFFRON_5_1
 QuestSteps_G_SAFFRON_6:
-	db QSTEP_SHOW, TALKER_135, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
+	db QSTEP_SHOW, TALKER_137, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
 	dba QuestHint_G_SAFFRON_6_1, QuestSay_G_SAFFRON_6_1
 QuestSteps_G_SAFFRON_7:
-	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_7_1, QuestSay_G_SAFFRON_7_1
 	db QSTEP_FIND, FIND_105, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_7_2, QuestSay_G_SAFFRON_7_2
-	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_7_3, QuestSay_G_SAFFRON_7_3
 QuestSteps_G_SAFFRON_8:
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_8_1, QuestSay_G_SAFFRON_8_1
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_8_2, QuestSay_G_SAFFRON_8_2
 QuestSteps_G_SAFFRON_9:
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_9_1, QuestSay_G_SAFFRON_9_1
-	db QSTEP_EGG, TALKER_133, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_EGG, TALKER_135, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_SAFFRON_9_2, QuestSay_G_SAFFRON_9_2
 QuestSteps_G_SAFFRON_10:
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_10_1, QuestSay_G_SAFFRON_10_1
 	db QSTEP_VISIT, GROUP_ROUTE_11, MAP_ROUTE_11, 0, 0, 0
 	dba QuestHint_G_SAFFRON_10_2, QuestSay_G_SAFFRON_10_2
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_10_3, QuestSay_G_SAFFRON_10_3
 QuestSteps_G_SAFFRON_11:
-	db QSTEP_TALK, TALKER_173, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_175, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_11_1, QuestSay_G_SAFFRON_11_1
 	db QSTEP_FIND, FIND_106, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_11_2, QuestSay_G_SAFFRON_11_2
-	db QSTEP_TALK, TALKER_173, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_175, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_11_3, QuestSay_G_SAFFRON_11_3
 QuestSteps_G_SAFFRON_12:
-	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_12_1, QuestSay_G_SAFFRON_12_1
-	db QSTEP_GIVE, TALKER_172, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_174, REPEL, 1, 0, 0
 	dba QuestHint_G_SAFFRON_12_2, QuestSay_G_SAFFRON_12_2
 QuestSteps_G_SAFFRON_13:
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_13_1, QuestSay_G_SAFFRON_13_1
-	db QSTEP_SHOW, TALKER_133, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_SHOW, TALKER_135, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_SAFFRON_13_2, QuestSay_G_SAFFRON_13_2
 QuestSteps_G_SAFFRON_14:
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
-	dba QuestHint_G_SAFFRON_14_1, QuestSay_G_SAFFRON_14_1
 	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	dba QuestHint_G_SAFFRON_14_1, QuestSay_G_SAFFRON_14_1
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_14_2, QuestSay_G_SAFFRON_14_2
 QuestSteps_G_SAFFRON_15:
-	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_15_1, QuestSay_G_SAFFRON_15_1
 	db QSTEP_FIND, FIND_107, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_15_2, QuestSay_G_SAFFRON_15_2
-	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_15_3, QuestSay_G_SAFFRON_15_3
 QuestSteps_G_SAFFRON_16:
-	db QSTEP_SHOW, TALKER_172, LOW(MAGNEMITE), HIGH(MAGNEMITE), 0, 0
+	db QSTEP_SHOW, TALKER_174, LOW(MAGNEMITE), HIGH(MAGNEMITE), 0, 0
 	dba QuestHint_G_SAFFRON_16_1, QuestSay_G_SAFFRON_16_1
 QuestSteps_G_SAFFRON_17:
-	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_17_1, QuestSay_G_SAFFRON_17_1
-	db QSTEP_GIVE, TALKER_172, POTION, 1, 0, 0
+	db QSTEP_GIVE, TALKER_174, POTION, 1, 0, 0
 	dba QuestHint_G_SAFFRON_17_2, QuestSay_G_SAFFRON_17_2
 QuestSteps_G_SAFFRON_18:
-	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_18_1, QuestSay_G_SAFFRON_18_1
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_18_2, QuestSay_G_SAFFRON_18_2
 QuestSteps_G_SAFFRON_19:
-	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_19_1, QuestSay_G_SAFFRON_19_1
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_19_2, QuestSay_G_SAFFRON_19_2
 QuestSteps_G_SAFFRON_20:
 	db QSTEP_KO, LOW(PIDGEOTTO), HIGH(PIDGEOTTO), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (5 << 1)
 	dba QuestHint_G_SAFFRON_20_1, QuestSay_G_SAFFRON_20_1
-	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_20_2, QuestSay_G_SAFFRON_20_2
 QuestSteps_G_SAFFRON_21:
-	db QSTEP_SHOW, TALKER_135, LOW(MAGNEMITE), HIGH(MAGNEMITE), 0, 0
+	db QSTEP_SHOW, TALKER_137, LOW(MAGNEMITE), HIGH(MAGNEMITE), 0, 0
 	dba QuestHint_G_SAFFRON_21_1, QuestSay_G_SAFFRON_21_1
 QuestSteps_G_SAFFRON_22:
 	db QSTEP_KO, LOW(NOCTOWL), HIGH(NOCTOWL), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (5 << 1)
 	dba QuestHint_G_SAFFRON_22_1, QuestSay_G_SAFFRON_22_1
-	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_22_2, QuestSay_G_SAFFRON_22_2
 QuestSteps_G_SAFFRON_23:
-	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_23_1, QuestSay_G_SAFFRON_23_1
-	db QSTEP_SHOW, TALKER_132, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_134, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_SAFFRON_23_2, QuestSay_G_SAFFRON_23_2
 
 SECTION "Generic Quest Steps 4", ROMX
 
 QuestSteps_G_SAFFRON_24:
-	db QSTEP_SHOW, TALKER_135, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
+	db QSTEP_SHOW, TALKER_137, LOW(NOCTOWL), HIGH(NOCTOWL), 0, 0
 	dba QuestHint_G_SAFFRON_24_1, QuestSay_G_SAFFRON_24_1
 QuestSteps_G_SAFFRON_25:
-	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_25_1, QuestSay_G_SAFFRON_25_1
 	db QSTEP_VISIT, GROUP_ROUTE_11, MAP_ROUTE_11, 0, 0, 0
 	dba QuestHint_G_SAFFRON_25_2, QuestSay_G_SAFFRON_25_2
-	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_25_3, QuestSay_G_SAFFRON_25_3
 QuestSteps_G_SAFFRON_26:
-	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_26_1, QuestSay_G_SAFFRON_26_1
-	db QSTEP_GIVE, TALKER_132, BERRY, 1, 0, 0
+	db QSTEP_GIVE, TALKER_134, BERRY, 1, 0, 0
 	dba QuestHint_G_SAFFRON_26_2, QuestSay_G_SAFFRON_26_2
 QuestSteps_G_SAFFRON_27:
 	db QSTEP_KO, LOW(RATICATE), HIGH(RATICATE), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (4 << 1)
 	dba QuestHint_G_SAFFRON_27_1, QuestSay_G_SAFFRON_27_1
-	db QSTEP_TALK, TALKER_172, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_27_2, QuestSay_G_SAFFRON_27_2
 QuestSteps_G_SAFFRON_28:
-	db QSTEP_TALK, TALKER_133, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_135, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_28_1, QuestSay_G_SAFFRON_28_1
-	db QSTEP_GIVE, TALKER_133, ESCAPE_ROPE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_135, ESCAPE_ROPE, 1, 0, 0
 	dba QuestHint_G_SAFFRON_28_2, QuestSay_G_SAFFRON_28_2
 QuestSteps_G_SAFFRON_29:
-	db QSTEP_TALK, TALKER_173, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_175, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_29_1, QuestSay_G_SAFFRON_29_1
 	db QSTEP_FIND, FIND_108, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_29_2, QuestSay_G_SAFFRON_29_2
-	db QSTEP_TALK, TALKER_173, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_175, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_29_3, QuestSay_G_SAFFRON_29_3
 QuestSteps_G_SAFFRON_30:
 	db QSTEP_KO, LOW(HOPPIP), HIGH(HOPPIP), GROUP_ROUTE_11, MAP_ROUTE_11, 0 | (6 << 1)
 	dba QuestHint_G_SAFFRON_30_1, QuestSay_G_SAFFRON_30_1
-	db QSTEP_TALK, TALKER_132, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_134, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_30_2, QuestSay_G_SAFFRON_30_2
 QuestSteps_G_SAFFRON_31:
-	db QSTEP_TALK, TALKER_171, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_173, 0, 0, 0, 0
 	dba QuestHint_G_SAFFRON_31_1, QuestSay_G_SAFFRON_31_1
-	db QSTEP_EGG, TALKER_171, LOW(HYPNO), HIGH(HYPNO), 0, 0
+	db QSTEP_EGG, TALKER_173, LOW(HYPNO), HIGH(HYPNO), 0, 0
 	dba QuestHint_G_SAFFRON_31_2, QuestSay_G_SAFFRON_31_2
 QuestSteps_G_FUCHSIA_0:
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_0_1, QuestSay_G_FUCHSIA_0_1
-	db QSTEP_SHOW, TALKER_138, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
+	db QSTEP_SHOW, TALKER_140, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
 	dba QuestHint_G_FUCHSIA_0_2, QuestSay_G_FUCHSIA_0_2
 QuestSteps_G_FUCHSIA_1:
-	db QSTEP_SHOW, TALKER_136, LOW(POOCHYENA), HIGH(POOCHYENA), 0, 0
+	db QSTEP_SHOW, TALKER_138, LOW(POOCHYENA), HIGH(POOCHYENA), 0, 0
 	dba QuestHint_G_FUCHSIA_1_1, QuestSay_G_FUCHSIA_1_1
 QuestSteps_G_FUCHSIA_2:
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_2_1, QuestSay_G_FUCHSIA_2_1
-	db QSTEP_GIVE, TALKER_136, ANTIDOTE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_138, ANTIDOTE, 1, 0, 0
 	dba QuestHint_G_FUCHSIA_2_2, QuestSay_G_FUCHSIA_2_2
 QuestSteps_G_FUCHSIA_3:
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_3_1, QuestSay_G_FUCHSIA_3_1
-	db QSTEP_EGG, TALKER_136, LOW(SEEDOT), HIGH(SEEDOT), 0, 0
+	db QSTEP_EGG, TALKER_138, LOW(SEEDOT), HIGH(SEEDOT), 0, 0
 	dba QuestHint_G_FUCHSIA_3_2, QuestSay_G_FUCHSIA_3_2
 QuestSteps_G_FUCHSIA_4:
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_4_1, QuestSay_G_FUCHSIA_4_1
 	db QSTEP_FIND, FIND_109, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_4_2, QuestSay_G_FUCHSIA_4_2
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_4_3, QuestSay_G_FUCHSIA_4_3
 QuestSteps_G_FUCHSIA_5:
-	db QSTEP_SHOW, TALKER_137, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_SHOW, TALKER_139, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
 	dba QuestHint_G_FUCHSIA_5_1, QuestSay_G_FUCHSIA_5_1
 QuestSteps_G_FUCHSIA_6:
-	db QSTEP_SHOW, TALKER_138, LOW(GASTLY), HIGH(GASTLY), 0, 0
+	db QSTEP_SHOW, TALKER_140, LOW(GASTLY), HIGH(GASTLY), 0, 0
 	dba QuestHint_G_FUCHSIA_6_1, QuestSay_G_FUCHSIA_6_1
 QuestSteps_G_FUCHSIA_7:
-	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_7_1, QuestSay_G_FUCHSIA_7_1
 	db QSTEP_FIND, FIND_110, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_7_2, QuestSay_G_FUCHSIA_7_2
-	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_7_3, QuestSay_G_FUCHSIA_7_3
 QuestSteps_G_FUCHSIA_8:
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_8_1, QuestSay_G_FUCHSIA_8_1
 	db QSTEP_FIND, FIND_111, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_8_2, QuestSay_G_FUCHSIA_8_2
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_8_3, QuestSay_G_FUCHSIA_8_3
 QuestSteps_G_FUCHSIA_9:
-	db QSTEP_SHOW, TALKER_138, LOW(POLIWAG), HIGH(POLIWAG), 0, 0
+	db QSTEP_SHOW, TALKER_140, LOW(POLIWAG), HIGH(POLIWAG), 0, 0
 	dba QuestHint_G_FUCHSIA_9_1, QuestSay_G_FUCHSIA_9_1
 QuestSteps_G_FUCHSIA_10:
-	db QSTEP_SHOW, TALKER_137, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
+	db QSTEP_SHOW, TALKER_139, LOW(HOOTHOOT), HIGH(HOOTHOOT), 0, 0
 	dba QuestHint_G_FUCHSIA_10_1, QuestSay_G_FUCHSIA_10_1
 QuestSteps_G_FUCHSIA_11:
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_11_1, QuestSay_G_FUCHSIA_11_1
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_11_2, QuestSay_G_FUCHSIA_11_2
 QuestSteps_G_FUCHSIA_12:
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_12_1, QuestSay_G_FUCHSIA_12_1
-	db QSTEP_GIVE, TALKER_138, LEMONADE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_140, LEMONADE, 1, 0, 0
 	dba QuestHint_G_FUCHSIA_12_2, QuestSay_G_FUCHSIA_12_2
 QuestSteps_G_FUCHSIA_13:
 	db QSTEP_KO, LOW(WURMPLE), HIGH(WURMPLE), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (5 << 1)
 	dba QuestHint_G_FUCHSIA_13_1, QuestSay_G_FUCHSIA_13_1
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_13_2, QuestSay_G_FUCHSIA_13_2
 QuestSteps_G_FUCHSIA_14:
 	db QSTEP_KO, LOW(HOPPIP), HIGH(HOPPIP), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (6 << 1)
 	dba QuestHint_G_FUCHSIA_14_1, QuestSay_G_FUCHSIA_14_1
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_14_2, QuestSay_G_FUCHSIA_14_2
 QuestSteps_G_FUCHSIA_15:
 	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (5 << 1)
 	dba QuestHint_G_FUCHSIA_15_1, QuestSay_G_FUCHSIA_15_1
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_15_2, QuestSay_G_FUCHSIA_15_2
 QuestSteps_G_FUCHSIA_16:
-	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_16_1, QuestSay_G_FUCHSIA_16_1
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_16_2, QuestSay_G_FUCHSIA_16_2
 QuestSteps_G_FUCHSIA_17:
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
-	dba QuestHint_G_FUCHSIA_17_1, QuestSay_G_FUCHSIA_17_1
 	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	dba QuestHint_G_FUCHSIA_17_1, QuestSay_G_FUCHSIA_17_1
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_17_2, QuestSay_G_FUCHSIA_17_2
 QuestSteps_G_FUCHSIA_18:
-	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_18_1, QuestSay_G_FUCHSIA_18_1
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_18_2, QuestSay_G_FUCHSIA_18_2
 QuestSteps_G_FUCHSIA_19:
-	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_19_1, QuestSay_G_FUCHSIA_19_1
 	db QSTEP_FIND, FIND_112, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_19_2, QuestSay_G_FUCHSIA_19_2
-	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_19_3, QuestSay_G_FUCHSIA_19_3
 QuestSteps_G_FUCHSIA_20:
-	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_20_1, QuestSay_G_FUCHSIA_20_1
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_20_2, QuestSay_G_FUCHSIA_20_2
 QuestSteps_G_FUCHSIA_21:
 	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
 	dba QuestHint_G_FUCHSIA_21_1, QuestSay_G_FUCHSIA_21_1
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_21_2, QuestSay_G_FUCHSIA_21_2
 QuestSteps_G_FUCHSIA_22:
-	db QSTEP_SHOW, TALKER_136, LOW(GASTLY), HIGH(GASTLY), 0, 0
+	db QSTEP_SHOW, TALKER_138, LOW(GASTLY), HIGH(GASTLY), 0, 0
 	dba QuestHint_G_FUCHSIA_22_1, QuestSay_G_FUCHSIA_22_1
 QuestSteps_G_FUCHSIA_23:
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_23_1, QuestSay_G_FUCHSIA_23_1
-	db QSTEP_EGG, TALKER_138, LOW(POLIWAG), HIGH(POLIWAG), LOW(SPLASH), 0 | (HIGH(SPLASH) << 1)
+	db QSTEP_EGG, TALKER_140, LOW(POLIWAG), HIGH(POLIWAG), LOW(SPLASH), 0 | (HIGH(SPLASH) << 1)
 	dba QuestHint_G_FUCHSIA_23_2, QuestSay_G_FUCHSIA_23_2
 QuestSteps_G_FUCHSIA_24:
-	db QSTEP_TALK, TALKER_136, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_24_1, QuestSay_G_FUCHSIA_24_1
-	db QSTEP_SHOW, TALKER_136, LOW(SEEDOT), HIGH(SEEDOT), 0, 0
+	db QSTEP_SHOW, TALKER_138, LOW(SEEDOT), HIGH(SEEDOT), 0, 0
 	dba QuestHint_G_FUCHSIA_24_2, QuestSay_G_FUCHSIA_24_2
 QuestSteps_G_FUCHSIA_25:
-	db QSTEP_TALK, TALKER_174, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_25_1, QuestSay_G_FUCHSIA_25_1
-	db QSTEP_GIVE, TALKER_174, AWAKENING, 1, 0, 0
+	db QSTEP_GIVE, TALKER_176, AWAKENING, 1, 0, 0
 	dba QuestHint_G_FUCHSIA_25_2, QuestSay_G_FUCHSIA_25_2
 QuestSteps_G_FUCHSIA_26:
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_26_1, QuestSay_G_FUCHSIA_26_1
-	db QSTEP_SHOW, TALKER_137, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
+	db QSTEP_SHOW, TALKER_139, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
 	dba QuestHint_G_FUCHSIA_26_2, QuestSay_G_FUCHSIA_26_2
 QuestSteps_G_FUCHSIA_27:
 	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (4 << 1)
 	dba QuestHint_G_FUCHSIA_27_1, QuestSay_G_FUCHSIA_27_1
-	db QSTEP_TALK, TALKER_137, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_27_2, QuestSay_G_FUCHSIA_27_2
 QuestSteps_G_FUCHSIA_28:
-	db QSTEP_TALK, TALKER_138, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_28_1, QuestSay_G_FUCHSIA_28_1
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_28_2, QuestSay_G_FUCHSIA_28_2
 QuestSteps_G_FUCHSIA_29:
-	db QSTEP_TALK, TALKER_175, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_177, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_29_1, QuestSay_G_FUCHSIA_29_1
-	db QSTEP_EGG, TALKER_175, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
+	db QSTEP_EGG, TALKER_177, LOW(SPINARAK), HIGH(SPINARAK), 0, 0
 	dba QuestHint_G_FUCHSIA_29_2, QuestSay_G_FUCHSIA_29_2
 QuestSteps_G_FUCHSIA_30:
-	db QSTEP_TALK, TALKER_175, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_177, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_30_1, QuestSay_G_FUCHSIA_30_1
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_FUCHSIA_30_2, QuestSay_G_FUCHSIA_30_2
 QuestSteps_G_FUCHSIA_31:
-	db QSTEP_SHOW, TALKER_136, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
+	db QSTEP_SHOW, TALKER_138, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
 	dba QuestHint_G_FUCHSIA_31_1, QuestSay_G_FUCHSIA_31_1
 QuestSteps_G_CINNABAR_0:
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_0_1, QuestSay_G_CINNABAR_0_1
-	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_0_2, QuestSay_G_CINNABAR_0_2
 QuestSteps_G_CINNABAR_1:
-	db QSTEP_SHOW, TALKER_141, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
+	db QSTEP_SHOW, TALKER_143, LOW(HOPPIP), HIGH(HOPPIP), 0, 0
 	dba QuestHint_G_CINNABAR_1_1, QuestSay_G_CINNABAR_1_1
 QuestSteps_G_CINNABAR_2:
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_2_1, QuestSay_G_CINNABAR_2_1
-	db QSTEP_EGG, TALKER_140, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
+	db QSTEP_EGG, TALKER_142, LOW(PIDGEY), HIGH(PIDGEY), 0, 0
 	dba QuestHint_G_CINNABAR_2_2, QuestSay_G_CINNABAR_2_2
 QuestSteps_G_CINNABAR_3:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_3_1, QuestSay_G_CINNABAR_3_1
-	db QSTEP_GIVE, TALKER_141, ANTIDOTE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_143, ANTIDOTE, 1, 0, 0
 	dba QuestHint_G_CINNABAR_3_2, QuestSay_G_CINNABAR_3_2
 QuestSteps_G_CINNABAR_4:
 	db QSTEP_KO, LOW(SPINARAK), HIGH(SPINARAK), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (6 << 1)
 	dba QuestHint_G_CINNABAR_4_1, QuestSay_G_CINNABAR_4_1
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_4_2, QuestSay_G_CINNABAR_4_2
 QuestSteps_G_CINNABAR_5:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_5_1, QuestSay_G_CINNABAR_5_1
 	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
 	dba QuestHint_G_CINNABAR_5_2, QuestSay_G_CINNABAR_5_2
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_5_3, QuestSay_G_CINNABAR_5_3
 QuestSteps_G_CINNABAR_6:
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_6_1, QuestSay_G_CINNABAR_6_1
-	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_178, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_6_2, QuestSay_G_CINNABAR_6_2
 QuestSteps_G_CINNABAR_7:
-	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_7_1, QuestSay_G_CINNABAR_7_1
-	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_7_2, QuestSay_G_CINNABAR_7_2
 QuestSteps_G_CINNABAR_8:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_8_1, QuestSay_G_CINNABAR_8_1
 	db QSTEP_FIND, FIND_113, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_8_2, QuestSay_G_CINNABAR_8_2
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_8_3, QuestSay_G_CINNABAR_8_3
 QuestSteps_G_CINNABAR_9:
-	db QSTEP_SHOW, TALKER_139, LOW(BELLSPROUT), HIGH(BELLSPROUT), 0, 0
+	db QSTEP_SHOW, TALKER_141, LOW(BELLSPROUT), HIGH(BELLSPROUT), 0, 0
 	dba QuestHint_G_CINNABAR_9_1, QuestSay_G_CINNABAR_9_1
 QuestSteps_G_CINNABAR_10:
 	db QSTEP_KO, LOW(CATERPIE), HIGH(CATERPIE), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (8 << 1)
 	dba QuestHint_G_CINNABAR_10_1, QuestSay_G_CINNABAR_10_1
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_10_2, QuestSay_G_CINNABAR_10_2
 QuestSteps_G_CINNABAR_11:
 	db QSTEP_KO, LOW(RATTATA), HIGH(RATTATA), GROUP_ROUTE_29, MAP_ROUTE_29, 0 | (8 << 1)
 	dba QuestHint_G_CINNABAR_11_1, QuestSay_G_CINNABAR_11_1
-	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_11_2, QuestSay_G_CINNABAR_11_2
 QuestSteps_G_CINNABAR_12:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_12_1, QuestSay_G_CINNABAR_12_1
-	db QSTEP_SHOW, TALKER_141, LOW(SENTRET), HIGH(SENTRET), 0, 0
+	db QSTEP_SHOW, TALKER_143, LOW(SENTRET), HIGH(SENTRET), 0, 0
 	dba QuestHint_G_CINNABAR_12_2, QuestSay_G_CINNABAR_12_2
 QuestSteps_G_CINNABAR_13:
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_13_1, QuestSay_G_CINNABAR_13_1
-	db QSTEP_GIVE, TALKER_140, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_142, REPEL, 1, 0, 0
 	dba QuestHint_G_CINNABAR_13_2, QuestSay_G_CINNABAR_13_2
 QuestSteps_G_CINNABAR_14:
-	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_14_1, QuestSay_G_CINNABAR_14_1
-	db QSTEP_SHOW, TALKER_139, LOW(BELLSPROUT), HIGH(BELLSPROUT), 0, 0
+	db QSTEP_SHOW, TALKER_141, LOW(BELLSPROUT), HIGH(BELLSPROUT), 0, 0
 	dba QuestHint_G_CINNABAR_14_2, QuestSay_G_CINNABAR_14_2
 QuestSteps_G_CINNABAR_15:
-	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_15_1, QuestSay_G_CINNABAR_15_1
-	db QSTEP_EGG, TALKER_139, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
+	db QSTEP_EGG, TALKER_141, LOW(WURMPLE), HIGH(WURMPLE), 0, 0
 	dba QuestHint_G_CINNABAR_15_2, QuestSay_G_CINNABAR_15_2
 QuestSteps_G_CINNABAR_16:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_16_1, QuestSay_G_CINNABAR_16_1
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_16_2, QuestSay_G_CINNABAR_16_2
 QuestSteps_G_CINNABAR_17:
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_17_1, QuestSay_G_CINNABAR_17_1
 	db QSTEP_VISIT, GROUP_ROUTE_31, MAP_ROUTE_31, 0, 0, 0
 	dba QuestHint_G_CINNABAR_17_2, QuestSay_G_CINNABAR_17_2
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_17_3, QuestSay_G_CINNABAR_17_3
 QuestSteps_G_CINNABAR_18:
-	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_18_1, QuestSay_G_CINNABAR_18_1
 	db QSTEP_FIND, FIND_114, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_18_2, QuestSay_G_CINNABAR_18_2
-	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_18_3, QuestSay_G_CINNABAR_18_3
 QuestSteps_G_CINNABAR_19:
 	db QSTEP_KO, LOW(SPINARAK), HIGH(SPINARAK), GROUP_ROUTE_30, MAP_ROUTE_30, 0 | (8 << 1)
 	dba QuestHint_G_CINNABAR_19_1, QuestSay_G_CINNABAR_19_1
-	db QSTEP_TALK, TALKER_139, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_19_2, QuestSay_G_CINNABAR_19_2
 QuestSteps_G_CINNABAR_20:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
-	dba QuestHint_G_CINNABAR_20_1, QuestSay_G_CINNABAR_20_1
 	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	dba QuestHint_G_CINNABAR_20_1, QuestSay_G_CINNABAR_20_1
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_20_2, QuestSay_G_CINNABAR_20_2
 QuestSteps_G_CINNABAR_21:
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_21_1, QuestSay_G_CINNABAR_21_1
-	db QSTEP_GIVE, TALKER_140, LEMONADE, 1, 0, 0
+	db QSTEP_GIVE, TALKER_142, LEMONADE, 1, 0, 0
 	dba QuestHint_G_CINNABAR_21_2, QuestSay_G_CINNABAR_21_2
 QuestSteps_G_CINNABAR_22:
-	db QSTEP_SHOW, TALKER_139, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
+	db QSTEP_SHOW, TALKER_141, LOW(WEEDLE), HIGH(WEEDLE), 0, 0
 	dba QuestHint_G_CINNABAR_22_1, QuestSay_G_CINNABAR_22_1
 QuestSteps_G_CINNABAR_23:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_23_1, QuestSay_G_CINNABAR_23_1
-	db QSTEP_EGG, TALKER_141, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
+	db QSTEP_EGG, TALKER_143, LOW(LEDYBA), HIGH(LEDYBA), 0, 0
 	dba QuestHint_G_CINNABAR_23_2, QuestSay_G_CINNABAR_23_2
 QuestSteps_G_CINNABAR_24:
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_24_1, QuestSay_G_CINNABAR_24_1
 	db QSTEP_VISIT, GROUP_ROUTE_30, MAP_ROUTE_30, 0, 0, 0
 	dba QuestHint_G_CINNABAR_24_2, QuestSay_G_CINNABAR_24_2
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_24_3, QuestSay_G_CINNABAR_24_3
 QuestSteps_G_CINNABAR_25:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_25_1, QuestSay_G_CINNABAR_25_1
-	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_178, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_25_2, QuestSay_G_CINNABAR_25_2
 QuestSteps_G_CINNABAR_26:
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_26_1, QuestSay_G_CINNABAR_26_1
 	db QSTEP_FIND, FIND_115, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_26_2, QuestSay_G_CINNABAR_26_2
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_26_3, QuestSay_G_CINNABAR_26_3
 QuestSteps_G_CINNABAR_27:
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_27_1, QuestSay_G_CINNABAR_27_1
 	db QSTEP_FIND, FIND_116, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_27_2, QuestSay_G_CINNABAR_27_2
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_27_3, QuestSay_G_CINNABAR_27_3
 QuestSteps_G_CINNABAR_28:
 	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_31, MAP_ROUTE_31, 0 | (8 << 1)
 	dba QuestHint_G_CINNABAR_28_1, QuestSay_G_CINNABAR_28_1
-	db QSTEP_TALK, TALKER_140, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_28_2, QuestSay_G_CINNABAR_28_2
 QuestSteps_G_CINNABAR_29:
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_29_1, QuestSay_G_CINNABAR_29_1
 	db QSTEP_VISIT, GROUP_ROUTE_29, MAP_ROUTE_29, 0, 0, 0
 	dba QuestHint_G_CINNABAR_29_2, QuestSay_G_CINNABAR_29_2
-	db QSTEP_TALK, TALKER_141, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
 	dba QuestHint_G_CINNABAR_29_3, QuestSay_G_CINNABAR_29_3
 QuestSteps_G_CINNABAR_30:
-	db QSTEP_SHOW, TALKER_140, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_142, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_CINNABAR_30_1, QuestSay_G_CINNABAR_30_1
 QuestSteps_G_CINNABAR_31:
-	db QSTEP_SHOW, TALKER_141, LOW(POLIWAG), HIGH(POLIWAG), 0, 0
+	db QSTEP_SHOW, TALKER_143, LOW(POLIWAG), HIGH(POLIWAG), 0, 0
 	dba QuestHint_G_CINNABAR_31_1, QuestSay_G_CINNABAR_31_1
 QuestSteps_G_ROUTE10_0:
 	db QSTEP_KO, LOW(FEAROW), HIGH(FEAROW), GROUP_ROUTE_9, MAP_ROUTE_9, 0 | (5 << 1)
 	dba QuestHint_G_ROUTE10_0_1, QuestSay_G_ROUTE10_0_1
-	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_0_2, QuestSay_G_ROUTE10_0_2
 QuestSteps_G_ROUTE10_1:
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_1_1, QuestSay_G_ROUTE10_1_1
 	db QSTEP_VISIT, GROUP_ROUTE_9, MAP_ROUTE_9, 0, 0, 0
 	dba QuestHint_G_ROUTE10_1_2, QuestSay_G_ROUTE10_1_2
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_1_3, QuestSay_G_ROUTE10_1_3
 QuestSteps_G_ROUTE10_2:
-	db QSTEP_SHOW, TALKER_143, LOW(MAROWAK), HIGH(MAROWAK), 0, 0
+	db QSTEP_SHOW, TALKER_145, LOW(MAROWAK), HIGH(MAROWAK), 0, 0
 	dba QuestHint_G_ROUTE10_2_1, QuestSay_G_ROUTE10_2_1
 QuestSteps_G_ROUTE10_3:
-	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_3_1, QuestSay_G_ROUTE10_3_1
-	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_3_2, QuestSay_G_ROUTE10_3_2
 QuestSteps_G_ROUTE10_4:
-	db QSTEP_SHOW, TALKER_144, LOW(VOLTORB), HIGH(VOLTORB), 0, 0
+	db QSTEP_SHOW, TALKER_146, LOW(VOLTORB), HIGH(VOLTORB), 0, 0
 	dba QuestHint_G_ROUTE10_4_1, QuestSay_G_ROUTE10_4_1
 QuestSteps_G_ROUTE10_5:
-	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_178, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_5_1, QuestSay_G_ROUTE10_5_1
 	db QSTEP_TALK, TALKER_1, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_5_2, QuestSay_G_ROUTE10_5_2
 QuestSteps_G_ROUTE10_6:
-	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_6_1, QuestSay_G_ROUTE10_6_1
-	db QSTEP_GIVE, TALKER_142, REPEL, 1, 0, 0
+	db QSTEP_GIVE, TALKER_144, REPEL, 1, 0, 0
 	dba QuestHint_G_ROUTE10_6_2, QuestSay_G_ROUTE10_6_2
 QuestSteps_G_ROUTE10_7:
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_7_1, QuestSay_G_ROUTE10_7_1
 	db QSTEP_FIND, FIND_117, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_7_2, QuestSay_G_ROUTE10_7_2
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_7_3, QuestSay_G_ROUTE10_7_3
 QuestSteps_G_ROUTE10_8:
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_8_1, QuestSay_G_ROUTE10_8_1
-	db QSTEP_EGG, TALKER_144, LOW(CUBONE), HIGH(CUBONE), 0, 0
+	db QSTEP_EGG, TALKER_146, LOW(CUBONE), HIGH(CUBONE), 0, 0
 	dba QuestHint_G_ROUTE10_8_2, QuestSay_G_ROUTE10_8_2
 QuestSteps_G_ROUTE10_9:
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_9_1, QuestSay_G_ROUTE10_9_1
 	db QSTEP_FIND, FIND_118, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_9_2, QuestSay_G_ROUTE10_9_2
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_9_3, QuestSay_G_ROUTE10_9_3
 QuestSteps_G_ROUTE10_10:
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_10_1, QuestSay_G_ROUTE10_10_1
 	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_10_2, QuestSay_G_ROUTE10_10_2
 QuestSteps_G_ROUTE10_11:
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_11_1, QuestSay_G_ROUTE10_11_1
-	db QSTEP_SHOW, TALKER_146, LOW(RATTATA), HIGH(RATTATA), 0, 0
+	db QSTEP_SHOW, TALKER_148, LOW(RATTATA), HIGH(RATTATA), 0, 0
 	dba QuestHint_G_ROUTE10_11_2, QuestSay_G_ROUTE10_11_2
 QuestSteps_G_ROUTE10_12:
-	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_12_1, QuestSay_G_ROUTE10_12_1
 	db QSTEP_FIND, FIND_119, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_12_2, QuestSay_G_ROUTE10_12_2
-	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_12_3, QuestSay_G_ROUTE10_12_3
 QuestSteps_G_ROUTE10_13:
-	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_13_1, QuestSay_G_ROUTE10_13_1
 	db QSTEP_VISIT, GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0, 0, 0
 	dba QuestHint_G_ROUTE10_13_2, QuestSay_G_ROUTE10_13_2
-	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_13_3, QuestSay_G_ROUTE10_13_3
 QuestSteps_G_ROUTE10_14:
-	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_14_1, QuestSay_G_ROUTE10_14_1
-	db QSTEP_EGG, TALKER_142, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
+	db QSTEP_EGG, TALKER_144, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
 	dba QuestHint_G_ROUTE10_14_2, QuestSay_G_ROUTE10_14_2
 QuestSteps_G_ROUTE10_15:
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_15_1, QuestSay_G_ROUTE10_15_1
-	db QSTEP_EGG, TALKER_146, LOW(RATICATE), HIGH(RATICATE), 0, 0
+	db QSTEP_EGG, TALKER_148, LOW(RATICATE), HIGH(RATICATE), 0, 0
 	dba QuestHint_G_ROUTE10_15_2, QuestSay_G_ROUTE10_15_2
 QuestSteps_G_ROUTE10_16:
-	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_16_1, QuestSay_G_ROUTE10_16_1
 	db QSTEP_TALK, TALKER_6, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_16_2, QuestSay_G_ROUTE10_16_2
 QuestSteps_G_ROUTE10_17:
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_17_1, QuestSay_G_ROUTE10_17_1
-	db QSTEP_GIVE, TALKER_144, AWAKENING, 1, 0, 0
+	db QSTEP_GIVE, TALKER_146, AWAKENING, 1, 0, 0
 	dba QuestHint_G_ROUTE10_17_2, QuestSay_G_ROUTE10_17_2
 QuestSteps_G_ROUTE10_18:
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_18_1, QuestSay_G_ROUTE10_18_1
-	db QSTEP_SHOW, TALKER_146, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
+	db QSTEP_SHOW, TALKER_148, LOW(GEODUDE), HIGH(GEODUDE), 0, 0
 	dba QuestHint_G_ROUTE10_18_2, QuestSay_G_ROUTE10_18_2
 QuestSteps_G_ROUTE10_19:
 	db QSTEP_KO, LOW(ZUBAT), HIGH(ZUBAT), GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0 | (4 << 1)
 	dba QuestHint_G_ROUTE10_19_1, QuestSay_G_ROUTE10_19_1
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_19_2, QuestSay_G_ROUTE10_19_2
 QuestSteps_G_ROUTE10_20:
 	db QSTEP_KO, LOW(VOLTORB), HIGH(VOLTORB), GROUP_ROUTE_10_NORTH, MAP_ROUTE_10_NORTH, 0 | (4 << 1)
 	dba QuestHint_G_ROUTE10_20_1, QuestSay_G_ROUTE10_20_1
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_20_2, QuestSay_G_ROUTE10_20_2
 QuestSteps_G_ROUTE10_21:
-	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_21_1, QuestSay_G_ROUTE10_21_1
 	db QSTEP_VISIT, GROUP_ROCK_TUNNEL_1F, MAP_ROCK_TUNNEL_1F, 0, 0, 0
 	dba QuestHint_G_ROUTE10_21_2, QuestSay_G_ROUTE10_21_2
-	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_21_3, QuestSay_G_ROUTE10_21_3
 QuestSteps_G_ROUTE10_22:
 	db QSTEP_KO, LOW(MACHOP), HIGH(MACHOP), GROUP_ROCK_TUNNEL_1F, MAP_ROCK_TUNNEL_1F, 0 | (5 << 1)
 	dba QuestHint_G_ROUTE10_22_1, QuestSay_G_ROUTE10_22_1
-	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_22_2, QuestSay_G_ROUTE10_22_2
 QuestSteps_G_ROUTE10_23:
-	db QSTEP_SHOW, TALKER_146, LOW(CUBONE), HIGH(CUBONE), 0, 0
+	db QSTEP_SHOW, TALKER_148, LOW(CUBONE), HIGH(CUBONE), 0, 0
 	dba QuestHint_G_ROUTE10_23_1, QuestSay_G_ROUTE10_23_1
 QuestSteps_G_ROUTE10_24:
 	db QSTEP_KO, LOW(VENONAT), HIGH(VENONAT), GROUP_ROUTE_9, MAP_ROUTE_9, 0 | (6 << 1)
 	dba QuestHint_G_ROUTE10_24_1, QuestSay_G_ROUTE10_24_1
-	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_24_2, QuestSay_G_ROUTE10_24_2
 QuestSteps_G_ROUTE10_25:
-	db QSTEP_TALK, TALKER_142, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_144, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_25_1, QuestSay_G_ROUTE10_25_1
 	db QSTEP_TALK, TALKER_3, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_25_2, QuestSay_G_ROUTE10_25_2
 QuestSteps_G_ROUTE10_26:
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_26_1, QuestSay_G_ROUTE10_26_1
 	db QSTEP_FIND, FIND_120, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_26_2, QuestSay_G_ROUTE10_26_2
-	db QSTEP_TALK, TALKER_146, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_148, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_26_3, QuestSay_G_ROUTE10_26_3
 QuestSteps_G_ROUTE10_27:
-	db QSTEP_TALK, TALKER_176, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_178, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_27_1, QuestSay_G_ROUTE10_27_1
 	db QSTEP_TALK, TALKER_2, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_27_2, QuestSay_G_ROUTE10_27_2
 QuestSteps_G_ROUTE10_28:
-	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
-	dba QuestHint_G_ROUTE10_28_1, QuestSay_G_ROUTE10_28_1
 	db QSTEP_TALK, TALKER_147, 0, 0, 0, 0
+	dba QuestHint_G_ROUTE10_28_1, QuestSay_G_ROUTE10_28_1
+	db QSTEP_TALK, TALKER_149, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_28_2, QuestSay_G_ROUTE10_28_2
 QuestSteps_G_ROUTE10_29:
-	db QSTEP_SHOW, TALKER_144, LOW(MAROWAK), HIGH(MAROWAK), 0, 0
+	db QSTEP_SHOW, TALKER_146, LOW(MAROWAK), HIGH(MAROWAK), 0, 0
 	dba QuestHint_G_ROUTE10_29_1, QuestSay_G_ROUTE10_29_1
 QuestSteps_G_ROUTE10_30:
-	db QSTEP_SHOW, TALKER_145, LOW(MACHOP), HIGH(MACHOP), 0, 0
+	db QSTEP_SHOW, TALKER_147, LOW(MACHOP), HIGH(MACHOP), 0, 0
 	dba QuestHint_G_ROUTE10_30_1, QuestSay_G_ROUTE10_30_1
 QuestSteps_G_ROUTE10_31:
-	db QSTEP_TALK, TALKER_143, 0, 0, 0, 0
+	db QSTEP_TALK, TALKER_145, 0, 0, 0, 0
 	dba QuestHint_G_ROUTE10_31_1, QuestSay_G_ROUTE10_31_1
-	db QSTEP_GIVE, TALKER_143, AWAKENING, 1, 0, 0
+	db QSTEP_GIVE, TALKER_145, AWAKENING, 1, 0, 0
 	dba QuestHint_G_ROUTE10_31_2, QuestSay_G_ROUTE10_31_2
 
 SECTION "Quest Show Lists", ROMX

@@ -165,7 +165,7 @@ TrainerPokemaniacShane:
 
 .Script:
 	endifjustbattled
-	setval TALKER_76 ; quest
+	setval TALKER_78 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext PokemaniacShaneAfterBattleText
@@ -338,6 +338,8 @@ Route42GalaricaWreathBall:
 
 
 
+
+
 QuestFind66:
 	setval FIND_66
 	jumpstd QuestFindScript
@@ -360,8 +362,8 @@ Route42_MapEvents:
 	coord_event 24, 14, SCENE_ROUTE42_SUICUNE, Route42SuicuneScript
 
 	def_bg_events
-	bg_event 24,  7, BGEVENT_READ, QuestFind67 ; quest
-	bg_event 48, 12, BGEVENT_READ, QuestFind66 ; quest
+	bg_event 51, 13, BGEVENT_READ, QuestFind67 ; quest
+	bg_event 59,  4, BGEVENT_READ, QuestFind66 ; quest
 	bg_event  4, 10, BGEVENT_READ, Route42Sign1
 	bg_event  7,  5, BGEVENT_READ, MtMortarSign1
 	bg_event 45,  9, BGEVENT_READ, MtMortarSign2

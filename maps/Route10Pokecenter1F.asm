@@ -13,12 +13,12 @@ Route10Pokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 Route10Pokecenter1FGentlemanScript:
-	setval TALKER_142 ; quest
+	setval TALKER_144 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer Route10Pokecenter1FGentlemanText
 
 Route10Pokecenter1FGymGuideScript:
-	setval TALKER_176 ; quest
+	setval TALKER_178 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -36,7 +36,7 @@ Route10Pokecenter1FGymGuideScript:
 	end
 
 Route10Pokecenter1FCooltrainerFScript:
-	setval TALKER_143 ; quest
+	setval TALKER_145 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer Route10Pokecenter1FCooltrainerFText
 

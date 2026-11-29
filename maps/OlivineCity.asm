@@ -90,7 +90,7 @@ OlivineCityStandingYoungsterScript:
 	end
 
 OlivineCitySailor2Script:
-	setval TALKER_64 ; quest
+	setval TALKER_66 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer OlivineCitySailor2Text
 

@@ -13,12 +13,12 @@ CherrygrovePokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 CherrygrovePokecenter1FFisherScript:
-	setval TALKER_148 ; quest
+	setval TALKER_150 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CherrygrovePokecenter1FFisherText
 
 CherrygrovePokecenter1FGentlemanScript:
-	setval TALKER_147 ; quest
+	setval TALKER_149 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer CherrygrovePokecenter1FGentlemanText
 

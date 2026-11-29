@@ -29,7 +29,7 @@ TrainerCamperSpencer:
 
 .Script:
 	endifjustbattled
-	setval TALKER_77 ; quest
+	setval TALKER_79 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext CamperSpencerAfterBattleText
@@ -520,6 +520,7 @@ Route43GalaricaCuffBall:
 
 
 
+
 QuestFind68:
 	setval FIND_68
 	jumpstd QuestFindScript
@@ -537,7 +538,7 @@ Route43_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9,  2, BGEVENT_READ, QuestFind68 ; quest
+	bg_event  9,  1, BGEVENT_READ, QuestFind68 ; quest
 	bg_event 13,  3, BGEVENT_READ, Route43Sign1
 	bg_event 11, 49, BGEVENT_READ, Route43Sign2
 	bg_event 16, 38, BGEVENT_READ, Route43TrainerTips

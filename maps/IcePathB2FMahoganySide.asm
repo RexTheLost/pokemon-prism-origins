@@ -31,6 +31,7 @@ IcePathB2FMahoganySideBoulderText:
 
 
 
+
 QuestFind19:
 	setval FIND_19
 	jumpstd QuestFindScript
@@ -49,7 +50,7 @@ IcePathB2FMahoganySide_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 11,  8, BGEVENT_READ, QuestFind19 ; quest
+	bg_event 11,  7, BGEVENT_READ, QuestFind19 ; quest
 	bg_event  0, 17, BGEVENT_ITEM, IcePathB2FMahoganySideHiddenCarbos
 
 	def_object_events

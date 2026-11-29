@@ -13,17 +13,17 @@ BlackthornPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 BlackthornPokecenter1FGentlemanScript:
-	setval TALKER_88 ; quest
+	setval TALKER_90 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer BlackthornPokecenter1FGentlemanText
 
 BlackthornPokecenter1FTwinScript:
-	setval TALKER_82 ; quest
+	setval TALKER_84 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer BlackthornPokecenter1FTwinText
 
 BlackthornPokecenter1FCooltrainerMScript:
-	setval TALKER_91 ; quest
+	setval TALKER_93 ; quest
 	callstd QuestTalkScript ; quest
 	jumpstd HappinessCheckScript
 

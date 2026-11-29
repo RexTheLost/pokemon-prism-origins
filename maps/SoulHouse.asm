@@ -19,7 +19,7 @@ SoulHouseLassScript:
 	jumptextfaceplayer SoulHouseLassText
 
 SoulHouseGrannyScript:
-	setval TALKER_124 ; quest
+	setval TALKER_126 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer SoulHouseGrannyText
 

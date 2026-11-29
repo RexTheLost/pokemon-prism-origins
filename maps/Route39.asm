@@ -29,7 +29,7 @@ TrainerPokefanmDerek:
 .Script:
 	loadvar VAR_CALLERID, PHONE_POKEFANM_DEREK
 	endifjustbattled
-	setval TALKER_59 ; quest
+	setval TALKER_61 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	checkflag ENGINE_DEREK_HAS_NUGGET
@@ -109,7 +109,7 @@ TrainerPokefanfRuth:
 
 .Script:
 	endifjustbattled
-	setval TALKER_60 ; quest
+	setval TALKER_62 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext PokefanfRuthAfterBattleText
@@ -354,7 +354,7 @@ Route39TMHeavySlam:
 
 
 Route39RosaScript: ; hack
-	setval TALKER_62 ; quest
+	setval TALKER_64 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -372,6 +372,10 @@ Route39RosaScript: ; hack
 ; hack: evolution item ball (tools/hack/evo_item_balls.py)
 Route39PeatBlockBall:
 	itemball PEAT_BLOCK
+
+
+
+
 
 
 
@@ -411,10 +415,10 @@ Route39_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  4, 23, BGEVENT_READ, QuestFind61 ; quest
-	bg_event  4, 13, BGEVENT_READ, QuestFind60 ; quest
-	bg_event  5, 14, BGEVENT_READ, QuestFind59 ; quest
-	bg_event  8,  4, BGEVENT_READ, QuestFind58 ; quest
+	bg_event  4, 25, BGEVENT_READ, QuestFind61 ; quest
+	bg_event  4, 14, BGEVENT_READ, QuestFind60 ; quest
+	bg_event  5, 20, BGEVENT_READ, QuestFind59 ; quest
+	bg_event  8,  7, BGEVENT_READ, QuestFind58 ; quest
 	bg_event  5, 31, BGEVENT_READ, Route39TrainerTips
 	bg_event  9,  5, BGEVENT_READ, MoomooFarmSign
 	bg_event 15,  7, BGEVENT_READ, Route39Sign

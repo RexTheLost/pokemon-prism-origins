@@ -44,7 +44,7 @@ FirstStepIntoKantoScene_Continue:
 	end
 
 Route27FisherScript:
-	setval TALKER_95 ; quest
+	setval TALKER_97 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer Route27FisherText
 
@@ -65,7 +65,7 @@ TrainerBirdKeeperJose2:
 .Script:
 	loadvar VAR_CALLERID, PHONE_BIRDKEEPER_JOSE
 	endifjustbattled
-	setval TALKER_101 ; quest
+	setval TALKER_103 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	checkflag ENGINE_JOSE_READY_FOR_REMATCH
@@ -179,7 +179,7 @@ TrainerCooltrainermBlake:
 
 .Script:
 	endifjustbattled
-	setval TALKER_93 ; quest
+	setval TALKER_95 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext CooltrainermBlakeAfterBattleText
@@ -204,7 +204,7 @@ TrainerCooltrainerfReena:
 .Script:
 	loadvar VAR_CALLERID, PHONE_COOLTRAINERF_REENA
 	endifjustbattled
-	setval TALKER_100 ; quest
+	setval TALKER_102 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	checkflag ENGINE_REENA_READY_FOR_REMATCH
@@ -298,7 +298,7 @@ TrainerCooltrainerfMegan:
 
 .Script:
 	endifjustbattled
-	setval TALKER_102 ; quest
+	setval TALKER_104 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext CooltrainerfMeganAfterBattleText
@@ -506,6 +506,8 @@ Route27RazorFangBall:
 
 
 
+
+
 QuestFind79:
 	setval FIND_79
 	jumpstd QuestFindScript
@@ -527,8 +529,8 @@ Route27_MapEvents:
 	coord_event 19, 10, SCENE_ROUTE27_FIRST_STEP_INTO_KANTO, FirstStepIntoKantoRightScene
 
 	def_bg_events
-	bg_event 38,  1, BGEVENT_READ, QuestFind80 ; quest
-	bg_event 36,  1, BGEVENT_READ, QuestFind79 ; quest
+	bg_event 59,  6, BGEVENT_READ, QuestFind80 ; quest
+	bg_event 37,  1, BGEVENT_READ, QuestFind79 ; quest
 	bg_event 25,  7, BGEVENT_READ, TohjoFallsSign
 
 	def_object_events

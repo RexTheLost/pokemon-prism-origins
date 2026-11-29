@@ -12,7 +12,7 @@ RadioTower1F_MapScripts:
 	def_callbacks
 
 RadioTower1FReceptionistScript:
-	setval TALKER_46 ; quest
+	setval TALKER_48 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -180,12 +180,12 @@ RadioTower1FRadioCardWomanScript:
 	end
 
 RadioTower1FLassScript:
-	setval TALKER_41 ; quest
+	setval TALKER_43 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer RadioTower1FLassText
 
 RadioTower1FYoungsterScript:
-	setval TALKER_42 ; quest
+	setval TALKER_44 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer RadioTower1FYoungsterText
 

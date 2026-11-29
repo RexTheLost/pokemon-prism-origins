@@ -75,7 +75,7 @@ CeladonMansionManagersSuiteSignText:
 
 
 CeladonMansion1FScientistScript: ; hack
-	setval TALKER_126 ; quest
+	setval TALKER_128 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

@@ -117,6 +117,7 @@ SupernerdMarkusAfterBattleText:
 
 
 
+
 QuestFind10:
 	setval FIND_10
 	jumpstd QuestFindScript
@@ -135,7 +136,7 @@ MountMortar1FInside_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 34, 47, BGEVENT_READ, QuestFind10 ; quest
+	bg_event 34, 44, BGEVENT_READ, QuestFind10 ; quest
 	bg_event 30, 11, BGEVENT_ITEM, MountMortar1FInsideHiddenMaxRepel
 
 	def_object_events

@@ -24,12 +24,12 @@ EcruteakCityGramps2Script:
 	jumptextfaceplayer EcruteakCityGramps2Text
 
 EcruteakCityGramps3Script:
-	setval TALKER_50 ; quest
+	setval TALKER_52 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer EcruteakCityGramps3Text
 
 EcruteakCityLass1Script:
-	setval TALKER_58 ; quest
+	setval TALKER_60 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer EcruteakCityLass1Text
 
@@ -50,7 +50,7 @@ EcruteakCityLass2Script:
 	end
 
 EcruteakCityFisherScript:
-	setval TALKER_52 ; quest
+	setval TALKER_54 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

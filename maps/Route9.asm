@@ -71,7 +71,7 @@ TrainerHikerSidney:
 
 .Script:
 	endifjustbattled
-	setval TALKER_145 ; quest
+	setval TALKER_147 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext HikerSidneyAfterBattleText
@@ -230,6 +230,7 @@ Route9ProtectorBall:
 
 
 
+
 QuestFind33:
 	setval FIND_33
 	jumpstd QuestFindScript
@@ -243,7 +244,7 @@ Route9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 53,  9, BGEVENT_READ, QuestFind33 ; quest
+	bg_event 15,  2, BGEVENT_READ, QuestFind33 ; quest
 	bg_event 15,  7, BGEVENT_READ, Route9Sign
 	bg_event 41, 15, BGEVENT_ITEM, Route9HiddenEther
 

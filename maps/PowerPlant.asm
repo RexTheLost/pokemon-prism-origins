@@ -68,7 +68,7 @@ PowerPlantOfficerScript:
 	end
 
 PowerPlantGymGuide1Script:
-	setval TALKER_146 ; quest
+	setval TALKER_148 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -86,7 +86,7 @@ PowerPlantGymGuide1Script:
 	end
 
 PowerPlantGymGuide2Script:
-	setval TALKER_144 ; quest
+	setval TALKER_146 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

@@ -127,7 +127,7 @@ TrainerHikerErik:
 
 .Script:
 	endifjustbattled
-	setval TALKER_84 ; quest
+	setval TALKER_86 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext HikerErikAfterBattleText
@@ -248,7 +248,7 @@ TrainerCooltrainermRyan:
 
 .Script:
 	endifjustbattled
-	setval TALKER_89 ; quest
+	setval TALKER_91 ; quest
 	callstd QuestTalkScript ; quest
 	opentext
 	writetext CooltrainermRyanAfterBattleText
@@ -546,6 +546,8 @@ Route45TMIronHead:
 
 
 
+
+
 QuestFind70:
 	setval FIND_70
 	jumpstd QuestFindScript
@@ -563,8 +565,8 @@ Route45_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 17, 53, BGEVENT_READ, QuestFind72 ; quest
-	bg_event  3, 17, BGEVENT_READ, QuestFind70 ; quest
+	bg_event 17, 52, BGEVENT_READ, QuestFind72 ; quest
+	bg_event  3, 18, BGEVENT_READ, QuestFind70 ; quest
 	bg_event 10,  4, BGEVENT_READ, Route45Sign
 	bg_event 13, 80, BGEVENT_ITEM, Route45HiddenPpUp
 

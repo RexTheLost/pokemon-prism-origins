@@ -15,7 +15,7 @@ FuchsiaCityFlypointCallback:
 	endcallback
 
 FuchsiaCityYoungster:
-	setval TALKER_138 ; quest
+	setval TALKER_140 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer FuchsiaCityYoungsterText
 
@@ -23,7 +23,7 @@ FuchsiaCityPokefanM:
 	jumptextfaceplayer FuchsiaCityPokefanMText
 
 FuchsiaCityTeacher:
-	setval TALKER_136 ; quest
+	setval TALKER_138 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer FuchsiaCityTeacherText
 
@@ -129,6 +129,7 @@ NoLitteringSignText:
 
 
 
+
 QuestFind31:
 	setval FIND_31
 	jumpstd QuestFindScript
@@ -152,7 +153,7 @@ FuchsiaCity_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  2, 12, BGEVENT_READ, QuestFind31 ; quest
+	bg_event  2, 13, BGEVENT_READ, QuestFind31 ; quest
 	bg_event 21, 15, BGEVENT_READ, FuchsiaCitySign
 	bg_event  5, 29, BGEVENT_READ, FuchsiaGymSign
 	bg_event 25, 15, BGEVENT_READ, SafariZoneOfficeSign

@@ -278,7 +278,7 @@ BurnedTower1FMortyText:
 
 
 BurnedTower1FSageScript: ; hack
-	setval TALKER_53 ; quest
+	setval TALKER_55 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -376,6 +376,10 @@ BurnedTower1FSageScript: ; hack
 
 
 
+
+
+
+
 QuestFind14:
 	setval FIND_14
 	jumpstd QuestFindScript
@@ -415,10 +419,10 @@ BurnedTower1F_MapEvents:
 	coord_event 11,  9, SCENE_BURNEDTOWER1F_RIVAL_BATTLE, BurnedTowerRivalBattleScript
 
 	def_bg_events
-	bg_event  4, 11, BGEVENT_READ, QuestFind57 ; quest
-	bg_event  3,  8, BGEVENT_READ, QuestFind53 ; quest
-	bg_event 10, 12, BGEVENT_READ, QuestFind50 ; quest
-	bg_event  2, 13, BGEVENT_READ, QuestFind14 ; quest
+	bg_event  5, 12, BGEVENT_READ, QuestFind57 ; quest
+	bg_event 12, 13, BGEVENT_READ, QuestFind53 ; quest
+	bg_event 13, 12, BGEVENT_READ, QuestFind50 ; quest
+	bg_event 17,  9, BGEVENT_READ, QuestFind14 ; quest
 	bg_event  8,  7, BGEVENT_ITEM, BurnedTower1FHiddenEther
 	bg_event 13, 11, BGEVENT_ITEM, BurnedTower1FHiddenUltraBall
 

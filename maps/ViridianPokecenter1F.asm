@@ -13,7 +13,7 @@ ViridianPokecenter1FNurseScript:
 	jumpstd PokecenterNurseScript
 
 ViridianPokecenter1FCooltrainerMScript:
-	setval TALKER_105 ; quest
+	setval TALKER_107 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -31,12 +31,12 @@ ViridianPokecenter1FCooltrainerMScript:
 	end
 
 ViridianPokecenter1FCooltrainerFScript:
-	setval TALKER_161 ; quest
+	setval TALKER_163 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer ViridianPokecenter1FCooltrainerFText
 
 ViridianPokecenter1FBugCatcherScript:
-	setval TALKER_160 ; quest
+	setval TALKER_162 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer ViridianPokecenter1FBugCatcherText
 

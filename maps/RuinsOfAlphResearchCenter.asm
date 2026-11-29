@@ -58,7 +58,7 @@ RuinsOfAlphResearchCenterGetUnownDexScript:
 	end
 
 RuinsOfAlphResearchCenterScientist3Script:
-	setval TALKER_23 ; quest
+	setval TALKER_24 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

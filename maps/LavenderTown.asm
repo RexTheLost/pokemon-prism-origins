@@ -18,12 +18,12 @@ LavenderTownPokefanMScript:
 	jumptextfaceplayer LavenderTownPokefanMText
 
 LavenderTownTeacherScript:
-	setval TALKER_123 ; quest
+	setval TALKER_125 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer LavenderTownTeacherText
 
 LavenderTownGrampsScript:
-	setval TALKER_121 ; quest
+	setval TALKER_123 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer LavenderTownGrampsText
 

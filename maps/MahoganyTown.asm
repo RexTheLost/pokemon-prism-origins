@@ -88,7 +88,7 @@ RageCandyBarMerchantScript:
 	end
 
 MahoganyTownGrampsScript:
-	setval TALKER_80 ; quest
+	setval TALKER_82 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext
@@ -109,7 +109,7 @@ MahoganyTownFisherScript:
 	jumptextfaceplayer MahoganyTownFisherText
 
 MahoganyTownLassScript:
-	setval TALKER_74 ; quest
+	setval TALKER_76 ; quest
 	callstd QuestTalkScript ; quest
 	jumptextfaceplayer MahoganyTownLassText
 

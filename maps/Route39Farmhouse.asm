@@ -195,7 +195,7 @@ FarmerFText_SnoreSpeech:
 
 
 Route39FarmhouseTwinScript: ; hack
-	setval TALKER_61 ; quest
+	setval TALKER_63 ; quest
 	callstd QuestTalkScript ; quest
 	faceplayer
 	opentext

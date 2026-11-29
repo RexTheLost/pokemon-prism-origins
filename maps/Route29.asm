@@ -437,6 +437,14 @@ Route29TMTrailblaze:
 
 
 
+
+
+
+
+
+
+
+
 QuestFind98:
 	setval FIND_98
 	jumpstd QuestFindScript
@@ -480,14 +488,14 @@ Route29_MapEvents:
 	coord_event 53,  9, SCENE_ROUTE29_CATCH_TUTORIAL, Route29Tutorial2
 
 	def_bg_events
-	bg_event 46,  9, BGEVENT_READ, QuestFind116 ; quest
-	bg_event 37,  5, BGEVENT_READ, QuestFind112 ; quest
-	bg_event 26,  7, BGEVENT_READ, QuestFind111 ; quest
-	bg_event 48, 11, BGEVENT_READ, QuestFind110 ; quest
-	bg_event 21,  4, BGEVENT_READ, QuestFind104 ; quest
-	bg_event 27, 10, BGEVENT_READ, QuestFind103 ; quest
-	bg_event 43,  3, BGEVENT_READ, QuestFind100 ; quest
-	bg_event 45,  2, BGEVENT_READ, QuestFind98 ; quest
+	bg_event 47,  2, BGEVENT_READ, QuestFind116 ; quest
+	bg_event 46,  8, BGEVENT_READ, QuestFind112 ; quest
+	bg_event 25, 16, BGEVENT_READ, QuestFind111 ; quest
+	bg_event  7, 13, BGEVENT_READ, QuestFind110 ; quest
+	bg_event 30,  8, BGEVENT_READ, QuestFind104 ; quest
+	bg_event 38, 11, BGEVENT_READ, QuestFind103 ; quest
+	bg_event 43,  4, BGEVENT_READ, QuestFind100 ; quest
+	bg_event 12,  1, BGEVENT_READ, QuestFind98 ; quest
 	bg_event 51,  7, BGEVENT_READ, Route29Sign1
 	bg_event  3,  5, BGEVENT_READ, Route29Sign2
 
