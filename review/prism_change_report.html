@@ -99,7 +99,7 @@ a { color: var(--accent); }
       <p class="lede">What changed on the Crystal side of Prism in this round, how each feature is meant to behave, what broke along the way and how it was fixed. Written so the Prism Advance team can rebuild the same behaviour on their engine.</p>
       <div class="meta">
         <span>Repository: <b>pokecrystal</b>, branch <b>hack</b></span>
-        <span>Commits: <b>c8fe6736c</b> to <b>03016e0cf</b></span>
+        <span>Commits: <b>c8fe6736c</b> to <b>0fde04e1e</b></span>
         <span>ROM: <b>pokemon_prism.gbc</b></span>
       </div>
     </header>
@@ -118,6 +118,9 @@ a { color: var(--accent); }
           <tr><td class="k">d656788b9</td><td>All 22 boards' notes, 704 generic quests, the extra step kinds.</td></tr>
           <tr><td class="k">064f0c47a</td><td>Indigo Plateau board, wild held items 1 in 10, NAP and FISH tests, notes files.</td></tr>
           <tr><td class="k">03016e0cf</td><td>Fixes: carried generic quests never advanced; winning a quest rematch froze the game.</td></tr>
+          <tr><td class="k">4a6b56b5b</td><td>Generic quest wording (natural people descriptions, a/an, floor names), review sheet, wild held item test.</td></tr>
+          <tr><td class="k">ba0f73ccb</td><td>CHANGELOG: Gen 4+ Pokémon are not planned.</td></tr>
+          <tr><td class="k">0fde04e1e</td><td>J28 becomes a daily job; each Ruins chamber guard gets his own script.</td></tr>
         </tbody>
       </table></div>
     </section>
@@ -240,13 +243,16 @@ a { color: var(--accent); }
         <tbody>
           <tr><td class="k">J18</td><td>a Pecha Berry; pays a Silk Scarf</td><td>PSNCUREBERRY; pays a Pink Bow</td><td>Crystal's own versions of those items</td></tr>
           <tr><td class="k">J20</td><td>the sailor at the Olivine dock</td><td>a sailor in Olivine City</td><td>the port sailors belong to the ship story</td></tr>
-          <tr><td class="k">J28</td><td>battle the Indigo cooltrainer once a day</td><td>battle him once</td><td>jobs are one-time</td></tr>
-          <tr><td class="k">R19–R21</td><td>each Ruins chamber's guard</td><td>the three guards share one script</td><td>Crystal gives them one script, so any guard works for all three</td></tr>
           <tr><td class="k">R90</td><td>sketch by the Safari Zone gate</td><td>in Fuchsia City</td><td>the gate map is empty in Crystal</td></tr>
           <tr><td class="k">R91</td><td>sketch in the mansion ruins</td><td>on Cinnabar Island</td><td>the ruins have no map of their own</td></tr>
         </tbody>
       </table></div>
       <p>Earlier, the data format couldn't express naps, roaming "any grass", coin pay, "show any of these", item shows, rod requirements or rematches with non-trainers. Those were added as step kinds and pay options, and the notes went back to the approved versions.</p>
+      <p>Two more came back later:</p>
+      <ul>
+        <li><b>J28 is daily.</b> A <code>DAILY</code> marker on a job sets a flag in its pay byte. The daily reset clears a finished daily job's state before refilling the boards, so its note is back on the board the next day instead of a generic quest.</li>
+        <li><b>R19–R21 each need their own guard.</b> Crystal gave the three Ruins chamber guards one shared script, so any guard counted for all three notes. Each guard now has his own label (Regirock, Regice, Registeel) that jumps to the shared script, so each gets his own talker hook.</li>
+      </ul>
     </section>
 
     <section id="bugs">
@@ -386,9 +392,10 @@ a { color: var(--accent); }
     <section id="open">
       <h2>Still open</h2>
       <ul>
-        <li>Nobody has reviewed the wording of the 704 generic quests yet. Some person descriptions read stiffly (for example "man, ROUTE 30").</li>
-        <li>The Berry and power-up choices for each type haven't been reviewed, and the 1-in-10 rate hasn't been measured in real battles.</li>
-        <li>Pokémon from Generation 4 onward that aren't in a Gen 1–3 family aren't in the game.</li>
+        <li>The wording of the 704 generic quests is waiting for review (<code>review/generic_quests.txt</code>). People are now described naturally ("the man on ROUTE 30", "HIKER BAILEY"), "a/an" is fixed, and floor names read correctly.</li>
+        <li>The Berry and power-up choices for each type are waiting for review. The rate was measured: 12 of 80 wild battles on Route 30 (15%), every item one of the species' own.</li>
+        <li>The NOTES flip-book shows the notes behind the page as tile-wide paper strips; the approved mock-up had thin stacked edges.</li>
+        <li>Pokémon from Generation 4 onward are not planned, apart from the later Gen 1–3 family members and regional variants already in.</li>
       </ul>
     </section>
 
@@ -409,11 +416,12 @@ a { color: var(--accent); }
           <tr><td>Save</td><td class="k">ram/wram.asm (Quest RAM), ram/sram.asm (Saved quests), engine/menus/save.asm</td></tr>
           <tr><td>Wild items</td><td class="k">tools/hack/wild_items.py, data/pokemon/base_stats/, engine/battle/core.asm (.WildItem)</td></tr>
           <tr><td>Design and review</td><td class="k">review/rumour_boards.txt, review/board_mockup.png</td></tr>
-          <tr><td>Tests</td><td class="k">tools/hacktest/: board_test, notes_test, generic_test, quest_kinds_test, quest_more_test, nap_fish_quest_test, poster_test, deep_sea_test</td></tr>
+          <tr><td>Tests</td><td class="k">tools/hacktest/: board_test, notes_test, generic_test, quest_kinds_test, quest_more_test, nap_fish_quest_test, quest_daily_guard_test, wild_items_test, poster_test, deep_sea_test</td></tr>
+          <tr><td>Generic quest review</td><td class="k">review/generic_quests.txt (tools/hack/generic_review.py)</td></tr>
         </tbody>
       </table></div>
     </section>
 
-    <footer>All tests listed above pass on commit 03016e0cf. The player-facing summary is in CHANGELOG.txt; technical notes are in HACK.txt.</footer>
+    <footer>All tests listed above pass on commit 0fde04e1e. The player-facing summary is in CHANGELOG.txt; technical notes are in HACK.txt.</footer>
   </main>
 </div>
